@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Kinh Phật Giáo Nguyên Thủy - Pali, Việt, Anh
-description: Kinh nguyên thủy Nikaya gồm Kinh Trường Bộ (DN), Trung Bộ (MN), Tương Ưng Bộ (SN), Tăng Chi Bộ (AN), Tiểu Bộ (KN). Đọc song song Pali–Việt–Anh. 
+description: Kinh nguyên thủy Nikaya gồm Kinh Trường Bộ (DN), Trung Bộ (MN), Tương Ưng Bộ (SN), Tăng Chi Bộ (AN), Tiểu Bộ (KN). Đọc song song Pali–Việt–Anh.
 
 head:
   - - script
@@ -51,36 +51,9 @@ head:
 ---
 
 <script setup>
-const configBooks =
-{
-  "books": [
-    {
-      "id": "ud",
-      "title": "Phật Tự Thuyết (ud)",
-      "description": "Kinh tiểu bộ - Udāna",
-      "cover": "/covers/kn-kinhtieubo.png",
-      "link": "/kinhtieubo/c-pali-tmc-vi/ud/"
-    },
-    {
-      "id": "iti",
-      "title": "Phật Thuyết Như Vậy (iti)",
-      "description": "Kinh tiểu bộ - Itivuttaka",
-      "cover": "/covers/kn-phatthuyetnhuvay.png",
-      "link": "/kinhtieubo/c-pali-tmc-vi/iti/"
-    },
-    {
-      "id": "snp",
-      "title": "Kinh Tập (snp)",
-      "description": "Kinh tập - Suttanipāta",
-      "cover": "/covers/kn-kinhtieubo.png",
-      "link": "/kinhtieubo/c-pali-tmc-vi/snp/"
-    }
-  ]
-}
-
 
 const configKinh={
-  "intro": "Này các Tỷ-kheo, hãy tự mình là ngọn đèn cho chính mình, hãy tự mình nương tựa nơi chính mình, chớ nương tựa một nơi nào khác.",
+  "currentQuote": "Này các Tỷ-kheo, hãy tự mình là ngọn đèn cho chính mình, hãy tự mình nương tựa nơi chính mình, chớ nương tựa một nơi nào khác.",
   "books": [
     {
       "id": "kinhtruongbo",
@@ -117,6 +90,13 @@ const configKinh={
       "cover": "/covers/kinhtieubo.webp",
       "link": "/kinhtieubo/"
     },
+
+  ]
+}
+
+const configBooks =
+{
+  "books": [
     {
       "id": "ducphatlichsu",
       "title": "Đức Phật Lịch Sử",
@@ -128,35 +108,35 @@ const configKinh={
       "id": "the-life-of-the-buddha",
       "title": "Cuộc Đời Đức Phật",
       "description": "Cuộc Đời Đức Phật - The Life Of The Buddha",
-      "cover": "/covers/the-life-of-the-buddha.webp", 
+      "cover": "/covers/the-life-of-the-buddha.webp",
       "link": "/the-life-of-the-buddha/"
     },
      {
       "id": "giaolyvatongphai",
       "title": "PHẬT GIÁO: Khái Quát Giáo Lý Và Tông Phái",
       "description": "PHẬT GIÁO: Khái Quát Giáo Lý Và Tông Phái - Tác giả Hans Wolfgang Schumann, Georg Feuerstein dịch",
-      "cover": "/covers/giaolytongphai.webp", 
+      "cover": "/covers/giaolytongphai.webp",
       "link": "/giaolyvatongphai/"
     }
   ]
 }
 
+
 </script>
 
 
-<HomePageLayout />
+<!-- <HomePageLayout /> -->
 
-
-<!-- 
 <BooksLayout
-  title="Tìm hiểu về Phật Giáo"
-  :config="configBooks"
+  title="Kinh Nikaya"
+  :config="configKinh"
 />
 
 <BooksLayout
-  title="Tìm hiểu về Phật Giáo"
-  :config="configKinh"
-/> -->
+  title="Bắt đầu tim hiểu ở đây"
+  :config="configBooks"
+/>
+
 
 
 

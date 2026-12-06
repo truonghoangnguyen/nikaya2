@@ -196,4 +196,8 @@ MN 111 Việc tu có 1 thời gian là nửa tháng, và theo thứ tự tuần 
 Khi mô tả thiền, dường như kinh đang mô tả một quá trình tâm lý
 
 ### date 2026-11-18
-Làm Kinh tiểu bộ: Iti, Ud, Mil, snp
+Làm Kinh tiểu bộ pali: Iti, Ud, Mil, snp
+
+### date 2026-11-20
+Từ niệm/sati trở nên quá khó, vô tình làm lan ra sách về thiền chỉ/shamatha The Attention Revolution của B. ALAN WALLACE, PH.D.
+
