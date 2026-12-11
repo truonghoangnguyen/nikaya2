@@ -128,12 +128,12 @@ const configBooks =
 <!-- <HomePageLayout /> -->
 
 <BooksLayout
-  title="Kinh Nikaya"
+  title=""
   :config="configKinh"
 />
 
 <BooksLayout
-  title="Bắt đầu tim hiểu ở đây"
+  title="Sơ lược về phật giáo và Đức Phật"
   :config="configBooks"
 />
 

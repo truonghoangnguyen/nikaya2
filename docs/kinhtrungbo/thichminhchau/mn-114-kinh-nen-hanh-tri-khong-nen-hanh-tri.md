@@ -210,6 +210,7 @@ sai khác về ngã tánh đắc". Thế Tôn đã nói như vậy, và do duyê
 Thế Tôn, lời nói mà được Thế Tôn nói lên một cách vắn tắt, không giải nghĩa rộng rãi, con được hiểu ý
 nghĩa một cách rộng rãi như vậy.
 
+<!--pg-->
 ***(Ðức Thế Tôn khen và tóm tắt)***
 
 -- Lành thay, lành thay, này Sariputta! Lành thay, này Sariputta! Lời nói này được Ta nói lên một cách
@@ -255,11 +256,11 @@ Khẩu hành gì, này Sariputta, khi hành trì thời các bất thiện pháp
 Ý hành,... Tâm sanh,... Tưởng đắc,... Kiến đắc,... Ngã tánh đắc,...
 
 Ngã tánh đắc, này các Tỷ-kheo, Ta nói có hai loại: "Nên hành trì, không nên hành trì; và như vậy là sự
-
 tương đối giữa ngã tánh đắc", Ta đã nói như vậy, và do duyên như vậy lời nói ấy được nói lên.
 
 Này Sariputta, lời nói này được Ta nói một cách vắn tắt, cần phải hiểu một cách rộng rãi như vậy.
 
+<!--pg-->
 ***(Lời giảng thứ hai)***
 
 Sắc do mắt nhận thức, này Sariputta, Ta nói có hai loại: "Nên hành trì, không nên hành trì". Tiếng do tai
@@ -350,6 +351,7 @@ vậy được Ta nói lên và do duyên như vậy, lời nói ấy được n
 Này Sariputta, lời nói này được Ta nói lên một cách vắn tắt, ý nghĩa lời nói ấy được hiểu một cách rộng
 rãi như vậy.
 
+<!--pg-->
 ***(Lời giảng thứ ba)***
 
 Y, này Sariputta, Ta nói có hai loại: "Nên hành trì, không nên hành trì". Ðồ ăn khất thực, này Sariputta,

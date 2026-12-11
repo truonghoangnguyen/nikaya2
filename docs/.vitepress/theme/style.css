@@ -263,3 +263,8 @@ html.img-viewer-open {
     opacity: 1;
   }
 }
+
+html.is-navigating,
+html.is-navigating * {
+  cursor: wait !important;
+}

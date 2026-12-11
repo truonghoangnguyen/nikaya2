@@ -201,3 +201,10 @@ Làm Kinh tiểu bộ pali: Iti, Ud, Mil, snp
 ### date 2026-11-20
 Từ niệm/sati trở nên quá khó, vô tình làm lan ra sách về thiền chỉ/shamatha The Attention Revolution của B. ALAN WALLACE, PH.D.
 
+### date 2026-12-08
+Quyết định dùng từ 'niệm nhớ' cho từ sati/niệm. Lý do từ sati rất rộng ý nghĩa, không thể dùng từ tiếng việt tương đương để dịch (trí nhớ, nhớ, nhớ lại). Dùng từ niệm nhớ không bắt người đọc hiểu thêm một từ mới,
+
+### date 2026-12-11
+Đôi khi nếu đọc và nghĩ đi nghĩ lại 1 từ ví dụ 'niệm là gì' sẽ khiến đầu óc mình trở nên không rõ ràng như bị đi lạc đường
+
+- Trở lại giữ nguyên từ Niệm. và giữ một phần từ 'căn' (trong hỷ căn, niệm căn...)

@@ -7,7 +7,7 @@
 
 #### (PHẦN TRÌNH BÀY THỨ NHẤT)
 
-3\.  "Này các Tỳ kheo, [^1069] thân hành (bodily conduct - hành vi qua thân) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và thân hành chỉ là một trong hai loại đó. [^1070] Khẩu hành (verbal conduct - hành vi qua lời nói) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và khẩu hành chỉ là một trong hai loại đó. Ý hành (mental conduct - hành vi qua ý nghĩ) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và ý hành chỉ là một trong hai loại đó. Khuynh hướng tâm ý (inclination of mind - sự nghiêng chiều, xu hướng của tâm) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và khuynh hướng tâm ý chỉ là một trong hai loại đó. [46] Sự thủ đắc nhận thức (acquisition of perception - sự đạt được, hình thành nhận thức) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và sự thủ đắc nhận thức chỉ là một trong hai loại đó. Sự thủ đắc tri kiến (acquisition of view - sự đạt được, hình thành quan điểm, cách nhìn) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và sự thủ đắc tri kiến chỉ là một trong hai loại đó. Sự thủ đắc bản thể cá nhân (acquisition of individuality - sự đạt được, hình thành một đời sống cá nhân, một thân phận) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và sự thủ đắc bản thể cá nhân chỉ là một trong hai loại đó." {#3}
+3\.  "Này các Tỳ kheo, [1069](/kinhtrungbo/nanamoli-bodhi-vi/notes/114#1069){.note} thân hành (bodily conduct - hành vi qua thân) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và thân hành chỉ là một trong hai loại đó. [1070](/kinhtrungbo/nanamoli-bodhi-vi/notes/114#1070){.note} Khẩu hành (verbal conduct - hành vi qua lời nói) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và khẩu hành chỉ là một trong hai loại đó. Ý hành (mental conduct - hành vi qua ý nghĩ) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và ý hành chỉ là một trong hai loại đó. Khuynh hướng tâm ý (inclination of mind - sự nghiêng chiều, xu hướng của tâm) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và khuynh hướng tâm ý chỉ là một trong hai loại đó. [46] Sự thủ đắc nhận thức (acquisition of perception - sự đạt được, hình thành nhận thức) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và sự thủ đắc nhận thức chỉ là một trong hai loại đó. Sự thủ đắc tri kiến (acquisition of view - sự đạt được, hình thành quan điểm, cách nhìn) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và sự thủ đắc tri kiến chỉ là một trong hai loại đó. Sự thủ đắc bản thể cá nhân (acquisition of individuality - sự đạt được, hình thành một đời sống cá nhân, một thân phận) có hai loại, Ta nói: nên tu tập và không nên tu tập. Và sự thủ đắc bản thể cá nhân chỉ là một trong hai loại đó." {#3}
 
 #### (PHẦN GIẢI THÍCH CHI TIẾT THỨ NHẤT)
 
@@ -41,13 +41,13 @@
 
 "Và loại ý hành nào khiến các pháp bất thiện suy giảm và các pháp thiện tăng trưởng nơi người thực hành nó? Ở đây, có người không tham lam; người ấy không tham muốn tài sản và của cải của người khác rằng: 'Ôi, mong sao những gì thuộc về người khác lại là của mình!' Tâm người ấy không có sân hận và có ý định không thù ghét rằng: 'Mong rằng những chúng sinh này không còn oan trái, không còn phiền não, không còn lo âu! Mong rằng họ sống hạnh phúc!' Ý hành như vậy khiến các pháp bất thiện suy giảm và các pháp thiện tăng trưởng nơi người thực hành nó.
 
-"Vì vậy, chính là liên quan đến điều này mà Đức Thế Tôn đã dạy: 'Này các Tỳ kheo, ý hành có hai loại, Ta nói: nên tu tập và không nên tu tập. Và ý hành chỉ là một trong hai loại đó.' [^1071]
+"Vì vậy, chính là liên quan đến điều này mà Đức Thế Tôn đã dạy: 'Này các Tỳ kheo, ý hành có hai loại, Ta nói: nên tu tập và không nên tu tập. Và ý hành chỉ là một trong hai loại đó.' [1071](/kinhtrungbo/nanamoli-bodhi-vi/notes/114#1071){.note}
 
 8\.  "'Khuynh hướng tâm ý có hai loại, Ta nói: nên tu tập và không nên tu tập. Và khuynh hướng tâm ý chỉ là một trong hai loại đó.' Đức Thế Tôn đã dạy như vậy. Và điều này được nói liên quan đến cái gì? {#8}
 
 "Bạch Thế Tôn, khuynh hướng tâm ý nào mà khi thực hành khiến các pháp bất thiện tăng trưởng và các pháp thiện suy giảm, thì không nên tu tập. Nhưng khuynh hướng tâm ý nào mà khi thực hành khiến các pháp bất thiện suy giảm và các pháp thiện tăng trưởng, thì nên tu tập.
 
-"Và loại khuynh hướng tâm ý nào khiến các pháp bất thiện tăng trưởng và các pháp thiện suy giảm nơi người thực hành nó? Ở đây, có người tham lam và sống với tâm thấm đẫm tham lam; người ấy có sân hận và sống với tâm thấm đẫm sân hận; người ấy hung ác và sống với tâm thấm đẫm sự hung ác. [^1072] Khuynh hướng tâm ý như vậy khiến các pháp bất thiện tăng trưởng và các pháp thiện suy giảm nơi người thực hành nó.
+"Và loại khuynh hướng tâm ý nào khiến các pháp bất thiện tăng trưởng và các pháp thiện suy giảm nơi người thực hành nó? Ở đây, có người tham lam và sống với tâm thấm đẫm tham lam; người ấy có sân hận và sống với tâm thấm đẫm sân hận; người ấy hung ác và sống với tâm thấm đẫm sự hung ác. [1072](/kinhtrungbo/nanamoli-bodhi-vi/notes/114#1072){.note} Khuynh hướng tâm ý như vậy khiến các pháp bất thiện tăng trưởng và các pháp thiện suy giảm nơi người thực hành nó.
 
 "Và loại khuynh hướng tâm ý nào khiến các pháp bất thiện suy giảm và các pháp thiện tăng trưởng [51] nơi người thực hành nó? Ở đây, có người không tham lam và sống với tâm không còn tham lam; người ấy không có sân hận và sống với tâm không còn sân hận; người ấy không hung ác và sống với tâm không còn sự hung ác. Khuynh hướng tâm ý như vậy khiến các pháp bất thiện suy giảm và các pháp thiện tăng trưởng nơi người thực hành nó.
 
@@ -73,11 +73,11 @@
 
 "Vì vậy, chính là liên quan đến điều này mà Đức Thế Tôn đã dạy: 'Này các Tỳ kheo, sự thủ đắc tri kiến có hai loại, Ta nói: nên tu tập và không nên tu tập. Và sự thủ đắc tri kiến chỉ là một trong hai loại đó.'
 
-11\. "'Sự thủ đắc bản thể cá nhân có hai loại, Ta nói: [^1073] nên tu tập và không nên tu tập. Và sự thủ đắc bản thể cá nhân chỉ là một trong hai loại đó.' Đức Thế Tôn đã dạy như vậy. Và điều này được nói liên quan đến cái gì? {#11}
+11\. "'Sự thủ đắc bản thể cá nhân có hai loại, Ta nói: [1073](/kinhtrungbo/nanamoli-bodhi-vi/notes/114#1073){.note} nên tu tập và không nên tu tập. Và sự thủ đắc bản thể cá nhân chỉ là một trong hai loại đó.' Đức Thế Tôn đã dạy như vậy. Và điều này được nói liên quan đến cái gì? {#11}
 
 "Bạch Thế Tôn, [53] sự thủ đắc bản thể cá nhân nào mà khi thực hành khiến các pháp bất thiện tăng trưởng và các pháp thiện suy giảm, thì không nên tu tập. Nhưng sự thủ đắc bản thể cá nhân nào mà khi thực hành khiến các pháp bất thiện suy giảm và các pháp thiện tăng trưởng, thì nên tu tập.
 
-"Và loại sự thủ đắc bản thể cá nhân nào khiến các pháp bất thiện tăng trưởng và các pháp thiện suy giảm nơi người thực hành nó? Khi một người tạo ra một sự thủ đắc bản thể cá nhân dẫn đến phiền não (subject to affliction - chịu sự chi phối của khổ đau, phiền não), các pháp bất thiện tăng trưởng và các pháp thiện suy giảm nơi người ấy, ngăn cản người ấy chấm dứt sự hiện hữu (put an end to being - chấm dứt vòng luân hồi sinh tử). [^1074]
+"Và loại sự thủ đắc bản thể cá nhân nào khiến các pháp bất thiện tăng trưởng và các pháp thiện suy giảm nơi người thực hành nó? Khi một người tạo ra một sự thủ đắc bản thể cá nhân dẫn đến phiền não (subject to affliction - chịu sự chi phối của khổ đau, phiền não), các pháp bất thiện tăng trưởng và các pháp thiện suy giảm nơi người ấy, ngăn cản người ấy chấm dứt sự hiện hữu (put an end to being - chấm dứt vòng luân hồi sinh tử). [1074](/kinhtrungbo/nanamoli-bodhi-vi/notes/114#1074){.note}
 
 "Và loại sự thủ đắc bản thể cá nhân nào khiến các pháp bất thiện suy giảm và các pháp thiện tăng trưởng nơi người thực hành nó? Khi một người tạo ra một sự thủ đắc bản thể cá nhân không dẫn đến phiền não (free from affliction - không bị chi phối bởi khổ đau, phiền não), các pháp bất thiện suy giảm và các pháp thiện tăng trưởng nơi người ấy, giúp người ấy chấm dứt sự hiện hữu.
 
@@ -85,6 +85,7 @@
 
 12\. "Bạch Thế Tôn, con hiểu ý nghĩa chi tiết lời dạy của Thế Tôn, mà Ngài đã nói tóm tắt không giải thích chi tiết, là như thế này." {#12}
 
+<!--pg-->
 #### (PHẦN CHẤP THUẬN VÀ TÓM TẮT LẦN THỨ NHẤT)
 
 13\. "Lành thay, lành thay, Xá Lợi Phất! Thật tốt khi ông hiểu ý nghĩa chi tiết lời dạy của Ta, mà Ta đã nói tóm tắt không giải thích chi tiết, là như vậy. {#13}
@@ -93,9 +94,10 @@
 
 21\. "Này Xá Lợi Phất, ý nghĩa chi tiết lời dạy của Ta, mà Ta đã nói tóm tắt, nên được hiểu là như vậy. {#21}
 
+<!--pg-->
 #### (PHẦN TRÌNH BÀY THỨ HAI)
 
-22\. "Này Xá Lợi Phất, các hình sắc (forms - đối tượng nhìn thấy) nhận biết qua mắt có hai loại, Ta nói: [56] nên tu tập và không nên tu tập. [^1075] Các âm thanh (sounds - đối tượng nghe thấy) nhận biết qua tai có hai loại, Ta nói: nên tu tập và không nên tu tập. Các mùi hương (odours - đối tượng ngửi thấy) nhận biết qua mũi có hai loại, Ta nói: nên tu tập và không nên tu tập. Các vị (flavours - đối tượng nếm) nhận biết qua lưỡi có hai loại, Ta nói: nên tu tập và không nên tu tập. Các cảm giác xúc chạm (tangibles - đối tượng cảm nhận qua thân) nhận biết qua thân có hai loại, Ta nói: nên tu tập và không nên tu tập. Các đối tượng của ý (mind-objects - đối tượng suy nghĩ, nhận thức của tâm) nhận biết qua ý có hai loại, Ta nói: nên tu tập và không nên tu tập." {#22}
+22\. "Này Xá Lợi Phất, các hình sắc (forms - đối tượng nhìn thấy) nhận biết qua mắt có hai loại, Ta nói: [56] nên tu tập và không nên tu tập. [1075](/kinhtrungbo/nanamoli-bodhi-vi/notes/114#1075){.note} Các âm thanh (sounds - đối tượng nghe thấy) nhận biết qua tai có hai loại, Ta nói: nên tu tập và không nên tu tập. Các mùi hương (odours - đối tượng ngửi thấy) nhận biết qua mũi có hai loại, Ta nói: nên tu tập và không nên tu tập. Các vị (flavours - đối tượng nếm) nhận biết qua lưỡi có hai loại, Ta nói: nên tu tập và không nên tu tập. Các cảm giác xúc chạm (tangibles - đối tượng cảm nhận qua thân) nhận biết qua thân có hai loại, Ta nói: nên tu tập và không nên tu tập. Các đối tượng của ý (mind-objects - đối tượng suy nghĩ, nhận thức của tâm) nhận biết qua ý có hai loại, Ta nói: nên tu tập và không nên tu tập." {#22}
 
 #### (PHẦN GIẢI THÍCH CHI TIẾT THỨ HAI)
 
@@ -131,6 +133,7 @@
 
 38\. "Này Xá Lợi Phất, ý nghĩa chi tiết lời dạy của Ta, mà Ta đã nói tóm tắt, nên được hiểu là như vậy. {#38}
 
+<!--pg-->
 #### (PHẦN TRÌNH BÀY THỨ BA)
 
 39\. "Này Xá Lợi Phất, y phục có hai loại, Ta nói: nên sử dụng (tu tập ở đây mang nghĩa sử dụng, thọ dụng) và không nên sử dụng. Vật thực khất thực có hai loại, Ta nói: nên sử dụng và không nên sử dụng. Chỗ ở có hai loại, Ta nói: nên sử dụng và không nên sử dụng. Làng mạc có hai loại, Ta nói: nên lui tới và không nên lui tới. Thị trấn có hai loại, Ta nói: nên lui tới và không nên lui tới. Thành phố có hai loại, Ta nói: nên lui tới và không nên lui tới. Vùng miền (quận) có hai loại, Ta nói: nên lui tới và không nên lui tới. Hạng người có hai loại, Ta nói: nên gần gũi (tu tập ở đây mang nghĩa thân cận, giao du) và không nên gần gũi." [59] {#39}
@@ -167,43 +170,13 @@
 
 50\. "Lành thay, lành thay, Xá Lợi Phất! Thật tốt khi ông hiểu ý nghĩa chi tiết lời dạy của Ta, mà Ta đã nói tóm tắt không giải thích chi tiết, là như vậy. {#50}
 
+
 51-58. (Trong các đoạn này, Đức Phật lặp lại nguyên văn các đoạn §§41-48 với những thay đổi cần thiết về đại từ.) [60]
 
 59\. "Này Xá Lợi Phất, ý nghĩa chi tiết lời dạy của Ta, mà Ta đã nói tóm tắt, nên được hiểu là như vậy. {#59}
 
 #### (KẾT LUẬN)
 
-60\. "Này Xá Lợi Phất, nếu tất cả giai cấp Sát đế lợi (quý tộc, vua chúa) hiểu được ý nghĩa chi tiết lời dạy của Ta, mà Ta đã nói tóm tắt, như vậy, điều đó sẽ dẫn đến lợi ích và hạnh phúc lâu dài cho họ. [^1076] Nếu tất cả giai cấp Bà la môn (tu sĩ, trí thức)... tất cả giai cấp Phệ xá (thương gia, nông dân)... tất cả giai cấp Thủ đà la (thợ thuyền, người làm công) hiểu được ý nghĩa lời dạy của Ta, mà Ta đã nói tóm tắt, như vậy, điều đó sẽ dẫn đến lợi ích và hạnh phúc lâu dài cho họ. Nếu thế giới cùng với chư Thiên, Ma vương, và Phạm thiên, thế hệ này cùng với các vị Sa môn và Bà la môn, các vua chúa và dân chúng, hiểu được ý nghĩa chi tiết lời dạy của Ta, mà Ta đã nói tóm tắt, như vậy, điều đó sẽ dẫn đến lợi ích và hạnh phúc lâu dài cho thế giới." [61] {#60}
+60\. "Này Xá Lợi Phất, nếu tất cả giai cấp Sát đế lợi (quý tộc, vua chúa) hiểu được ý nghĩa chi tiết lời dạy của Ta, mà Ta đã nói tóm tắt, như vậy, điều đó sẽ dẫn đến lợi ích và hạnh phúc lâu dài cho họ. [1076](/kinhtrungbo/nanamoli-bodhi-vi/notes/114#1076){.note} Nếu tất cả giai cấp Bà la môn (tu sĩ, trí thức)... tất cả giai cấp Phệ xá (thương gia, nông dân)... tất cả giai cấp Thủ đà la (thợ thuyền, người làm công) hiểu được ý nghĩa lời dạy của Ta, mà Ta đã nói tóm tắt, như vậy, điều đó sẽ dẫn đến lợi ích và hạnh phúc lâu dài cho họ. Nếu thế giới cùng với chư Thiên, Ma vương, và Phạm thiên, thế hệ này cùng với các vị Sa môn và Bà la môn, các vua chúa và dân chúng, hiểu được ý nghĩa chi tiết lời dạy của Ta, mà Ta đã nói tóm tắt, như vậy, điều đó sẽ dẫn đến lợi ích và hạnh phúc lâu dài cho thế giới." [61] {#60}
 
 Đó là những gì Đức Thế Tôn đã dạy. Tôn giả Xá Lợi Phất đã hoan hỷ và tín thọ lời dạy của Đức Thế Tôn.
-
-<!--pg-->
-Từ ngữ:
-- Tỳ kheo / Bhikkhu / Monk: Nhà sư Phật giáo đã thọ giới cụ túc, thường dịch là "khất sĩ" vì sống nhờ vào sự cúng dường của thí chủ.
-- Thân hành / Kāya-samācāra / Bodily conduct: Hành động, cách cư xử biểu hiện qua thân thể.
-- Khẩu hành / Vacī-samācāra / Verbal conduct: Hành động, cách cư xử biểu hiện qua lời nói.
-- Ý hành / Mano-samācāra / Mental conduct: Hành động, cách cư xử biểu hiện qua ý nghĩ, tư tưởng.
-- Khuynh hướng tâm ý / (Possibly Citta-samuṭṭhāna or similar) / Inclination of mind: Xu thế, chiều hướng tự nhiên của tâm, thường liên quan đến các trạng thái tâm thiện hoặc bất thiện tiềm ẩn.
-- Sự thủ đắc nhận thức / Saññā-paṭilābha / Acquisition of perception: Việc hình thành, có được một loại nhận thức, cách tri giác nào đó về thế giới.
-- Sự thủ đắc tri kiến / Diṭṭhi-paṭilābha / Acquisition of view: Việc hình thành, có được một quan điểm, một hệ thống niềm tin hay cách nhìn nhận về thực tại.
-- Sự thủ đắc bản thể cá nhân / Attabhāva-paṭilābha / Acquisition of individuality: Việc hình thành, có được một đời sống cá nhân, một sự hiện hữu riêng biệt trong vòng luân hồi, thường gắn liền với năm uẩn.
-- Pháp bất thiện / Akusala dhamma / Unwholesome states: Các trạng thái tâm tiêu cực, có hại, gây khổ đau cho mình và người khác, ví dụ tham, sân, si, và các hành động phát sinh từ chúng.
-- Pháp thiện / Kusala dhamma / Wholesome states: Các trạng thái tâm tích cực, lợi ích, mang lại an vui cho mình và người khác, ví dụ không tham, không sân, không si (hoặc trí tuệ), và các hành động phát sinh từ chúng.
-- Định tâm / Samādhi / Concentration: Sự tập trung tâm ý vào một đối tượng duy nhất, một trạng thái tâm vững vàng, không dao động.
-- Giáo Pháp / Dhamma / Dhamma: Lời dạy của Đức Phật, chân lý về thực tại.
-- Giới Luật / Vinaya / Discipline: Các quy tắc ứng xử và đạo đức dành cho tu sĩ và cư sĩ Phật giáo.
-- Chúng sinh hóa sinh / Opapātika / Spontaneously reborn beings: Chúng sinh sinh ra một cách đột ngột, không qua bào thai (thai sinh) hay trứng (noãn sinh), như chư thiên, ngạ quỷ, chúng sinh địa ngục.
-- Sa môn / Samaṇa / Recluse: Người xuất gia, từ bỏ đời sống thế tục để tu tập tâm linh, tìm cầu giải thoát.
-- Bà la môn / Brāhmaṇa / Brahmin: Thành viên của giai cấp tu sĩ và trí thức trong xã hội Ấn Độ cổ đại; trong ngữ cảnh Phật giáo, thường chỉ những người tu tập theo truyền thống Vệ Đà hoặc những người có phẩm hạnh cao quý.
-- Thắng trí / Abhiññā / Direct knowledge: Sự hiểu biết trực tiếp, siêu việt, thấu suốt thực tại, vượt qua kiến thức thông thường, thường bao gồm các năng lực tâm linh đặc biệt.
-- Phiền não / Kilesa / Affliction/Defilement: Các trạng thái tâm tiêu cực làm ô nhiễm tâm trí và dẫn đến khổ đau, như tham, sân, si, ngã mạn, nghi ngờ, tà kiến.
-- Chấm dứt sự hiện hữu / Bhavanirodha / End of being: Sự chấm dứt vòng luân hồi sinh tử, đạt đến Niết Bàn.
-- Hình sắc / Rūpa / Forms: Đối tượng của mắt, những gì được nhìn thấy.
-- Âm thanh / Sadda / Sounds: Đối tượng của tai, những gì được nghe thấy.
-- Mùi hương / Gandha / Odours: Đối tượng của mũi, những gì được ngửi thấy.
-- Vị / Rasa / Flavours: Đối tượng của lưỡi, những gì được nếm.
-- Cảm giác xúc chạm / Phoṭṭhabba / Tangibles: Đối tượng của thân, những gì được cảm nhận qua sự tiếp xúc.
-- Đối tượng của ý / Dhammā / Mind-objects: Đối tượng của tâm ý, bao gồm các ý nghĩ, cảm xúc, ký ức, khái niệm, và các trạng thái tâm khác.
-- Chư Thiên / Deva / Gods: Các chúng sinh sống ở các cõi trời, có phước báo và tuổi thọ dài hơn con người nhưng vẫn trong vòng luân hồi.
-- Ma vương / Māra / Māra: Hiện thân của sự cám dỗ, trở ngại trên con đường tu tập, có thể hiểu là ma vương theo nghĩa đen hoặc các phiền não, cái chết, ngũ uẩn.
-- Phạm thiên / Brahmā / Brahmā: Các chúng sinh cao cấp sống ở các cõi trời sắc giới và vô sắc giới, có thiền định sâu sắc nhưng vẫn trong vòng luân hồi.

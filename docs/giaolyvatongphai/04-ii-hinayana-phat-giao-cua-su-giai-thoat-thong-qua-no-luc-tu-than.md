@@ -51,7 +51,7 @@ Triết học Phật giáo khởi nguồn từ một động lực duy nhất: n
 
 Trong bài giảng đầu tiên của mình, được thuyết vào năm 528 TCN trước năm vị tỳ kheo tại Vườn Lộc Uyển (Sārnāth) gần Benares, Phật Cồ-đàm đã giải thích những gì Ngài hiểu về sự đau khổ:
 
-> Này các tỳ kheo, đây là Chân lý Cao quý về Khổ (*dukkha* / Noble Truth of Suffering): Sinh là khổ, già là khổ, bệnh là khổ, chết là khổ; sầu, bi, khổ, ưu, não là khổ; phải chung đụng với những gì mình không ưa thích là khổ, phải chia lìa với những gì mình yêu thương là khổ; không đạt được những gì mình mong cầu là khổ; tóm lại, Năm Nhóm Bám Víu (*Năm Uẩn Thủ* / Five Groups of Grasping) là khổ. ([(Mv 1, 6, 19 Vin I p. 10](/l?q=vin.mv-1.6) = [S 56, 11, 5 V p. 421](/l?q=SN-56.11))
+> Này các tỳ kheo, đây là Chân lý Cao quý về Khổ (*dukkha* / Noble Truth of Suffering): Sinh là khổ, già là khổ, bệnh là khổ, chết là khổ; sầu, bi, khổ, ưu, não là khổ; phải chung đụng với những gì mình không ưa thích là khổ, phải chia lìa với những gì mình yêu thương là khổ; không đạt được những gì mình mong cầu là khổ; tóm lại, Năm Nhóm Bám Víu (*Năm Uẩn Thủ* / Five Groups of Grasping) là khổ. ([(Mv 1, 6, 19 Vin I p. 10](/l?q=mv-1.6) = [S 56, 11, 5 V p. 421](/l?q=SN-56.11))
 
 Là kết quả của những suy ngẫm về triết học sâu xa, câu nói này bao hàm nhiều ý nghĩa xa hơn vẻ bề ngoài của nó. Hơn nữa, vì tất cả các thuật ngữ trong đó đều liên kết với những ý tưởng vượt ra ngoài nghĩa đen thông thường, chúng ta cần lần lượt xem xét: thứ nhất là các hiện tượng sinh, già, sầu não, v.v.; thứ hai là bản thân thuật ngữ 'khổ' (suffering); và thứ ba là giáo lý về Năm Uẩn − thứ mà theo niềm tin Phật giáo, cấu thành nên một con người thực nghiệm (empirical personality).
 
@@ -254,7 +254,7 @@ Bên cạnh những hành động dẫn đến sự tái sinh, Phật giáo phâ
 
 Đức Phật đã tuyên bố về lực đẩy của vòng luân hồi trong 'Chân lý về Nguồn gốc của Khổ' (Tập đế):
 
-> Này các tỳ kheo, đây là Chân lý Cao quý về Nguồn gốc của Khổ: chính sự khao khát (ái dục / *taṇhā*) dẫn đến tái sinh, nó đi kèm với sự khoái lạc, gắn liền với đam mê (và) tìm kiếm niềm vui ở chỗ này chỗ kia, cụ thể là: khao khát dục vọng, khao khát sự trở thành (tồn tại), khao khát sự hủy diệt. ([(Mv 1, 6, 20 Vin I p. 10](/l?q=vin.mv-1.6) = [S 56, 11, 6 V p. 421](/l?q=SN-56.11))
+> Này các tỳ kheo, đây là Chân lý Cao quý về Nguồn gốc của Khổ: chính sự khao khát (ái dục / *taṇhā*) dẫn đến tái sinh, nó đi kèm với sự khoái lạc, gắn liền với đam mê (và) tìm kiếm niềm vui ở chỗ này chỗ kia, cụ thể là: khao khát dục vọng, khao khát sự trở thành (tồn tại), khao khát sự hủy diệt. ([(Mv 1, 6, 20 Vin I p. 10](/l?q=mv-1.6) = [S 56, 11, 6 V p. 421](/l?q=SN-56.11))
 
 Sự khao khát (*taṇhā*) − trong các sách Phật giáo đôi khi được dịch là 'sự khát khao' hoặc 'dục vọng' − trói buộc các chúng sinh vào luân hồi và đẩy họ từ kiếp này sang kiếp khác:
 
@@ -281,7 +281,7 @@ Một cách sử dụng thuật ngữ dường như xuất hiện muộn hơn đ
 
 ### 7. DUYÊN KHỞI (CONDITIONED ORIGINATION)
 
-*(ND: có 2 từ pali đều dịch là duyên: 1. paccaya(điều kiện/condition). ví dụ:"hetu yo ca paccayo -> đâu là nhân đâu là duyên -> đâu là gốc nguyên nhân và điều kiện môi trường"  và 2. paṭicca(sự phụ thuộc/dependent), paṭiccasamuppāda -> duyên khởi -> sự sinh từ quan hệ Phụ thuộc*
+*(ND: có 2 từ pali đều dịch là duyên: 1. paccaya (điều kiện/condition). ví dụ: "hetu yo ca paccayo" -> đâu là nhân đâu là duyên -> đâu là gốc nguyên nhân và điều kiện môi trường"  và 2. paṭicca (sự phụ thuộc/dependent), paṭiccasamuppāda (conditioned originnation)-> duyên khởi -> thứ hình thành phụ thuộc điều kiện (hay: khi đúng điều kiện đó nó sẽ hình thành)*
 
 Những khó khăn trong việc lĩnh hội giáo lý tái sinh của Phật giáo chủ yếu bắt nguồn từ việc Phật Cồ-đàm phủ nhận sự tồn tại của một Bản ngã. Với chúng ta, nếu không có một Bản ngã, hay Linh hồn hay thứ khác tồn tại sau cái chết để nhập vào cơ thể mới và không có sự chuyển kiếp (transmigration), thì theo logic không thể có sự tái sinh nào diễn ra, bởi vì nếu vậy thì cái gì sẽ đi tái sinh?
 
@@ -330,7 +330,7 @@ Sự đối chiếu này bộc lộ hai điểm yếu của Chuỗi Duyên Khở
 2. Tại sao Kiếp Thứ Nhất chỉ nhắc đến vô minh, còn Kiếp Thứ Hai chỉ nhắc đến khao khát (ái) như là nguyên nhân của lần tái sinh tiếp theo? Đáng lẽ ra, nguyên nhân của sự tái sinh phải luôn giống nhau: hoặc là vô minh, hoặc là khao khát, hoặc là cả hai kết hợp lại.
 
 Chỉ có một cuộc kiểm chứng lịch sử mới có thể trả lời những câu hỏi này. Chuỗi Duyên Khởi thực chất được hình thành thông qua việc liên kết ba chuỗi điều kiện vốn tách biệt nhau (có thể bao gồm các mắt xích 1 đến 4; 4 đến 8; và 8 đến 12) mà Phật Cồ-đàm đã sử dụng trong các bài giảng của mình suốt sự nghiệp giảng pháp lâu dài. Rõ ràng, các nhà sư thời kỳ đầu tin rằng bằng cách kết hợp chúng lại và từ đó tạo ra Chuỗi Duyên Khởi (Thập nhị nhân duyên), họ đã tạo ra một bước tiến lớn. Nếu không, họ đã chẳng dành nhiều không gian đến thế cho Chuỗi này trong kinh điển, cũng như không mạo hiểm gán cho nó là lời dạy của sư phụ mình.
-[^ND-5](/giaolyvatongphai/notes-nd#5){.note}(/giaolyvatongphai/notes-nd#5){.note}
+[^ND-5](/giaolyvatongphai/notes-nd#5){.note}
 
 ### 8. CHI TIẾT VỀ CHUỖI DUYÊN KHỞI (THE NEXUS OF CONDITIONED ORIGINATION IN DETAIL)
 
@@ -402,7 +402,7 @@ Mặc dù không có một nền tảng cốt lõi (substratum) nào nối kết
 
 Theo 'Sự thật về Nguồn gốc của Khổ đau' (Tập đế), vì sự khao khát (craving / taṇhā / ái) là nguyên nhân gây ra khổ đau, nên việc chấm dứt khổ đau là điều có thể thực hiện được thông qua việc tiêu diệt sự khao khát:
 
-> Này các tì kheo, đây là Sự thật Cao quý về sự chấm dứt khổ đau; đó là sự dập tắt hoàn toàn, sự phá hủy, sự từ bỏ, sự chối bỏ, sự rời xa (và) rũ bỏ chính sự khao khát này. ([(Mv 1, 6, 21 Vin I p. 10](/l?q=vin.mv-1.6) = [SN 56, 11, 7 V p. 421](/l?q=SN-56.11))
+> Này các tì kheo, đây là Sự thật Cao quý về sự chấm dứt khổ đau; đó là sự dập tắt hoàn toàn, sự phá hủy, sự từ bỏ, sự chối bỏ, sự rời xa (và) rũ bỏ chính sự khao khát này. ([(Mv 1, 6, 21 Vin I p. 10](/l?q=mv-1.6) = [SN 56, 11, 7 V p. 421](/l?q=SN-56.11))
 
 Cùng với việc nhổ tận gốc sự khao khát, vòng luân hồi đau khổ sẽ đi đến hồi kết đối với chúng sinh đó.
 
@@ -438,7 +438,7 @@ Sự thật thứ tư của Gotama trình bày cách thức để đạt đượ
 > (5) Kế sinh nhai Đúng đắn (Right Livelihood / Chánh mạng),\
 > (6) Nỗ lực Đúng đắn (Right Effort / Chánh tinh tấn),\
 > (7) Sự tỉnh giác Đúng đắn (Right Awareness / Chánh niệm),\
-> (8) Sự thiền định Đúng đắn (Right Meditation / Chánh định).([(Mv 1, 6, 22 Vin I p. 10](/l?q=vin.mv-1.6) = [S 56, 11, 8 V p. 421](/l?q=SN-56.11))
+> (8) Sự thiền định Đúng đắn (Right Meditation / Chánh định).([(Mv 1, 6, 22 Vin I p. 10](/l?q=mv-1.6) = [S 56, 11, 8 V p. 421](/l?q=SN-56.11))
 
 Những quy tắc này không phải là từng bước tuần tự mà người tìm kiếm qua lần lượt, mà là những phẩm chất cần được phát triển đồng thời. Mối liên hệ chặt chẽ giữa chúng khiến cho việc bỏ qua một quy tắc sẽ cản trở việc thực hiện những quy tắc còn lại.
 

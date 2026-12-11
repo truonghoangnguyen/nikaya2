@@ -79,7 +79,7 @@ export default {
       }
     )
   },
-  enhanceApp({ app }) {
+  enhanceApp({ app, router }) {
     //app.component('TranslationCompare', TranslationCompare)
     //app.component('ChapterCompare', ChapterCompare)
     app.component('TextCompare', TextCompare)
@@ -91,7 +91,32 @@ export default {
     app.component('DocTags', DocTags)
     app.component('BookLayout', BookLayout)
     app.component('BooksLayout', BooksLayout)
-    if (inBrowser) setupImageViewer()
+    if (inBrowser) {
+      setupImageViewer()
+
+      let timer: ReturnType<typeof setTimeout> | undefined
+
+      const startLoading = () => {
+        clearTimeout(timer)
+        // Trễ 100ms để không nháy con trỏ với link đã prefetch sẵn
+        timer = setTimeout(() => {
+          document.documentElement.classList.add('is-navigating')
+        }, 100)
+      }
+
+      const stopLoading = () => {
+        clearTimeout(timer)
+        document.documentElement.classList.remove('is-navigating')
+      }
+
+      router.onBeforePageLoad = () => {
+        startLoading()
+      }
+
+      router.onAfterRouteChange = () => {
+        stopLoading()
+      }
+    }
   },
   Layout() {
     return h(Theme.Layout, null, {

@@ -193,14 +193,14 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | vitakka-vicāra | chủ động hướng sự chú ý và nỗ lực duy trì sự chú ý | tầm và tứ (hữu tầm hữu tứ) | |
 | avitakka-avicāra | Không còn chủ động hướng sự chú ý và nỗ lực duy trì sự chú ý | vô tầm vô tứ | |
 | sukhā, dukkhā, adukkhamasukhā | cảm thọ dễ chịu, khó chịu, không dễ chịu không khó chịu | thọ lạc, khổ, bất lạc bất khổ | |
-| mano | ý nghĩ | ý | |
-| manindriya | giác quan ý nghĩ | ý căn | |
-| cakkhundriya | giác quan mắt | nhãn căn | |
 | manoviññāṇa | nguồn thức từ ý nghĩ | ý thức | |
 | cakkhuviññāṇa | nguồn thức từ mắt | nhãn thức | |
+| mano | ý nghĩ | ý | |
+| indriya | căn | căn | mặc định indriya dịch là 'căn' (mạng căn; ưu căn; nam căn...); cho 5 giác quan dịch là 'giác quan' (eg: | cakkhundriya=giác quan mắt); cho tinh thần dịch là 'sức mạnh' eg (Saddhindriyaṁ=sức mạnh của niềm tin') |
+| manindriya | khả năng của ý nghĩ | ý căn | |
+| cakkhundriya | giác quan mắt | nhãn căn | |
 | pañcindriyāni | năm giác quan | ngũ căn | ở trong: mắt, tai, mũi, lưỡi, thân |
-| pañcindriyāni | năm sức mạnh tinh thần | ngũ căn | ở trong: tín, tấn, niệm, định, tuệ |
-| indriya | sức mạnh của | căn | eg: somanassindriya->sức mạnh của an lạc  |
+| pañcindriyāni | năm sức mạnh tinh thần | ngũ căn | sức mạnh tinh thần sinh từ: tín, tấn, niệm, định, tuệ |
 | pañcabalāni | năm lực tinh thần | ngũ lực | |
 | ākāsānañcāyatana | xứ Không Gian là Vô Tận | không vô biên xứ | |
 | viññāṇañcāyatana | xứ Nguồn thức Là Vô Tận | thức vô biên xứ | |
@@ -271,12 +271,11 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | lobha | ám ảnh dễ chịu | tham | |
 | dosa | ám ảnh khó chịu | sân | |
 | moha | Sự u mê | si | |
-| sati / sato | tập trung chú ý; chú tâm | niệm | "niệm thân(Kāyagatāsati)->tập trung chú ý vào thân" |
-| satipaṭṭhāna | bốn nơi chú tâm | tứ niệm xứ | |
-| satimant / satimā | người chú tâm | chánh niệm giả | |
-| ānāpānassati | chú tâm về hơi thở | niệm hơi thở (an ban niệm) | |
-| satisampajañña | chú tâm và nhận biết rõ ràng | chánh niệm tỉnh giác | "sampajāna->người chú tâm và nhận biết rõ ràng" |
-| anussatiṭṭhāna | lập lại không quên | tùy niệm | |
+| satipaṭṭhāna | bốn nơi luyện tập niệm | tứ niệm xứ | |
+| satimant / satimā | người có niệmớ | chánh niệm giả | |
+| ānāpānassati | niệm hơi thở | niệm hơi thở (an ban niệm) | |
+| satisampajañña | niệm và nhận biết rõ ràng | chánh niệm tỉnh giác | "sampajāna->người niệm và nhận biết rõ ràng" |
+| anussatiṭṭhāna | niệm không quên | tùy niệm | |
 | abhijjhā | lòng tham | ái dục (tham dục) | |
 | cattāri ariya-saccāni | Bốn Thánh Đế | tứ Thánh Đế | |
 | dukkha-sacca | Thánh đế về đau khổ | khổ đế | |
@@ -295,10 +294,10 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | sammā-kammanta | Hành động Thiện | chánh nghiệp | |
 | sammā-ājīva | Đời sống Thiện | chánh mạng | |
 | sammā-vāyāma | Nỗ lực Thiện | chánh tinh tấn | |
-| sammā-sati | Chú ý quan sát Thiện | chánh niệm | |
+| sammā-sati | Niệm  Thiện | chánh niệm | |
 | sammā-samādhi | Định thiện | chánh định | |
 | satta bojjhaṅgā | Bảy Dấu hiệu Của Giác ngộ | thất Giác Chi | |
-| sati-sambojjhaṅga | dấu hiệu sự chú ý quan sát | niệm giác chi | |
+| sati-sambojjhaṅga | dấu hiệu niệm | niệm giác chi | |
 | dhamma-vicaya-sambojjhaṅga | dấu hiệu khả năng tìm hiểu-phân tích | trạch pháp giác chi | |
 | viriya-sambojjhaṅga | dấu hiệu Nỗ Lực | tinh tấn giác chi | |
 | pīti-sambojjhaṅga | dấu hiệu sự hân hoan | hỷ giác chi | |
@@ -381,6 +380,10 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | cetanā | ý định | tư | |
 | adhimokkho | xác định quyết tâm | thắng giải | |
 | anupadavavatthitā | được nhận ra tuần tự | | |
+| upekkhāsatipārisuddhiṁ | Niệm nhớ được trong sạch nhờ sự Bình thản | Xả niệm thanh tịnh | |
+| pārisuddhi | trong sạch | thanh tịnh | |
+| upekkhako satimā sukhavihārī | sống trong an lạc có sự Bình thản, có Niệm nhớ | xả niệm lạc trú | |
+
 </vocabulary-mapping>
 
 # IV. VÍ DỤ MINH HỌA CHUẨN (FEW-SHOT EXAMPLE)
