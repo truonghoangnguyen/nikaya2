@@ -161,7 +161,7 @@ Hỡi đại vương thông tuệ, trí tài\
 Chớ đắm tham vào tâm dục vọng\
 Bỏ ngay lời nguyện đáng chê bai
 
-17. Ðại vương xưa ngự trị giang sơn\
+17. Đại vương xưa ngự trị giang sơn\
 Nay việc ngài, ta chẳng tán dương\
 Muốn chết giữa mùa xuân tuổi trẻ\
 Rõ ràng biểu lộ đại điên cuồng
@@ -249,7 +249,7 @@ Móc thịt mình ăn lại mỗi ngày?*
 
 Vị Thần kia nhận ra ngài, liền bảo:
 
-– Ðại vương không nhận ra tiểu thần, nhưng ngày xưa tiểu thần là tế sư của Ðại vương. Hạnh phúc này thần được hưởng hằng đêm là nhờ ơn Ðại vương, đó là kết quả hành trì nửa ngày trai giới của thần, còn nỗi thống khổ thần phải chịu ban ngày là kết quả nghiệp ác mà thần đã làm. Vì khi thần được Ðại vương cho ngồi ghế phán quan, thần đã ăn hối lộ, và phán xét sai trái, thần lại là kẻ xấu miệng, ưa phỉ báng sau lưng người khác, nên kết quả việc ác thần đã tạo những ngày đó, nay thần phải chịu khổ đau này.
+– Đại vương không nhận ra tiểu thần, nhưng ngày xưa tiểu thần là tế sư của Đại vương. Hạnh phúc này thần được hưởng hằng đêm là nhờ ơn Đại vương, đó là kết quả hành trì nửa ngày trai giới của thần, còn nỗi thống khổ thần phải chịu ban ngày là kết quả nghiệp ác mà thần đã làm. Vì khi thần được Đại vương cho ngồi ghế phán quan, thần đã ăn hối lộ, và phán xét sai trái, thần lại là kẻ xấu miệng, ưa phỉ báng sau lưng người khác, nên kết quả việc ác thần đã tạo những ngày đó, nay thần phải chịu khổ đau này.
 
 Nói xong vị Thần ngâm hai vần kệ:
 
@@ -287,7 +287,7 @@ Rồi vị ấy dùng thần lực đưa vị vua ẩn sĩ trở về vùng th�
 
 ### 512. Chuyện bình rượu (Tiền thân Kumbha) {#512}
 
-***Ngài là Ðại Sĩ ở trên không…,***
+***Ngài là Đại Sĩ ở trên không…,***
 
 *Câu chuyện này bậc Ðạo Sư kể lại trong lúc trú tại Jetavana (Kỳ Viên) về việc năm trăm nữ nhân, các vị thân hữu của bà Visàkhà (Tỳ-xà-khư), là những kẻ uống rượu nặng.*
 
@@ -344,11 +344,11 @@ Hai người cùng uống rượu và ăn thịt. Vì thứ rượu này do Sur
 
 Họ đổ đầy nước vào ống sậy, gánh đi đến làng lân cận, dâng sớ tâu vua rằng có vài người lái buôn rượu đã đến. Nhà vua cho triệu họ vào, và họ dâng rượu lên. Nhà vua uống rượu hai ba lần là say mèm. Rượu này chỉ đủ dùng chừng hai ba ngày, sau đó vua hỏi còn rượu không. Họ bảo:
 
-– Tâu Ðại vương còn.
+– Tâu Đại vương còn.
 
 – Ở đâu thế?
 
-– Tâu Ðại Vương trong vùng Tuyết Sơn..
+– Tâu Đại Vương trong vùng Tuyết Sơn..
 
 – Thế đem rượu về đây.
 
@@ -428,7 +428,7 @@ Chứa đây trong bụng quả cầu tròn*
 Sẽ chìm trong hố thẳm đen dơ\
 Ðâm đầu trong vũng bùn ghê tởm,\
 Ăn phải vật xưa đã nguyện chừa,\
-Ðại đế, xin mua bình rượu nặng\
+Đại đế, xin mua bình rượu nặng\
 Ðầy lên tận miệng của nhà ta.
 
 6. Rượu vào trí đảo lộn quay cuồng\
@@ -436,7 +436,7 @@ Như chú bò ăn cỏ lạc đường\
 Tâm trí phiêu diêu, người lảo đảo.\
 Múa men ca hát suốt ngày trường.\
 Bình ta đầy rượu tràn lên miệng\
-Cực mạnh, mua ngay, hỡi Ðại vương!
+Cực mạnh, mua ngay, hỡi Đại vương!
 
 7. Người uống rượu trơ trẽn chạy rong\
 Khắp thành, như ẩn sĩ trần truồng\
@@ -449,7 +449,7 @@ Cực nồng, mua lấy hỡi Quân vương!
 Ngã nghiêng, dường chẳng đứng ngồi yên\
 Tay chân run rẩy, đầu co giật\
 Như nộm gỗ nhờ tay kéo lên\
-Ðại đế, mua đi bình rượu đó\
+Đại đế, mua đi bình rượu đó\
 Ðầy lên tận miệng, rượu cay men.
 
 9. Bợm rượu bị thiêu đốt ruột gan,\
@@ -542,14 +542,14 @@ Lang thang bờ biển rồi nhào xuống\
 Vì chiếc chùy kia của họ hàng
 
 26. Tiên say bị đọa khỏi cung trời\
-Thần lực mất liền, Ðại đế ơi!\
+Thần lực mất liền, Đại đế ơi!\
 Ai muốn nếm mùi ghê tởm ấy,\
 Mua đi bình rượu của nhà tôi!
 
 *27. Chẳng phải sữa chua, mật ngọt đây\
 Song ngài luôn nhớ mãi từ nay\
 Cái gì chứa đựng trong bầu ấy\
-Ðại đế xin mua lấy rượu này!*
+Đại đế xin mua lấy rượu này!*
 
 Khi nghe xong bài thuyết giảng trên, vua nhận thấy thống khổ do rượu nồng gây ra, nên lòng hoan hỷ, tán thán Thiên đế qua hai vần kệ sau:
 
@@ -619,7 +619,7 @@ Khi hoàng tử khôn lớn, học hành tinh thông mọi mặt, chàng lên n�
 
 Dân chúng thấy vậy sợ hãi, đến kêu than với nhà vua:
 
-– Tâu Ðại vương, một con quỷ có hình dạng rõ ràng đang ăn thịt người trên nghĩa địa. Dần dần nó sẽ tìm đường vào kinh thành ăn thịt dân. Xin Ðại vương ra lệnh bắt nó đi.
+– Tâu Đại vương, một con quỷ có hình dạng rõ ràng đang ăn thịt người trên nghĩa địa. Dần dần nó sẽ tìm đường vào kinh thành ăn thịt dân. Xin Đại vương ra lệnh bắt nó đi.
 
 Nhà vua chấp thuận ngay và ra lệnh bắt quỷ nọ. Một đạo binh cầm khí giới đứng quanh thành. Con quỷ ấy trần truồng nom thật khủng khiếp, nhưng lại sợ chết nên thét to và nhảy vào giữa ba quân. Quân sĩ la lên:
 
@@ -674,7 +674,7 @@ Rồi sẽ trở về với quỷ nhân*
 Quỷ nhân nghe vậy , lại ngâm vần kệ thứ năm
 
 *5. Ðến gần chỗ chết chẳng an lòng\
-Lo lắng việc gì hỡi Ðại vương\
+Lo lắng việc gì hỡi Đại vương\
 Nói thật cho ta rồi có thể\
 Ta bằng lòng thả một ngày ròng*
 
@@ -991,7 +991,7 @@ Vua lập tức ban lệnh khua trống lên rồi cùng đoàn tùy tùng lên
 
 – Này hoàng huynh, hãy về làm vua trị nước.
 
-– Xin cảm tạ Ðại vương. Không được đâu.
+– Xin cảm tạ Đại vương. Không được đâu.
 
 Vua lại nói:
 
@@ -999,7 +999,7 @@ Vua lại nói:
 
 Nhà ẩn sĩ lại từ chối.
 
-Sau đó vua cho lập ngôi làng trên một ngọn núi, không xa nơi ẩn cư kia, xây hồ, trồng trọt, đất đai và đem một ngàn gia đình cùng nhiều của cải đến lập một ngôi làng lớn cùng ban bố thí cúng dường cho hai vị ẩn sĩ. Ngôi làng lớn dần thành thị trấn Cullakammàsadamma. Vùng có quỷ nhân được bậc Ðại sĩ Sutasoma điều phục mệnh danh là thị trấn Mahàkammàsadamma.
+Sau đó vua cho lập ngôi làng trên một ngọn núi, không xa nơi ẩn cư kia, xây hồ, trồng trọt, đất đai và đem một ngàn gia đình cùng nhiều của cải đến lập một ngôi làng lớn cùng ban bố thí cúng dường cho hai vị ẩn sĩ. Ngôi làng lớn dần thành thị trấn Cullakammàsadamma. Vùng có quỷ nhân được bậc Đại sĩ Sutasoma điều phục mệnh danh là thị trấn Mahàkammàsadamma.
 
 \*
 
@@ -1021,7 +1021,7 @@ Câu chuyện này bậc Ðạo Sư kể trong lúc trú tại Jetavana (Kỳ-vi
 
 *Ngay lúc ấy, nàng chợt nhớ lại các đời trước của nàng. “Vào thời thượng tượng vương Chaddanta, ta đã từng làm vợ vĩ nhân này “. Tâm nàng tràn ngập hân hoan hạnh phúc khi nhớ lại việc ấy. Trong niềm xúc động sung sướng kia, nàng bật cười lớn và nghĩ thầm: “Ít phụ nữ có thiện ý đối với chồng mình, đa số đều có ác ý cả. Ta không biết xưa kia ta có thiện ý hay ác ý đối với vị này.”*
 
-*Rồi hồi tưởng lại quá khứ, nàng nhận ra là vì cảm thấy bị đối xử thờ ơ lãnh đạm nên nàng đã sinh lòng oán hận Ðại tượng vương Chaddanta có chiều dài một trăm hai muơi cubit ( gần năm mươi mét), và nàng đã nhờ tay thiện xạ Sonuttara dùng tên tẩm thuốc độc bắn trọng thương để giết ngài. Lúc ấy niềm đau khổ khởi lên, lòng nàng bồn chồn nóng rang, rồi không thể kềm chế xúc động kia, nàng bật tiếng khóc nức nở.*
+*Rồi hồi tưởng lại quá khứ, nàng nhận ra là vì cảm thấy bị đối xử thờ ơ lãnh đạm nên nàng đã sinh lòng oán hận Đại tượng vương Chaddanta có chiều dài một trăm hai muơi cubit ( gần năm mươi mét), và nàng đã nhờ tay thiện xạ Sonuttara dùng tên tẩm thuốc độc bắn trọng thương để giết ngài. Lúc ấy niềm đau khổ khởi lên, lòng nàng bồn chồn nóng rang, rồi không thể kềm chế xúc động kia, nàng bật tiếng khóc nức nở.*
 
 *Thấy thế, bậc Ðạo Sư nở một nụ cười và khi được hội chúng tỷ-kheo hỏi:*
 
@@ -1035,7 +1035,7 @@ Câu chuyện này bậc Ðạo Sư kể trong lúc trú tại Jetavana (Kỳ-vi
 
 \*
 
-Một thuở nọ, có tám ngàn vương tượng nhờ tu luyện thần thông, du hành qua không gian đến an trú gần bên hồ Chaddanta ở vùng Tuyết Sơn. Vào thời ấy Bồ tát tái sinh làm con của Voi chúa. Thân ngài thuần trắng, bàn chân đỏ, da mặt đỏ hồng. Dần dần lớn khôn, ngài cao đến tám mươi tám cubit, và dài một trăm hai mươi cubit. Ngài có cái vòi như cuộn dây thừng bằng bạc dài năm mươi tám cubit, bộ ngà có chu vi mười lăm cubit, dài ba mươi cubit, tỏa ánh sáng lục sắc. Ngài là chúa đàn voi lớn gồm tám ngàn con, thường tôn kính cúng dường các vị Ðộc Giác Phật và Mahàsubhaddà (Tiểu Hiền Phi và Ðại Hiền Phu) Tượng cương với quân thần tám ngàn voi ngự trong Kim động.
+Một thuở nọ, có tám ngàn vương tượng nhờ tu luyện thần thông, du hành qua không gian đến an trú gần bên hồ Chaddanta ở vùng Tuyết Sơn. Vào thời ấy Bồ tát tái sinh làm con của Voi chúa. Thân ngài thuần trắng, bàn chân đỏ, da mặt đỏ hồng. Dần dần lớn khôn, ngài cao đến tám mươi tám cubit, và dài một trăm hai mươi cubit. Ngài có cái vòi như cuộn dây thừng bằng bạc dài năm mươi tám cubit, bộ ngà có chu vi mười lăm cubit, dài ba mươi cubit, tỏa ánh sáng lục sắc. Ngài là chúa đàn voi lớn gồm tám ngàn con, thường tôn kính cúng dường các vị Ðộc Giác Phật và Mahàsubhaddà (Tiểu Hiền Phi và Đại Hiền Phu) Tượng cương với quân thần tám ngàn voi ngự trong Kim động.
 
 Lúc bấy giờ hồ Chaddanta dài năm mươi dặm và rộng năm mươi dặm. Ở giữa hồ khoảng mười hai dặm, chẳng hề có cây Sevàla hoặc Panaka nào mọc, nên nước trong như khối ngọc thần. Bao quanh vùng nước này gần đó là một dải toàn hoa súng trắng tinh khiết rộng chừng một dặm. Tiếp theo đó là loại sen trắng, sen hồng, đến súng trắng, súng hồng và loại súng trắng ăn được, đám súng trắng chen lẫn các loại súng khác, rộng chừng một dặm cứ mỗi lớp bao quanh các lớp trước.
 
@@ -1043,7 +1043,7 @@ Kế tiếp bảy lớp cây này là một đám súng trắng xen lẫn các 
 
 Kế đó trong vùng nước sau vừa cho voi đứng, là một đám lúa đỏ. Tiếp theo trong vùng nước bao quanh là những khu rừng cây nhỏ đầy hoa thơm dịu dàng đủ mầu vàng, xanh, trắng, đỏ. Như vậy mười rừng hoa này rộng chừng một dặm mỗi thứ. Kế đó là rừng đậu đủ loại. Kế nữa là rừng chen lẫn bìm bìm, dưa, bí bầu và nhiều cây leo khác. Tiếp theo là một rừng mía cao bằng cây cau. Rồi đến một rừng chuối có quả lớn bằng chiếc ngà voi. Kế đó là một ruộng lúa. Rồi đến một vườn mít, trái bằng bình nước lớn. Tiếp theo là một vườn me đầy quả ngon ngọt. Sau đó là vườn táo voi. Rồi đến một rừng cây lớn đủ loại. Kế tiếp là một rừng tre. Vào thời ấy, phong cảnh vùng này tráng lệ như thế. Vẻ kỳ vĩ đương thời miêu tả trong bộ Luận Samyatta (Luận giải Bộ Kinh Tương Ưng)
 
-Song vùng bao quanh rừng tre lại là bảy ngọn núi. Từ phía ngoài cùng là ngọn Tiểu Hắc Sơn. Kế đó là Ðại Hắc Sơn, Thủy Sơn, Nguyệt Sơn, Nhật Sơn, Ngọc sơn và núi thứ bảy theo thứ tự là Kim Sơn. Núi này cao bảy dặm, vươn cao lên quan hồ Chaddanta, như đường viền cái chén; vách núi bên trong màu vàng chói. Do ánh sáng tỏa ra từ đó, hồ Chaddanta rực rỡ như mặt trời mới mọc.
+Song vùng bao quanh rừng tre lại là bảy ngọn núi. Từ phía ngoài cùng là ngọn Tiểu Hắc Sơn. Kế đó là Đại Hắc Sơn, Thủy Sơn, Nguyệt Sơn, Nhật Sơn, Ngọc sơn và núi thứ bảy theo thứ tự là Kim Sơn. Núi này cao bảy dặm, vươn cao lên quan hồ Chaddanta, như đường viền cái chén; vách núi bên trong màu vàng chói. Do ánh sáng tỏa ra từ đó, hồ Chaddanta rực rỡ như mặt trời mới mọc.
 
 Trong số các núi phía ngoài, có một ngọn cao sáu dặm, một ngọn cao năm dặm, ngọn cao bốn dặm, ngọn cao ba dặm, ngọn cao hai dặm và ngọn chỉ cao một dặm. Lúc bấy giờ về phía góc hồ đông, được bao bọc bằng Thất Sơn như vậy, ở một nơi gió thường thổi trên mặt nước, có một cây đa lớn mọc lên.
 
@@ -1053,7 +1053,7 @@ Song về phía Tây hồ Chaddanta trong Kim Sơn, có Kim Ðộng chừng mư�
 
 Một ngày kia, đám quần thần tâu với ngài:
 
-Ðại Thọ Sàla vương đang độ nở hoa.
+Đại Thọ Sàla vương đang độ nở hoa.
 
 Thế là đám tùy tùng hộ tống, ngài có ý định đi du ngoạn trong vườn Sàla, và khi vừa đến nơi ấy, trán ngài đụng vào một cây Sàla đang nở rộ hoa.
 
@@ -1061,11 +1061,11 @@ Lúc bấy giờ nàng Cullasubhaddà đứng theo chiều gió, nên một đ
 
 Cullasubhaddà nghĩ thầm:”Ngài để rơi trên mình nàng ái phi của ngài đầy hoa tươi, phấn hoa cùng cành lá xanh, còn trên mình ta, ngài lại làm rớt cả một mớ cành lá khô cùng bầy kiến đỏ lẫn lộn! Ðược lắm, rồi đây ta sẽ biết cách làm gì!”
 
-Và nàng sinh lòng oán hận bậc Ðại Sĩ từ đó.
+Và nàng sinh lòng oán hận bậc Đại Sĩ từ đó.
 
-Một ngày kia, Tượng vương cùng đám tùy tùng xuống hồ Chaddanta để tắm. Lúc ấy, hai chú voi dùng vòi cầm các bó rễ cây usìra để hầu tắm ngài, chà xát cả thân ngài cao như thể núi Kelàsa. Khi ngài bước ra khỏi nước, lên đứng trước mặt bậc Ðại Sĩ.
+Một ngày kia, Tượng vương cùng đám tùy tùng xuống hồ Chaddanta để tắm. Lúc ấy, hai chú voi dùng vòi cầm các bó rễ cây usìra để hầu tắm ngài, chà xát cả thân ngài cao như thể núi Kelàsa. Khi ngài bước ra khỏi nước, lên đứng trước mặt bậc Đại Sĩ.
 
-Sau đó tám ngàn voi kia xuống hồ vui đùa thỏa thích trong nước, hái đủ loại hoa dưới hồ, trang điểm bậc Ðại Sĩ khác nào một ngôi đền bằng bạc; sau đó, chúng trang điểm cả hai hoàng hậu của chúa voi. Lúc ấy có một con voi kia bơi quanh hồ, hái một đóa sen lớn bảy chồi dâng bậc Ðại Sĩ. Ngài dùng vòi cầm hoa sen rảy phấn lên trán mình xong đưa tặng hoa cho chánh hậu Mahàsubhaddà. Thấy việc này, nàng tình địch của chánh hậu lại nghĩ: “Hoa sen bảy chồi này ngài cũng tặng cho ái hậu của ngài, chứ không phải tặng ta!.”
+Sau đó tám ngàn voi kia xuống hồ vui đùa thỏa thích trong nước, hái đủ loại hoa dưới hồ, trang điểm bậc Đại Sĩ khác nào một ngôi đền bằng bạc; sau đó, chúng trang điểm cả hai hoàng hậu của chúa voi. Lúc ấy có một con voi kia bơi quanh hồ, hái một đóa sen lớn bảy chồi dâng bậc Đại Sĩ. Ngài dùng vòi cầm hoa sen rảy phấn lên trán mình xong đưa tặng hoa cho chánh hậu Mahàsubhaddà. Thấy việc này, nàng tình địch của chánh hậu lại nghĩ: “Hoa sen bảy chồi này ngài cũng tặng cho ái hậu của ngài, chứ không phải tặng ta!.”
 
 Nàng lại càng sinh lòng căm hờn ngài thêm nữa.
 
@@ -1104,7 +1104,7 @@ Hãy nói trẫm nghe, ước nguyện nàng.*
 
 Nghe vậy, hoàng hậu bảo:
 
-– Tâu Ðại vương, ước nguyện của thiếp thật khó đạt thành, thiếp chưa thể nói được ngay bây giờ ước nguyện ấy, xin cho tất cả các thiện xạ trong nước tụ tập về đây, lúc ấy thiếp sẽ nói ra giữa đám thiện xạ ấy.
+– Tâu Đại vương, ước nguyện của thiếp thật khó đạt thành, thiếp chưa thể nói được ngay bây giờ ước nguyện ấy, xin cho tất cả các thiện xạ trong nước tụ tập về đây, lúc ấy thiếp sẽ nói ra giữa đám thiện xạ ấy.
 
 Và nàng ngâm vần kệ để giải thích ý nàng muốn nói:
 
@@ -1149,7 +1149,7 @@ Nơi nào trong thập hướng không trung,\
 Tượng vương này ở, xin cho biết,\
 Xuất hiện trong mơ của chánh cung.*
 
-Nghe nói thế hoàng hậu Subhaddà nhìn toàn thể đám thợ săn, thấy trong đó có một người chân lớn, bắp chân phồng to như một cái thúng đựng đầy lễ vật, xương sườn, đầu gối đều vạm vỡ, bộ râu rậm, hàm răng vàng khè, mặt mũi méo mó đầy sẹo, là người thật xấu xí, đồ sộ, nổi bật lên giữa đám thợ săn, tên là Sonuttara, trong một đời trước đã từng là kẻ cừu thù của bậc Ðại sĩ. Nàng liền nghĩ: “Người này có thể làm theo lời ta được”.
+Nghe nói thế hoàng hậu Subhaddà nhìn toàn thể đám thợ săn, thấy trong đó có một người chân lớn, bắp chân phồng to như một cái thúng đựng đầy lễ vật, xương sườn, đầu gối đều vạm vỡ, bộ râu rậm, hàm răng vàng khè, mặt mũi méo mó đầy sẹo, là người thật xấu xí, đồ sộ, nổi bật lên giữa đám thợ săn, tên là Sonuttara, trong một đời trước đã từng là kẻ cừu thù của bậc Đại sĩ. Nàng liền nghĩ: “Người này có thể làm theo lời ta được”.
 
 Và xin phép vua đem gã kia đi lên thượng lầu của cung điện bảy tầng, nàng mở cửa sổ hướng Bắc, chỉ tay thẳng về phía dãy Bắc Tuyết Sơn, rồi ngâm bốn vần kệ:
 
@@ -1275,7 +1275,7 @@ Những khi bơi lội, chí kiên cường\
 Gã đào hố, việc làm hèn hạ\
 Xúi giục cho vương hậu giận hờn!*
 
-Tiếp theo đây là câu chuyện từ đầu đến cuối: chuyện kể rằng, sau bảy năm, bảy tháng, bảy ngày, khi đến tận nơi cư trú của bậc Ðại sĩ theo cách kể trên, gã thợ săn ghi dấu kỹ nơi ấy, và đào một cái hố ở đó, gã bảo:
+Tiếp theo đây là câu chuyện từ đầu đến cuối: chuyện kể rằng, sau bảy năm, bảy tháng, bảy ngày, khi đến tận nơi cư trú của bậc Đại sĩ theo cách kể trên, gã thợ săn ghi dấu kỹ nơi ấy, và đào một cái hố ở đó, gã bảo:
 
 – Ta sẽ đứng đây và đâm chết Voi chúa.
 
@@ -1316,7 +1316,7 @@ Chẳng hòng mong đạt tịnh thanh tâm.*
 Vững lòng cương quyết theo công chánh,\
 Xứng đáng y vàng khoác tấm thân.*
 
-Nói xong, bậc Ðại sĩ dập tắt mọi nỗi hận sân đối với gã kia và hỏi:
+Nói xong, bậc Đại sĩ dập tắt mọi nỗi hận sân đối với gã kia và hỏi:
 
 – Tại sao ông bắn ta bị thương? Có phải vì lợi ích riêng hay vì bị kẻ nào mua chuộc?
 
@@ -1348,11 +1348,11 @@ Cưa lấy bộ ngà của chúa Voi,\
 Bảo ác phụ kia mừng mãn nguyện,\
 “Ðây ngà, Bạch tượng đã lìa đời!”.*
 
-Nghe ngài bảo vậy, gã thợ săn đứng dậy từ nơi gã đang ngồi, cầm cưa trong tay đi đến gần ngài để cắt đôi ngà. Lúc bấy giờ Vương tượng cao như một ngọn núi tám mươi tám cubit (gần bốn mươi mét) nên không thể cưa được như ý muốn, vì gã này không thể lên tới tận đôi ngà. Thấy thế bậc Ðại sĩ phải cúi mình trước gã, nằm xuống kê đầu dưới đất.
+Nghe ngài bảo vậy, gã thợ săn đứng dậy từ nơi gã đang ngồi, cầm cưa trong tay đi đến gần ngài để cắt đôi ngà. Lúc bấy giờ Vương tượng cao như một ngọn núi tám mươi tám cubit (gần bốn mươi mét) nên không thể cưa được như ý muốn, vì gã này không thể lên tới tận đôi ngà. Thấy thế bậc Đại sĩ phải cúi mình trước gã, nằm xuống kê đầu dưới đất.
 
-Lúc ấy gã mới trèo lên chiếc vòi của bậc Ðại sĩ, dẫm chân lên đó như thể sợi dây thừng bạc, rồi đứng trên trán ngài như thể đỉnh núi Kesàla. Sau đó gã nhét chân gã vào miệng ngài, đầu gối gã đập vào da thịt trong miệng ngài, gã bò xuống từ trán ngài và thọc cây cưa vào miệng ngài. Bậc Ðại sĩ chịu đựng nỗi thống khổ hành hạ và miệng ngài ứa đầy máu.
+Lúc ấy gã mới trèo lên chiếc vòi của bậc Đại sĩ, dẫm chân lên đó như thể sợi dây thừng bạc, rồi đứng trên trán ngài như thể đỉnh núi Kesàla. Sau đó gã nhét chân gã vào miệng ngài, đầu gối gã đập vào da thịt trong miệng ngài, gã bò xuống từ trán ngài và thọc cây cưa vào miệng ngài. Bậc Đại sĩ chịu đựng nỗi thống khổ hành hạ và miệng ngài ứa đầy máu.
 
-Còn gã thợ săn đi loanh quanh chỗ này chỗ kia vẫn không thể nào dùng cái cưa cắt được đôi ngà. Vì thế bậc Ðại sĩ để máu rơi ra từ miệng ngài, chịu đựng nỗi đau đớn cực độ, hỏi gã:
+Còn gã thợ săn đi loanh quanh chỗ này chỗ kia vẫn không thể nào dùng cái cưa cắt được đôi ngà. Vì thế bậc Đại sĩ để máu rơi ra từ miệng ngài, chịu đựng nỗi đau đớn cực độ, hỏi gã:
 
 – Này tôn ông không cưa được sao?
 
@@ -1366,7 +1366,7 @@ Ngài liền lấy lại sự bình tĩnh trong tâm, bảo:
 
 Gã thợ săn làm theo.
 
-Bậc Ðại sĩ dùng vòi cầm phía đầu cưa, đưa lui đưa tới và đôi ngà được cắt rời ra ngay như đọt cây. Sau đó ngài bảo gã cầm lấy đôi ngà và nói:
+Bậc Đại sĩ dùng vòi cầm phía đầu cưa, đưa lui đưa tới và đôi ngà được cắt rời ra ngay như đọt cây. Sau đó ngài bảo gã cầm lấy đôi ngà và nói:
 
 – Này hiền hữu lạp hộ, không phải ta cho ông đôi ngà này vì ta không quý trọng chúng, cũng không phải giống như một người mong ước địa vị của Ðế Thích Thiên chủ, Ma vương hay Phạm thiên đâu, nhưng đôi ngà Chánh Ðẳng Chánh Giác còn đáng quý đối với ta gấp cả trăm ngàn lần hơn đôi ngà này, và ta ước mong công đức thiện hành này sẽ làm nhân duyên cho ta chứng đắc quả Vô thượng Chánh Ðẳng Chánh Giác.
 
@@ -1396,7 +1396,7 @@ Bậc Ðạo sư giải thích việc này như sau:
 Chẳng tìm thấy vết cừu nhân ác,\
 Trở lại nhìn vua ngã xuống đàng.*
 
-Vương hậu Subhaddà cùng đến với đàn voi, tất cả đều đau đớn than và từ đó đi yết kiến các vị Ðộc Giác Phật trước kia thường rất thân thiết với bậc Ðại sĩ, và thưa:
+Vương hậu Subhaddà cùng đến với đàn voi, tất cả đều đau đớn than và từ đó đi yết kiến các vị Ðộc Giác Phật trước kia thường rất thân thiết với bậc Đại sĩ, và thưa:
 
 – Bạch các Tôn giả, đức vua thường vẫn cúng dường các Tôn giả mọi vật dụng cần thiết, đã từ trần vì trúng một mũi tên độc. Xin các Tôn giả đến viếng thi hài của ngài đang được quàng tại nơi kia.
 
@@ -1434,7 +1434,7 @@ Gã dâng đôi ngà lên và tâu:
 
 Nàng nhận lấy đôi ngà có sáu sắc hào quang ấy để lên chiếc quạt nạm ngọc của nàng rồi đặt vào lòng, nàng nhìn đôi ngà của Voi chúa ngày trước trong một đời trước đã là vị quân vương ái kính của nàng, nàng nghĩ thầm: “Gã thợ săn này trở về với đôi ngà gã cưa được từ Bảo tượng mà gã đã giết bằng mũi tên độc”.
 
-Rồi nhớ lại bậc Ðại sĩ, lòng nàng bỗng tràn ngập đau thương đến độ nàng không thể chịu đựng được nữa, tim nàng tan nát ra và nàng từ trần ngay hôm ấy.
+Rồi nhớ lại bậc Đại sĩ, lòng nàng bỗng tràn ngập đau thương đến độ nàng không thể chịu đựng được nữa, tim nàng tan nát ra và nàng từ trần ngay hôm ấy.
 
 Bậc Ðạo sư ngâm vần kệ để làm sáng tỏ câu chuyện:
 
@@ -1443,7 +1443,7 @@ Chúa thượng dấu yêu thuở đã qua,\
 Lòng quá đau thương liền vỡ nát,\
 Vì ngài, kẻ ngốc hóa ra ma.*
 
-37. Khi Ðại trí nhân đủ lực thần,\
+37. Khi Đại trí nhân đủ lực thần,\
 Mỉm cười trước mắt các hiền Tăng,\
 Tức thì Thánh chúng liền suy nghĩ:\
 “Chư Phật chẳng cười chuyện bỗng dưng!”.
@@ -1510,7 +1510,7 @@ Những việc làm nào đúng Thiện Chân.*
 
 Lúc bấy giờ, đó là cả vấn đề cao siêu thuộc phạm vi tri kiến của một vị Phật. Ðó là vấn đề ta phải đem ra thưa trình lên đức Phật Chánh Ðẳng Chánh Giác, hoặc nếu không có Ngài, thì ta phải trình với một vị Bồ-tát đang mong cầu quả vị Chánh Ðẳng Chánh Giác kia. Còn Sucìrata không phải là một vị Bồ-tát nên không lý giải được vấn đề; vì thế ông chẳng hề làm ra vẻ thông thái, mà đành thú nhận sự bất tài của mình qua vần kệ sau:
 
-*5. Khải tấu Ðại vương, chẳng có ai\
+*5. Khải tấu Đại vương, chẳng có ai\
 Ngoài Vi-dhu ấy đủ thiên tài,\
 Nói điều kỳ diệu là Chân thiện,\
 Chúa thượng hằng mong thực hiện hoài.*
@@ -1729,7 +1729,7 @@ Bậc Ðạo sư ngâm vần kệ giải thích sự việc này:
 Ở ngoài công lộ, kìa ngay đó\
 Cậu bé đùa chơi thấy rõ ràng.*
 
-Bậc Ðại sĩ vừa khi thấy vị Bà-la-môn kia đến đứng trước ngài, liền hỏi:
+Bậc Đại sĩ vừa khi thấy vị Bà-la-môn kia đến đứng trước ngài, liền hỏi:
 
 – Hiền hữu đến đây có việc gì chăng?
 
@@ -1761,7 +1761,7 @@ Và ngài giải đáp vấn đề Phụng sự Chân lý qua các vần kệ:
 Vua cần biết rõ điều Chân Thiện,\
 Song việc vua làm, ai có hay?*
 
-Trong khi ngài đứng giữa đường phố thuyết giảng Chân lý với giọng ngọt như mật, âm thanh vang dội khắp thành Ba-la-nại, mỗi phía vang đến mười hai dặm đường. Nhà vua cùng các phó vương và nhiều vua khác tụ tập lại, bậc Ðại sĩ liền đứng giữa đám đông ấy, tuyên thuyết Chân lý. Sau khi đã hứa giải đáp vấn đề qua vần kệ này, giờ đây ngài nêu lời giải đáp vấn đề Phụng sự Chân lý:
+Trong khi ngài đứng giữa đường phố thuyết giảng Chân lý với giọng ngọt như mật, âm thanh vang dội khắp thành Ba-la-nại, mỗi phía vang đến mười hai dặm đường. Nhà vua cùng các phó vương và nhiều vua khác tụ tập lại, bậc Đại sĩ liền đứng giữa đám đông ấy, tuyên thuyết Chân lý. Sau khi đã hứa giải đáp vấn đề qua vần kệ này, giờ đây ngài nêu lời giải đáp vấn đề Phụng sự Chân lý:
 
 *37. Ðáp lại đức vua, hãy tấu ngài:\
 “Ngày nay không hẳn giống ngày mai,\
@@ -1787,7 +1787,7 @@ Làm ánh sáng soi đám bạn thân,\
 Yêu mến họ hàng, khi tận mạng\
 Hiền nhân sẽ đạt đến thiên cung.*
 
-Như vậy chẳng khác nào đem vầng trăng soi rọi khắp bầu trời, bậc Ðại sĩ giải đáp vấn đề của vị Bà-la-môn này với mọi vẻ tinh thông của một bậc Giác Ngộ. Dân chúng reo hò vỗ tay vang dậy. Hàng ngàn tiếng reo tán thưởng cùng vô số khăn vẫy lên không và tiếng búng tay lách tách. Họ thả luôn cả đồ trang sức trên tay. Vua Ba-la-nại hoan hỷ tỏ lòng tôn kính ngưỡng mộ ngài. Còn vị tế sư Sucìrata, sau khi tặng thưởng ngài một ngàn cân vàng, liền viết câu giải đáp vấn đề trên bằng son đỏ vào phiến vàng ấy và khi đến kinh thành Indapatta, ông tâu trình vua về câu giải đáp Phụng sự Chân lý như trên.
+Như vậy chẳng khác nào đem vầng trăng soi rọi khắp bầu trời, bậc Đại sĩ giải đáp vấn đề của vị Bà-la-môn này với mọi vẻ tinh thông của một bậc Giác Ngộ. Dân chúng reo hò vỗ tay vang dậy. Hàng ngàn tiếng reo tán thưởng cùng vô số khăn vẫy lên không và tiếng búng tay lách tách. Họ thả luôn cả đồ trang sức trên tay. Vua Ba-la-nại hoan hỷ tỏ lòng tôn kính ngưỡng mộ ngài. Còn vị tế sư Sucìrata, sau khi tặng thưởng ngài một ngàn cân vàng, liền viết câu giải đáp vấn đề trên bằng son đỏ vào phiến vàng ấy và khi đến kinh thành Indapatta, ông tâu trình vua về câu giải đáp Phụng sự Chân lý như trên.
 
 Phần vua nhờ kiên tâm hành trì các pháp chân chánh, về sau được lên thiên giới.
 
@@ -1819,11 +1819,11 @@ Phần vua nhờ kiên tâm hành trì các pháp chân chánh, về sau đư�
 
 Ngày xưa, khi vua Bradhmadatta trị vì xứ Ba-la-nại có một nông dân dòng họ Bà-la-môn trong một làng Kàsi, sau khi cày ruộng xong, thả trâu ra và bắt đầu cuốc đất. Ðàn trâu trong khi gặm lá ở bụi cây dần dần tẩu thoát vào trong rừng. Người ấy nhận thấy trời tối liền đặt cuốc xuống đi tìmđám trâu nhưng chẳng thấy đâu, gã quá buồn khổ đi lang thang vào trong rừng tìm chúng, dần dần đến tận vùng Tuyết Sơn. Vì lạc mất phương hướng, gã lang thang bảy ngày nhịn đói, nhưng khi nhìn thấy cây Tinduka, gã trèo lên hái trái ăn. Rồi tuột khỏi cây này gã rơi xuống một vực thẳm như địa ngục sâu 60 cubit (1 cubit = 45cm) và ở đó cả mười ngày.
 
-Thời bấy giờ Bồ-tát sinh làm thân Khỉ, đang lúc ăn trái rừng, ngài thấy gã kia, liền dùng một hònđá lôi gã ra khỏi vực. Trong lúc Khỉ đang ngủ, gã kia đập đầu Khỉ bằng một cục đá, bậc Ðại Sĩ biết được việc này, liền vùng dậy nhảy lên cành cây, đứng lại và kêu to:
+Thời bấy giờ Bồ-tát sinh làm thân Khỉ, đang lúc ăn trái rừng, ngài thấy gã kia, liền dùng một hònđá lôi gã ra khỏi vực. Trong lúc Khỉ đang ngủ, gã kia đập đầu Khỉ bằng một cục đá, bậc Đại Sĩ biết được việc này, liền vùng dậy nhảy lên cành cây, đứng lại và kêu to:
 
 – Này tôn ông, ngài đang ngồi trên đất bằng, ta sẽ chỉ đường cho ngài từ trên ngọn cây này rồi ta sẽ đi ngay.
 
-Thế là ngài cứu gã kia ra khỏi rừng, chỉ đúng đường cho gã rồi biến mất trong rừng núi ấy. Còn gã kia vì đã gây tội ác với bậc Ðại sĩ, nên hóa thành tên hủi, chẳng khác nào ngạ quỷ đội lốt người trên trần thế. Trong bảy năm liền, gã đau đớn chất chồng, lang thang hết nơi này sang nơi khác, gã đến ngự viên Migàcira (Lộc Uyển) tại thành Ba-la-nại, trải ngọn lá chuối trên một góc, gã nằm xuống, lòng đau khổ điên cuồng.
+Thế là ngài cứu gã kia ra khỏi rừng, chỉ đúng đường cho gã rồi biến mất trong rừng núi ấy. Còn gã kia vì đã gây tội ác với bậc Đại sĩ, nên hóa thành tên hủi, chẳng khác nào ngạ quỷ đội lốt người trên trần thế. Trong bảy năm liền, gã đau đớn chất chồng, lang thang hết nơi này sang nơi khác, gã đến ngự viên Migàcira (Lộc Uyển) tại thành Ba-la-nại, trải ngọn lá chuối trên một góc, gã nằm xuống, lòng đau khổ điên cuồng.
 
 Lúc bấy giờ vua Ba-la-nại đến ngự viên và trong khi dạo chơi, tìm thấy người kia, liền hỏi:
 
@@ -2791,15 +2791,15 @@ Vào thời ấy, Bồ-tát xuất hiện trong thân hình một vị Thần c�
 
 Thế là đang đêm tối, ngài vào hậu cung đứng trên không, ngay phía đầu vương sàng, phóng ra một luồng hào quang. Vua thấy ngài sáng chói như mặt trời mọc, liền hỏi ngài là ai và từ đâu đến. Nghe vua hỏi, ngài đáp:
 
-– Này Ðại vương, ta là thần Tinduka đến đây khuyên nhủ ngài.
+– Này Đại vương, ta là thần Tinduka đến đây khuyên nhủ ngài.
 
 Vua hỏi:
 
 – Ngài muốn khuyên trẫm điều gì?
 
-Bậc Ðại sĩ đáp:
+Bậc Đại sĩ đáp:
 
-– Ðại vương buông lung việc trị nước, cả quốc độ đang điêu tàn như thể làm mồi cho bọn quần thần tay sai. Vua chúa buông lơi việc trị nước không thể nào làm chủ vận mệnh quốc gia được, ngay trong đời này chính họ sẽ bị suy tàn và đời sau phải tái sinh vào địa ngục, một khi vua chúa buông lơi việc cai trị, quần thần bên ngoài lẫn bên trong quốc độ buông lơi theo cả, vì thế nhà vua phải hết sức lo trị nước.
+– Đại vương buông lung việc trị nước, cả quốc độ đang điêu tàn như thể làm mồi cho bọn quần thần tay sai. Vua chúa buông lơi việc trị nước không thể nào làm chủ vận mệnh quốc gia được, ngay trong đời này chính họ sẽ bị suy tàn và đời sau phải tái sinh vào địa ngục, một khi vua chúa buông lơi việc cai trị, quần thần bên ngoài lẫn bên trong quốc độ buông lơi theo cả, vì thế nhà vua phải hết sức lo trị nước.
 
 Nói xong, ngài ngâm các vần kệ ghi lại một bài học đạo đức:
 
@@ -2853,14 +2853,14 @@ Không hề mỏi mệt, kỷ cương noi,\
 Cả đàn gia súc đều tăng trưởng,\
 Tài sản người kia lớn mãi hoài.
 
-*11. Ðại đế, xin ngài mở rộng tai,\
+*11. Đại đế, xin ngài mở rộng tai,\
 Lắng nghe dân chúng nói bao lời:\
 Nhờ nghe, nhìn được điều Chân lý,\
 Thành đạt đường theo phước nghiệp ngài.*
 
-Như vậy, bậc Ðại sĩ đã giáo hóa vua mười một vần kệ, rồi bảo:
+Như vậy, bậc Đại sĩ đã giáo hóa vua mười một vần kệ, rồi bảo:
 
-– Ðại vương hãy đi nuôi dưỡng quốc độ, đừng chậm trễ, chớ để đất nước suy tàn.
+– Đại vương hãy đi nuôi dưỡng quốc độ, đừng chậm trễ, chớ để đất nước suy tàn.
 
 Nói xong ngài trở lại cõi của ngài.
 
@@ -2905,7 +2905,7 @@ Nghe nói vậy vua bảo vị Sư trưởng:
 
 Lúc ấy, Bồ-tát nhập vào thân của vị Sư trưởng, đứng trước mặt vua bảo:
 
-– Tâu Ðại vương, ta hãy xem xét vấn đề này cho kỹ.
+– Tâu Đại vương, ta hãy xem xét vấn đề này cho kỹ.
 
 Rồi từ làng ấy qua một làng khác, hai vị lại nghe lời của một bà già. Nghe nói bà này nghèo khổ có hai con gái đã lớn mà bà không muốn cho hai con vào rừng. Nhưng chính bà phải tìm củi, lá khô về cung cấp cho hai con. Một ngày kia, bà lão trèo lên cây lượm lá, bị té lăn tròn xuống đất, liền nguyền rủa vua phải chết đi và ngâm vần kệ này:
 
@@ -3037,7 +3037,7 @@ Làm mồi cho lũ quạ làng hôm nay!*
 Nghe vậy vị tế sư ngâm vần kệ, nói chuyện với con nhái:
 
 *36. Nhái cần biết rõ, nhái này,\
-Ðại vương không thể giữ bầy nhái ranh!\
+Đại vương không thể giữ bầy nhái ranh!\
 Việc này vua chẳng tội tình,\
 Khi bầy quạ đớp em anh nhà mày!*
 
@@ -3057,7 +3057,7 @@ Các loài nhỏ mọn như đàn ễnh ương?*
 
 Nghe vậy vua và vị Sư trưởng đều nghĩ thầm: “Tất cả mọi loài, ngay cả nhái rừng, đều nguyền rủa ta”.
 
-Vì thế, khi về thành, hai vị lo cai trị nước thật đúng pháp và hành trì theo lời thuyết giảng của bậc Ðại sĩ, hai vị chuyên tâm bố thí và làm các thiện sự khác.
+Vì thế, khi về thành, hai vị lo cai trị nước thật đúng pháp và hành trì theo lời thuyết giảng của bậc Đại sĩ, hai vị chuyên tâm bố thí và làm các thiện sự khác.
 
 \*
 

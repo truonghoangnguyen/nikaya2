@@ -4,7 +4,7 @@ tags:
  - chuỗi 12 phụ thuộc (12 nhân duyên)
  - 4 thức ăn (thực) 
 ---
-# MN 38. ÐẠI KINH ÐOẠN TẬN ÁI
+# MN 38. ĐẠI KINH ÐOẠN TẬN ÁI
 
 ***(Mahàtanhàsankhaya Sutta)***
 

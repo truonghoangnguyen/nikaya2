@@ -46,7 +46,7 @@ các Thầy cần phải học tập.
 
 1\. Như vầy tôi nghe.
 
-Một thời Thế Tôn trú ở Vesàli, tại Ðại Lâm, chỗ giảng đường có góc nhọn. Rồi một Tỷ-kheo người
+Một thời Thế Tôn trú ở Vesàli, tại Đại Lâm, chỗ giảng đường có góc nhọn. Rồi một Tỷ-kheo người
 Vajji đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, Tỷ-kheo người Vajji bạch Thế Tôn:
 − Bạch Thế Tôn, hơn 150 học pháp này, nửa tháng một lần con phải tụng đọc, ở đây, con không có thể
 học nổi.

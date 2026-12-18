@@ -97,7 +97,7 @@ Và Bồ-tát đuổi anh ta đi.
 
 ***Ðây là lời sư trưởng…,***
 
-*Câu chuyện này, khi ở Trúc Lâm, bậc Ðại Sư đã kể về Ðề-bà-đạt-đa.*
+*Câu chuyện này, khi ở Trúc Lâm, bậc Đại Sư đã kể về Ðề-bà-đạt-đa.*
 
 *Một hôm, các Tỷ-kheo ngồi lại Chánh pháp đường, bắt đầu nói chuyện:*
 
@@ -273,7 +273,7 @@ Bà liền đáp:
 
 Bồ-tát hỏi:
 
-– Thưa Ðại vương, có phải như vậy chăng?
+– Thưa Đại vương, có phải như vậy chăng?
 
 Vua xác nhận là có. Bồ-tát nghe vua xác nhận liền thưa:
 
@@ -342,17 +342,17 @@ Các tà kiến bất chánh.*
 
 ***Thưa Thiên tử, thần có…,***
 
-*Câu chuyện này, khi ở Kỳ Viên, bậc Ðại Sư kể về vua Kosala.*
+*Câu chuyện này, khi ở Kỳ Viên, bậc Đại Sư kể về vua Kosala.*
 
 *Bấy giờ một vị đại thần giúp ích nhiều cho vua đã lợi dụng chức vụ và thông gian trong nội cung. Vua biết được kẻ phạm tội nhưng vì đại thần ấy giúp nhiều cho vua, nên vua chịu đựng tội lỗi kia và thưa chuyện với bậc Ðạo Sư. Ngài nói:*
 
-*– Các vua thuở trước, thưa Ðại vương, cũng chịu đựng như vậy.*
+*– Các vua thuở trước, thưa Đại vương, cũng chịu đựng như vậy.*
 
 *Rồi theo lời vua yêu cầu, bậc Ðạo Sư kể câu chuyện quá khứ.*
 
 \*
 
-Thuở trước, khi vua Brahmadata trị vì ở Ba-la-nại, có một đại thần thông gian trong nội cung. Vị đại thần ấy cũng có một người hầu cận thông gian trong nhà mình. Ðại thần ấy không thể chịu đựng tội phạm ấy, vì thế đã đem nó đến trước vua và hỏi:
+Thuở trước, khi vua Brahmadata trị vì ở Ba-la-nại, có một đại thần thông gian trong nội cung. Vị đại thần ấy cũng có một người hầu cận thông gian trong nhà mình. Đại thần ấy không thể chịu đựng tội phạm ấy, vì thế đã đem nó đến trước vua và hỏi:
 
 – Thưa Thiên tử, thần có một người hầu cận làm tất cả mọi việc cho thần nhưng nó lại thông gian tại nhà thần. Nay phải làm gì với nó?
 
@@ -400,7 +400,7 @@ Không chờ đợi mặt trời lặn, chim cú đi ra không đúng thời và
 
 – Này bậc Hiền trí, vì sao những con quạ lại tấn công và đánh ngã con cú?
 
-– Thưa Ðại vương, hễ ai đi ra khỏi trú xứ của mình không đúng thời, đều phải gặp khổ nạn như vậy. Do vậy, chớ nên đi ra khỏi trú xứ của mình phi thời.
+– Thưa Đại vương, hễ ai đi ra khỏi trú xứ của mình không đúng thời, đều phải gặp khổ nạn như vậy. Do vậy, chớ nên đi ra khỏi trú xứ của mình phi thời.
 
 Và để nêu lên ý nghĩa này, Bồ-tát đọc hai bài kệ:
 
@@ -547,17 +547,17 @@ Bồ-tát hiện thân làm một thanh niên Bà-la-môn, và đi đến đứn
 
 Thiên chủ Ðế Thích trả lời:
 
-– Thưa Ðại vương, thần thấy ba thành phố an ổn, phú cường, nhiều voi, ngựa, cỗ xe, bộ binh, đầy những thứ trang sức bằng vàng ròng. Ba thành ấy có thể được chiếm lấy chỉ với một đội quân rất nhỏ. Thần sẽ đến lấy những thành ấy và dâng Ðại vương:
+– Thưa Đại vương, thần thấy ba thành phố an ổn, phú cường, nhiều voi, ngựa, cỗ xe, bộ binh, đầy những thứ trang sức bằng vàng ròng. Ba thành ấy có thể được chiếm lấy chỉ với một đội quân rất nhỏ. Thần sẽ đến lấy những thành ấy và dâng Đại vương:
 
 Vua hỏi:
 
 – Này thanh niên, khi nào chúng ta khởi binh?
 
-– Ngày mai, thưa Ðại vương!
+– Ngày mai, thưa Đại vương!
 
 – Vậy ngươi hãy đi và mai đến.
 
-– Thưa vâng, Ðại vương. Hãy mau chóng chuẩn bị quân đội.
+– Thưa vâng, Đại vương. Hãy mau chóng chuẩn bị quân đội.
 
 Thiên chủ Ðế Thích nói vậy rồi đi về trú xứ của mình.
 
@@ -579,13 +579,13 @@ Ngày hôm sau, vua truyền đánh trống chuẩn bị quân đội, rồi g�
 
 Họ đi tìm nhưng không thấy vị ấy, liền trở về trình vua:
 
-– Thưa Ðại vương, chúng thần tìm không thấy nó.
+– Thưa Đại vương, chúng thần tìm không thấy nó.
 
 Vua suy nghĩ: “Một vinh quang lớn như vậy đã bị tiêu tan”. Nỗi sầu muộn khủng khiếp khởi lên, tâm vua trở thành nóng bức, máu bị dao động, và bệnh kiết lỵ phát ra tấn công vua, các thầy không thể chữa trị được.
 
 Sau ba bốn ngày, Ðế Thích nghĩ đến vua, biết vua bị bệnh, ngài tự bảo: “Ta sẽ chữa trị cho vua”.
 
-Ðế Thích giả dạng một Bà-la-môn đi đến đứng trước cửa cung và báo tin: Một thầy thuốc Bà-la-môn xin đến chữa bệnh Ðại vương.
+Ðế Thích giả dạng một Bà-la-môn đi đến đứng trước cửa cung và báo tin: Một thầy thuốc Bà-la-môn xin đến chữa bệnh Đại vương.
 
 Khi nghe vậy vua nói:
 
@@ -607,13 +607,13 @@ Khi nghe vua nói:
 
 – Vậy hãy chữa đi!
 
-– Thưa Thiên tử, vâng. Hãy cho thần biết triệu chứng bệnh trạng. Do nhân duyên nào bệnh khởi lên. Do Ðại Vương ăn gì, uống gì hay do Ðại Vương thấy gì, nghe gì?
+– Thưa Thiên tử, vâng. Hãy cho thần biết triệu chứng bệnh trạng. Do nhân duyên nào bệnh khởi lên. Do Đại Vương ăn gì, uống gì hay do Đại Vương thấy gì, nghe gì?
 
 – Này khanh, bệnh của trẫm phát ra do nghe một chuyện.
 
 – Thiên tử nghe chuyện gì?
 
-– Này khanh, một thanh niên Bà-la-môn đến và nói: Thần sẽ lấy ba thành dâng Ðại vương. Nhưng trẫm không cho nó trú xứ ở, cũng không cho tiền để trả nhà trọ, chắc nó giận trẫm, và đã đi đến một ông vua khác rồi! Trẫm nghĩ rằng một sự vinh quang lớn như vậy đã bị tiêu tan, nên chứng bệnh phát ra. Nếu có thể, khanh hãy chữa trị chứng bệnh do tâm trẫm tham muốn.
+– Này khanh, một thanh niên Bà-la-môn đến và nói: Thần sẽ lấy ba thành dâng Đại vương. Nhưng trẫm không cho nó trú xứ ở, cũng không cho tiền để trả nhà trọ, chắc nó giận trẫm, và đã đi đến một ông vua khác rồi! Trẫm nghĩ rằng một sự vinh quang lớn như vậy đã bị tiêu tan, nên chứng bệnh phát ra. Nếu có thể, khanh hãy chữa trị chứng bệnh do tâm trẫm tham muốn.
 
 Ðể rõ ý nghĩa này, vua đọc bài kệ đầu:
 
@@ -628,7 +628,7 @@ Nô lệ của dục tham.
 
 Ðế Thích nói:
 
-– Thưa Ðại vương, bệnh của ngài không thể chữa bằng thuốc rễ cây v.v… bệnh của ngài chữa bằng thuốc tri kiến.
+– Thưa Đại vương, bệnh của ngài không thể chữa bằng thuốc rễ cây v.v… bệnh của ngài chữa bằng thuốc tri kiến.
 
 Rồi Ðế Thích đọc bài kệ thứ hai:
 
@@ -641,11 +641,11 @@ Người nộ lệ dục tham.\
 Làm sao chữa trị được,\
 Kẻ thối thất tinh cần?
 
-Như vậy, bậc Ðại Sĩ nêu rõ ý nghĩa này rồi nói thêm như sau:
+Như vậy, bậc Đại Sĩ nêu rõ ý nghĩa này rồi nói thêm như sau:
 
-– Thưa Ðại vương, nếu ngài có lấy được ba thành ấy, và cai trị đất nước của bốn thành này, Ðại vương có thể mang bốn bộ áo một lần chăng? Có thể ăn trong bốn đĩa bằng vàng chăng? Và nằm ngủ trên bốn long sàng lộng lẫy chăng? Thưa Ðại Vương, không nên để dục tham chi phối. Dục tham là cội gốc của tội ác. Ai để dục tham tăng trưởng sẽ bị đọa vào tám địa ngục lớn, mười sáu địa ngục nhỏ cùng với nhiều loại khổ đau khác.
+– Thưa Đại vương, nếu ngài có lấy được ba thành ấy, và cai trị đất nước của bốn thành này, Đại vương có thể mang bốn bộ áo một lần chăng? Có thể ăn trong bốn đĩa bằng vàng chăng? Và nằm ngủ trên bốn long sàng lộng lẫy chăng? Thưa Đại Vương, không nên để dục tham chi phối. Dục tham là cội gốc của tội ác. Ai để dục tham tăng trưởng sẽ bị đọa vào tám địa ngục lớn, mười sáu địa ngục nhỏ cùng với nhiều loại khổ đau khác.
 
-Như vậy, bậc Ðại Sĩ dọa vua ấy với những cảnh địa ngục rồi thuyết pháp cho vua nghe. Vua nghe pháp, hết sầu muộn, và trong chốc lát được khỏi bệnh.
+Như vậy, bậc Đại Sĩ dọa vua ấy với những cảnh địa ngục rồi thuyết pháp cho vua nghe. Vua nghe pháp, hết sầu muộn, và trong chốc lát được khỏi bệnh.
 
 Ðế Thích khuyến giáo vua xong, an trú vua vào giới luật, và đi về thiên giới. Còn vua, từ đấy về sau làm các công đức bố thí v.v… và khi mệnh chung, đi theo nghiệp của mình.
 
@@ -765,7 +765,7 @@ Và chỉ thấy lầu tháp ở cửa thành ngoài, vua liền quay trở lui,
 
 ***Cờ xí ta vô lượng…,***
 
-*Câu chuyện này, khi ở Kỳ Viên, bậc Ðạo Sư kể về một du sĩ ngoại đạo. Trong câu chuyện này, du sĩ ngoại đạo ấy đi vào Kỳ Viên. Lúc bấy giờ, bậc Ðạo Sư được hội chúng đông đảo vây quanh, ngồi trên pháp tọa được trang hoàng rực rỡ trên tấm thảm đỏ, đang rống tiếng rống sư tử. Du sĩ ngoại đạo thấy thân hình bậc Ðạo sư như thân hình Phạm Thiên, thấy mặt Ngài sáng chói như trăng rằm, với cái trán như một dĩa bằng vàng, liền nghĩ: “Ai có thể chiến thắng một người như vậy”, liền quay trở lui, lẫn vào trong đám đông và bỏ chạy. Ðại chúng đuổi theo kẻ ấy rồi quay vào, báo cáo câu chuyện cho bậc Ðạo Sư rõ. Ngài nói:*
+*Câu chuyện này, khi ở Kỳ Viên, bậc Ðạo Sư kể về một du sĩ ngoại đạo. Trong câu chuyện này, du sĩ ngoại đạo ấy đi vào Kỳ Viên. Lúc bấy giờ, bậc Ðạo Sư được hội chúng đông đảo vây quanh, ngồi trên pháp tọa được trang hoàng rực rỡ trên tấm thảm đỏ, đang rống tiếng rống sư tử. Du sĩ ngoại đạo thấy thân hình bậc Ðạo sư như thân hình Phạm Thiên, thấy mặt Ngài sáng chói như trăng rằm, với cái trán như một dĩa bằng vàng, liền nghĩ: “Ai có thể chiến thắng một người như vậy”, liền quay trở lui, lẫn vào trong đám đông và bỏ chạy. Đại chúng đuổi theo kẻ ấy rồi quay vào, báo cáo câu chuyện cho bậc Ðạo Sư rõ. Ngài nói:*
 
 *– Không phải chỉ nay du sĩ ngoại đạo ấy làm như vậy. Thuở trước, thấy mặt ta sáng chói, kẻ ấy cũng bỏ chạy như vậy rồi.*
 

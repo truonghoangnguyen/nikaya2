@@ -13,13 +13,13 @@ title: Chuyện Tiền Thân Phần II-Phẩm DALHA
 
 *Một hôm vua Kosala, vừa xét xử một vụ kiện rất khó liên hệ đến pháp luật xong, tay chưa khô ráo, vua ngự lên xe được trang hoàng, đi đến bậc Ðạo Sư, đảnh lễ dưới chân Ngài, những ngón chân tuyệt đẹp như hoa sen nở rộ, rồi ngồi một bên. Bậc Ðạo Sư nói với vua Kosala:*
 
-*– Thưa Ðại Vương, Ðại Vương từ đâu đi đến quá sớm như vậy?*
+*– Thưa Đại Vương, Đại Vương từ đâu đi đến quá sớm như vậy?*
 
 *– Bạch Thế Tôn, mấy hôm nay trẫm phải xét xử một vụ kiện rất khó liên hệ đến luật pháp, nên không có được cơ hội đến yết kiến Thế Tôn. Nay công việc đã được giải quyết, ăn uống xong, với tay chưa khô ráo, trẫm đi đến hầu Thế Tôn.*
 
 *Bậc Ðạo Sư nói:*
 
-*– Thưa Ðại Vương, xét xử một vụ kiện đúng pháp và công bằng là một việc thiện, đây là con đường đưa đến chư Thiên. Thật không có gì vi diệu khi vua nhận được lời giáo giới từ một vị Nhất thiết trí như ta và đã xét xử vụ kiện đúng pháp và công bằng. Thật là vi diệu, thuở xưa khi các vua nghe lời các vị hiền triết không phải Nhất thiết trí, vẫn xét xử vụ kiện đúng pháp và công bằng, từ bỏ con đường đi đến ác thú, tuân theo mười Vương pháp và đã đi lên thiên giới làm đông đảo hội chúng chư Thiên.*
+*– Thưa Đại Vương, xét xử một vụ kiện đúng pháp và công bằng là một việc thiện, đây là con đường đưa đến chư Thiên. Thật không có gì vi diệu khi vua nhận được lời giáo giới từ một vị Nhất thiết trí như ta và đã xét xử vụ kiện đúng pháp và công bằng. Thật là vi diệu, thuở xưa khi các vua nghe lời các vị hiền triết không phải Nhất thiết trí, vẫn xét xử vụ kiện đúng pháp và công bằng, từ bỏ con đường đi đến ác thú, tuân theo mười Vương pháp và đã đi lên thiên giới làm đông đảo hội chúng chư Thiên.*
 
 *Nói vậy xong, theo lời yêu cầu của vua, bậc Ðạo Sư kể câu chuyện quá khứ.*
 
@@ -45,7 +45,7 @@ Người đánh xe kia nói:
 
 Người đánh xe trước nói:
 
-– Này bạn đánh xe, trên xe này là vua Kosala, Ðại vương Mallika đang ngồi, hãy cho xe của bạn tránh ra. Hãy nhường chỗ cho xe vua chúng tôi đi.
+– Này bạn đánh xe, trên xe này là vua Kosala, Đại vương Mallika đang ngồi, hãy cho xe của bạn tránh ra. Hãy nhường chỗ cho xe vua chúng tôi đi.
 
 Người đánh xe của vua Ba-la-nại suy nghĩ: “Ðây cũng là vua. Vậy phải làm sao đây? À, có phương tiện này. Sau khi hỏi tuổi, xe của vị nào trẻ hơn sẽ nhường chỗ cho vị lớn tuổi”. Suy nghĩ và thi hành như vậy, người ấy biết được cả hai vua đều đồng tuổi với nhau. Lại hỏi về diện tích vương quốc, thế lực tài sản, danh vọng và những vấn đề liên hệ đến sanh chủng, dòng họ, gia đình, trú xứ, sau khi hỏi tất cả, người ấy được biết rằng cả hai đều làm chủ vương quốc rộng đến ba trăm dặm, đều đồng đẳng về uy lực, tài sản, danh vọng, và những vấn đề đều liên hệ đến sanh chủng, dòng họ, gia đình, trú xứ. Rồi người đánh xe ấy suy nghĩ: “Ta sẽ nêu lên trường hợp ai thù thắng về giới đức”, và hỏi:
 
@@ -122,7 +122,7 @@ Còn vua Mallika ghi nhớ lời giáo giới trong lòng. Sau khi đi khắp đ
 
 *Nhưng cậu không nghe lời của cha. Rồi mẹ, anh, chị, dì, cậu, tất cả bà con, bạn bè thân hữu hội họp lại nhưng vẫn không khuyên giải cậu được. Cậu ngày càng héo mòn, xanh xao dần cho đến chết.*
 
-*Sau khi tang lễ con vừa xong và cơn sầu muộn đã nhẹ bớt, người cha suy nghĩ: “Ta sẽ đến đảnh lễ bậc Ðạo Sư”. Ông ta đem nhiều hương thơm, vòng hoa, hương sáp, đi đến Ðại Lâm cúng dường, đảnh lễ bậc Ðạo Sư rồi ngồi xuống một bên. Bậc Ðạo Sư hỏi:*
+*Sau khi tang lễ con vừa xong và cơn sầu muộn đã nhẹ bớt, người cha suy nghĩ: “Ta sẽ đến đảnh lễ bậc Ðạo Sư”. Ông ta đem nhiều hương thơm, vòng hoa, hương sáp, đi đến Đại Lâm cúng dường, đảnh lễ bậc Ðạo Sư rồi ngồi xuống một bên. Bậc Ðạo Sư hỏi:*
 
 *– Này cư sĩ, sao mấy lúc này ông vắng mặt?*
 
@@ -218,7 +218,7 @@ Sư tử đã làm chó rừng chết như vậy. Sau đó nó chôn các anh v�
 
 ***Này bạn, ta bốn chân…,***
 
-*Câu chuyện này, khi ở Kỳ Viên, bậc Ðạo Sư kể về một Trưởng lão lớn tuổi. Một hôm, trong một thời thuyết pháp ban đêm, bậc Ðạo Sư đứng trên tam cấp thang lầu bằng châu báu trước cửa Hương phòng và sau khi giáo giới cho chúng Tỷ-kheo, đã đi vào Hương phòng. Cùng lúc, Trưởng lão Xá-lợi-phất, vị Tướng quân Chánh pháp, đảnh lễ bậc Ðạo Sư rồi cũng đi vào phòng của mình. Ðại Mục-kiền-liên, sau khi đi về phòng nghỉ một lát, lại đi đến Trưởng lão ấy để hỏi các câu hỏi. Ðược hỏi từng câu hỏi, bậc Tướng quân Chánh pháp giải đáp, trình bày rõ ràng như mặt trăng mọc trên hư không. Cả bốn hội chúng ngồi nghe pháp. Trong hội chúng có một Trưởng lão lớn suy nghĩ: “Nếu giữa hội chúng này, ta hỏi một câu hỏi làm Xá-lợi-phất lúng túng, hội chúng này sẽ nghĩ ta là người thông thái và ta sẽ đạt danh vọng lớn!”. Vị ấy liền từ hội chúng đứng dậy, đi đến bậc Trưởng lão, đứng một bên và thưa:*
+*Câu chuyện này, khi ở Kỳ Viên, bậc Ðạo Sư kể về một Trưởng lão lớn tuổi. Một hôm, trong một thời thuyết pháp ban đêm, bậc Ðạo Sư đứng trên tam cấp thang lầu bằng châu báu trước cửa Hương phòng và sau khi giáo giới cho chúng Tỷ-kheo, đã đi vào Hương phòng. Cùng lúc, Trưởng lão Xá-lợi-phất, vị Tướng quân Chánh pháp, đảnh lễ bậc Ðạo Sư rồi cũng đi vào phòng của mình. Đại Mục-kiền-liên, sau khi đi về phòng nghỉ một lát, lại đi đến Trưởng lão ấy để hỏi các câu hỏi. Ðược hỏi từng câu hỏi, bậc Tướng quân Chánh pháp giải đáp, trình bày rõ ràng như mặt trăng mọc trên hư không. Cả bốn hội chúng ngồi nghe pháp. Trong hội chúng có một Trưởng lão lớn suy nghĩ: “Nếu giữa hội chúng này, ta hỏi một câu hỏi làm Xá-lợi-phất lúng túng, hội chúng này sẽ nghĩ ta là người thông thái và ta sẽ đạt danh vọng lớn!”. Vị ấy liền từ hội chúng đứng dậy, đi đến bậc Trưởng lão, đứng một bên và thưa:*
 
 *– Thưa Hiền giả, chúng tôi chỉ hỏi Hiền giả một câu. Hãy cho chúng tôi được phép hỏi. Hãy cho chúng tôi một quyết định về diễn dịch hay quy nạp, bác bỏ hay chấp nhận, về thù thắng hay nghịch thù thắng.*
 
@@ -432,7 +432,7 @@ Ngày hôm sau, nhiều người đi đến thấy con Dạ-xoa, biết rằng n
 
 – Thưa Thiên tử, có một thanh niên, đã nhiếp phục con Dạ-xoa, và đã làm nó trở thành người chạy việc.
 
-Vua cho mời Bồ-tát, đặt Bồ-tát vào chức vụ Ðại tướng quân, và thưởng cho thân phụ Bồ-tát nhiều danh vọng. Sau khi con Dạ-xoa được vua phong làm người thu thuế, vua tuân theo lời khuyên răn của Bồ-tát, làm các công đức như bố thí v.v… và khi chết, vua được sanh lên cõi trời làm đông đảo hội chúng chư Thiên.
+Vua cho mời Bồ-tát, đặt Bồ-tát vào chức vụ Đại tướng quân, và thưởng cho thân phụ Bồ-tát nhiều danh vọng. Sau khi con Dạ-xoa được vua phong làm người thu thuế, vua tuân theo lời khuyên răn của Bồ-tát, làm các công đức như bố thí v.v… và khi chết, vua được sanh lên cõi trời làm đông đảo hội chúng chư Thiên.
 
 \*
 
@@ -572,7 +572,7 @@ Tuần tự chứng đạt được\
 
 *– Ta có ban cho các nàng các tấm y đáng giá mỗi tấm một ngàn đồng tiền vàng, sao các nàng không đắp?*
 
-*– Thưa Ðại vương, chúng thần thiếp đã cúng các tấm y cho Trưởng lão.*
+*– Thưa Đại vương, chúng thần thiếp đã cúng các tấm y cho Trưởng lão.*
 
 *– Trưởng lão Ànanda đã nhận tất cả sao?*
 
@@ -584,19 +584,19 @@ Tuần tự chứng đạt được\
 
 *– Thưa Tôn giả, các nữ nhân trong cung của trẫm có đến học Pháp hay nghe Pháp với Tôn giả không?*
 
-*– Thưa Ðại vương, có. Các nữ nhân ghi nhận, và nghe những gì họ đáng nghe.*
+*– Thưa Đại vương, có. Các nữ nhân ghi nhận, và nghe những gì họ đáng nghe.*
 
 *– Thế nào, họ chỉ nghe Pháp hay họ cúng dường cho Tôn giả các thượng y và hạ y?*
 
-*– Thưa Ðại vương, hôm nay họ đã cúng năm trăm y đáng giá một ngàn đồng tiền mỗi tấm.*
+*– Thưa Đại vương, hôm nay họ đã cúng năm trăm y đáng giá một ngàn đồng tiền mỗi tấm.*
 
 *– Tôn giả có nhận tất cả không?*
 
-*– Thưa Ðại vương, có.*
+*– Thưa Đại vương, có.*
 
 *– Thưa Tôn giả, nhưng bậc Ðạo Sư chỉ cho phép nhận ba y thôi?*
 
-*– Vâng, thưa Ðại vương. Thế Tôn cho phép mỗi Tỷ-kheo chỉ sử dụng ba y, nhưng không ngăn cấm nhận lấy những gì được cúng dường. Do vậy, tôi nhận lấy các tấm y để cho những vị khác đang mang y mòn cũ.*
+*– Vâng, thưa Đại vương. Thế Tôn cho phép mỗi Tỷ-kheo chỉ sử dụng ba y, nhưng không ngăn cấm nhận lấy những gì được cúng dường. Do vậy, tôi nhận lấy các tấm y để cho những vị khác đang mang y mòn cũ.*
 
 *– Nhưng khi các Tỷ-kheo ấy nhận các tấm y từ Tôn giả, họ sẽ làm gì với những tấm y cũ?*
 
@@ -616,11 +616,11 @@ Tuần tự chứng đạt được\
 
 *– Với khăn lau chân cũ, họ sẽ làm gì?*
 
-*– Thưa Ðại vương, họ không được phép phí phạm đồ tín thí cúng dường. Do vậy, họ lấy dao cắt nhỏ các khăn lau chân cũ, trộn với bùn, đất và làm thành vôi hồ để làm nhà cửa.*
+*– Thưa Đại vương, họ không được phép phí phạm đồ tín thí cúng dường. Do vậy, họ lấy dao cắt nhỏ các khăn lau chân cũ, trộn với bùn, đất và làm thành vôi hồ để làm nhà cửa.*
 
 *– Thưa Tôn giả, ngay cả khăn lau chân được cúng dường cho Tôn giả cũng không được hủy hoại?*
 
-*– Vâng, thưa Ðại vương, chúng tôi không hủy hoại đồ cúng dường cho chúng tôi. Chúng đều được sử dụng.*
+*– Vâng, thưa Đại vương, chúng tôi không hủy hoại đồ cúng dường cho chúng tôi. Chúng đều được sử dụng.*
 
 *Vua bằng lòng hoan hỷ, mang năm trăm tấm y còn lại được cất trong cung cúng dường Trưởng lão. Rồi vua nghe lời tùy hỷ công đức, đảnh lễ Trưởng lão, thân hướng về phía hữu, và ra đi.0*
 
@@ -777,7 +777,7 @@ Một hôm vua nghe nói đoàn người buôn ngựa và bảo thả con ngựa
 
 Bồ-tát thưa:
 
-– Thưa Ðại vương, vì tính của loài vật không khác nhau. Khi tính của chúng cùng loài với nhau, thì chúng thương yêu nhau.
+– Thưa Đại vương, vì tính của loài vật không khác nhau. Khi tính của chúng cùng loài với nhau, thì chúng thương yêu nhau.
 
 Và Bồ-tát đọc hai bài kệ:
 
@@ -794,7 +794,7 @@ Bất thiện, bất thiện đồng.
 
 Sau đó, Bồ-tát thưa:
 
-– Thưa Ðại vương, một vị vua chớ nên quá tham lam. Chớ nên làm hại tài sản của người khác.
+– Thưa Đại vương, một vị vua chớ nên quá tham lam. Chớ nên làm hại tài sản của người khác.
 
 Sau khi khuyên răn nhà vua, Bồ-tát cho định giá ngựa và trả tiền đúng giá. Các người buôn ngựa nhận được tiền đúng giá, vui vẻ ra đi. Còn nhà vua tuân hành lời khuyên răn của Bồ-tát, rồi khi mệnh chung, đi theo nghiệp của mình.
 
@@ -902,7 +902,7 @@ Họ trả lời:
 
 Vua cho họp các thợ săn lại để hỏi họ. Con trai của người thợ săn ấy thưa:
 
-– Thưa có, tâu Ðại vương, tại hòn núi vàng ở Dandaka, con chim công sắc vàng đang ở tại đấy.
+– Thưa có, tâu Đại vương, tại hòn núi vàng ở Dandaka, con chim công sắc vàng đang ở tại đấy.
 
 – Vậy chớ giết chim công ấy, bắt nó đem về đây.
 
@@ -920,7 +920,7 @@ Rồi vị vua thứ bảy lên kế vị, cũng cho gọi một thợ săn. Ng�
 
 Chim công nghe tiếng con mái kêu khác thường, liền bị tiếng sét ái tình khơi dậy dục vọng trong lòng nên không thể đọc bùa chú, đi đến công mái và bị mắc vào bẫy. Thợ săn bắt được chim công, đem dâng cho vua Ba-la-nại. Vua thấy sắc đẹp con chim công, rất bằng lòng. Sau khi ngồi trên chỗ đã soạn sẵn, Bồ tát liền hỏi:
 
-– Thưa Ðại vương, sao Ðại vương bảo bắt thần?
+– Thưa Đại vương, sao Đại vương bảo bắt thần?
 
 Vua nói:
 
@@ -936,15 +936,15 @@ Vua nói:
 
 – Ngươi có sắc vàng, do vậy ta nghe nói những ai ăn thịt ngươi sẽ trẻ mãi không bao giờ già.
 
-– Thưa Ðại vương, thần sanh ra sắc vàng không phải là không có lý do. Thuở xưa, thần là vị vua Chuyển luân ngự trị tại thành phố này. Thần giữ gìn Năm Giới, và khiến cho dân chúng trong toàn cõi thế giới giữ Năm Giới. Sau khi mệnh chung, thần được sanh tại lâu đài cõi Trời Ba mươi ba, sống tại đấy cho hết tuổi thọ, và mệnh chung. Chính vì kết quả của một nghiệp bất thiện, thần phải sanh làm con chim công, nhưng nhờ sức mạnh của giới hạnh cũ, thần có màu sắc vàng.
+– Thưa Đại vương, thần sanh ra sắc vàng không phải là không có lý do. Thuở xưa, thần là vị vua Chuyển luân ngự trị tại thành phố này. Thần giữ gìn Năm Giới, và khiến cho dân chúng trong toàn cõi thế giới giữ Năm Giới. Sau khi mệnh chung, thần được sanh tại lâu đài cõi Trời Ba mươi ba, sống tại đấy cho hết tuổi thọ, và mệnh chung. Chính vì kết quả của một nghiệp bất thiện, thần phải sanh làm con chim công, nhưng nhờ sức mạnh của giới hạnh cũ, thần có màu sắc vàng.
 
 – Nhà ngươi là vua Chuyển luân đã giữ Giới! Do kết quả của Giới sanh ra sắc vàng, điều này làm sao chúng ta tin được? Có gì làm bằng chứng?
 
-– Thưa Ðại vương, thần có một bằng chứng.
+– Thưa Đại vương, thần có một bằng chứng.
 
 – Bằng chứng gì?
 
-– Thưa Ðại vương, khi thần làm vua Chuyển luân, thần thường ngồi trên xe bằng vàng bạc, đi ngang qua hư không. Cỗ xe ấy của thần nay nằm chôn trong đất, dưới cái hồ của Ðại vương. Hãy cho đào dưới hồ lên, và cái xe ấy sẽ làm chứng cho thần.
+– Thưa Đại vương, khi thần làm vua Chuyển luân, thần thường ngồi trên xe bằng vàng bạc, đi ngang qua hư không. Cỗ xe ấy của thần nay nằm chôn trong đất, dưới cái hồ của Đại vương. Hãy cho đào dưới hồ lên, và cái xe ấy sẽ làm chứng cho thần.
 
 Vua chấp thuận việc ấy và đáp:
 
@@ -952,11 +952,11 @@ Vua chấp thuận việc ấy và đáp:
 
 Rồi vua cho tát nước ra khỏi hồ, đào lên được cỗ xe và tin lời Bồ-tát thưa:
 
-– Thưa Ðại vương, trừ Niết-bàn bất tử, tất cả pháp khác đều là pháp hữu vi, không có thực tánh, vô thường, chịu sự hoại diệt.
+– Thưa Đại vương, trừ Niết-bàn bất tử, tất cả pháp khác đều là pháp hữu vi, không có thực tánh, vô thường, chịu sự hoại diệt.
 
 Sau khi nói xong, Bồ-tát thuyết pháp cho vua, và khuyên vua giữ Năm Giới. Nhà vua hoan hỷ, cúng dường quốc độ cho Bồ-tát, và tỏ lòng hết sức cung kính. Bồ-tát không nhận vương quốc nhưng khuyên vua:
 
-– Ðại vương chớ phóng dật.
+– Đại vương chớ phóng dật.
 
 Rồi bay lên hư không đi về núi Vàng Dandaka.
 

@@ -1,4 +1,4 @@
-# MN 39. ÐẠI KINH XÓM NGỰA
+# MN 39. ĐẠI KINH XÓM NGỰA
 
 ***(Mahà-Assapura Sutta)***
 

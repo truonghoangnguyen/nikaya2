@@ -27,7 +27,7 @@ Tập Sutta Nipatà là kinh thứ 5, trong 15 kinh thuộc Bộ Khuddaka Nipàt
 7. Theragàthà (Trưởng Lão Tăng Kệ),
 8. Therigàthà (Trưởng Lão Ni Kệ),
 9. Jàtaka (Bổn Sanh),
-10. Mahàniddesa (Ðại Nghĩa Tích),
+10. Mahàniddesa (Đại Nghĩa Tích),
 11. Cùlaniddesa (Tiểu Nghĩa Tích),
 12. Patisambhidàmagga (Vô Ngại Giải Ðạo),
 13. Apadàna (Thí Dụ Kinh),
@@ -40,7 +40,7 @@ Kinh Tập này gồm có 5 Chương:
 
 1. Chương I, Phẩm Rắn (Uragavagga) gồm có 12 kinh;
 2. Chương II, Tiểu Phẩm gồm có 14 kinh.
-3. Chương III, Ðại Phẩm gồm có 12 kinh;
+3. Chương III, Đại Phẩm gồm có 12 kinh;
 4. Chương IV, Phẩm Tám gồm có 16 kinh;
 5. Chương V, Phẩm 'Trên Con Ðường Ðến Bờ Bên Kia' gồm có 17 kinh tất cả.
 
@@ -500,6 +500,6 @@ Sài Gòn, 1978 (PL. 2522)***
 ## Mục lục tập 5
  - [Chương Một – Phẩm Rắn (Uragavagga)](/kinhtieubo/thichminhchau/kn-018-tap-5-chuong-1-pham-ran-uragavagga.md)
 - [Chương Hai – Tiểu Phẩm](/kinhtieubo/thichminhchau/kn-019-tap-5-chuong-2-tieu-pham.md)
-- [Chương Ba – Ðại Phẩm](/kinhtieubo/thichminhchau/kn-020-tap-5-chuong-3-dai-pham.md)
+- [Chương Ba – Đại Phẩm](/kinhtieubo/thichminhchau/kn-020-tap-5-chuong-3-dai-pham.md)
 - [Chương Bốn – Phẩm Tám](/kinhtieubo/thichminhchau/kn-021-tap-5-chuong-4-pham-tam.md)
 - [Chương Năm – Trên Ðường Ðến Bờ Bên Kia](/kinhtieubo/thichminhchau/kn-022-tap-5-chuong-5-tren-duong-den-bo-ben-kia.md)

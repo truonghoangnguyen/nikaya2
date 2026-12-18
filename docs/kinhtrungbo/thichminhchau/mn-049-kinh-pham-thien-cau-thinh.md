@@ -39,7 +39,7 @@ không diệt, không khởi; có một giải thoát khác hơn lại nói là 
 Này các Tỷ-kheo, rồi Ác ma nhập vào một Phạm thiên quyến thuộc và nói với Ta như sau:
 
 -- "Tỷ-kheo, Tỷ-kheo chớ có can thiệp vào đây! Chớ có can thiệp vào đây! Này Tỷ-kheo, Phạm thiên
-này là Ðại Phạm thiên, Toàn năng, Tối thắng, Biến nhãn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Ðại
+này là Đại Phạm thiên, Toàn năng, Tối thắng, Biến nhãn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Đại
 tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ phụ các chúng sanh đã và sẽ sanh. Này Tỷ-kheo, thuở xưa
 có những Sa-môn, Bà-la-môn, ở đời phỉ báng địa đại, ghê tởm địa đại, phỉ báng thủy đại, ghê tởm thủy
 đại, phỉ báng hỏa đại, ghê tởm hỏa đại, phỉ báng phong đại, ghê tởm phong đại, phỉ báng chúng sanh,
@@ -165,7 +165,7 @@ Phạm thiên quyến thuộc nghe tiếng Ta chớ không thấy Ta", Ta biến
 *Không hỷ, không chấp trước".*
 
 Rồi này các Tỷ-kheo, Phạm thiên, Phạm thiên chúng và Phạm thiên quyến thuộc, tâm sanh vi diệu hy
-hữu, nói lên như sau: "Thật vi diệu thay, chư Tôn giả! Thật hy hữu thay, chư Tôn giả! Ðại thần lực, đại
+hữu, nói lên như sau: "Thật vi diệu thay, chư Tôn giả! Thật hy hữu thay, chư Tôn giả! Đại thần lực, đại
 uy lực của Sa-môn Gotama. Thật sự từ trước đến nay chưa từng thấy, chưa từng nghe một Sa-môn hay
 Bà-la-môn nào khác có được đại thần lực, đại uy lực như Sa-môn Gotama, là Thích Tử, xuất gia từ
 giòng họ Sakya. Ðối với quần chúng ái trước hữu, lạc nhiễm, hoan hỷ đối với hữu (Sa-môn Gotama) đã

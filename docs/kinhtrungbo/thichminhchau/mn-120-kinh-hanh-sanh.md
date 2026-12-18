@@ -25,7 +25,7 @@ kheo được an trú, tu tập, làm cho sung mãn như vậy đưa vị ấy t
 là đạo, đây là lộ trình đưa đến tái sanh tại chỗ ấy.
 
 Lại nữa, này các Tỷ-kheo, Tỷ-kheo đầy đủ tín, đầy đủ giới, đầy đủ văn, đầy đủ thí, đầy đủ trí tuệ. Vị ấy
-được nghe: "Bốn Ðại Thiên vương có thọ mạng lâu dài, có mỹ tướng, có nhiều lạc thọ". Vị ấy nghĩ:
+được nghe: "Bốn Đại Thiên vương có thọ mạng lâu dài, có mỹ tướng, có nhiều lạc thọ". Vị ấy nghĩ:
 "Mong rằng sau khi thân hoại mạng chung, ta được sanh cọng trú với chư Thiên ở cõi trời Tứ thiên!" Vị
 ấy chuyên định tâm ấy, an trú tâm ấy, tu tập tâm ấy. Những hành ấy của Tỷ-kheo được an trú, tu tập,...
 đưa đến tái sanh tại chỗ ấy.
@@ -46,10 +46,10 @@ nhuần, biến mãn một ngàn thế giới . Và vị ấy sống thấm nhu�
 thế giới ấy. Vị ấy nghĩ: "Mong rằng sau khi thân hoại mạng chung, ta sẽ được sanh cọng trú với ngàn
 Phạm thiên!" Vị ấy chuyên định tâm ấy... đưa đến tái sanh tại chỗ ấy.
 
+<!--pg-->
 Lại nữa, này các Tỷ-kheo, Tỷ-kheo đầy đầy đủ tín, đầy đủ giới, đầy đủ văn, đầy đủ thí, đầy đủ trí tuệ. Vị
 ấy được nghe: "Hai ngàn Phạm thiên giới... ba ngàn Phạm thiên.. bốn ngàn Phạm thiên... năm ngàn
 Phạm thiên có thọ mạng lâu dài, có mỹ tướng, có nhiều lạc thọ. Này các Tỷ-kheo, năm ngàn Phạm thiên
-
 có thọ mạng lâu dài, có mỹ tướng, có nhiều lạc thọ. Này các Tỷ-kheo, năm ngàn Phạm thiên sống thấm
 nhuần, biến mãn năm ngàn thế giới. Và vị ấy sống thấm nhuần biến mãn các chúng sanh được sanh lên
 thế giới ấy. Ví như này các Tỷ-kheo, một người có mắt cầm năm trái amanda (a-ma-lặc) trong tay và
@@ -100,7 +100,6 @@ phi phi tưởng xứ có thọ mạng lâu dài, cửu trú, có nhiều lạc 
 tái sanh tại chỗ ấy.
 
 Lại nữa, này các Tỷ-kheo, Tỷ-kheo đầy đủ tín, đầy đủ giới, đầy đủ văn, đầy đủ thí, đầy đủ trí tuệ. Vị ấy
-
 nghĩ: "Mong rằng, với sự đoạn trừ các lậu hoặc, với thắng trí, ta chứng ngộ, chứng đạt và an trú ngay
 trong hiện tại tâm giải thoát, tuệ giải thoát vô lậu!" Vị ấy với sự đoạn trừ các lậu hoặc, với thắng trí,
 chứng ngộ, chứng đạt và an trú ngay trong hiện tại tâm giải thoát, tuệ giải thoát vô lậu. Này các Tỷ-

@@ -28,6 +28,7 @@ một cái này không phải không, tức là sự nhất trí (ekattam) do du
 có". Như vậy, này Ananda, cái này đối với vị ấy là như vậy, thật có, không điên đảo, sự thực hiện hoàn
 toàn thanh tịnh, không tánh.
 
+<!--pg-->
 Lại nữa, này các Tỷ-kheo, Tỷ-kheo không tác ý nhân tưởng, không tác ý lâm tưởng, chỉ tác ý sự nhất trí
 do duyên địa tưởng. Tâm vị ấy được thích thú, hân hoan, an trú, hướng đến địa tưởng. Ví như, này
 Ananda, tấm da con bò đực được căng thẳng trên một trăm cọc gỗ, đặc tánh tấm da được đoạn trừ
@@ -94,6 +95,7 @@ mặt ở đây, vị ấy xem cái ấy là không có. Nhưng đối với cá
 này có". Này Ananda, cái này đối với vị ấy là như vậy, thật có, không điên đảo, sự thực hiện hoàn toàn
 thanh tịnh, không tánh.
 
+<!--pg-->
 Lại nữa, này Ananda, vị Tỷ-kheo không tác ý Vô sở hữu xứ tưởng, không tác ý Phi tưởng phi phi tưởng
 xứ tưởng, tác ý sự nhứt trí do duyên Vô tướng tâm định. Tâm vị ấy được thích thú, hân hoan, an trú,
 hướng đến Vô tướng tâm định. Vị ấy tuệ tri như sau: "Vô tướng tâm định này thuộc hữu vi, do tâm tư
@@ -102,7 +104,6 @@ như vậy. Do vị ấy tuệ tri như vậy, thấy như vậy, tâm được 
 khỏi hữu lậu, tâm được giải thoát khỏi vô minh lậu. Trong sự giải thoát, là sự hiểu biết (nana) rằng đã
 được giải thoát. Vị ấy tuệ tri: "Sanh đã tận, Phạm hạnh đã thành, những việc nên làm đã làm, không còn
 phải trở lại trạng thái này nữa". Vị ấy tuệ tri: "Các ưu phiền do duyên dục lậu không có mặt ở đây; các
-
 ưu phiền do duyên hữu lậu không có mặt có ở đây; các ưu phiền do duyên vô minh lậu không có mặt ở
 đây. Và chỉ ở một ưu phiền này, tức là sáu nhập duyên mạng, duyên với thân này". Vị ấy tuệ tri: "Loại
 tưởng này không có dục lậu". Vị ấy tuệ tri: "Loại tưởng này không có hữu lậu". Vị ấy tuệ tri: "Loại

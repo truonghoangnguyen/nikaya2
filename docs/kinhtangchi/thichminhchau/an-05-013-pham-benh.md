@@ -1,7 +1,7 @@
 # XIII. Phẩm Bệnh
 
 ### (I) (121) Người Bệnh
-1\. Một thời, Thế Tôn trú ở Vesàlì, tạo Ðại Lâm, giảng đường có nóc nhọn. Rồi Thế Tôn vào buổi chiều,
+1\. Một thời, Thế Tôn trú ở Vesàlì, tạo Đại Lâm, giảng đường có nóc nhọn. Rồi Thế Tôn vào buổi chiều,
 từ Thiền tịnh đứng dậy, đi đến hành lang người bệnh. Thế Tôn thấy một Tỷ-kheo ốm yếu bệnh hoạn,
 thấy vậy ngồi xuống trên chỗ đã soạn sẵn. Sau khi ngồi, Thế Tôn bảo các Tỷ-kheo:
 − Này các Tỷ-kheo, nếu năm pháp này không rời bỏ một kẻ ốm yếu bệnh hoạn, thời người ấy được chờ

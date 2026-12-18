@@ -16,7 +16,7 @@ Một thời Thế Tôn trú ở Sàvatthi, tại Veluvana, chỗ nuôi dưỡng
 
 – Này Mallikà có ai khác thân ái với hoàng hậu hơn là tự ngã của Hoàng hậu?
 
-– Thưa Ðại vương, không có khác thân ái với thiếp hơn là tự ngã của thiếp. Nhưng thưa Ðại vương, có ai khác thân ái với Ðại vương hơn là tự ngã của Ðại vương?
+– Thưa Đại vương, không có khác thân ái với thiếp hơn là tự ngã của thiếp. Nhưng thưa Đại vương, có ai khác thân ái với Đại vương hơn là tự ngã của Đại vương?
 
 – Này Mallikà, không có ai khác thân ái với ta hơn là tự ngã của ta.
 
@@ -24,7 +24,7 @@ Rồi vua Pasenadi nước Kosala bước xuống lầu và đi đến Thế Tô
 
 – Ở đây, bạch Thế Tôn, con đi lên lầu thượng của hoàng cung với Hoàng hậu Mallikà và con nói với Hoàng hậu Mallikà: “Này Mallikà, có ai khác thân ái với Hoàng hậu hơn là tự ngã của Hoàng hậu?”.
 
-Khi được nói như vậy, bạch Thế Tôn, Hoàng hậu Mallikà trả lời với con: “Thưa Ðại vương, không có ai khác thân ai với Thiếp hơn là tự ngã của Thiếp. Nhưng thưa Ðại vương, có ai khác thân ái với Ðại vương hơn là tự ngã của Ðại vương? ” Ðược nói vậy, bạch Thế Tôn, con trả lời cho Hoàng hậu Mallikà: Này Mallikà, không có ai khác thân ái với ta hơn là tự ngã của ta”.
+Khi được nói như vậy, bạch Thế Tôn, Hoàng hậu Mallikà trả lời với con: “Thưa Đại vương, không có ai khác thân ai với Thiếp hơn là tự ngã của Thiếp. Nhưng thưa Đại vương, có ai khác thân ái với Đại vương hơn là tự ngã của Đại vương? ” Ðược nói vậy, bạch Thế Tôn, con trả lời cho Hoàng hậu Mallikà: Này Mallikà, không có ai khác thân ái với ta hơn là tự ngã của ta”.
 
 Rồi Thế Tôn, sau khi biết rõ ý nghĩa này trong lúc ấy liền nói lên bài kệ này:
 
@@ -214,7 +214,7 @@ Lần thứ hai, trong khi độc cư thiền định… sống không gia đìn
 
 – Này Sona, thật khó thay… được giảm nhẹ bớt. Lần thứ ba, nam cư sĩ Sona Kotikanna trong khi độc cư thiền định… sống không gia đình.
 
-Lần thứ ba, nam cư sĩ Sona Kotikanna đi đến Tôn giả Mahàkaccàna và thưa “… Hãy cho con xuất gia”. Rồi Tôn giả Mahàkaccàna cho nam cư sĩ Sona Kotikanna xuất gia. Lúc bấy giờ, tại Avantisudakhhinàpatha, có ít Tỷ-kheo. Rồi Tôn giả Mahàkaccàna, sau ba kỳ an cư mùa mưa, một cách khó khăn, một cách mệt nhọc tụ tập được một nhóm mười Tỷ-kheo và trao Ðại giới cho Tôn giả Sona.
+Lần thứ ba, nam cư sĩ Sona Kotikanna đi đến Tôn giả Mahàkaccàna và thưa “… Hãy cho con xuất gia”. Rồi Tôn giả Mahàkaccàna cho nam cư sĩ Sona Kotikanna xuất gia. Lúc bấy giờ, tại Avantisudakhhinàpatha, có ít Tỷ-kheo. Rồi Tôn giả Mahàkaccàna, sau ba kỳ an cư mùa mưa, một cách khó khăn, một cách mệt nhọc tụ tập được một nhóm mười Tỷ-kheo và trao Đại giới cho Tôn giả Sona.
 
 Tôn giả Sona sau khi an cư mùa mưa cô độc thiền tịnh, tư tưởng sau đây được khởi lên: “Ta chưa được thấy tận mắt Thế Tôn, tuy rằng ta có nghe Thế Tôn là vị như vậy, như vậy. Nếu vị Giáo thọ sư của ta cho phép ta sẽ đi đến yết kiến Thế Tôn, bậc A-la-hán, Chánh Ðẳng Giác”. Rồi Tôn giả Sona vào buổi chiều từ độc cư thiền tịnh đứng dậy, đi đến Tôn giả Mahàkaccàna, sau khi đảnh lễ Tôn giả Mahàkacàna rồi ngồi xuống một bên. Ngồi xuống một bên Tôn giả Sona thưa với Tôn giả Mahàkaccàna:
 

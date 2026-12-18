@@ -51,7 +51,7 @@ title: Chuyện Tiền Thân Phần III
 
 *Trưởng lão đứng lên, theo Ngài đến chiếc bè của Ngài. Khi bè ra tới cửa sông, bậc Ðạo Sư hỏi Bhaddaji:*
 
-*– Này Bhaddaji, đâu là cung điện mà ông đã ở lúc Ðại vương Panàda là vua?*
+*– Này Bhaddaji, đâu là cung điện mà ông đã ở lúc Đại vương Panàda là vua?*
 
 *Bhaddaji đáp:*
 
@@ -73,13 +73,13 @@ title: Chuyện Tiền Thân Phần III
 
 *Bậc Ðạo Sư đã sang bên kia sông Hằng. Hội chúng sửa soạn cho Ngài một chỗ trên bờ. Ðức Phật ngồi vào chỗ ấy giống như mặt trời ban mai đang phóng ra những tia sáng. Bấy giờ, các Tỷ-kheo hỏi Ngài rằng Trưởng lão Bhaddaji đã ở trong tòa cung điện ấy vào thời nào. Bậc Ðạo Sư trả lời:*
 
-*– Vào thời Ðại vương Panàda.*
+*– Vào thời Đại vương Panàda.*
 
 *Rồi Ngài kể cho hội chúng nghe một chuyện đời xưa.*
 
 \*
 
-Ngày xưa có một ông vua tên Suruci trị vì ở Mithilà, một thành phố trong vương quốc Videha. Vua có một con trai cũng tên Suruci, rồi lại có thêm một con trai nữa tên là Ðại Panàda. Họ làm chủ cung điện kia, do một nghiệp trong tiền kiếp. Có hai cha con dựng một túp lều lá cùng các cành cây sung làm nơi cư trú dành cho một vị Ðộc Giác Phật.
+Ngày xưa có một ông vua tên Suruci trị vì ở Mithilà, một thành phố trong vương quốc Videha. Vua có một con trai cũng tên Suruci, rồi lại có thêm một con trai nữa tên là Đại Panàda. Họ làm chủ cung điện kia, do một nghiệp trong tiền kiếp. Có hai cha con dựng một túp lều lá cùng các cành cây sung làm nơi cư trú dành cho một vị Ðộc Giác Phật.
 
 Phần còn lại của câu chuyện sẽ được kể trong Tiền thân Suruci số 489, Chương Mười bốn.
 
@@ -102,7 +102,7 @@ Bấy giờ, những kẻ chưa hiểu đạo không còn nghi ngờ gì nữa.
 
 Khi bậc Ðạo Sư kể xong Pháp thoại, Ngài nhận diện Tiền thân:
 
-– Thời ấy Bhaddaji là Ðại vương Panàda, còn Ta là Ðế Thích.
+– Thời ấy Bhaddaji là Đại vương Panàda, còn Ta là Ðế Thích.
 
 -ooOoo-
 
@@ -664,7 +664,7 @@ Lạ lùng thay, phi pháp mất rồi!\
 Mong rằng lần cuối thấy ngươi,\
 Hành vi kia đúng hay sai, chớ làm.
 
-Bậc Ðại Sĩ khuyên nhủ nó như vậy rồi bảo:
+Bậc Đại Sĩ khuyên nhủ nó như vậy rồi bảo:
 
 – Ðừng đến đó nữa!
 

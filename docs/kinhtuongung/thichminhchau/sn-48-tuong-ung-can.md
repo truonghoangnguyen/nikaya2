@@ -3,14 +3,14 @@
 <!--pg-->
 ## I. Phẩm Thanh Tịnh
 
-### 1. I. Thanh Tịnh (Tạp 26,3, Ðại 2,182c) (S.v,193)
+### 1. I. Thanh Tịnh (Tạp 26,3, Đại 2,182c) (S.v,193)
 ## 1-2. T ại Sàvatthi... Thế Tôn thuyết:
 
 3\. − Này các Tỷ-kheo, có năm căn này. Thế nào là năm? Tín căn, tấn căn, niệm căn, định căn, tuệ căn.
 Này các Tỷ-kheo, những pháp này là năm căn.
 
 <!--pg-->
-### 2. II. Dự Lưu (1) (Tạp 26,3, Ðại 2,182b) (S.v,193)
+### 2. II. Dự Lưu (1) (Tạp 26,3, Đại 2,182b) (S.v,193)
 
 1-2. ...
 
@@ -32,7 +32,7 @@ hiểm và sự xuất ly của năm căn này; khi ấy, này các Tỷ-kheo, v
 không còn bị thối đọa, quyết chắc chứng quả giác ngộ.
 
 <!--pg-->
-### 4. IV. A-La-Hán (1) (Tạp 26,4, Ðại 2,182b) (S.v,194)
+### 4. IV. A-La-Hán (1) (Tạp 26,4, Đại 2,182b) (S.v,194)
 
 1\. ...
 
@@ -55,7 +55,7 @@ hiểm và sự xuất ly của năm căn này, được giải thoát không c�
 làm, đã đặt gánh nặng xuống, đã đạt được mục đích, hữu kiết sử đã được đoạn tận, chánh trí, giải thoát.
 
 <!--pg-->
-### 6. VI. Sa Môn, Bà La Môn (1) (Tạp 26,9, Ðại 2,182c) (S.v,194)
+### 6. VI. Sa Môn, Bà La Môn (1) (Tạp 26,9, Đại 2,182c) (S.v,194)
 
 1\. ...
 
@@ -96,7 +96,7 @@ ngay trong hiện tại, cũng tự mình chứng ngộ với thượng trí, ch
 hạnh, hay của Bà-la-môn hạnh.
 
 <!--pg-->
-### 8. VIII. Cần Phải Quán (Tạp 26,5, Ðại 2,182b) (S.v,196)
+### 8. VIII. Cần Phải Quán (Tạp 26,5, Đại 2,182b) (S.v,196)
 
 1\. ...
 
@@ -120,7 +120,7 @@ Thiền.
 8\. Những pháp này, này các Tỷ-kheo, là năm căn.
 
 <!--pg-->
-### 9. IX. Phân Biệt (Tạp 26,6, Ðại 2,182b (S.v,182b) (S.v,196)
+### 9. IX. Phân Biệt (Tạp 26,6, Đại 2,182b (S.v,182b) (S.v,196)
 
 1\. ...
 
@@ -147,7 +147,7 @@ trí tuệ về sự sanh diệt các pháp, trí tuệ các bậc Thánh thể 
 khổ đau. Này các Tỷ-kheo, đây gọi là tuệ căn.
 
 <!--pg-->
-### 10. X. Phân Tích (Tạp 26,14, Ðại 2,183b) (S.v,197)
+### 10. X. Phân Tích (Tạp 26,14, Đại 2,183b) (S.v,197)
 
 1\. Tại Savatthi, ... Thế Tôn thuyết
 
@@ -229,7 +229,7 @@ tuệ căn.
 8\. Này các Tỷ-kheo, những pháp này là năm căn.
 
 <!--pg-->
-### 12. II. Tóm Tắt (1) (Tạp 26, 7, Ðại 2, 182c, 196c)(S.v,200)
+### 12. II. Tóm Tắt (1) (Tạp 26, 7, Đại 2, 182c, 196c)(S.v,200)
 
 1\. ...
 
@@ -241,7 +241,7 @@ hơn là bậc Bất hoàn. Yếu nhẹ hơn là bậc Nhất lai. Yếu nhẹ h
 Tùy pháp hành. Yếu nhẹ hơn nữa là bậc Tùy tín hành.
 
 <!--pg-->
-### 13. III. Tóm Tắt (2) (Tạp 26, 11, Ðại 2,182a) (S.v,200)
+### 13. III. Tóm Tắt (2) (Tạp 26, 11, Đại 2,182a) (S.v,200)
 
 1\. ...
 
@@ -311,7 +311,7 @@ bậc Trung gian bát Niết-bàn... Yếu nhẹ hơn là bậc Tùy tín hành.
 phần. Này các Tỷ-kheo, Ta nói rằng năm căn không phải trống không.
 
 <!--pg-->
-### 18. VIII. Thực Hành (Hướng: Patipanno) (Tạp 26.11,Ðại 2,183a) (S.v,202)
+### 18. VIII. Thực Hành (Hướng: Patipanno) (Tạp 26.11,Đại 2,183a) (S.v,202)
 
 1\. ...
 
@@ -343,7 +343,7 @@ căn, đưa đến tịch tịnh, đưa đến giác ngộ.
 5\. Cho đến như vậy, này các Tỷ-kheo, Tỷ-kheo có căn đầy đủ.
 
 <!--pg-->
-### 20. X. Ðoạn Tận Các Lậu Hoặc (Tạp 26.8, Ðại 2,182c) (S.v,203)
+### 20. X. Ðoạn Tận Các Lậu Hoặc (Tạp 26.8, Đại 2,182c) (S.v,203)
 
 1\. ...
 
@@ -356,7 +356,7 @@ trong hiện tại, tự mình chứng ngộ với thắng trí, chứng đạt 
 <!--pg-->
 ## III. Phẩm Sáu Căn
 
-### 21. I. Không Có Tái Sanh, hay Người Có Trí (Tạp 26.9, Ðại 2,182c) (S.v,203)
+### 21. I. Không Có Tái Sanh, hay Người Có Trí (Tạp 26.9, Đại 2,182c) (S.v,203)
 
 1\. ...
 
@@ -382,7 +382,7 @@ giới, cùng với chúng Sa-môn, Bà-la-môn, chư Thiên và loài Người.
 3\. Những pháp này, này các Tỷ-kheo, là ba căn.
 
 <!--pg-->
-### 23. III. Chánh Lý (Tạp 26.1, Ðại 2,182a) (S.v,204)
+### 23. III. Chánh Lý (Tạp 26.1, Đại 2,182a) (S.v,204)
 
 1\. ...
 
@@ -391,7 +391,7 @@ giới, cùng với chúng Sa-môn, Bà-la-môn, chư Thiên và loài Người.
 3\. Những pháp này, này các Tỷ-kheo, là ba căn.
 
 <!--pg-->
-### 24. IV. Nhứt Thắng Trí, hay Nhứt Chủng Tử (Tạp 26. 12, Ðại 1,183) (S.v,204)
+### 24. IV. Nhứt Thắng Trí, hay Nhứt Chủng Tử (Tạp 26. 12, Đại 1,183) (S.v,204)
 
 1\. ...
 
@@ -1043,7 +1043,7 @@ thượng, tức là về sức mạnh, về tốc lực, về dõng mãnh. Cũn
 phần giác ngộ, tuệ căn được xem là tối thượng, tức là về giác ngộ.
 
 <!--pg-->
-### 52. II. Mallikà (Tạp 26,13, Ðại 2,183b) (S.v,228)
+### 52. II. Mallikà (Tạp 26,13, Đại 2,183b) (S.v,228)
 
 1\. Như vầy tôi nghe.
 
@@ -1295,7 +1295,7 @@ mãn, đưa đến đoạn tận các kiết sử, đưa đến nhổ sạch cá
 đưa đến đoạn diệt các lậu hoặc.
 
 <!--pg-->
-### 65. V. Hai Quả (Tạp 27.23,27, Ðại 2,196b) (S.v,236)
+### 65. V. Hai Quả (Tạp 27.23,27, Đại 2,196b) (S.v,236)
 
 1\. ...
 

@@ -17,7 +17,7 @@ Tài liệu thứ nhất là những ghi chú bằng tiếng Anh và chữ Hán,
 chữ, từng hàng, từng trang một, khi tôi theo học bản Pàli này, từ năm 1952 đến năm 1955 tại Hội
 Dharmaduta Vidhyalaya ở Colombo, Tích Lan, do Ngài Pannananda diễn giảng. Bản tài liệu thứ hai là
 bản dịch “The Middle Length Sayings” của Cô L. B. Horner, hội Pàli Text Society, một công trình dịch
-thuật rất chu toàn; và bản thứ ba là bản dịch ra tiếng Nhật của bộ Nam truyền Ðại Tạng Kinh. Thỉnh
+thuật rất chu toàn; và bản thứ ba là bản dịch ra tiếng Nhật của bộ Nam truyền Đại Tạng Kinh. Thỉnh
 thoảng tôi tham khảo các bản kinh Hán Tạng tương đương nếu thấy cần thiết.
 
 Vấn đề tìm được Hán tự tương đương với chữ Pàli, thật là một vấn đề nan giải. Như biết Pancak

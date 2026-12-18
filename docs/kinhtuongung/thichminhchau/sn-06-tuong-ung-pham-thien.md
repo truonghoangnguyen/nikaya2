@@ -167,7 +167,7 @@ _Pháp chơn chánh vi diệu,_\
 _Pháp nhĩ là như vậy,_\
 _Ðối với chư Phật-đà._\
 _Do vậy, muốn lợi ích,_\
-_Ước vọng làm Ðại nhân,_\
+_Ước vọng làm Đại nhân,_\
 _Hãy cung kính, tôn trọng_\
 _Pháp chơn chánh vi diệu,_\
 _Hãy ghi nhớ giáo pháp,_\
@@ -401,13 +401,13 @@ hay co lại cánh tay đang duỗi ra; cũng vậy, ngài biến mất ở Jeta
 7\. Rồi Tôn giả Mahà Moggallàna ngồi kiết-già giữa hư không về phía đông, trên đầu vị Phạm thiên ấy,
 phía dưới Thế Tôn, toàn thân phun lửa.
 
-8\. Rồi Tôn giả Mahà Kasspa (Ðại Ca-diếp) khởi lên ý nghĩ: "Nay Thế Tôn đang trú ở đâu?". Với thiên
+8\. Rồi Tôn giả Mahà Kasspa (Đại Ca-diếp) khởi lên ý nghĩ: "Nay Thế Tôn đang trú ở đâu?". Với thiên
 nhãn thanh tịnh siêu nhân, Mahà Kassapa thấy Thế Tôn đang ngồi kiết-già giữa hư không...,... thấy vậy
 như nhà lực sĩ...,... cũng vậy, biến mất ở Jetavana, hiện ra ở Phạm thiên giới ấy. Rồi Tôn giả Mahà
 Kassapa ngồi kiết-già giữa hư không về phía Nam, trên đầu vị Phạm thiên ấy, phía dưới Thế Tôn, toàn
 thân phun lửa.
 
-9\. Rồi Mahà Kappina (Ðại Kiếp-tân-na) khởi lên ý nghĩ: "Nay Thế Tôn đang trú ở đâu?"
+9\. Rồi Mahà Kappina (Đại Kiếp-tân-na) khởi lên ý nghĩ: "Nay Thế Tôn đang trú ở đâu?"
 
 10\. Với thiên nhãn thanh tịnh, siêu nhân, Mahà Kappina thấy Thế Tôn...,... toàn thân phun lửa. Thấy
 vậy, như nhà lực sĩ...,... cũng vậy biến mất ở Jetavana và hiện ra ở Phạm thiên giới ấy. Rồi Tôn giả
@@ -464,7 +464,7 @@ _Khéo đọc hiểu tâm người,_\
 _Bậc lậu tận La-hán,_\
 _Ðệ tử Phật rất nhiều._
 
-19\. Rồi Phạm thiên chúng ấy hoan hỷ, tín thọ lời Tôn giả Mahà Moggallàna nói, đi đến Ðại Phạm thiên;
+19\. Rồi Phạm thiên chúng ấy hoan hỷ, tín thọ lời Tôn giả Mahà Moggallàna nói, đi đến Đại Phạm thiên;
 sau khi đến, nói với vị Phạm thiên ấy:
 
 − Thưa Tôn giả, Tôn giả Mahà Moggallàna nói như sau:

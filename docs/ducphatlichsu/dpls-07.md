@@ -4,7 +4,7 @@ Chương VII
 
 ## NHỮNG HÀNH TRÌNH CUỐI CÙNG
 
-Theo thông lệ trong hơn hai mươi năm qua, đức Phật an cư mùa mưa năm 485 trước CN tại Sàvatthi. Ngài không xem cơn cuồng nộ của Ðại Vương Vidùdabha tàn phá bộ tộc Sakiya vừa qua có liên hệ đến ngài.
+Theo thông lệ trong hơn hai mươi năm qua, đức Phật an cư mùa mưa năm 485 trước CN tại Sàvatthi. Ngài không xem cơn cuồng nộ của Đại Vương Vidùdabha tàn phá bộ tộc Sakiya vừa qua có liên hệ đến ngài.
 
 Trong lúc trú tại tinh xá Kỳ viên của ông Cấp Cô Ðộc, bậc Ðạo Sư hay tin rằng đại đệ tử Sàriputta của ngài đã mệnh chung vì bệnh ở làng Nàlagàmaka, không xa Ràjagaha. Chính Sa-di Cunda (ka), bào đệ của tôn giả Sàriputta đem tin đến cùng các di vật của vị Tỳ-kheo quá cố: bình bát, ngoại y và xá lợi của tôn giả được buộc lại trong tấm vải dùng làm khăn lọc nước (SN 47. 3. 2. 3).
 
@@ -16,7 +16,7 @@ Những tháng cuối mùa mưa năm 485 còn thấy đức Phật cao niên ở
 
 Trạm dừng chân kế tiếp là Pàtaligàma, nơi bậc Ðạo Sư quan sát tiến trình xây dựng thủ đô mới của Magadha và thành lũy Pàtaliputta. Trong số các chuyện khác xảy ra, có chuyện ngài làm thượng khách của các đại thần Sunìdha và Vassakàra, những người đang giám sát công tác xây dựng. Họ đặt tên chiếc cổng ngài đi qua khi rời thành là "Cổng Gotama" để tôn vinh ngài. Sông Hằng ở vùng Patna này có thể rộng đến 2,5 km và đang mùa lũ lụt, song đức Phật qua sông chẳng khó khăn gì cả (DN 161. 19).
 
-Năm 484 đã bắt đầu từ lâu thì chư Tỳ-kheo khoác y vàng này đến Vesàli (nay là Vaishàli), sau khi Tăng chúng đã đi qua làng Kotigàma và Nàdika. Thành Vesàli là thủ đô của cộng hòa Licchavi, tại đây chư vị cư trú trong vườn xoài của Ambapàli (Cô Gái Vườn Xoài), người kỹ nữ sang trọng của kinh thành đã quá xuân nhưng vẫn còn diễm lệ. Trước kia Ambapàli đã có một con trai với cố Ðại Vương Bimbisàra, đặt tên là Vimalakondañña, vị này sau trở thành Tỳ-kheo. Ngay khi bà nghe tin bậc Ðạo Sư của con trai bà đang dựng lều trong vườn xoài của bà, bà liền vội vã đến nơi thỉnh cầu ngài thọ thực ngày hôm sau. Ðức Phật nhận lời bằng cách im lặng.
+Năm 484 đã bắt đầu từ lâu thì chư Tỳ-kheo khoác y vàng này đến Vesàli (nay là Vaishàli), sau khi Tăng chúng đã đi qua làng Kotigàma và Nàdika. Thành Vesàli là thủ đô của cộng hòa Licchavi, tại đây chư vị cư trú trong vườn xoài của Ambapàli (Cô Gái Vườn Xoài), người kỹ nữ sang trọng của kinh thành đã quá xuân nhưng vẫn còn diễm lệ. Trước kia Ambapàli đã có một con trai với cố Đại Vương Bimbisàra, đặt tên là Vimalakondañña, vị này sau trở thành Tỳ-kheo. Ngay khi bà nghe tin bậc Ðạo Sư của con trai bà đang dựng lều trong vườn xoài của bà, bà liền vội vã đến nơi thỉnh cầu ngài thọ thực ngày hôm sau. Ðức Phật nhận lời bằng cách im lặng.
 
 Các thị dân khác của thành Vesàli cũng muốn thiết đãi bậc Ðạo Sư và vô cùng thất vọng khi nghe tin Ambapàli đã ngầm đi nước cao hơn họ. Người kỹ nữ từ chối lời họ đề nghị tặng bà nhiều tiền để nhường cho họ bữa tiệc đãi vị khách danh dự ấy. Sáng hôm sau, bà cúng dường đức Phật và Tăng chúng một bữa cơm thịnh soạn, rồi sau đó lại cung tặng vườn xoài của bà (Ambapàlivana) để bậc Ðạo Sư và Giáo hội làm tinh xá ([DN 16. 2. 11](/kinhtruongbo/c-pali-tmc-vi/dnc-016-kinh-dai-bat-niet-ban#11-ky-nu-ambapali-ambapaliganika)) - chắc chắn một phần là với hy vọng con trai bà có dịp an cư mùa mưa tại đó. Trong thời xuân sắc, bà đã đề ra giá 50 kahàpanas, giá tiền năm con bò sữa, để được một đêm ân ái với bà, vì thế bà có thừa khả năng cung cấp những tặng vật đắt giá. Ngay sau đó, bà gia nhập hội chúng Tỳ-kheo-ni và còn được xem là đã đắc thánh quả A-la-hán (Thìg 252 -70).
 
@@ -39,7 +39,7 @@ Cuộc hành trình tiếp diễn chầm chậm qua các thôn làng Bhandagàma
 Chỉ khi nào điều này được xác định chắc chắn, các lời ấy mới có thể được công nhận là lời dạy của đức Như Lai (DN 16 . 4. 8). Sự tuyên bố khẳng định trên đây chứng tỏ đức Phật chắc chắn các Pháp thoại của ngài sẽ được ghi nhớ trong tâm trí chư Tỳ-kheo và được truyền tụng mãi cho các thế hệ sau.
 
 
-## ÐẠI DIỆT ÐỘ
+## ĐẠI DIỆT ÐỘ
 
 Tại Pàvà, (có lẽ là Fazilnagar hiện nay, khoảng 16 km ở về phía đông nam Kasia), bậc Ðạo Sư và hội chúng của ngài được người thợ rèn Cunda (Thuần-đà) mời thọ thực ngày hôm sau. Ðể dành món đặc biệt dâng lên vị khách tôn quý, ngoài các món khác, thợ rèn Cunda đã dọn món Sùkaramaddava. Món này đích xác là thứ gì vẫn chưa chắc chắn. Một vài học giả nghĩ rằng đó là thịt heo, một số khác cho là măng tre mềm mọc gần các trại heo, số khác nữa lại cho là một loại nấm, có thể là nấm mèo. Nhưng dù đó là thứ gì đi nữa, đức Phật cũng đã nhìn món ăn này với vẻ nghi ngờ, và bảo thợ rèn Cunda đừng mời Tăng chúng món ấy. Tuy thế, chính ngài lại thọ dụng món kia với mục đích không làm buồn lòng người thợ rèn có thiện ý (DN 16. 4. 13).
 
@@ -47,7 +47,7 @@ Mối quan tâm này đối với vị thí chủ là một sự sai lầm. Ð�
 
 Chứng đau bụng và huyết lỵ làm mất nhiều nước ấy đi kèm với cơn khát. Khi ngài đòi uống nước, thị giả Ànanda chỉ tay về phía con suối đã bị đám xe bò đi qua làm vẩn đục nên chỉ có nước dơ bẩn không thể uống được - tốt hơn là nên tiếp tục đi đến sông Kakutthà (nay là Bàdhi hay Barhi) không xa đó mấy. Song bậc Ðạo Sư cương quyết yêu cầu, rồi ngài uống nước từ dòng suối ấy mà ngay lúc này đã trở lại lắng yên và trong trẻo như cũ (DN 16. 4. 20).
 
-Vừa lúc ấy có một nam tử từ bộ tộc Malla đi đến. Tên người ấy là Pukkusa. Ông nói chuyện với đức Phật thì hóa ra đó là Pukkusa, một đồ đệ của đạo sư Àlàra Kàlàma là người xưa kia đức Phật đã học tập trước thời Giác Ngộ. Khi thiện nam Pukkusa thấy các tấm y của bậc Ðại Ðạo Sư đang bệnh và thị giả ngài đều vấy bẩn, ông liền bảo người hầu đem lại hai tấm y vàng kim sắc dâng cúng đức Phật và tôn giả Ànanda. ([DN 16. 4. 26](/kinhtruongbo/c-pali-tmc-vi/dnc-016-kinh-dai-bat-niet-ban#25-cau-chuyen-ve-pukkusa-dong-doi-malla-pukkusamallaputtavatthu))
+Vừa lúc ấy có một nam tử từ bộ tộc Malla đi đến. Tên người ấy là Pukkusa. Ông nói chuyện với đức Phật thì hóa ra đó là Pukkusa, một đồ đệ của đạo sư Àlàra Kàlàma là người xưa kia đức Phật đã học tập trước thời Giác Ngộ. Khi thiện nam Pukkusa thấy các tấm y của bậc Đại Ðạo Sư đang bệnh và thị giả ngài đều vấy bẩn, ông liền bảo người hầu đem lại hai tấm y vàng kim sắc dâng cúng đức Phật và tôn giả Ànanda. ([DN 16. 4. 26](/kinhtruongbo/c-pali-tmc-vi/dnc-016-kinh-dai-bat-niet-ban#25-cau-chuyen-ve-pukkusa-dong-doi-malla-pukkusamallaputtavatthu))
 
 Ngay khi thiện nam Pukkusa vừa khuất dạng, hội chúng lại tiếp tục lên đường và đến sông Kakutthà, nơi đó bậc Ðạo Sư uống nước, tắm rửa cùng nghỉ ngơi ở bờ bên kia, rồi ngài dặn Sa-di Cundaka trải ngoại y lên mặt đất dưới các cây xoài. Sự hiện diện của Sa-di Cundaka khiến đức Phật nhớ lại người thợ rèn Cunda, tại nhà vị này ngài đã phải bị ngộ độc vì thức ăn kia, nên ngài nhấn mạnh cho tôn giả Ànanda hiểu là Tăng chúng không nên khiển trách người thợ rèn đã có thiện ý tối thượng (DN 16. 4. 37). Ngay khi ngài lấy lại sức khoẻ đôi chút, cuộc hành trình lại tiếp tục như trước.
 
@@ -92,7 +92,7 @@ Giữa mọi người, bình tĩnh nhất là tôn giả Anuruddha, em họ củ
 
 Hơn nữa, lại có sự bất đồng về hình thức tang lễ phải cử hành ra sao. Bậc vĩ nhân vừa mệnh chung là một người của bộ tộc Sakiya, một vị Hoàng tử Sát-đế-lỵ, nhưng còn là một Sa-môn đối lập với nghi lễ Bà-la-môn giáo. Vậy hình thức tang lễ nào mới thích hợp với ngài? Ngài phải được hỏa táng về hướng nam hay hướng đông của kinh thành? Cuối cùng họ quyết định về hướng đông, và khiêng di hài đức Phật được quấn vải kín đi vào thành bằng Bắc Môn, rồi đi ra bằng Ðông Môn đến đền Makuta -bandhana, có lẽ nơi đó được xem là hội trường để làm tang lễ, mở thông ra mọi phía, tại địa điểm hỏa táng. (DN 16. 6. 13)
 
-Trong lúc ấy Trưởng lão Mahàkassapa (Ðại-Ca-diếp) đang trên đường đi đến Kusinàrà với một hội chúng Tỳ-kheo, chắc hẳn với ý định an cư mùa mưa sắp tới ở Sàvatthi. Sau khi hai tôn giả Sàriputta và Moggallàna tịch diệt, tôn giả Mahàkassapa là vị Tỳ-kheo xuất sắc nhất trong Giáo hội, và nếu trước kia đức Phật chỉ định người thừa kế, có lẽ ngài đã lựa chọn vị này. Ðó là một vị Bà-la-môn gốc ở làng Mahàtittha trong quốc độ Magadha. Nhiều năm trước kia, đức Phật đã đích thân mời vị ấy gia nhập Tăng đoàn khi hai vị hội ngộ ở khoảng đường giữa Ràjagaha và Nàlanđà. Trong vòng một tuần sau đó, Tỳ-kheo Kassapa đã đắc tối thắng trí (SN 16. 11) và như vậy trở thành một vị A-la-hán.
+Trong lúc ấy Trưởng lão Mahàkassapa (Đại-Ca-diếp) đang trên đường đi đến Kusinàrà với một hội chúng Tỳ-kheo, chắc hẳn với ý định an cư mùa mưa sắp tới ở Sàvatthi. Sau khi hai tôn giả Sàriputta và Moggallàna tịch diệt, tôn giả Mahàkassapa là vị Tỳ-kheo xuất sắc nhất trong Giáo hội, và nếu trước kia đức Phật chỉ định người thừa kế, có lẽ ngài đã lựa chọn vị này. Ðó là một vị Bà-la-môn gốc ở làng Mahàtittha trong quốc độ Magadha. Nhiều năm trước kia, đức Phật đã đích thân mời vị ấy gia nhập Tăng đoàn khi hai vị hội ngộ ở khoảng đường giữa Ràjagaha và Nàlanđà. Trong vòng một tuần sau đó, Tỳ-kheo Kassapa đã đắc tối thắng trí (SN 16. 11) và như vậy trở thành một vị A-la-hán.
 
 Tôn giả Mahàkassapa tự hào được mang ngoại y (Tăng-già-lê) bằng gai thô đã rách nát của bậc Ðạo Sư. Thật ra vinh dự này của vị ấy chỉ do tình cờ. Một hôm bậc Giác Ngộ muốn ngồi nghỉ dưới gốc cây sau chuyến du hành, tôn giả Kassapa đã xếp tấm ngoại y của mình và mời bậc Ðạo Sư ngồi lên. Ðức Phật chấp thuận, và đang lúc ngài cảm thấy đau lưng nên nhận ra rằng chiếc y này đặc biệt êm dịu. Vì thế tôn giả Kassapa dâng ngài tấm y ấy và đổi lại, đã nhận chiếc phấn tảo y rách nát không còn mặc được của bậc Ðạo Sư. Căn cứ vào việc này, vị ấy tự xưng mình là "con đích thực của đức Thế Tôn, được sinh ra từ miệng ngài", tức là người xứng đáng với những nhiệm vụ đặc biệt ([SN 16. 11](/kinhtruongbo/c-pali-tmc-vi/dnc-016-kinh-dai-bat-niet-ban#38-cau-chuyen-ve-truong-lao-mahakassapa)).
 
@@ -106,7 +106,7 @@ Tỳ-kheo Mahàkassapa: Này hiền giả, hiền giả có biết bậc Ðạo 
 
 Du sĩ Àjìvika: Dĩ nhiên tôi biết. Sa-môn Gotama đã đắc Niết-bàn tối hậu cách đây một tuần.
 
-Ðây là một tin buồn mà chỉ những Tỳ-kheo đạt trí tuệ cao thâm mới có thể chấp nhận một cách bình thản, còn lại tất cả đều khóc than. Ngoại trừ Tỳ-kheo Subhadda - ta không nên lẫn lộn với Sa-di Subhadda trùng tên, người vừa được đức Phật cho phép xuất gia ngay đêm ngài sắp tịch diệt - Tỳ-kheo Subhadda này, trước kia là thợ hớt tóc ở làng Àtumà, chỉ vừa mới xuất gia lúc tuổi đã cao, liền tuyên bố: "Thôi đủ rồi, các hiền giả, đừng than khóc bi ai. Chúng ta được hoàn toàn thoát khỏi vị Ðại Sa-môn. Trước kia chúng ta luôn bị phiền nhiễu vì lời nói của ngài: "Chư vị được phép làm việc này. Chư vị không được phép làm việc kia!". Nay chúng ta có thể làm gì chúng ta thích và không làm những gì chúng ta không thích!" ([DN 16. 6. 20](/kinhtruongbo/c-pali-tmc-vi/dnc-016-kinh-dai-bat-niet-ban#38-cau-chuyen-ve-truong-lao-mahakassapa))).
+Ðây là một tin buồn mà chỉ những Tỳ-kheo đạt trí tuệ cao thâm mới có thể chấp nhận một cách bình thản, còn lại tất cả đều khóc than. Ngoại trừ Tỳ-kheo Subhadda - ta không nên lẫn lộn với Sa-di Subhadda trùng tên, người vừa được đức Phật cho phép xuất gia ngay đêm ngài sắp tịch diệt - Tỳ-kheo Subhadda này, trước kia là thợ hớt tóc ở làng Àtumà, chỉ vừa mới xuất gia lúc tuổi đã cao, liền tuyên bố: "Thôi đủ rồi, các hiền giả, đừng than khóc bi ai. Chúng ta được hoàn toàn thoát khỏi vị Đại Sa-môn. Trước kia chúng ta luôn bị phiền nhiễu vì lời nói của ngài: "Chư vị được phép làm việc này. Chư vị không được phép làm việc kia!". Nay chúng ta có thể làm gì chúng ta thích và không làm những gì chúng ta không thích!" ([DN 16. 6. 20](/kinhtruongbo/c-pali-tmc-vi/dnc-016-kinh-dai-bat-niet-ban#38-cau-chuyen-ve-truong-lao-mahakassapa))).
 
 Tôn giả Mahàkassapa không đáp lại những lời này, song chẳng bao lâu đã có lý do để nhớ lại chúng. Lập tức tôn giả vội vàng đi ngay cùng chư Tăng đến Kusinàrà tận địa điểm hỏa táng vừa kịp nhận thấy giàn hỏa thiêu di hài đức Phật chưa được châm lửa. Số lượng củi gỗ được thâu góp về đây rõ ràng quá ít ỏi vì sự thật cho thấy là đôi chân di hài đã được quấn vải kín vẫn còn lộ ra.
 
@@ -116,7 +116,7 @@ Hình như bộ tộc Malla ở Kusinàrà không hề nghĩ rằng các bộ t�
 
 Ban đầu họ không muốn nhượng bớt đi bất cứ phần nào xá-lợi, nhưng cuối cùng phải nghe theo lời khuyên nhủ của vị Bà-la-môn Dona đảm trách lễ hỏa táng, vị này nêu rõ một thái độ ích kỷ hẹp hòi đối với xá-lợi sẽ dẫn đến tranh chấp bất ổn, ngoài việc trái với lời dạy của bậc Ðạo Sư vừa quá cố, người trước kia bao giờ cũng ủng hộ hòa bình (DN 16. 6. 25). Vì vậy, Bà-la-môn Dona chia xá-lợi thành tám phần đều nhau, mỗi phần đó đưa về:
 
-* Ðại Vương Ajàtasattu nước Magadha ở Ràjagaha.
+* Đại Vương Ajàtasattu nước Magadha ở Ràjagaha.
 * Bộ tộc Licchavì ở Vesàli.
 * Bộ tộc Sakiya ở (Tân) Kapilavatthu.
 * Bộ tộc Bulì ở Allakappa.
@@ -134,7 +134,7 @@ Còn chiếc bình đậy kín mà người Licchavì đã bảo tồn phần x�
 
 ## KUSINÀRÀ - ÐỊA ÐIỂM KHẢO CỔ
 
-Theo Tôn giả Ànanda, thành Kusinàrà của người Malla là một "thị trấn nhỏ nghèo khổ toàn nhà tranh vách đất nằm lùi sâu vào phía trong rừng rậm" (DN 16. 517). Ngày nay không còn tìm thấy dấu vết nào của thành này nữa. Danh từ Kusinàrà chỉ xác định các đền đài kỷ niệm địa điểm Ðại Diệt Ðộ, nơi ngày nay ta có thể đến rất thuận tiện từ Gorakhpur bằng xe hàng. Khoảng cách ấy độ chừng 55km đi về hướng đông.
+Theo Tôn giả Ànanda, thành Kusinàrà của người Malla là một "thị trấn nhỏ nghèo khổ toàn nhà tranh vách đất nằm lùi sâu vào phía trong rừng rậm" (DN 16. 517). Ngày nay không còn tìm thấy dấu vết nào của thành này nữa. Danh từ Kusinàrà chỉ xác định các đền đài kỷ niệm địa điểm Đại Diệt Ðộ, nơi ngày nay ta có thể đến rất thuận tiện từ Gorakhpur bằng xe hàng. Khoảng cách ấy độ chừng 55km đi về hướng đông.
 
 Trước khi đến làng Kasia chừng 2km, ta rẽ về Nam và đến tận địa điểm đức Phật viên tịch, rừng Sàla song thọ sau 500 m nữa. Nỗ lực của chính phủ Ấn Ðộ cố trồng lại rừng cây Sàla ở vùng này hiện còn đang thời sơ khai, song hứa hẹn nhiều thành công tốt đẹp.
 

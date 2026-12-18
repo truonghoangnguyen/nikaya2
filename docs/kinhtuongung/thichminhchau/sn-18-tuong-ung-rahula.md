@@ -342,7 +342,7 @@ Thọ do thân xúc sanh... Thọ do ý xúc sanh...
 (21-22. − Thấy vậy, này Ràhula, bậc Thánh đệ tử nghe nhiều... "...không còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### XI. Tùy Miên (Tạp, Ðại 2, 50c, Tạp, Ðại 2, 118c, S.22,91 Ràhula. Tạp, Ðại 2,55a) (S.ii,252)
+### XI. Tùy Miên (Tạp, Đại 2, 50c, Tạp, Đại 2, 118c, S.22,91 Ràhula. Tạp, Đại 2,55a) (S.ii,252)
 
 1\. ... Tại Sàvatthi.
 
@@ -364,7 +364,7 @@ của tôi, cái này không phải là tôi,cái này không phải tự ngã c
 có ngã kiến, không có ngã sở kiến, không có mạn tùy miên.
 
 <!--pg-->
-### XII. Viễn Ly (Tạp, Ðại 2, 50c. S.23,92 Ràhula) (Tạp, Ðại 2,b) (Tạp, Ðại 2, 119a). (S.ii,253)
+### XII. Viễn Ly (Tạp, Đại 2, 50c. S.23,92 Ràhula) (Tạp, Đại 2,b) (Tạp, Đại 2, 119a). (S.ii,253)
 
 1\. ... Tại Sàvatthi.
 

@@ -152,14 +152,14 @@ vấn đề với Thế Tôn!” Bạch Thế Tôn, đó là hai nguyên nhân k
 <!--pg-->
 12\. “Bạch Thế Tôn, trong những ngày xưa, những ngày xa xưa, nhân đêm trăng rằm Bố-tát (Uposatha)
 trong tháng nhập an cư mùa mưa, toàn thể chư Thiên ở cõi Tàvatimsà (Tam thập tam thiên) ngồi họp hội
-tại Thiện Pháp đường (Sudhamma). Xung quanh có Ðại Thiên chúng ngồi khắp mọi phía, tại bốn
-phương hướng có bốn vị đại vương ngồi. Ðại vương Dhatarattha (Trì Quốc Thiên vương) vua ở phương
-Ðông, ngồi xây mặt hướng Tây, trước mặt Thiên chúng. Ðại vương Virùlhaka (Tăng Trưởng Thiên
-vương), vua ở phương Nam ngồi xây mặt hướng Bắc, trước mặt Thiên chúng. Ðại vương Virùpakkha
-(Quảng Mục Thiên vương) vua ở phương Tây, ngồi xây mặt hướng Ðông, trước mặt Thiên chúng. Ðại
+tại Thiện Pháp đường (Sudhamma). Xung quanh có Đại Thiên chúng ngồi khắp mọi phía, tại bốn
+phương hướng có bốn vị đại vương ngồi. Đại vương Dhatarattha (Trì Quốc Thiên vương) vua ở phương
+Ðông, ngồi xây mặt hướng Tây, trước mặt Thiên chúng. Đại vương Virùlhaka (Tăng Trưởng Thiên
+vương), vua ở phương Nam ngồi xây mặt hướng Bắc, trước mặt Thiên chúng. Đại vương Virùpakkha
+(Quảng Mục Thiên vương) vua ở phương Tây, ngồi xây mặt hướng Ðông, trước mặt Thiên chúng. Đại
 vương Vessavana (Tỳ-sa-môn Thiên vương), vua ở phương bắc, ngồi xây mặt hướng Nam, trước mặt
 Thiên chúng. Bạch Thế Tôn, khi nào toàn thể chư Thiên ở cõi Tam thập tam thiên ngồi hội họp tại Thiện
-Pháp đường xung quanh có Ðại thiên chúng ngồi khắp mọi phía, và tại bốn phương hướng có bốn vị đại
+Pháp đường xung quanh có Đại thiên chúng ngồi khắp mọi phía, và tại bốn phương hướng có bốn vị đại
 vương ngồi, như vậy là thứ tự chỗ ngồi của những vị này, rồi đến chỗ ngồi của chúng con. Bạch Thế
 TÔn, chư Thiên nào trước sống Phạm hạnh theo Thế Tôn và nay nếu sanh lên cõi Tam thập tam thiên,
 những vị này thắng xa chư Thiên khác về thân sắc và danh tiếng. Bạch Thế Tôn chư Thiên ở Tam thập
@@ -179,7 +179,7 @@ _Các vị sống Phạm hạnh,_\
 _Nay sanh tại cõi này._\
 _Họ thắng về quang sắc,_\
 _Thọ mạng và danh xưng,_\
-_Ðệ tử bậc Ðại Tuệ,_\
+_Ðệ tử bậc Đại Tuệ,_\
 _Thù thắng sanh cõi này._\
 _Chư Tam thập tam thiên,_\
 _Cùng Ðế-thích hoan hỷ,_\
@@ -255,7 +255,7 @@ _Các vị sống Phạm hạnh_\
 _Hay sanh tại cõi này._\
 _Chúng thắng về quang sắc_\
 _Thọ mạng và danh xưng,_\
-_Ðệ tử bậc Ðại Tuệ,_\
+_Ðệ tử bậc Đại Tuệ,_\
 _Thù thắng sanh cõi này._\
 _Chư Tam thập tam thiên_\
 _Cùng Ðế-thích hoan hỷ,_\
@@ -408,19 +408,19 @@ _Sợ phạm tội vọng ngữ._
 
 28\. “Bạch Thế Tôn, đó là nội dung câu chuyện của Phạm thiên Sanamkumàra. Bạch Thế Tôn, được biết
 nội dung câu chuyện của Phạm thiên Sanamkumàra, đại vương Vessavana khởi lên suy tư sau đây: “Chư
-Thiện hữu, thật là kỳ diệu! Chư Thiện hữu, thật là hy hữu, được có một Ðại sư thù thắng như vậy, một
+Thiện hữu, thật là kỳ diệu! Chư Thiện hữu, thật là hy hữu, được có một Đại sư thù thắng như vậy, một
 pháp thoại thù thắng như vậy, được một con đường đặc biệt như vậy”.
 
 “Bạch Thế Tôn, Phạm thiên Sanamkumàra tự tâm mình biết được tâm trí của đại vương Vessavana như
 vậy, liền thưa với đại vương:
 
-“- Ðại vương Vessavana nghĩ như thế nào? Trong thời quá khứ đã có một Ðại sư thù thắng như vậy, một
+“- Đại vương Vessavana nghĩ như thế nào? Trong thời quá khứ đã có một Đại sư thù thắng như vậy, một
 pháp thoại thù thắng như vậy, đã được trình bày một con đường đặc biệt như vậy... Trong thời gian
-tương lai, sẽ có một Ðại sư thù thắng như vậy, một pháp thoại thù thắng như vậy, sẽ được trình bày một
+tương lai, sẽ có một Đại sư thù thắng như vậy, một pháp thoại thù thắng như vậy, sẽ được trình bày một
 con đường đặc biệt như vậy”.
 
 29\. Ðó là nội dung câu chuyện của Phạm thiên Sanamkumàra nói với chư Thiên ở Tam thập tam thiên.
-Ðại vương Vessavana sau khi tự thân nghe, tự thân chấp nhận câu chuyện của Phạm thiên Sanamkumàra
+Đại vương Vessavana sau khi tự thân nghe, tự thân chấp nhận câu chuyện của Phạm thiên Sanamkumàra
 nói với chư Thiên ở Tam thập tam thiên, liền nói với chúng của mình. Dạ-xoa Janavasabha sau khi tự
 thân nghe, tự thân chấp nhận câu chuyện của đại vương Vessavana nói với hội chúng, liền bạch lại với
 Thế Tôn. Thế Tôn sau khi tự thân nghe, tự thân chấp nhận câu chuyện của Dạ-xoa Janavasabha, và sau

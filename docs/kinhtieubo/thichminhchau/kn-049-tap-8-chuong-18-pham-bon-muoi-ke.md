@@ -253,7 +253,7 @@ Trưởng lão Kassapa rống lên tiếng rống sư tử của mình:
 1088. Trong đám ruộng đệ tử\
 Những vị theo đức Phật,\
 Ngoại trừ bậc Tối tôn,\
-Ðại ẩn sĩ Mâu-ni,\
+Đại ẩn sĩ Mâu-ni,\
 Ta ưu việt Ðầu đà.\
 Không ai bằng ta được.
 
@@ -271,10 +271,10 @@ Không thể dính nước vào,\
 Ý thiên về xuất ly,\
 Thoát ly cả ba giới.
 
-1091. Với bậc Ðại ẩn sĩ,\
+1091. Với bậc Đại ẩn sĩ,\
 Cổ dựng trên niệm xứ,\
 Tay dựa trên đức tin,\
 Với đầu là Trí tuệ\
-Bậc Ðại trí luôn luôn,\
+Bậc Đại trí luôn luôn,\
 Hành trì thật thanh lương.
 

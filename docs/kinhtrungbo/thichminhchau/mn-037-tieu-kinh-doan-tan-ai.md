@@ -29,7 +29,7 @@ cứu cánh an ổn khỏi các khổ ách, cứu cánh phạm hạnh, cứu cá
 và loài Người.
 
 Rồi Thiên chủ Sakka, sau khi hoan hỷ, tín thọ lời Thế Tôn thuyết giảng, đảnh lễ Thế Tôn, thân bên hữu
-hướng về Ngài rồi biến mất tại chỗ. Lúc bấy giờ, Tôn giả Maha Moggallana (Ðại Mục-kiền liên) ngồi
+hướng về Ngài rồi biến mất tại chỗ. Lúc bấy giờ, Tôn giả Maha Moggallana (Đại Mục-kiền liên) ngồi
 cách Thế Tôn không xa. Rồi Tôn giả Maha Moggallana suy nghĩ: "Không hiểu Dạ-xoa (Yakkaha) kia,
 sau khi hoan hỷ lời Thế Tôn dạy, có tín thọ hay không? Ta hãy tìm biết Dạ- xoa kia, sau khi hoan hỷ lời
 Thế Tôn dạy, có tín thọ hay không?"

@@ -544,18 +544,18 @@ như vậy.
 Tỷ-kheo-ni trú ở Kajangalà, sau khi đến, đảnh lễ Tỷ-kheo-ni rồi ngồi xuống một bên. Ngồi xuống một
 bên, các nhà cư sĩ ở Kajangalà nói với Ty-kheo-ni ở Kjangalà:
 
-2\. - Thưa Ðại Tỷ, Thế Tôn có tuyên bố trong các câu hỏi lớn: “Một câu hỏi, một câu tuyên bố, một câu
+2\. - Thưa Đại Tỷ, Thế Tôn có tuyên bố trong các câu hỏi lớn: “Một câu hỏi, một câu tuyên bố, một câu
 trả lời; hai câu hỏi, hai câu tuyên bố, hai xâu trả lời; ba câu hỏi, ba câu tuyên bố, ba câu trả lời; bốn câu
 hỏi, bốn câu tuyên bố, bốn câu trả lời; năm câu hỏi. Năm câu tuyên bố, năm câu trả lời; sáu câu hỏi, sáu
 câu tuyên bố, sáu câu trả lời; bảy câu hỏi, bảy câu tuyên bố, bảy câu trả lời; tám câu hỏi, tám câu tuyên
 bố, tám câu trả lời; chín câu hỏi, chín câu tuyên bố, chín câu trả lời; mười câu hỏi, mười câu tuyên bố,
-mười câu trả lời.” Thưa Ðại Tỷ, lời nói vắn tắt này của Thế Tôn ý nghĩa rộng rãi cần phải hiểu như thế
+mười câu trả lời.” Thưa Đại Tỷ, lời nói vắn tắt này của Thế Tôn ý nghĩa rộng rãi cần phải hiểu như thế
 nào?
 
 3\. - Này cá Hiền giả, tôi không được tận mặt nghe và tận mặt lãnh thọ từ Thế Tôn. Tôi cũng không được
 tận mặt nghe và tận mặt lãnh thọ từ các Tỷ-kheo có tu tập về ý. Tuy vậy, ở đây, vấn đề được trình bày
 với tôi như thế nào, hãy nghe và khéo tác ý, tôi sẽ nói.
-− Thưa vâng, Ðại tỷ
+− Thưa vâng, Đại tỷ
 
 Các nam cư sĩ ở Kajangalà vâng đáp Tỷ-kheo-ni ở Kajangalà. Tỷ-kheo-ni ở Kajangalà nói như sau:
 
@@ -621,7 +621,7 @@ một câu trả lời...; mười câu hỏi, mười câu tuyên bố, mười
 bố vắn tắt này, tôi hiểu ý nghĩa một cách rộng rãi như vậy. Này chư Hiền, nếu muốn các vị hãy đi đến
 Thế Tôn và hỏi ý nghĩa này. Thế Tôn trả lời các hiền giả như thế nào, hay như vậy thọ trì.
 
-− Thưa vâng, Ðại tỷ.
+− Thưa vâng, Đại tỷ.
 
 Các nam cư sĩ ở Kajangalà sau khi hoan hỷ tín thọ lời Tỷ-kheo-ni ở Kajangalà nói, từ chỗ ngồi đứng
 dậy, đảnh lễ Tỷ-kheo-ni ở Kajangalà, thân phía hữu hướng về Tỳ kheo ni rồi đi đén Thế tôn, sau khi
@@ -646,11 +646,11 @@ vị ấy từ bỏ sự tối thượng, còn nói gì đối với hạ liệt
 2\. Này các Tỷ-kheo, xa cho đến mặt trăng, mặt trời di chuyển, xoay chuyển, chói sáng các phương, cho
 đến như vậy là ngàn thế giới. Trong ngàn thế giới ấy, có 1.000 mặt trăng, có 1000 mặt trời, có 1000 vua
 núi Sineru, có 1000 cõi Diêm phù đề, 1000 Tây ngưu Hóa châu, 1000 Bắc-cu-lô-chân, 1000 Ðông thắng
-Thần châu, 4000 biển lớn, 4000 Ðại vương, 1000 Bốn đại Thiên vương, 1000 Tam thập tam thiên, 1000
+Thần châu, 4000 biển lớn, 4000 Đại vương, 1000 Bốn đại Thiên vương, 1000 Tam thập tam thiên, 1000
 Dạ-ma-thiên, 1000 Ðâu-suất thiên, 1000 Hóa lạc thiên, 1000 Tha hóa Tự tại thiên, 1000 Phạm thiên
-giới. Này các Tỷ-kheo, xa rộng cho đến 1000 thế giới, Ðại phạm Thiên ở đấy được xem là tối thượng.
-Tuy vậy, này các Tỷ-kheo, đối với Ðại Phạm thiên có sự đổi khác, có sự biến hoại. Thấy vậy, này các
-Tỷ-kheo, vị Thánh đệ tử nghe nhiều nhàm chán trong (Ðại Phạm thiên) ấy, do nhàm chán trong (Ðại
+giới. Này các Tỷ-kheo, xa rộng cho đến 1000 thế giới, Đại phạm Thiên ở đấy được xem là tối thượng.
+Tuy vậy, này các Tỷ-kheo, đối với Đại Phạm thiên có sự đổi khác, có sự biến hoại. Thấy vậy, này các
+Tỷ-kheo, vị Thánh đệ tử nghe nhiều nhàm chán trong (Đại Phạm thiên) ấy, do nhàm chán trong (Đại
 Phạm thiên) ấy, từ bỏ sự tối thượng, còn nói gì đối với hạ liệt.
 
 3\. Này các Tỳ-kheo, có một thời, đến thời ấy, thế giới này chuyển hoại, trong khi thế giới chuyển hoại,
@@ -791,7 +791,7 @@ các Tỷ-kheo ấy, sau khi đến, nói với các Tỷ-kheo:
 − Thưa các Tôn giả, nay Thế Tôn bậc A-la-hán, Chánh Ðẳng Giác trú ở đâu? Thưa các Tôn giả, chúng
 tôi muốn yết kiến thế Tôn, bậc A-la-hán, Chánh Ðẳng Giác.
 
-Tâu Ðại vương, đây là ngôi tịnh xá, có cửa đóng. Ngài hãy đi đến ngôi nhà ấy, đừng có tiếng động, đừng
+Tâu Đại vương, đây là ngôi tịnh xá, có cửa đóng. Ngài hãy đi đến ngôi nhà ấy, đừng có tiếng động, đừng
 có hấp tấp, bước vào mái hiên, đằng hắng, rồi gõ nơi then cửa. Thế Tôn sẽ mở cửa cho đại Vương.
 
 Rồi vua Pasenadi nước Kosalà, đi đến ngôi tịnh xá cửa đóng ấy, đi đến không có tiếng động không có
@@ -800,7 +800,7 @@ Kosalàđi đi vào tịnh xá, đầu cúi rạp xuống trước chân Thế T
 bóp, và nói lên tên mình:
 
 − Bạch Thế Tôn, con là vua Pasnadi nước Kosalà. Bạch Thế Tôn, con là vua Pasenadi nước Kosalà.
-− Thưa Ðại vương, do Ðại vương thấy ý nghĩa lợi ích gì mà Ðại vương lại làm những cử chỉ hạ liệt quá
+− Thưa Đại vương, do Đại vương thấy ý nghĩa lợi ích gì mà Đại vương lại làm những cử chỉ hạ liệt quá
 mức như vậy và tỏ lộ lòng kính mộ đối với cái thân này?
 
 4\. Bạch Thế Tôn, để nêu rõ lòng biết ơn của con, để nói lên lòng cảm tạ của con đối với Thế Tôn, mà
@@ -857,7 +857,7 @@ mức như vậy, và tỏ lòng kính mộ đối với Thế Tôn.
 
 14\. Bạch Thế Tôn, nay chúng con phải đi, chúng con có nhiều công tác, có nhiều công việc phải làm.
 
-− Thưa Ðại vương, nay Ðại vương hãy làm những gì Ðại vương nghĩ là hợp thời.
+− Thưa Đại vương, nay Đại vương hãy làm những gì Đại vương nghĩ là hợp thời.
 
 Rồi vua Pasanadi nước Kosalà, từ chỗ ngồi đứng dậy, đảnh lễ Thế Tôn, thân phía hữu hướng về Ngài rồi
 ra đi.

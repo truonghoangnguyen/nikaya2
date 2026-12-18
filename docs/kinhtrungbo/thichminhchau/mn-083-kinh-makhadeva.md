@@ -14,24 +14,24 @@ gì, Thế Tôn lại mỉm cười? Không phải không có lý do khiến Th�
 Tôn mỉm cười.
 
 -- Thuở xưa, này Ananda, vị vua chính nước Mithila này tên là Makhadeva, là vị pháp vương như pháp,
-kiên trì trên pháp, vị Ðại vương thực hành Chánh pháp, giữa các Bà-la-môn, gia chủ, giữa thị dân và
+kiên trì trên pháp, vị Đại vương thực hành Chánh pháp, giữa các Bà-la-môn, gia chủ, giữa thị dân và
 thôn dân, hành trì lễ Uposatha (Bố-tát) vào các ngày 14, ngày 15 và ngày mồng 8. Rồi này Ananda, vua
 Makhadeva sau nhiều năm, nhiều trăm năm, nhiều ngàn năm, bảo người thợ cạo tóc:
 
 -- "Này Thợ cạo tóc, khi nào Ông thấy trên đầu ta, có mọc tóc bạc, hãy báo cho ta biết".
 
--- "Thưa vâng, tâu Ðại vương".
+-- "Thưa vâng, tâu Đại vương".
 
 Này Ananda, người thợ cạo tóc vâng đáp vua Makhadeva. Này Ananda, sau nhiều năm, nhiều trăm năm,
 nhiều ngàn năm, người thợ cạo tóc thấy trên đầu vua Makhadeva có sanh tóc bạc, thấy vậy liền tâu vua
 Makhadeva:
 
--- "Các Thiên sứ đã hiện ra cho Ðại vương. Tóc bạc đã được thấy mọc ra trên đầu".
+-- "Các Thiên sứ đã hiện ra cho Đại vương. Tóc bạc đã được thấy mọc ra trên đầu".
 
 -- "Vậy này Thợ cạo tóc, hãy khéo nhổ những sợi tóc bạc ấy với cái nhíp, và đặt chúng trên bàn tay của
 ta".
 
--- "Thưa vâng, tâu Ðại vương".
+-- "Thưa vâng, tâu Đại vương".
 
 Này Ananda người thợ cạo tóc vâng đáp vua Makhadeva, sau khi khéo nhổ những sợi tóc bạc ấy với cái
 nhíp, đặt chúng trên bàn tay của vua Makhadeva. Rồi này Ananda, vua Makhadeva, sau khi cho người
@@ -74,18 +74,18 @@ thợ cạo tóc:
 
 -- "Này thợ cạo tóc, khi nào Ông thấy trên đầu Ta có mọc tóc bạc, hãy báo cho ta biết".
 
--- "Thưa vâng, tâu Ðại vương".
+-- "Thưa vâng, tâu Đại vương".
 
 Này Ananda người thợ cạo tóc vâng đáp con vua Makhadeva. Này Ananda, sau nhiều năm, nhiều trăm
 năm, nhiều ngàn năm người thợ cạo tóc thấy trên đầu con vua Makhadeva có sanh tóc bạc, thấy vậy liền
 tâu với con vua Makhadeva:
 
--- "Các Thiên sứ đã hiện ra cho Ðại vương. Tóc bạc đã được thấy mọc ra trên đầu".
+-- "Các Thiên sứ đã hiện ra cho Đại vương. Tóc bạc đã được thấy mọc ra trên đầu".
 
 -- "Vậy này thợ cạo tóc, hãy khéo nhổ những sợi tóc bạc ấy với cái nhíp, và đặt chúng trên bàn tay của
 ta".
 
--- "Thưa vâng, tâu Ðại vương".
+-- "Thưa vâng, tâu Đại vương".
 
 Này Ananda, người thợ cạo tóc vâng đáp con vua Makhadeva, sau khi khéo nhổ những sợi tóc bạc ấy
 với cái nhíp, đặt chúng trên bàn tay của con vua Makhadeva. Rồi này Ananda, con vua Makhadeva sau
@@ -141,7 +141,7 @@ vào các ngày 14, ngày 15 và ngày mồng 8.
 Thuở xưa, này Ananda, khi chư Thiên ở Tavatimsa (Tam thập tam thiên) ngồi hội họp với nhau tại giảng
 đường Thiện Pháp (Sudhamma), cuộc đối thoại sau đây được khởi lên: "Thật hạnh phúc thay cho dân
 chúng Videha, thật tốt đẹp thay cho dân chúng Videha, được vua Nemi là vị pháp vương như pháp, kiên
-trì trên pháp, vị Ðại vương thực hành Chánh pháp giữa các Bà-la-môn, gia chủ, giữa thị dân và thôn dân,
+trì trên pháp, vị Đại vương thực hành Chánh pháp giữa các Bà-la-môn, gia chủ, giữa thị dân và thôn dân,
 hành trì lễ Uposatha (Bố-tát) vào các ngày 14, ngày 15 và ngày mồng 8".
 
 Rồi này Ananda, Thiên chủ Sakka nói với chư Thiên ở cõi trời Ba mươi ba:
@@ -156,19 +156,19 @@ cung điện. Rồi này Ananda, Thiên chủ Sakka, như nhà lực sĩ duỗi 
 đang duỗi ra; cũng vậy, Thiên chủ biến mất giữa chư Thiên cõi trời Ba mươi ba, và hiện ra trước mặt
 vua Nemi. Rồi này Ananda, Thiên chủ Sakka nói với vua Nemi:
 
--- "Tâu Ðại vương, thật hạnh phúc thay cho Ðại vương, thật tốt lành thay cho Ðại vương! Tâu Ðại
-vương, chư Thiên ở cõi trời Ba mươi ba đang ngồi tại giảng đường Thiện Pháp tán thán Ðại vương và
-nói: "Thật hạnh phúc thay cho dân chúng Videha... và ngày mồng 8". Tâu Ðại vương, chư Thiên ở cõi
-trời Ba mươi ba muốn yết kiến Ðại vương. Tâu Ðại vương, tôi sẽ gởi cho Ðại vương một cỗ xe có ngàn
-ngựa kéo, Ðại vương hãy cưỡi thiên xa ấy, chớ có sợ hãi! "
+-- "Tâu Đại vương, thật hạnh phúc thay cho Đại vương, thật tốt lành thay cho Đại vương! Tâu Đại
+vương, chư Thiên ở cõi trời Ba mươi ba đang ngồi tại giảng đường Thiện Pháp tán thán Đại vương và
+nói: "Thật hạnh phúc thay cho dân chúng Videha... và ngày mồng 8". Tâu Đại vương, chư Thiên ở cõi
+trời Ba mươi ba muốn yết kiến Đại vương. Tâu Đại vương, tôi sẽ gởi cho Đại vương một cỗ xe có ngàn
+ngựa kéo, Đại vương hãy cưỡi thiên xa ấy, chớ có sợ hãi! "
 
 Này Ananda, vua Nemi im lặng nhận lời. Rồi này Ananda, Thiên chủ Sakka, sau khi biết được vua
 Nemi đã nhận lời, như nhà lực sĩ... liền biến mất và hiện ra giữa chư Thiên ở cõi trời Ba mươi ba.
 
 Rồi này Ananda, Thiên chủ Sakka gọi người đánh xe Matali và nói:
 
--- "Này Matali, sau khi thắng cỗ xe có ngàn ngựa kéo hãy đi đến vua Nemi và nói: "Tâu Ðại vương, đây
-là cỗ xe có ngàn ngựa kéo do Thiên chủ Sakka gửi đến cho Ðại vương. Ðại vương hãy cưỡi thiên xa,
+-- "Này Matali, sau khi thắng cỗ xe có ngàn ngựa kéo hãy đi đến vua Nemi và nói: "Tâu Đại vương, đây
+là cỗ xe có ngàn ngựa kéo do Thiên chủ Sakka gửi đến cho Đại vương. Đại vương hãy cưỡi thiên xa,
 chớ có sợ hãi! ".
 
 -- "Thưa vâng, Tôn giả".
@@ -176,8 +176,8 @@ chớ có sợ hãi! ".
 Người đánh xe Matali vâng đáp Thiên chủ Sakka, cho thắng cỗ xe có ngàn ngựa kéo, đi đến vua Nemi
 và thưa:
 
--- "Tâu Ðại vương, đây là cỗ xe có ngàn ngựa kéo do Thiên chủ Sakka gửi đến cho Ðại vương. Ðại
-vương hãy cưỡi thiên xa, chớ có sợ hãi! Và tâu Ðại vương, con sẽ dẫn Ðại vương đi đường nào? Con
+-- "Tâu Đại vương, đây là cỗ xe có ngàn ngựa kéo do Thiên chủ Sakka gửi đến cho Đại vương. Đại
+vương hãy cưỡi thiên xa, chớ có sợ hãi! Và tâu Đại vương, con sẽ dẫn Đại vương đi đường nào? Con
 đường do đó các nghiệp ác đưa đến sự cảm thọ quả báo các nghiệp ác hay con đường do đó các thiện
 nghiệp đưa đến sự cảm thọ quả báo các thiện nghiệp".
 
@@ -186,9 +186,9 @@ nghiệp đưa đến sự cảm thọ quả báo các thiện nghiệp".
 Và này Ananda, người đánh xe Matali đưa vua Nemi đến giảng đường Sudhamma (Thiện Pháp). Này
 Ananda, Thiên chủ Sakka thấy vua Nemi đường xa đi đến, sau khi thấy vậy, liền nói với vua Nemi:
 
--- "Hãy đến, tâu Ðại vương; thiện lai, tâu Ðại vương. Tâu Ðại vương, chư Thiên ở cõi trời Ba mươi ba
-ngồi ở giảng đường Sudhamma, tán thán Ðại vương như sau: "Thật là hạnh phúc... và ngày mồng 8".
-Tâu Ðại vương, chư Thiên ở cõi trời Ba mươi ba muốn yết kiến Ðại vương. Tâu Ðại vương, hãy hoan
+-- "Hãy đến, tâu Đại vương; thiện lai, tâu Đại vương. Tâu Đại vương, chư Thiên ở cõi trời Ba mươi ba
+ngồi ở giảng đường Sudhamma, tán thán Đại vương như sau: "Thật là hạnh phúc... và ngày mồng 8".
+Tâu Đại vương, chư Thiên ở cõi trời Ba mươi ba muốn yết kiến Đại vương. Tâu Đại vương, hãy hoan
 lạc với thiên uy lực giữa chư Thiên".
 
 -- "Thôi vừa rồi, Tôn giả. Hãy đưa tôi về Mithila, tại đấy tôi sẽ sống theo Chánh pháp giữa các vị Bà-la-
@@ -212,17 +212,17 @@ Và này Ananda, sau nhiều năm, nhiều trăm năm, nhiều ngàn năm; vua N
 
 -- "Này Thợ cạo tóc, khi nào Ông thấy trên đầu ta có mọc tóc bạc, hãy báo cho ta biết".
 
--- "Thưa vâng, tâu Ðại vương".
+-- "Thưa vâng, tâu Đại vương".
 
 Này Ananda, người thợ cạo tóc vâng đáp vua Nemi. Này Ananda, sau nhiều năm, nhiều trăm năm, nhiều
 ngàn năm, người thợ cạo tóc thấy trên đầu vua Nemi có mọc tóc bạc, thấy vậy liền tâu với vua Nemi:
 
--- "Các Thiên sứ đã hiện cho Ðại vương. Tóc bạc đã được thấy mọc ra trên đầu".
+-- "Các Thiên sứ đã hiện cho Đại vương. Tóc bạc đã được thấy mọc ra trên đầu".
 
 -- "Vậy này Thợ cạo tóc, hãy khéo nhổ những sợi tóc bạc ấy với cái nhíp, và đặt chúng trên bàn tay của
 ta".
 
--- "Thưa vâng, tâu Ðại vương".
+-- "Thưa vâng, tâu Đại vương".
 
 Này Ananda, người thợ cạo tóc vâng đáp vua Nemi, sau khi khéo nhổ những sợi tóc bạc ấy với cái nhíp,
 đặt chúng trên bàn tay vua Nemi. Rồi này Ananda, vua Nemi, sau khi cho người thợ cạo tóc một lương

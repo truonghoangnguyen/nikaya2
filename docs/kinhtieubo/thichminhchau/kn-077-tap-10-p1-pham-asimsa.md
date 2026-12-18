@@ -5,7 +5,7 @@ title: Chuyện Tiền Thân Phần I-Phẩm ÀSIMSA
 
 **PHẨM ÀSIMSA**
 
-### 51. CHUYỆN VUA ÐẠI GIỚI ÐỨC (Tiền thân Mahàsìlavà) {#51}
+### 51. CHUYỆN VUA ĐẠI GIỚI ÐỨC (Tiền thân Mahàsìlavà) {#51}
 
 Người luôn luôn hy vọng…,
 
@@ -21,7 +21,7 @@ Nói vậy xong, bậc Ðạo Sư kể câu chuyện quá khứ.
 
 \*
 
-Thuở xưa, khi vua Brahmadatta trị vì quốc độ ở xứ Ba-la-nại, Bồ-tát đầu thai làm con bà hoàng hậu. Trong ngày đặt tên, ngài được gọi là hoàng tử Silava (Giới Ðức). Khi đến mười sáu tuổi, ngài thành thục trong tất cả các tài nghệ. Sau một thời gian, khi vua cha mệnh chung, ngài được đặt lên vương vị với danh hiệu vua Ðại giới hạnh.
+Thuở xưa, khi vua Brahmadatta trị vì quốc độ ở xứ Ba-la-nại, Bồ-tát đầu thai làm con bà hoàng hậu. Trong ngày đặt tên, ngài được gọi là hoàng tử Silava (Giới Ðức). Khi đến mười sáu tuổi, ngài thành thục trong tất cả các tài nghệ. Sau một thời gian, khi vua cha mệnh chung, ngài được đặt lên vương vị với danh hiệu vua Đại giới hạnh.
 
 Vị vua đúng pháp trị vì theo pháp. Tại bốn cửa thành, vua xây dựng bốn trường bố thí, lại xây dựng thêm giữa thành phố một cái, tại cửa cung điện ngài một cái. Sáu trường bố thí được xây dựng bố thí cho những kẻ nghèo khổ lữ hành. Vua trì giới, gìn giữ ngày trai giới (Bồ-tát), đầy đủ lòng nhẫn nại, nhân ái và từ mẫn. Vị ấy trị vì quốc độ đúng pháp và muốn tất cả chúng sanh được hạnh phúc như muốn đứa con yêu quý ngồi trên bắp vế mình được hạnh phúc.
 
@@ -97,11 +97,11 @@ Và chúng đi lấy đem về. Rồi vua cầm gươm, đưa thẳng trên xác
 
 Lúc bấy giờ, vua cướp nước đang nằm ngủ trên long sàng trong vương phòng được trang hoàng. Vua Kàsi dùng mặt bằng cây gươm đánh trên bụng vua cướp nước đang ngủ say. Vua ấy hoảng hốt thức dậy, với ánh sáng ngọn đèn, nhận biết là đại vương Silava, liền từ trên giường đứng dậy, lấy hết can đảm, nói với vua Kàsi:
 
-– Thưa Ðại vương, đêm tối như vầy, có phòng hộ canh gác, các cửa đều đóng, trong cung điện không chỗ nào là không có người canh gác, làm thế nào làm ngài lại đến được bên giường này, đeo gươm, trang sức, mặc hoàng bào sẵn sàng?
+– Thưa Đại vương, đêm tối như vầy, có phòng hộ canh gác, các cửa đều đóng, trong cung điện không chỗ nào là không có người canh gác, làm thế nào làm ngài lại đến được bên giường này, đeo gươm, trang sức, mặc hoàng bào sẵn sàng?
 
 Vua Kàsi kể tất cả câu chuyện với các chi tiết về các sự kiện đưa vua đến đây. Nghe xong, vua cướp nước xúc động mạnh, và thưa:
 
-– Thưa Ðại vương, tôi tuy là con người mà không biết công đức của ngài. Nhưng các công đức của ngài lại được các Dạ-xoa hung bạo, độc ác, uống máu, ăn thịt người kia biết rõ ràng. Ôi bậc nhân chủ, nay tôi sẽ không còn bày mưu phản bội một bậc giới đức như ngài nữa!
+– Thưa Đại vương, tôi tuy là con người mà không biết công đức của ngài. Nhưng các công đức của ngài lại được các Dạ-xoa hung bạo, độc ác, uống máu, ăn thịt người kia biết rõ ràng. Ôi bậc nhân chủ, nay tôi sẽ không còn bày mưu phản bội một bậc giới đức như ngài nữa!
 
 Rồi vua Kosala cầm gươm thề nguyền thân hữu, xin lỗi vua Kàsi, và để vua Kàsi nằm ngủ trên long sàng, còn mình nằm ngủ trên chiếc giường nhỏ.
 
@@ -128,7 +128,7 @@ Với bài kệ này, Bồ-tát nói lên lời cảm hứng, trọn đời làm
 
 Sau khi kể pháp thoại này bậc Ðạo sư thuyết giảng các Sự thật. Cuối bài giảng ấy, vị Tỳ-kheo thối thất tinh tấn chứng quả A-la-hán. Sau khi kết hợp câu chuyện, bậc Ðạo sư nhận diện Tiền thân:
 
-– Thời ấy, vị đại thần phản bội là Ðề-bà-đạt-đa, một ngàn đại thần là hội chúng đức Phật và Ðại vương Silava là Ta vậy.
+– Thời ấy, vị đại thần phản bội là Ðề-bà-đạt-đa, một ngàn đại thần là hội chúng đức Phật và Đại vương Silava là Ta vậy.
 
 ---
 
@@ -297,7 +297,7 @@ Nói vậy xong, bậc Ðạo sư kể câu chuyện quá khứ.
 
 Thuở xưa, khi vua Brahamdatta trị vì nước Ba-la-nại. Bồ-tát nhập thai vào làm con hoàng hậu. Ðến ngày đặt tên, sau khi mời tám trăm vị Bà-la-môn và cúng dường những vị này mọi dục lạc, vua và hoàng hậu hỏi họ về các tướng. Các Bà-la-môn thiện xảo về tướng, thấy được sự thành tựu các tướng của hoàng tử, đã trả lời:
 
-– Thưa Ðại vương, hoàng tử đầy đủ các công đức, sau khi ngài qua đời, sẽ lên ngôi vua, được danh vọng lẫy lừng với tài sử dụng năm loại vũ khí, sẽ trở thành con người tối thượng ở toàn cõi Diêm-phù-đề.
+– Thưa Đại vương, hoàng tử đầy đủ các công đức, sau khi ngài qua đời, sẽ lên ngôi vua, được danh vọng lẫy lừng với tài sử dụng năm loại vũ khí, sẽ trở thành con người tối thượng ở toàn cõi Diêm-phù-đề.
 
 Nghe lời nói của các Bà-la-môn, vua và hoàng hậu đặt tên cho hoàng tử là Pãncayudhakumara (hoàng tử có năm vũ khí). Ðến lúc trưởng thành, vừa mười sáu tuổi, vua cho gọi hoàng tử và bảo:
 
@@ -368,7 +368,7 @@ Người với tâm hoan hỷ…
 
 Câu chuyện này, khi ở tại Xá-vệ, bậc Ðạo sư kể về một Tỷ-kheo. Theo truyền thuyết, một thiện nam tử ở Xá-vệ, sau khi nghe theo bậc Ðạo Sư thuyết pháp, gởi cả tâm tư vào Ba ngôi báu, và xuất gia. Hai vị sư trưởng và giáo thọ sư dạy về Giới:
 
-– Này Hiền giả, đây là giới, một loại, hai loại, ba loại, bốn loại, năm loại, sáu loại…nhiều loại. Ðây là tiểu giới, đây là trung giới, đây là Ðại giới. Ðây là giới hộ trì giới bổn, đây là giới hộ trì các căn, đây là giới thanh tịnh mạng, đâ là Giới sử dụng các đồ vật.
+– Này Hiền giả, đây là giới, một loại, hai loại, ba loại, bốn loại, năm loại, sáu loại…nhiều loại. Ðây là tiểu giới, đây là trung giới, đây là Đại giới. Ðây là giới hộ trì giới bổn, đây là giới hộ trì các căn, đây là giới thanh tịnh mạng, đâ là Giới sử dụng các đồ vật.
 
 Tỷ-kheo trẻ ấy suy nghĩ: “Giới này thật quá nhiều. Với chừng ấy giới được chấp thuận, ta không thể nào giữ trọn. Không thể giữ trọn đủ giới, thì xuất gia có lợi ích gì? Ta hãy trở lại làm gia chủ, làm các công đức như bố thí…và nuôi dưỡng vợ con!” Nghĩ vậy, Tỷ-kheo thưa:
 

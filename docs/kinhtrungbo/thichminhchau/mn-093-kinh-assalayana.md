@@ -12,10 +12,10 @@ có thể cùng với Sa-môn Gotama thảo luận vấn đề này?"
 
 Lúc bấy giờ thanh niên Assalayana trú ở Savatthi, trẻ tuổi, đầu cạo trọc, chỉ có mười sáu tuổi, tinh thông
 ba tập Veda, với tự vựng, lễ nghi, ngữ nguyên và thứ năm là các cổ truyện, thông hiểu từ ngữ và văn
-phạm, thâm hiểu Thuận thế luận và Ðại nhân tướng. Rồi các Bà-la-môn ấy suy nghĩ: "Thanh niên
+phạm, thâm hiểu Thuận thế luận và Đại nhân tướng. Rồi các Bà-la-môn ấy suy nghĩ: "Thanh niên
 Assalayana này trú ở Savatthi, trẻ tuổi, đầu cạo trọc, chỉ có mười sáu tuổi, tinh thông ba tập Veda, với tự
 vựng, lễ nghi, ngữ nguyên và thứ năm là các cổ truyện, thông hiểu từ ngữ và văn phạm, thâm hiểu
-Thuận thế luận và Ðại nhân tướng. Vị ấy có thể thảo luận với Sa-môn Gotama về vấn đề này". Rồi
+Thuận thế luận và Đại nhân tướng. Vị ấy có thể thảo luận với Sa-môn Gotama về vấn đề này". Rồi
 những Bà-la-môn ấy đi đến thanh niên Assalayana, sau khi đến nói với thanh niên Assalayana:
 
 -- Tôn giả Assalayana, Sa-môn Gotama chủ trương bốn giai cấp đều thanh tịnh. Tôn giả Assalayana hãy

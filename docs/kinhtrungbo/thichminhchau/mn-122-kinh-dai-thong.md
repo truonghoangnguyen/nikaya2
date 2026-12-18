@@ -1,4 +1,4 @@
-# MN 122. KINH ÐẠI THÔNG
+# MN 122. KINH ĐẠI KHÔNG
 
 ***(Mahàsunnata Sutta)***
 
@@ -57,6 +57,7 @@ Do vậy, này Ananda, nếu Tỷ-kheo ước vọng: "Sau khi chứng đạt n�
 này Ananda, cần phải an chỉ, an tọa, chuyên nhất và an định nội tâm. Và này Ananda, như thế nào Tỷ-
 kheo an chỉ, an tọa, chuyên nhất và an định nội tâm?
 
+<!--pg-->
 Ở đây, này Ananda, Tỷ-kheo ly dục, ly bất thiện pháp, chứng đạt và an trú Sơ thiền, một trạng thái hỷ
 lạc do ly dục sanh, có tầm, có tứ. Diệt tầm và tứ, chứng và trú Nhị thiền, một trạng thái hỷ lạc do định
 sanh, không tầm, không tứ, nội tĩnh nhứt tâm... Tam thiền... chứng và trú Tứ thiền. Như vậy, này
@@ -100,7 +101,6 @@ nghĩ như sau: "Ta sẽ không nói những câu chuyên hạ liệt, đê ti�
 Thánh, không liên hệ đến mục đích, không đưa đến yếm ly, ly dục, đoạn tiệt, an tịnh, thắng trí, giác ngộ.
 Niết-bàn, như quốc vương luận, đạo tặc luận, đại thần luận, quân luận, bố úy luận, chiến tranh luận, thực
 vật luận, ẩm liệu luận, y phục luận, ngọa cụ luận, hoan man luận, hương liệu luận, thân thích luận, xa
-
 thừa luận, thôn luận, thị trấn luận, đô thị luận, quốc độ luận, nữ luận, anh hùng luận, hạng trung luận,
 thủy bình xứ luận, tiên linh luận, sai biệt luận, thế giới luận, hải thuyết luận, hữu vô hữu luận". Ở đây, vị
 ấy ý thức rõ ràng như vậy.
@@ -119,6 +119,7 @@ Nhưng này Ananda, đối với những suy tầm này, thuộc bậc Thánh, c
 (người suy nghĩ các suy tầm ấy) đến sự đoạn trừ hoàn toàn đau khổ, như là ly dục tầm, vô sân tầm, bất
 hại tầm, vị ấy nghĩ: "Ta sẽ suy tư các loại suy tầm này". Ở đây, vị ấy ý thức rõ ràng như vậy.
 
+<!--pg-->
 Này Ananda, có năm dục trưởng dưỡng này. Thế nào là năm? Các sắc do mắt nhận thức, khả ái, khả hỷ,
 khả lạc, khả ý, liên hệ đến dục, hấp dẫn; các tiếng do tai nhận thức; các hương do mũi nhận thức; các vị
 do lưỡi nhận thức; các xúc do thân nhận thức, khả ái, khả hỷ, khả lạc, khả ý, liên hệ đến dục, hấp dẫn.

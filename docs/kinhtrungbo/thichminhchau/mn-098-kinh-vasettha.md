@@ -377,7 +377,7 @@ Bà-la-môn Vasettha dùng những bài kệ bạch Thế Tôn:
 *Chánh danh Bà-la-môn.*
 
 *Ngưu vương, bậc Tối thắng,*\
-*Anh hùng, bậc Ðại sĩ,*\
+*Anh hùng, bậc Đại sĩ,*\
 *Bậc Chinh phục, Bất động,*\
 *Tắm sạch, bậc Giác Ngộ,*\
 *Kẻ ấy Ta mới gọi,*\

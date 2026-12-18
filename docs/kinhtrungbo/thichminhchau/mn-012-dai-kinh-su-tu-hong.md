@@ -1,4 +1,4 @@
-# MN 12. ÐẠI KINH SƯ TỬ HỐNG
+# MN 12. ĐẠI KINH SƯ TỬ HỐNG
 
 ***(Mahàsìhanàda Sutta)***
 

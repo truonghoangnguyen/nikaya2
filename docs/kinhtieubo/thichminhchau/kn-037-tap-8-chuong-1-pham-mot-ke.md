@@ -10,9 +10,9 @@ title: Trưởng Lão Tăng Kệ - Chương 1 – Phẩm Một Kệ
 
 **(I) Subhùti (Thera. 1)** {#1}
 
-Trong thời đức Phật hiện tại, ngài sanh ở Sàvatthi, trong gia đình vị Cố vấn Sumana, em trai Ông Anàthapindika (Cấp Cô Ðộc), được đặt tên là Subhùti. Trong ngày ông Cấp Cô Ðộc dâng cúng vườn Kỳ Viên cho đức Phật, ngài có chứng kiến. Sau khi nghe pháp, ngài khởi lòng tin và xuất gia. Thọ Ðại giới xong, ngài thâm hiểu hai loại giới luật. Ðược Thế Tôn cho một đề tài để thiền quán, ngài đi vào rừng để hành thiền. Sau khi triển khai thiền quán, ngài chứng quả A-la-hán. Rồi ngài bắt đầu thuyết pháp, không phân biệt giới hạn, được trở thành vị Tỷ-kheo đệ nhất về hạnh Từ vô lượng. Khi Ngài đi khất thực, ngài vẫn hành thiền, và khi xuất thiền, ngài mới nhận đồ ăn, và như vậy đem lại công đức lớn cho thí chủ và ngài trở thành vị xứng đáng được bố thí đệ nhất. Do vậy, Thế Tôn có nói: ‘Này các Tỷ-kheo, Subhùti được xem là vị Tỷ-kheo đệ nhất về hạnh từ bi vô lượng, xứng đáng được cúng dường’.
+Trong thời đức Phật hiện tại, ngài sanh ở Sàvatthi, trong gia đình vị Cố vấn Sumana, em trai Ông Anàthapindika (Cấp Cô Ðộc), được đặt tên là Subhùti. Trong ngày ông Cấp Cô Ðộc dâng cúng vườn Kỳ Viên cho đức Phật, ngài có chứng kiến. Sau khi nghe pháp, ngài khởi lòng tin và xuất gia. Thọ Đại giới xong, ngài thâm hiểu hai loại giới luật. Ðược Thế Tôn cho một đề tài để thiền quán, ngài đi vào rừng để hành thiền. Sau khi triển khai thiền quán, ngài chứng quả A-la-hán. Rồi ngài bắt đầu thuyết pháp, không phân biệt giới hạn, được trở thành vị Tỷ-kheo đệ nhất về hạnh Từ vô lượng. Khi Ngài đi khất thực, ngài vẫn hành thiền, và khi xuất thiền, ngài mới nhận đồ ăn, và như vậy đem lại công đức lớn cho thí chủ và ngài trở thành vị xứng đáng được bố thí đệ nhất. Do vậy, Thế Tôn có nói: ‘Này các Tỷ-kheo, Subhùti được xem là vị Tỷ-kheo đệ nhất về hạnh từ bi vô lượng, xứng đáng được cúng dường’.
 
-Bậc Ðại đệ tử này, trong khi đi khất thực đi đến Vương Xá, vua Bimbisàra (Bình-sa) nghe ngài đến, liền đến kính chào và xin dựng một chỗ ở cho ngài, nhưng rồi vua quên, ngài không nhận được chỗ ở, nên hành thiền ngoài trời. Vì thái độ nghiêm túc của ngài, trời không mưa và do vậy nạn hạn hán đe dọa dân chúng, quần chúng tụ họp than phiền ồn ào trước hoàng cung. Vua tìm hiểu nguyên nhân vì sao trời không mưa và nghĩ rằng có lẽ vì ngài Subhùti hành thiền ngoài trời. Vua cho làm các am thất bằng lá cho ngài, và khi ngài vào ngồi thiền trong am thất ấy, trời bắt đầu mưa từng hột một chớ không mưa ào ào. Ngài muốn quần chúng khỏi sợ hạn hán, tuyên bố rằng, không có sự sợ hãi gì đe dọa ngài, từ phía ngoài hay từ phía trong, với những bài kệ như sau:
+Bậc Đại đệ tử này, trong khi đi khất thực đi đến Vương Xá, vua Bimbisàra (Bình-sa) nghe ngài đến, liền đến kính chào và xin dựng một chỗ ở cho ngài, nhưng rồi vua quên, ngài không nhận được chỗ ở, nên hành thiền ngoài trời. Vì thái độ nghiêm túc của ngài, trời không mưa và do vậy nạn hạn hán đe dọa dân chúng, quần chúng tụ họp than phiền ồn ào trước hoàng cung. Vua tìm hiểu nguyên nhân vì sao trời không mưa và nghĩ rằng có lẽ vì ngài Subhùti hành thiền ngoài trời. Vua cho làm các am thất bằng lá cho ngài, và khi ngài vào ngồi thiền trong am thất ấy, trời bắt đầu mưa từng hột một chớ không mưa ào ào. Ngài muốn quần chúng khỏi sợ hạn hán, tuyên bố rằng, không có sự sợ hãi gì đe dọa ngài, từ phía ngoài hay từ phía trong, với những bài kệ như sau:
 
 1. Am thất ta khéo lợp,\
 An lạc, ngăn chận gió,\
@@ -25,7 +25,7 @@ Thần mưa, hãy mưa đi!
 
 **(II) Mahàkotthita (Thera. 1)** {#2}
 
-Trong thời đức Phật hiện tại, ngài được sanh ở Sàvatthi, trong một gia đình Bà-la-môn rất giàu có và được đặt tên là Kotthita (Câu-hy-la). Khi đến tuổi trưởng thành, ngài học ba tập Veda và thành tựu các đức tánh của vị Bà-la-môn, ngài nghe bậc Ðạo Sư thuyết pháp, khởi lòng tin và xuất gia. Thực hiện thiền quán từ khi mới xuất gia, ngài chứng quả A-la-hán, với hiểu biết về nghĩa và về pháp, ngài thường hỏi bậc Ðạo Sư và các vị Ðại Trưởng lão về hai vấn đề ấy và trở thành rất lão luyện thuần thục. Rồi bậc Ðạo Sư, sau khi xác nhận các quả chứng ngài đã được trong kinh Vedalla, xác nhận ngài là bậc thiền quán đệ nhất.
+Trong thời đức Phật hiện tại, ngài được sanh ở Sàvatthi, trong một gia đình Bà-la-môn rất giàu có và được đặt tên là Kotthita (Câu-hy-la). Khi đến tuổi trưởng thành, ngài học ba tập Veda và thành tựu các đức tánh của vị Bà-la-môn, ngài nghe bậc Ðạo Sư thuyết pháp, khởi lòng tin và xuất gia. Thực hiện thiền quán từ khi mới xuất gia, ngài chứng quả A-la-hán, với hiểu biết về nghĩa và về pháp, ngài thường hỏi bậc Ðạo Sư và các vị Đại Trưởng lão về hai vấn đề ấy và trở thành rất lão luyện thuần thục. Rồi bậc Ðạo Sư, sau khi xác nhận các quả chứng ngài đã được trong kinh Vedalla, xác nhận ngài là bậc thiền quán đệ nhất.
 
 Sau một thời gian, ý thức được sự an lạc giải thoát, ngài nói lên bài kệ này:
 
@@ -124,7 +124,7 @@ Người đàn bà nghe ngài nói rất lấy làm xúc động và nghĩ rằn
 
 **IX. Pilinda-Vaccha (Thera. 2)**
 
-Ngài sanh ở Sàvatthi, là con một Bà-la-môn, trước khi Thế Tôn thành đạo và được đặt tên là Pilinda. Vaccha là tên của dòng họ. Ngài trở thành một ẩn sĩ và được một bùa phép tên là Tiểu Gandhàra (có thể đi trên hư không và tha tâm thông) và nhờ vậy được nổi danh. Khi đức Phật thành đạo, bùa phép này không còn hiệu lực. Khi ngài nghe được bùa phép Ðại Gandhàra làm bùa phép tiểu Gandhàra mất hiệu lực, ngài kết luận Sa-môn Gotama biết được bùa phép Ðại Gandhàra và ngài đến hầu hạ đức Phật để học cho được bùa phép ấy, đức Phật dạy: ‘Phải xuất gia’, ngài tưởng rằng xuất gia là điều kiện để chứng được bùa phép nên vâng lời theo. Ðức Phật dạy ngài Chánh pháp và phương pháp thiền quán, chẳng bao lâu ngài chứng quả A-la-hán. Nhờ sự hướng dẫn của Pilinda trong một đời trước, được sanh làm chư Thiên, vị này hầu hạ ngài sớm chiều để tỏ lòng biết ơn. Do vậy, ngài được xem là vị Tỷ-kheo được chư Thiên ái kính, và được đức Phật xác nhận cho địa vị ấy.
+Ngài sanh ở Sàvatthi, là con một Bà-la-môn, trước khi Thế Tôn thành đạo và được đặt tên là Pilinda. Vaccha là tên của dòng họ. Ngài trở thành một ẩn sĩ và được một bùa phép tên là Tiểu Gandhàra (có thể đi trên hư không và tha tâm thông) và nhờ vậy được nổi danh. Khi đức Phật thành đạo, bùa phép này không còn hiệu lực. Khi ngài nghe được bùa phép Đại Gandhàra làm bùa phép tiểu Gandhàra mất hiệu lực, ngài kết luận Sa-môn Gotama biết được bùa phép Đại Gandhàra và ngài đến hầu hạ đức Phật để học cho được bùa phép ấy, đức Phật dạy: ‘Phải xuất gia’, ngài tưởng rằng xuất gia là điều kiện để chứng được bùa phép nên vâng lời theo. Ðức Phật dạy ngài Chánh pháp và phương pháp thiền quán, chẳng bao lâu ngài chứng quả A-la-hán. Nhờ sự hướng dẫn của Pilinda trong một đời trước, được sanh làm chư Thiên, vị này hầu hạ ngài sớm chiều để tỏ lòng biết ơn. Do vậy, ngài được xem là vị Tỷ-kheo được chư Thiên ái kính, và được đức Phật xác nhận cho địa vị ấy.
 
 Một hôm, Tôn giả Pilinda ngồi giữa hội chúng Tỷ-kheo, suy tư đến sự thành tựu của mình, tuyên bố cho chúng biết bùa phép ấy đã đưa ngài đến gặp Thế Tôn và nói lên bài kệ này:
 
@@ -185,7 +185,7 @@ Làm hân hoan tâm ta’.
 
 **(XIV) Sìvaka (Thera. 3) (Một Sa-di phục vụ cho Vanavaccha).** {#14}
 
-Trong thời đức Phật hiện tại, ngài sanh làm con người chị của Vanavaccha. Khi mẹ ngài được tin Vanavaccha xuất gia, thọ Ðại giới, đã sống trong rừng. Mẹ ngài nói với ngài: ‘Này Sìvaka, con hãy xuất gia dưới sự chỉ dẫn của Vanavaccha và phục vụ cho ngài, vì nay ngài đã già!’. Ngài nghe theo lời mẹ xuất gia sống ở trong rừng phục vụ săn sóc Vanavaccha. Một hôm, khi đi đến gần làng, ngài bị đau nặng; khi thuốc không chữa được, ngài không về và Trưởng lão Vanavaccha đi tìm và thấy ngài bị đau. Sau khi cho ngài uống thuốc và săn sóc ngài, khi bình minh mới bắt đầu, vị Trưởng lão nói với ngài: ‘Này Sìvaka, từ khi ta xuất gia, ta không sống ở trong làng. Vậy chúng ta hãy đi vào rừng’. Sìvaka trả lời: ‘Dầu thân con ở trong làng, nhưng tâm con bao giờ cũng hướng về rừng núi. Vậy nay con tuy nằm ở đây, con sẵn sàng đi vào rừng’. Vị Trưởng lão cầm tay ngài, dắt ngài đi vào rừng, khích lệ ngài. Ngài nhờ sự khích lệ này, tự mình sách tấn và chứng quả A-la-hán.
+Trong thời đức Phật hiện tại, ngài sanh làm con người chị của Vanavaccha. Khi mẹ ngài được tin Vanavaccha xuất gia, thọ Đại giới, đã sống trong rừng. Mẹ ngài nói với ngài: ‘Này Sìvaka, con hãy xuất gia dưới sự chỉ dẫn của Vanavaccha và phục vụ cho ngài, vì nay ngài đã già!’. Ngài nghe theo lời mẹ xuất gia sống ở trong rừng phục vụ săn sóc Vanavaccha. Một hôm, khi đi đến gần làng, ngài bị đau nặng; khi thuốc không chữa được, ngài không về và Trưởng lão Vanavaccha đi tìm và thấy ngài bị đau. Sau khi cho ngài uống thuốc và săn sóc ngài, khi bình minh mới bắt đầu, vị Trưởng lão nói với ngài: ‘Này Sìvaka, từ khi ta xuất gia, ta không sống ở trong làng. Vậy chúng ta hãy đi vào rừng’. Sìvaka trả lời: ‘Dầu thân con ở trong làng, nhưng tâm con bao giờ cũng hướng về rừng núi. Vậy nay con tuy nằm ở đây, con sẵn sàng đi vào rừng’. Vị Trưởng lão cầm tay ngài, dắt ngài đi vào rừng, khích lệ ngài. Ngài nhờ sự khích lệ này, tự mình sách tấn và chứng quả A-la-hán.
 
 Rồi ngài nói lên bài kệ của mình hợp chung lời vị Trưởng lão và lời mình, nói lên sự ưa thích sống viễn ly và quả chứng của mình, sự vâng lời thầy của mình và chứng đắc chánh trí:
 
@@ -490,7 +490,7 @@ Chính Gavampati,\
 Không ỷ lại, không động,\
 Vượt qua mọi trói buộc,\
 Chư Thiên đều đảnh lễ,\
-Bậc Ðại sĩ Mâu-ni\
+Bậc Đại sĩ Mâu-ni\
 Ðã vượt qua sanh hữu.
 
 **(XXXIX) Tissa (Thera. 6)** {#39}
@@ -895,7 +895,7 @@ Thế Tôn dạy:
 
 Này Meghiya, khi tâm chưa chín muồi để giải thoát, năm pháp đưa đến tâm trạng ấy và bậc Ðạo Sư giáo giới cho ngài. Nhờ đấy Meghiya chứng quả A-la-hán và nói lên chánh trí của mình trong bài kệ này:
 
-66. Bậc Ðại hùng giảng dạy,\
+66. Bậc Đại hùng giảng dạy,\
 Vượt qua tất cả pháp,\
 Ta nghe pháp Ngài dạy,\
 Sống hoan hỷ cạnh Ngài,\
@@ -1382,7 +1382,7 @@ Với thuốc độc nọc độc.
 
 **(CIV) Khitaka (Thera. 15)** {#104}
 
-Trong thời đức Phật hiện tại, ngài sanh ở Sàvatthi (Xá-vệ), trong gia đình Bà-la-môn. Khi lớn lên, nghe danh tiếng của ngài Mahà Moggallàna (Ðại Mục-kiền-liên) về thần thông lực, ngài nghĩ: ‘Ta rồi cũng sẽ như vậy’. Thúc đẩy bởi thiện duyên đời trước, ngài xuất gia tinh tấn tu tập chỉ và quán, không bao lâu chứng được sáu thắng trí. Rồi dùng sáu thắng trí ấy, ngài bắt đầu thi ơn cho chúng sanh với thần túc thông và tha tâm thông. Khi các Tỷ-kheo hỏi ngài: ‘Hiền giả Khitaka, có phải Hiền giả dùng thần thông?’, ngài trả lời với bài kệ:
+Trong thời đức Phật hiện tại, ngài sanh ở Sàvatthi (Xá-vệ), trong gia đình Bà-la-môn. Khi lớn lên, nghe danh tiếng của ngài Mahà Moggallàna (Đại Mục-kiền-liên) về thần thông lực, ngài nghĩ: ‘Ta rồi cũng sẽ như vậy’. Thúc đẩy bởi thiện duyên đời trước, ngài xuất gia tinh tấn tu tập chỉ và quán, không bao lâu chứng được sáu thắng trí. Rồi dùng sáu thắng trí ấy, ngài bắt đầu thi ơn cho chúng sanh với thần túc thông và tha tâm thông. Khi các Tỷ-kheo hỏi ngài: ‘Hiền giả Khitaka, có phải Hiền giả dùng thần thông?’, ngài trả lời với bài kệ:
 
 104. Thân ta thật nhẹ nhàng,\
 Cảm xúc hỷ lạc lớn,\
@@ -1391,7 +1391,7 @@ Thân ta nhẹ trôi bay.
 
 **(CV) Malytavambha (Thera. 15)** {#105}
 
-Trong thời đức Phật hiện tại, ngài sanh trong một gia đình Bà-la-môn, ở thành phố Kurukaccha. Ngài được Trưởng lão Bacchabhu cảm hóa và xuất gia, tu tập thiền quán, ngài trú tại chỗ đồ ăn khất thực khó kiếm, chỗ nào ba đồ vật dụng cần thiết khó kiếm, còn đồ ăn khất thực dễ kiếm thời ngài bỏ đi. Tiếp tục như vậy, và nhờ thiện duyên đời trước, ngài trở thành bậc Ðại nhân, phát triển thiền quán và chứng được quả A-la-hán. Suy nghĩ trên quả chứng của mình, ngài nói lên bài kệ:
+Trong thời đức Phật hiện tại, ngài sanh trong một gia đình Bà-la-môn, ở thành phố Kurukaccha. Ngài được Trưởng lão Bacchabhu cảm hóa và xuất gia, tu tập thiền quán, ngài trú tại chỗ đồ ăn khất thực khó kiếm, chỗ nào ba đồ vật dụng cần thiết khó kiếm, còn đồ ăn khất thực dễ kiếm thời ngài bỏ đi. Tiếp tục như vậy, và nhờ thiện duyên đời trước, ngài trở thành bậc Đại nhân, phát triển thiền quán và chứng được quả A-la-hán. Suy nghĩ trên quả chứng của mình, ngài nói lên bài kệ:
 
 105. Ta không muốn an trú,\
 Khi ta không vừa ý,\
@@ -1584,7 +1584,7 @@ Có nghĩa gì cho ông.
 
 **(CXX) **Isidatta** (Thera. 17)** {#120}
 
-Trong thời đức Phật tại thế, ngài sanh trong xứ Avanti, tại vườn Velugàma, làm con một người lữ hành trưởng, ngài trở thành bạn của Citta, một gia chủ ở Macchikasanda, bằng cách giao thiệp thư từ đầu cho hai người chưa gặp nhau. Citta viết cho ngài về sự tuyệt diệu của đức Phật, gửi cho ngài tư liệu về tổ chức giáo hội, ngài cảm thấy xúc động mạnh và xin xuất gia, với sự chỉ đạo của Mahà Kaccàna (Ðại Ca-chiên-diên). Cuối cùng ngài chứng được sáu thắng trí, ngài quyết định đi đến yết kiến đức Phật, từ biệt Trưởng lão, và đi đến xứ Trung biên (thung lũng sông Hằng) yết kiến đức Bổn sư. Bậc Ðạo Sư hỏi ngài về sự tiến bộ trên đường tu hành, ngài trả lời: ‘Từ khi con tu tập trong Pháp và Luật của Ngài, mọi sầu khổ đều chấm dứt, và con sống không có sợ hãi’. Rồi ngài nói lên chánh trí của mình với bài kệ như sau:
+Trong thời đức Phật tại thế, ngài sanh trong xứ Avanti, tại vườn Velugàma, làm con một người lữ hành trưởng, ngài trở thành bạn của Citta, một gia chủ ở Macchikasanda, bằng cách giao thiệp thư từ đầu cho hai người chưa gặp nhau. Citta viết cho ngài về sự tuyệt diệu của đức Phật, gửi cho ngài tư liệu về tổ chức giáo hội, ngài cảm thấy xúc động mạnh và xin xuất gia, với sự chỉ đạo của Mahà Kaccàna (Đại Ca-chiên-diên). Cuối cùng ngài chứng được sáu thắng trí, ngài quyết định đi đến yết kiến đức Phật, từ biệt Trưởng lão, và đi đến xứ Trung biên (thung lũng sông Hằng) yết kiến đức Bổn sư. Bậc Ðạo Sư hỏi ngài về sự tiến bộ trên đường tu hành, ngài trả lời: ‘Từ khi con tu tập trong Pháp và Luật của Ngài, mọi sầu khổ đều chấm dứt, và con sống không có sợ hãi’. Rồi ngài nói lên chánh trí của mình với bài kệ như sau:
 
 120. Năm uẩn được rõ biết,\
 Ðứng với rễ chặt đứt,\

@@ -15,7 +15,7 @@ Sàketa và Sàvatthi.
 − Hãy đến, này Người kia. Ông có biết vị Sa-môn hay Bà-la-môn nào ở tại Toranavatthu để hôm nay ta
 có thể đến yết kiến vị ấy?
 
-− Thưa vâng, tâu Ðại vương.
+− Thưa vâng, tâu Đại vương.
 
 Người ấy vâng đáp vua Pasenadi nước Kosala, đi tìm khắp Toranavatthu không thấy có vị Sa-môn hay
 Bà-la-môn nào để vua Pasenadi nước Kosala có thể đến yết kiến.
@@ -23,10 +23,10 @@ Bà-la-môn nào để vua Pasenadi nước Kosala có thể đến yết kiến
 5\. Rồi người ấy thấy Tỷ-kheo-ni Khemà đến trú ở Toranavatthu; sau khi thấy, người ấy đi đến vua
 Pasenadi nước Kosala và thưa:
 
-− Tâu Ðại vương, tại Toranavatthu không có vị Sa-môn hay Bà-la-môn nào để Ðại vương có thể yết
-kiến. Nhưng tâu Ðại vương, có Tỷ-kheo-ni Khemà là đệ tử của Thế Tôn, bậc A-la-hán, Chánh Ðẳng
+− Tâu Đại vương, tại Toranavatthu không có vị Sa-môn hay Bà-la-môn nào để Đại vương có thể yết
+kiến. Nhưng tâu Đại vương, có Tỷ-kheo-ni Khemà là đệ tử của Thế Tôn, bậc A-la-hán, Chánh Ðẳng
 Giác. Tiếng đồn tốt đẹp sau đây được truyền đi về bậc nữ Tôn giả ấy: "Nữ Tôn giả là bậc hiền trí, thông
-minh, có trí, nghe nhiều, lời nói đến tâm, ứng đáp lanh lợi". Ðại vương có thể đến yết kiến vị ấy.
+minh, có trí, nghe nhiều, lời nói đến tâm, ứng đáp lanh lợi". Đại vương có thể đến yết kiến vị ấy.
 
 6\. Rồi vua Pasenadi nước Kosala đi đến Tỷ-kheo-ni Khemà; sau khi đến, đảnh lễ vị ấy rồi ngồi xuống
 một bên.
@@ -35,41 +35,41 @@ một bên.
 
 − Thưa Nữ Tôn giả, Như Lai có tồn tại sau khi chết không?
 
-− Tâu Ðại vương, Thế Tôn không trả lời: "Như Lai có tồn tại sau khi chết".
+− Tâu Đại vương, Thế Tôn không trả lời: "Như Lai có tồn tại sau khi chết".
 
 8\. − Thế là, thưa Nữ Tôn giả, Như Lai không tồn tại sau khi chết?
 
-− Tâu Ðại vương, Thế Tôn cũng không trả lời: "Như Lai không có tồn tại sau khi chết".
+− Tâu Đại vương, Thế Tôn cũng không trả lời: "Như Lai không có tồn tại sau khi chết".
 
 9\. − Thế là, thưa Nữ Tôn giả, Như Lai có tồn tại và không tồn tại sau khi chết?
 
-− Tâu Ðại vương, Thế Tôn cũng không trả lời: "Như Lai có tồn tại và không tồn tại sau khi chết".
+− Tâu Đại vương, Thế Tôn cũng không trả lời: "Như Lai có tồn tại và không tồn tại sau khi chết".
 
 10\. − Thế là, thưa Nữ Tôn giả, Như Lai không tồn tại và không không tồn tại sau khi chết?
 
-− Tâu Ðại vương, Thế Tôn cũng không trả lời: "Như Lai không tồn tại và không không tồn tại sau khi
+− Tâu Đại vương, Thế Tôn cũng không trả lời: "Như Lai không tồn tại và không không tồn tại sau khi
 chết".
 
 11\. − Ðược hỏi: "Thưa Nữ Tôn giả, Như Lai có tồn tại sau khi chết không?", Nữ Tôn giả trả lời: "Tâu
-Ðại vương, Thế Tôn không trả lời: ‘Như Lai có tồn tại sau khi chết"". Ðược hỏi: "Thế là, thưa Nữ Tôn
-giả, có phải Như Lai không tồn tại sau khi chết không?", Nữ Tôn giả trả lời: "Tâu Ðại vương, Thế Tôn
+Đại vương, Thế Tôn không trả lời: ‘Như Lai có tồn tại sau khi chết"". Ðược hỏi: "Thế là, thưa Nữ Tôn
+giả, có phải Như Lai không tồn tại sau khi chết không?", Nữ Tôn giả trả lời: "Tâu Đại vương, Thế Tôn
 cũng không trả lời: ‘Như Lai không có tồn tại sau khi chết"". Ðược hỏi: "Thế là, thưa Nữ Tôn giả, có
-phải Như Lai có tồn tại và không tồn tại sau khi chết?", Nữ Tôn giả trả lời: "Tâu Ðại vương, Thế Tôn
+phải Như Lai có tồn tại và không tồn tại sau khi chết?", Nữ Tôn giả trả lời: "Tâu Đại vương, Thế Tôn
 cũng không trả lời: ‘Như Lai có tồn tại và không tồn tại sau khi chết"". Ðược hỏi: "Thế là, thưa Nữ Tôn
-giả, có phải Như Lai không tồn tại và không không tồn tại sau khi chết?", Nữ Tôn giả trả lời: "Tâu Ðại
+giả, có phải Như Lai không tồn tại và không không tồn tại sau khi chết?", Nữ Tôn giả trả lời: "Tâu Đại
 vương, Thế Tôn cũng không trả lời: ‘Như Lai không tồn tại và không không tồn tại sau khi chết"". Thưa
 Nữ Tôn giả, do nhân gì, do duyên gì, Thế Tôn lại không trả lời?
 
-12\.− Vậy thưa Ðại vương, ở đây, tôi sẽ hỏi Ðại vương. Ðại vương kham nhẫn như thế nào, hãy trả lời
+12\.− Vậy thưa Đại vương, ở đây, tôi sẽ hỏi Đại vương. Đại vương kham nhẫn như thế nào, hãy trả lời
 như vậy.
 
-13\. Ðại vương nghĩ thế nào, thưa Ðại vương, Ðại vương có người kế toán nào, chưởng ấn nào
+13\. Đại vương nghĩ thế nào, thưa Đại vương, Đại vương có người kế toán nào, chưởng ấn nào
 (muddiko), toán số nào có thể đếm được cát sông Hằng có số hột cát như vậy, có số trăm hột cát như
 vậy, có số ngàn hột cát như vậy, có số trăm ngàn hột cát như vậy?
 
 − Thưa không, thưa Nữ Tôn giả.
 
-14\. − Ðại vương có người kế toán nào, có người chưởng ấn nào, có người toán số nào có thể đong lường
+14\. − Đại vương có người kế toán nào, có người chưởng ấn nào, có người toán số nào có thể đong lường
 được nước của biển lớn có số đấu nước như vậy, có số trăm đấu nước như vậy, có số ngàn đấu nước như
 vậy, có số trăm ngàn đấu nước như vậy?
 
@@ -79,10 +79,10 @@ vậy, có số trăm ngàn đấu nước như vậy?
 
 − Thưa Nữ Tôn giả, vì rằng biển lớn thâm sâu, vô lường, khó dò đến đáy.
 
-15\. − Cũng vậy, thưa Ðại vương, nếu có người muốn định nghĩa Như Lai ngang qua sắc thân (rupeena),
+15\. − Cũng vậy, thưa Đại vương, nếu có người muốn định nghĩa Như Lai ngang qua sắc thân (rupeena),
 nhưng sắc thân ấy, Như Lai đã đoạn tận, cắt đứt tận gốc rễ, làm cho như thân cây ta-la, làm cho không
 thể tái sanh, làm cho không thể sanh khởi trong tương lai; được giải thoát khỏi sự ước lượng của sắc
-thân. Thưa Ðại vương, Như Lai là thâm sâu, vô lường, không thể đến tận đáy, như biển lớn. Nói rằng:
+thân. Thưa Đại vương, Như Lai là thâm sâu, vô lường, không thể đến tận đáy, như biển lớn. Nói rằng:
 "Như Lai có tồn tại sau khi chết", không thể chấp nhận. Nói rằng: "Như Lai không có tồn tại sau khi
 chết", cũng không thể chấp nhận. Nói rằng: "Như Lai có tồn tại và không tồn tại sau khi chết", cũng
 không thể chấp nhận. Nói rằng: "Như Lai không tồn tại và không không tồn tại sau khi chết", cũng
@@ -90,14 +90,14 @@ không thể chấp nhận.
 
 16\. Nếu có người muốn định nghĩa Như Lai ngang qua cảm thọ, nhưng cảm thọ ấy, Thế Tôn đã đoạn
 tận, cắt đứt tận gốc rễ, làm cho như thân cây ta-la, làm cho không thể tái sanh, làm cho không thể sanh
-khởi trong tương lai; được giải thoát khỏi sự ước lượng của cảm thọ. Thưa Ðại vương, Như lai là thâm
+khởi trong tương lai; được giải thoát khỏi sự ước lượng của cảm thọ. Thưa Đại vương, Như lai là thâm
 sâu, vô lường, không thể đến tận đáy, như biển lớn. Nói rằng: "Như Lai có tồn tại sau khi chết", không
 thể chấp nhận... Nói rằng: "Như Lai không tồn tại và không không tồn tại sau khi chết", cũng không thể
 chấp nhận.
 
 17-19. Nếu có người muốn định nghĩa Như Lai qua các tưởng... qua các hành... qua các thức; nhưng
 thức ấy, Như Lai đoạn tận, cắt đứt tận gốc rễ, làm cho như thân cây ta-la, làm cho không thể tái sanh,
-làm cho không thể sanh khởi trong tương lai; được giải thoát khỏi sự ước lượng của thức. Thưa Ðại
+làm cho không thể sanh khởi trong tương lai; được giải thoát khỏi sự ước lượng của thức. Thưa Đại
 vương, Như Lai là thâm sâu, vô lường, không thể đến tận đáy, như biển lớn. Nói rằng: "Như Lai có tồn
 tại sau khi chết", không thể chấp nhận. Nói rằng: "Như Lai không có tồn tại sau khi chết", cũng không
 thể chấp nhận. Nói rằng: "Như Lai có tồn tại và không có tồn tại sau khi chết", cũng không thể chấp
@@ -113,11 +113,11 @@ ngồi xuống một bên.
 
 − Bạch Thế Tôn, Như Lai có tồn tại sau khi chết không?
 
-− Thưa Ðại vương, Ta không trả lời: "Như Lai có tồn tại sau khi chết".
+− Thưa Đại vương, Ta không trả lời: "Như Lai có tồn tại sau khi chết".
 
 23\. Thế là, thưa Thế Tôn, Như Lai không có tồn tại sau khi chết?
 
-− Thưa Ðại vương, Ta cũng không trả lời: "Như Lai không có tồn tại sau khi chết".
+− Thưa Đại vương, Ta cũng không trả lời: "Như Lai không có tồn tại sau khi chết".
 
 24-25.... (Như trên)...
 
@@ -133,7 +133,7 @@ bạch Thế Tôn! Thật là hy hữu, bạch Thế Tôn! Vì rằng giữa Ð�
 văn ngôn với văn ngôn có sự tương đồng, có sự tương hòa, không có sự mâu thuẫn, tức là tối thượng
 văn cú. Bạch Thế Tôn, nay con phải đi, con có nhiều công vụ, nhiều việc phải làm.
 
-− Thưa Ðại vương, nay Ðại vương hãy làm những gì Ðại vương nghĩ là hợp thời.
+− Thưa Đại vương, nay Đại vương hãy làm những gì Đại vương nghĩ là hợp thời.
 
 37\. Rồi vua Pasenadi nước Kosala hoan hỷ, tín thọ lời Thế Tôn nói, từ chỗ ngồi đứng dậy, đảnh lễ Thế
 Tôn, thân bên hữu hướng về Ngài rồi ra đi.
@@ -141,7 +141,7 @@ Tôn, thân bên hữu hướng về Ngài rồi ra đi.
 <!--pg-->
 ### II. Anuràdha. (S.iv380)
 
-1\. Một thời Thế Tôn trú ở Vesàli, tại Ðại Lâm, ở Trùng Các giảng đường.
+1\. Một thời Thế Tôn trú ở Vesàli, tại Đại Lâm, ở Trùng Các giảng đường.
 
 2\. Lúc bấy giờ Tôn giả Anuràdha đang ở một ngôi chòi trong rừng không xa Thế Tôn bao nhiêu.
 

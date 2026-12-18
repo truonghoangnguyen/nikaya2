@@ -236,11 +236,11 @@ Các Tỷ-kheo ấy bị túng quẩn vì hình thức xử phạt này, liền�
 
 *Bậc Ðạo Sư nhận diện tiền thân:*
 
-*– Thời ấy vua cha là Ðại vương Suddhodana (Tịnh Phạn), mẫu hậu là Mahàmàya (Mai-gia) và vương tử Dighàvu chính là Ta.*
+*– Thời ấy vua cha là Đại vương Suddhodana (Tịnh Phạn), mẫu hậu là Mahàmàya (Mai-gia) và vương tử Dighàvu chính là Ta.*
 
 -ooOoo-
 
-### 429. Chuyện Ðại Anh Vũ (Tiền thân Mahàsuka) {#429}
+### 429. Chuyện Đại Anh Vũ (Tiền thân Mahàsuka) {#429}
 
 ***Bất cứ khi nào cây trái sinh…,***
 
@@ -463,21 +463,21 @@ Khi lời nói lời tuỳ hỷ công đức, vua vô cùng đẹp ý hỏi:
 
 – Bạch Tôn giả, ngài sắp đi đâu?
 
-– Tâu Ðại vương, chúng tôi tìm một nơi an cư mùa mưa.
+– Tâu Đại vương, chúng tôi tìm một nơi an cư mùa mưa.
 
 – Thế thì tốt lắm, bạch tôn giả. Vua bảo.
 
-Rồi sau buổi điểm tâm, vua cùng đi với ngài đến ngự viên, truyền dựng am thất ban ngày lẫn banđêm cho ngài ở, chỉ định người giữ ngự viên làm hầu cận của ngài, rồi vua kính chào ngài ra về. Từ đó bậc Ðại Sĩ thường xuyên ăn uống ở cung vua và sống tại nơi ấy suốt mười hai năm liền.
+Rồi sau buổi điểm tâm, vua cùng đi với ngài đến ngự viên, truyền dựng am thất ban ngày lẫn banđêm cho ngài ở, chỉ định người giữ ngự viên làm hầu cận của ngài, rồi vua kính chào ngài ra về. Từ đó bậc Đại Sĩ thường xuyên ăn uống ở cung vua và sống tại nơi ấy suốt mười hai năm liền.
 
 Một hôm, vua đi dẹp loạn ở biên giới, nên đã giao phó hoàng hậu chăm sóc Bồ-tát, và bảo bà:
 
 – Ðừng xao lãng việc phụng sự “Phước điền” của chúng ta.
 
-Từ đó trở về sau, hoàng hậu tự tay phục vụ bậc Ðại Sĩ rất chu đáo.
+Từ đó trở về sau, hoàng hậu tự tay phục vụ bậc Đại Sĩ rất chu đáo.
 
 Một hôm, hoàng hậu đã chuẩn bị thực phẩm của ngài xong, và vì ngài đến muộn, nên bà đi tắm nước hương thơm ngát, choàng chiếc y bằng lụa mỏng manh mềm mại, rồi mở cửa thượng lầu nằm xuống một vương sàng nhỏ để cho gió lùa trên thân thể bà.
 
-Sau đó, Bồ-tát đắp hạ y và thượng y, cầm bình bát, du hành qua không gian đi vào cửa sổ ấy. Khi hoàng hậu vội vàng đứng dậy vì nghe tiếng sột soạt của các tấm y bằng vỏ cây trên thân ngài, chiếc y bằng lụa mỏng rơi khỏi người bà. Một đối tượng lạ thường đập vào mắt bậc Ðại Sĩ. Rồi một dục tưởng đã ẩn trong tâm ngài từ vô lượng kiếp, chợt bừng dậy như một con rắn nằm trong hộp, xua tan thiền lực của ngài.
+Sau đó, Bồ-tát đắp hạ y và thượng y, cầm bình bát, du hành qua không gian đi vào cửa sổ ấy. Khi hoàng hậu vội vàng đứng dậy vì nghe tiếng sột soạt của các tấm y bằng vỏ cây trên thân ngài, chiếc y bằng lụa mỏng rơi khỏi người bà. Một đối tượng lạ thường đập vào mắt bậc Đại Sĩ. Rồi một dục tưởng đã ẩn trong tâm ngài từ vô lượng kiếp, chợt bừng dậy như một con rắn nằm trong hộp, xua tan thiền lực của ngài.
 
 Rồi không đủ khả năng ổn định tư tưởng, ngài đến chụp lấy hoàng hậu bằng đôi tay và hai vị lập tức kéo màn che phủ quanh người. Sau khi đã phạm tà dục với bà, ngài thọ thực và trở về ngự viên. Từ đó về sau, ngày nào ngài cũng đến làm như vậy.
 
@@ -502,7 +502,7 @@ Ngài suy nghĩ: “Nếu ta nói ta không phạm tội lỗi, vị vua này s�
 
 Trong vài trường hợp, một vị Bồ-tát có thể sát sinh, lấy của không cho, phạm tà dục và uống rượu nồng, nhưng vị ấy không được nói dối đi kèm với sự lừa phỉnh vi phạm chân lý của vạn vật. Vì thế ngài ngâm vần kệ thứ hai chỉ nói lên sự thật:
 
-*2. Ta phạm ác hành, hỡi Ðại vương,\
+*2. Ta phạm ác hành, hỡi Đại vương,\
 Ðúng như Ngài đã được nghe rằng\
 Mắc vào tà thuật trong trần thế,\
 Ta đã đi sai lạc bước đường.*
@@ -547,7 +547,7 @@ Mọi mầm tham dục khởi lên đây.*
 
 Nói vậy xong, ngài xin phép vua, rồi sau khi được chấp nhận, ngài về tham am tập trung nhãn lực vào đề tài và nhận định, sau đó bước ra khỏi am, ngồi bắt chéo chân trên không và giảng Chánh pháp cho vua, ngài bảo:
 
-– Tâu Ðại vương, ta đã tạo nên sự chỉ trích của quần chúng vì ta cư trú một nơi mà ta không nên cư trú. Nhưng giờ đây xin Ðại vương hãy tỉnh giác hộ phòng. Còn ta sẽ trở về núi rừng thoát ly mọi ô nhiễm của nữ sắc.
+– Tâu Đại vương, ta đã tạo nên sự chỉ trích của quần chúng vì ta cư trú một nơi mà ta không nên cư trú. Nhưng giờ đây xin Đại vương hãy tỉnh giác hộ phòng. Còn ta sẽ trở về núi rừng thoát ly mọi ô nhiễm của nữ sắc.
 
 Rồi giữa những giọt nước mắt và tiếng than khóc của vua, ngài trở về Tuyết Sơn, rồi không gián đoạn Thiền định, ngài lên cõi Phạm thiên.
 
@@ -750,7 +750,7 @@ Quần thần búng ngón tay biểu lộ hân hoan cực độ và rất nhi�
 
 – Chúng là ai thế?
 
-– Tâu Ðại vương, bất cứ ai thích đều có thể làm kẻ trộm cả. Ðại Vương đã thu hồi báu vật rồi, sao Ðại Vương còn muốn bắt trộm làm gì nữa? Xin Ðại Vương hỏi chuyện ấy.
+– Tâu Đại vương, bất cứ ai thích đều có thể làm kẻ trộm cả. Đại Vương đã thu hồi báu vật rồi, sao Đại Vương còn muốn bắt trộm làm gì nữa? Xin Đại Vương hỏi chuyện ấy.
 
 – Này Hiền hữu, trẫm ban cho khanh mỗi ngày một ngàn đồng tiền, vậy hãy đem bọn trộm đến cho trẫm.
 
@@ -764,7 +764,7 @@ Rồi sau đó ngài kể một chuyện cổ.
 
 **\* Chuyện vũ công Pàtala**
 
-– Tâu Ðại vương, ngày xưa có một vũ công tên là Pàtala sống không xa thành Ba-la-nại, trong một ngôi làng bên bờ sông. Một hôm y vào Ba-la-nại cùng với vợ, và sau khi kiếm tiền được nhờ múa hát, y ăn cơm uống rượu no say vào dịp lễ hội chấm dứt.
+– Tâu Đại vương, ngày xưa có một vũ công tên là Pàtala sống không xa thành Ba-la-nại, trong một ngôi làng bên bờ sông. Một hôm y vào Ba-la-nại cùng với vợ, và sau khi kiếm tiền được nhờ múa hát, y ăn cơm uống rượu no say vào dịp lễ hội chấm dứt.
 
 Trên đường về làng cũ, y đến bờ sông ngồi ngắm dòng nước chảy vừa uống rượu nồng. Trong lúc đang say không biết mình sức yếu, y bảo: “Ta sẽ buộc ống sáo lớn vào cổ và đi xuống sông”. Y dắt vợ trong tay bước dần xuống sông. Nước vào trong các lỗ ống sáo, rồi sức nặng của ống sáo làm y bắt đầu chìm xuống.
 
@@ -794,19 +794,19 @@ Nơi nương tựa đã hoá tai ương!*
 
 Bồ -tát muốn giải thích vần kệ này, bảo:
 
-– Tâu Ðại vương, giống như nước là nơi nương tựa của mỗi con người, cũng vậy là vua chúa đối với dân. Nếu hiểm hoạ phát sinh từ vua chúa, thì còn ai đề phòng được hiểm hoạ ấy nữa? Tâu Ðại vương, đây là một vấn đề bí mật. Tiểu thần vừa kể một câu chuyện mà người hiền trí có thể hiểu được. Xin Ðại vương có thể hiểu nó.
+– Tâu Đại vương, giống như nước là nơi nương tựa của mỗi con người, cũng vậy là vua chúa đối với dân. Nếu hiểm hoạ phát sinh từ vua chúa, thì còn ai đề phòng được hiểm hoạ ấy nữa? Tâu Đại vương, đây là một vấn đề bí mật. Tiểu thần vừa kể một câu chuyện mà người hiền trí có thể hiểu được. Xin Đại vương có thể hiểu nó.
 
 – Này Hiền hữu, trẫm không hiểu chuyện bí mật như thế này đâu. Hãy bắt bọn trộm đến cho trẫm.
 
 Sau đó Bồ-tát nói:
 
-– Tâu Ðại vương, thế thì xin hãy nghe chuyện này và sẽ hiểu.
+– Tâu Đại vương, thế thì xin hãy nghe chuyện này và sẽ hiểu.
 
 Rồi ngài lại kể một chuyện khác.
 
 **\* Chuyện người thợ gốm.**
 
-– Tâu Ðại vương, ngày xưa trong ngôi làng ngoài cổng thành Ba-la-nại, có một người thợ gốm thường tìm đất sét đem về làm đồ gốm, và bao giờ cũng lấy đất sét ở một nơi mà y đào thành một cái hố sâu vào một hang núi.
+– Tâu Đại vương, ngày xưa trong ngôi làng ngoài cổng thành Ba-la-nại, có một người thợ gốm thường tìm đất sét đem về làm đồ gốm, và bao giờ cũng lấy đất sét ở một nơi mà y đào thành một cái hố sâu vào một hang núi.
 
 Bấy giờ, một hôm y đang đào đất sét, một cơn giông bão trái mùa bùng lên làm mưa rơi tầm tã, gây ngập lụt và làm sụp một bên hố khiến y bị vỡ đầu. Y liền ngâm vần kệ, khóc than rên rĩ:
 
@@ -815,22 +815,22 @@ Bấy giờ, một hôm y đang đào đất sét, một cơn giông bão trá
 Ðã làm ta vỡ đầu ra đấy,\
 Chỗ dựa thành tai hoạ bản thân.*
 
-– Tâu Ðại vương, giống như đại địa cầu vốn là nơi nương tựa của loài người, lại làm vỡ đầu chú thợ gốm, cũng vậy, khi vua vốn như là nơi nương tựa của toàn dân, lại đứng lên đóng vai kẻ trộm, thì còn ai có thể đề phòng hiểm hoạ ấy? Tâu Ðại vương, thế Ðại vương có nhận ra tên trộm giả dạng trong câu chuyện này chăng?
+– Tâu Đại vương, giống như đại địa cầu vốn là nơi nương tựa của loài người, lại làm vỡ đầu chú thợ gốm, cũng vậy, khi vua vốn như là nơi nương tựa của toàn dân, lại đứng lên đóng vai kẻ trộm, thì còn ai có thể đề phòng hiểm hoạ ấy? Tâu Đại vương, thế Đại vương có nhận ra tên trộm giả dạng trong câu chuyện này chăng?
 
 – Này Hiền hữu, chúng ta không cần ý nghĩa ẩn kín trong đó. Hãy nói rõ: “Ðây là tên trộm” và bắt nó dẫn đến giao cho trẫm.
 
-Vẫn bảo vệ nhà vua và không nói thành lời: “Chính Ðại vương là tên trộm”, ngài lại kể một chuyện khác.
+Vẫn bảo vệ nhà vua và không nói thành lời: “Chính Đại vương là tên trộm”, ngài lại kể một chuyện khác.
 
 **\* Chuyện ngọn lửa.**
 
-Tâu Ðại vương, ngay chính kinh thành này, có một nhà người kia bị cháy. Y ra lệnh một người khác vào nhà đem tài sản của y ra. Ðến khi chính chủ nhà này vào nhà và đem đồ vật ra thì cánh cửa chợt đóng lại. Y bị khói toả mù mịt không thể tìm đường thoát ra và bị ngọn lửa lên cao hành hạ đau đớn, y ở trong nhà khóc vừa than vừa ngâm vần kệ này:
+Tâu Đại vương, ngay chính kinh thành này, có một nhà người kia bị cháy. Y ra lệnh một người khác vào nhà đem tài sản của y ra. Ðến khi chính chủ nhà này vào nhà và đem đồ vật ra thì cánh cửa chợt đóng lại. Y bị khói toả mù mịt không thể tìm đường thoát ra và bị ngọn lửa lên cao hành hạ đau đớn, y ở trong nhà khóc vừa than vừa ngâm vần kệ này:
 
 *4. Cái vật làm tan vỡ giá băng\
 Và thiêu đốt hạt giống khô cằn,\
 Ðang thiêu huỷ tứ chi ta đó,\
 Chỗ dựa thành tai hoạ khổ thân*.
 
-– Tâu Ðại vương, có một người cũng giống như ngọn lửa, vốn là nơi nương tựa của quần chúng, lại đi ăn trộm một số lớn châu báu. Xin Ðại vương đừng hỏi tiểu thần về tên trộm này nữa.
+– Tâu Đại vương, có một người cũng giống như ngọn lửa, vốn là nơi nương tựa của quần chúng, lại đi ăn trộm một số lớn châu báu. Xin Đại vương đừng hỏi tiểu thần về tên trộm này nữa.
 
 – Này Hiền hữu, cứ đưa tên trộm đến cho trẫm.
 
@@ -838,14 +838,14 @@ Vẫn không nói rõ cho vua chính vua là kẻ trộm, ngài lại kể một
 
 **\* Chuyện bội thực.**
 
-– Tâu Ðại vương, ngày xưa chính tại kinh thành này có một người ăn thái quá nên không thể tiêu hoá thức ăn. Ðau đớn điên cuồng, y ngầm vần kệ than khóc:
+– Tâu Đại vương, ngày xưa chính tại kinh thành này có một người ăn thái quá nên không thể tiêu hoá thức ăn. Ðau đớn điên cuồng, y ngầm vần kệ than khóc:
 
 *5. Thức ăn nuôi sống biết bao người\
 Ðạo sĩ, La-môn giữa đời,\
 Ðã giết chết ta đây trọn vẹn,\
 Nơi nương tựa hoá khổ đau rồi.*
 
-– Tâu Ðại vương, có một người vốn như lúa gạo, là nơi nương tựa của toàn dân, lại ăn trộm tài vật. Khi tài vật đã được thu hồi, tại sao còn hỏi về tên trộm làm gì?
+– Tâu Đại vương, có một người vốn như lúa gạo, là nơi nương tựa của toàn dân, lại ăn trộm tài vật. Khi tài vật đã được thu hồi, tại sao còn hỏi về tên trộm làm gì?
 
 – Này Hiền hữu, nếu khanh có tài thì cố đem tên trộm đến cho trẫm.
 
@@ -853,14 +853,14 @@ Ngài kể một chuyện khác để làm cho vua hiểu.
 
 **\* Chuyện gió thổi.**
 
-– Tâu Ðại vương, ngày xưa ngay chính kinh thành này có ngọn gió thổi lên làm gãy tay chân một người. Y ngâm vần kệ than khóc:
+– Tâu Đại vương, ngày xưa ngay chính kinh thành này có ngọn gió thổi lên làm gãy tay chân một người. Y ngâm vần kệ than khóc:
 
 *6. Những bậc trí nhân vẫn nguyện cầu\
 Gió lành tháng sáu thổi lên mau.\
 Gió nay làm tứ chi ta gãy,\
 Chỗ dựa thành tai hoạ khổ đau!*
 
-– Tâu Ðại vương, như vậy quả thật hiểm nguy phát xuất từ nơi nương tựa của thần. Xin hãy hiểu chuyện này.
+– Tâu Đại vương, như vậy quả thật hiểm nguy phát xuất từ nơi nương tựa của thần. Xin hãy hiểu chuyện này.
 
 – Hiền hữu, hãy đem tên trộm cho trẫm.
 
@@ -868,14 +868,14 @@ Chỗ dựa thành tai hoạ khổ đau!*
 
 **\* Chuyện cành cây**.
 
-– Tâu Ðại vương, ngày xưa trên triền núi Tuyết Sơn có một cây mọc lên chĩa ra nhiều nhánh làm nơi trú ẩn vô số chim muông. Một hôm hai cành cọ xát vào nhau. Khói bốc ra rừ đó và các đốm lửa rơi xuống. Thấy vậy, chim chúa ngâm vần kệ này:
+– Tâu Đại vương, ngày xưa trên triền núi Tuyết Sơn có một cây mọc lên chĩa ra nhiều nhánh làm nơi trú ẩn vô số chim muông. Một hôm hai cành cọ xát vào nhau. Khói bốc ra rừ đó và các đốm lửa rơi xuống. Thấy vậy, chim chúa ngâm vần kệ này:
 
 *7. Lửa phát sinh ra ở ngọn cây\
 Chúng ta an trú bấy lâu nay,\
 Mau lên, giải tán bầy chim nhé,\
 Chỗ dựa thành nơi hiểm hoạ đầy.*
 
-– Tâu Ðại vương, giống như cây kia là nơi nương tựa của chim muông, cũng vậy, vua là nơi nương tựa của thần dân. Nếu vua đóng vai kẻ trộm, thì ai còn đề phòng hiểm hoạ ấy nữa? Xin Ðại vương lưu ý điều này.
+– Tâu Đại vương, giống như cây kia là nơi nương tựa của chim muông, cũng vậy, vua là nơi nương tựa của thần dân. Nếu vua đóng vai kẻ trộm, thì ai còn đề phòng hiểm hoạ ấy nữa? Xin Đại vương lưu ý điều này.
 
 – Này Hiền hữu, cứ đem tên trộm đến cho trẫm.
 
@@ -883,7 +883,7 @@ Sau đó ngài lại kể một chuyện khác nữa:
 
 **\* Chuyện giết mẹ già.**
 
-– Tâu Ðại vương, trong một làng ở Ba-la-nại, về phía tây một nhà quý tộc, có con sông đầy cá sấu hung dữ, gia đình ấy chỉ có một trai. Lúc cha mất, cậu con chăm sóc mẹ già chu đáo.
+– Tâu Đại vương, trong một làng ở Ba-la-nại, về phía tây một nhà quý tộc, có con sông đầy cá sấu hung dữ, gia đình ấy chỉ có một trai. Lúc cha mất, cậu con chăm sóc mẹ già chu đáo.
 
 Dù con trai không muốn, bà mẹ vẫn đem một cô gái quý tộc về làm vợ chàng. Ban đầu, nàng tỏ ra yêu thương mẹ chồng, nhưng về sau dần dần nàng có đủ con trai con gái đông đúc, nàng muốn trừ khử bà đi.
 
@@ -982,7 +982,7 @@ Ngài suy nghĩ: “Ta muốn che chở vua”, rồi ngài lại kể một chu
 
 **\* Chuyện đuổi cha già**
 
-– Tâu Ðại vương, ngày xưa nay trong kinh thành này, một người kia sinh con trai đúng như lời nguyện cầu. Khi đứa con ra đời, người cha vui mừng hớn hở vì ý tưởng có được con trai, nên yêu quí nó lắm.
+– Tâu Đại vương, ngày xưa nay trong kinh thành này, một người kia sinh con trai đúng như lời nguyện cầu. Khi đứa con ra đời, người cha vui mừng hớn hở vì ý tưởng có được con trai, nên yêu quí nó lắm.
 
 Khi đứa trẻ lớn lên, người cha cưới vợ cho con rồi dần dần ông già yếu không làm được việc nữa. Vì thế con ông bảo:
 
@@ -997,13 +997,13 @@ Cũng chẳng hoài công mong đợi kia\
 Lại đuổi ta đi: Nơi trú ẩn\
 Hoá thành tai hoạ khổ thân ta.*
 
-– Tâu đại vương, giống như người cha già phải được đứa con khoẻ mạnh chăm sóc, cũng vậy, là toàn dân phải được vua bảo vệ, giờ đây mối hiểm hoạ lại xuất phát từ vua, người bảo vệ toàn dân. Tâu Ðại vương, xin hãy hiểu từ việc này rằng kẻ trộm là người như vậy như vậy.
+– Tâu đại vương, giống như người cha già phải được đứa con khoẻ mạnh chăm sóc, cũng vậy, là toàn dân phải được vua bảo vệ, giờ đây mối hiểm hoạ lại xuất phát từ vua, người bảo vệ toàn dân. Tâu Đại vương, xin hãy hiểu từ việc này rằng kẻ trộm là người như vậy như vậy.
 
 – Trẫm không hiểu việc này, dù đó là sự thực hay không phải sự thực. Hoặc là ngươi phải mang kẻ trộm đến đây cho trẫm, hoặc chính ngươi là kẻ trộm ấy.
 
 Vua cứ bảo chàng thanh niên như vậy mãi. Vì thế ngài hỏi vua:
 
-– Tâu Ðại vương, Ðại vương thực sự muốn kẻ trộm bị bắt chăng?
+– Tâu Đại vương, Đại vương thực sự muốn kẻ trộm bị bắt chăng?
 
 -Ðúng vậy, Hiền hữu.
 
@@ -1019,7 +1019,7 @@ Khi quần chúng đã tụ tập đầy đủ, ngài vần kệ với họ:
 Tề tựu lắng nghe tất cả rằng:\
 Kìa! Nước lạnh nay đang đang bốc cháy\
 Chốn bình an phát xuất kinh hoàng.\
-Ðại vương, Ðạo sĩ cùng than vãn\
+Đại vương, Ðạo sĩ cùng than vãn\
 Quốc độ bị cường đạo phá tan.\
 Vậy mọi người dân lo tự vệ,\
 Nơi nương tựa bỗng hoá tai nàn.*
@@ -1044,9 +1044,9 @@ Vì thế họ đứng lên với trượng, chùy trong tay đánh vua và v�
 
 ### 433. Chuyện Vị Khổ Hạnh Ca- Diếp Nhiều Lông Tóc (Tiền thân Lomasa Kassapa) {#433}
 
-***Ðại vương sẽ giống hệt Ind-ra…,***
+***Đại vương sẽ giống hệt Ind-ra…,***
 
-*Bậc Ðại Sư kể chuyện này trong lúc trú tại Kỳ Viên về một Tỷ-kheo có tâm thế tục.*
+*Bậc Đại Sư kể chuyện này trong lúc trú tại Kỳ Viên về một Tỷ-kheo có tâm thế tục.*
 
 *Bậc Ðạo Sư hỏi vị ấy có thật ông đang mơ tưởng chuyện thế tục chăng, và khi ông công nhận làđúng như vậy, bậc Ðạo Sư bảo:*
 
@@ -1064,7 +1064,7 @@ Vì hành hạ thân xác, và trở thành vị khổ hạnh khắc nghiệt ca
 
 Nhờ thần lực của một vị Thiên chủ, Ðế Thích vào cung của vua Ba-la-nại lúc nửa đêm và chiếu sáng toàn thể cung thất với hào quang trên thân, vừa đứng trên không trước mặt vua, Thiên chủ vừa thức vua dậy và nói:
 
-– Thưa Ðại vương, dậy đi.
+– Thưa Đại vương, dậy đi.
 
 Vua hỏi:
 
@@ -1074,17 +1074,17 @@ Vua hỏi:
 
 – Ngài đến đây vì duyên cớ gì?
 
-– Thưa Ðại vương, Ðại vương có muốn quyền ngự trị duy nhất toàn cõi Diêm-phù-đề (Ấn Ðộ) này chăng?
+– Thưa Đại vương, Đại vương có muốn quyền ngự trị duy nhất toàn cõi Diêm-phù-đề (Ấn Ðộ) này chăng?
 
 – Dĩ nhiên trẫm muốn.
 
 Nghe thế thiên chủ bảo:
 
-– Vậy hãy đưa Lomasa Kassapa về đây và ra lệnh cho vị ấy làm lễ tế đàn bằng cách giết thú vật, rồi Ðại vương sẽ trở thành vĩ đại như Thiên chủ Sakka (tức Indra), thoát khỏi già chết, và cầm quyền khắp cõi Diêm- phù-đề.
+– Vậy hãy đưa Lomasa Kassapa về đây và ra lệnh cho vị ấy làm lễ tế đàn bằng cách giết thú vật, rồi Đại vương sẽ trở thành vĩ đại như Thiên chủ Sakka (tức Indra), thoát khỏi già chết, và cầm quyền khắp cõi Diêm- phù-đề.
 
 Rồi ngài ngâm vần kệ đầu:
 
-*1. Ðại vương sẽ giống hệt Ind-ra,\
+*1. Đại vương sẽ giống hệt Ind-ra,\
 Sẽ chẳng chết đi, cũng chẳng già,\
 Ví thử Kas-sa-pa nhận lệnh\
 Tế đàn sinh vật tại cung vua.*
@@ -1097,11 +1097,11 @@ Rồi ngài biến mất.
 
 Hôm sau, vua triệu vị quốc sư tên Sayha đến bảo:
 
-– Này Tôn giả, xin đến gặp thân hữu Lomasa Kasaspa của trẫm và nhân danh trẫm nói với người như vầy: “Nếu Ðại vương khuyến dụ được ngài làm lễ hiến tế sinh vật, đại vương sẽ trở thành vị chúa độc nhất ở toàn cõi Diêm-phù-đề và sau đó ban ngài nhiều vùng lãnh thổ như ý ngài muốn. Vậy xin ngài cùng đi với tôi về làm lễ tế đàn”.
+– Này Tôn giả, xin đến gặp thân hữu Lomasa Kasaspa của trẫm và nhân danh trẫm nói với người như vầy: “Nếu Đại vương khuyến dụ được ngài làm lễ hiến tế sinh vật, đại vương sẽ trở thành vị chúa độc nhất ở toàn cõi Diêm-phù-đề và sau đó ban ngài nhiều vùng lãnh thổ như ý ngài muốn. Vậy xin ngài cùng đi với tôi về làm lễ tế đàn”.
 
 Vị ấy đáp:
 
-– Tâu Ðại vương, xin vâng.
+– Tâu Đại vương, xin vâng.
 
 Sau đó dùng trống lệnh truyền tìm chỗ vị khổ hạnh cư trú, và khi có người kiểm lâm bảo: “Tiểu thần biết”, Sayha liền đi theo sự hướng dẫn của y cùng một đoàn tuỳ tùng đông đảo, đến kính lễ vị hiền nhân và vừa cung kính ngồi một bên, vừa trình thông điệp của vua. Vị hiền nhân liền bảo:
 
@@ -1131,11 +1131,11 @@ Nhờ hành động ác độc như vầy.*
 
 Sau khi nghe ngài nói, vị quốc sư ra về trình vua. Vua suy nghĩ: “Nếu vị ấy không chịu đến đây thì ta làm gì được?”, rồi ngồi im lặng. Nhưng nửa đêm, Thiên chủ Sakka lại đến đứng trên không và bảo:
 
-– Thưa Ðại vương, tại sao Ðại vương không truyền gọi ẩn sĩ Lomasa Kassapa về và ra lệnh vị ấy làm lễ hiến tế súc vật?
+– Thưa Đại vương, tại sao Đại vương không truyền gọi ẩn sĩ Lomasa Kassapa về và ra lệnh vị ấy làm lễ hiến tế súc vật?
 
 – Khi được lệnh truyền gọi, vị ấy đã từ chối về đây.
 
-– Thưa Ðại vương, hãy trang điểm cho công chúa Candavatì (Nguyệt Nương), ái nữ của Ðại vương, và nhờ chính tay Sayha đưa nàng đi và bảo vị ấy: “Nếu Tôn giả muốn về dâng tế lễ, Chúa thượng sẽ ban thưởng công nương này làm vợ ngài”. Rõ ràng vị ấy sẽ sinh lòng say mê công chúa và về đây.
+– Thưa Đại vương, hãy trang điểm cho công chúa Candavatì (Nguyệt Nương), ái nữ của Đại vương, và nhờ chính tay Sayha đưa nàng đi và bảo vị ấy: “Nếu Tôn giả muốn về dâng tế lễ, Chúa thượng sẽ ban thưởng công nương này làm vợ ngài”. Rõ ràng vị ấy sẽ sinh lòng say mê công chúa và về đây.
 
 Vua sẵn sàng chấp thuận và hôm sau nhờ chính tay Sayha đưa công chúa đi. Sayha đem công chúa đến đó, và sau lời chào hỏi thông thường cùng ca ngợi vị hiền giả, vị quốc sư bảo đưa đến trình diện với ngài nàng công chúa diễm lệ khả ái như tiên nữ cung kính đứng xa xa.
 
@@ -1196,7 +1196,7 @@ Sau đó vua phán:
 
 Nghe thế, ẩn sĩ Kassapa đáp:
 
--Tâu Ðại vương, ta không muốn tội ác này tràn ngập tâm ta.
+-Tâu Đại vương, ta không muốn tội ác này tràn ngập tâm ta.
 
 Rồi ngâm vần kệ kết thúc:
 
@@ -1430,7 +1430,7 @@ Sau đó phụ thân chàng lại khuyến giáo nhiều hơn nữa và dạy c
 
 Ngày xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-tát từ bỏ tham dục lạc thế gian, vào vùng Tuyết Sơn theo đời tu tập, ngài ở đó sống bằng quả rừng và phát triển các Thắng trí cùng các Thiền chứng.
 
-Không xa thảo am của ngài, có một ác quỷ Asura (A-tu-la). Thỉnh thoảng nó đến gần bậc Ðại Sĩ và nghe Pháp, nhưng vẫn đứng trong rừng trên xa lộ, nơi có nhiều người tu tập, nó bắt họ và ăn thịt.
+Không xa thảo am của ngài, có một ác quỷ Asura (A-tu-la). Thỉnh thoảng nó đến gần bậc Đại Sĩ và nghe Pháp, nhưng vẫn đứng trong rừng trên xa lộ, nơi có nhiều người tu tập, nó bắt họ và ăn thịt.
 
 Thời ấy có một nữ nhân quý tộc ở quốc độ Kàsi, cực kỳ diễm lệ, sống ở một làng biên địa. Một hôm nàng đi thăm cha mẹ và khi trở về, ác quỷ này thấy bọn người theo hộ tống nàng liền hoá hình khủng khiếp nhảy vào họ. Bọn người này đánh rơi khí giới cầm trong tay và chạy trốn. Ác quỷ thấy giai nhân ngồi trên xe ngựa, đâm ra say mê nàng, liền đem nàng về làm vợ.
 
@@ -1492,7 +1492,7 @@ Trang điểm vòng hoa thật đẹp xinh\
 Như thế cô dâu cùng chú rể\
 Và- yu Tử nọ hưởng men tình!*
 
-Chiếc hộp vừa được mở ra thì vị tà thuật sư niệm thần chú, vừa chụp thanh kiếm vừa vụt lên không. Khi thấy vậy, ác quỷ Asura hài lòng vì bậc Ðại Sĩ đến độ nó ngâm các vần kệ được gợi cảm hứng cốt để ca tụng ngài:
+Chiếc hộp vừa được mở ra thì vị tà thuật sư niệm thần chú, vừa chụp thanh kiếm vừa vụt lên không. Khi thấy vậy, ác quỷ Asura hài lòng vì bậc Đại Sĩ đến độ nó ngâm các vần kệ được gợi cảm hứng cốt để ca tụng ngài:
 
 *5. Thánh giả nhãn quang thấy rõ ràng\
 Ðắm chìm hạ liệt bọn nam nhân,\
@@ -1527,7 +1527,7 @@ Sống đầy hạnh phúc thoát sầu bi,\
 Thấy niềm cực lạc trong cô tịch,\
 Xa lánh hồng nhan phản bội kia!*
 
-Cùng với những lời này, ác quỷ quì xuống chân bậc Ðại Sĩ, vừa tán thán ngài, vừa nói:
+Cùng với những lời này, ác quỷ quì xuống chân bậc Đại Sĩ, vừa tán thán ngài, vừa nói:
 
 – Bạch Thánh giả, con đã được ngài cứu mạng. Vì nữ nhân độc ác kia, con suýt bị tà thuật sư giết chết.
 

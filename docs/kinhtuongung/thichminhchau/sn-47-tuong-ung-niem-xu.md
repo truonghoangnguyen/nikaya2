@@ -3,7 +3,7 @@
 <!--pg-->
 ## I. Phẩm Ambapàli
 
-### 1. I. Ambapàli (Tạp 24,20, Ðại 2,174a) (S.v,141)
+### 1. I. Ambapàli (Tạp 24,20, Đại 2,174a) (S.v,141)
 Như vầy tôi nghe.
 
 Một thời Thế Tôn trú ở Vesàli, tại rừng Ambapàli.
@@ -27,7 +27,7 @@ xứ.
 6\. Thế Tôn thuyết như vậy. Các Tỷ-kheo ấy hoan hỷ tín thọ lời Thế Tôn nói.
 
 <!--pg-->
-### 2. II. Chánh Niệm (Tạp 24,6-7, Ðại 2,171b) (S.v,142)
+### 2. II. Chánh Niệm (Tạp 24,6-7, Đại 2,171b) (S.v,142)
 
 1\. Một thời Thế Tôn ở Vesàli, tại rừng Ambapàli.
 
@@ -50,7 +50,7 @@ Tỷ-kheo, là Tỷ-kheo tỉnh giác.
 6\. Này các Tỷ-kheo, Tỷ-kheo hãy chánh niệm, tỉnh giác. Ðây là lời giáo giới của Ta cho các Ông.
 
 <!--pg-->
-### 3. III. Tỷ Kheo (Tạp 24,37, Ðại 2,176A) (S.v,142)
+### 3. III. Tỷ Kheo (Tạp 24,37, Đại 2,176A) (S.v,142)
 
 1\. Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika.
 
@@ -94,7 +94,7 @@ trạng thái này nữa".
 8\. Tỷ-kheo ấy trở thành một vị A-la-hán nữa.
 
 <!--pg-->
-### 4. IV. Sàlà (Tạp 24,29, Ðại 2,173c) (S.v,144)
+### 4. IV. Sàlà (Tạp 24,29, Đại 2,173c) (S.v,144)
 
 1\. Như vầy tôi nghe.
 
@@ -132,7 +132,7 @@ những vị ấy, này các Tỷ-kheo, cần phải được khích lệ, cần
 tu tập bốn niệm xứ này.
 
 <!--pg-->
-### 5. V. Một Ðống Thiện (Tạp 24,28, Ðại 2,171b) (S.v,145)
+### 5. V. Một Ðống Thiện (Tạp 24,28, Đại 2,171b) (S.v,145)
 
 1-2. Tại Sàvatthi. Ở đấy, Thế Tôn nói như sau:
 
@@ -153,7 +153,7 @@ niệm xứ, người ấy nói một cách chơn chánh. Toàn bộ đống thi
 xứ.
 
 <!--pg-->
-### 6. VI. Con Chim Ưng (Sakunagghi) (Tạp 24,15, Ðại 2,172c) (S.v,146)
+### 6. VI. Con Chim Ưng (Sakunagghi) (Tạp 24,15, Đại 2,172c) (S.v,146)
 
 1-2....
 
@@ -210,7 +210,7 @@ nhiệt tâm, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời. N
 mình, chỗ cảnh giới của cha mẹ mình.
 
 <!--pg-->
-### 7. VII. Con Vượn (Tạp 24,18, Ðại 2,173b) (S.v,148)
+### 7. VII. Con Vượn (Tạp 24,18, Đại 2,173b) (S.v,148)
 
 1-2....
 
@@ -256,7 +256,7 @@ pháp, nhiệt tâm, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đ
 của Tỷ-kheo, chỗ cảnh giới của cha mẹ mình.
 
 <!--pg-->
-### 8. VIII. Người Ðầu Bếp (Tạp 24,14, Ðại 2,172b) (S.v,149)
+### 8. VIII. Người Ðầu Bếp (Tạp 24,14, Đại 2,172b) (S.v,149)
 
 **I.**
 
@@ -324,7 +324,7 @@ chứng được chánh niệm tỉnh giác. Vì sao? Vì rằng, này các Tỷ
 léo ấy, học được tướng tâm của mình.
 
 <!--pg-->
-### 9. IX. Bệnh (Trường 2, Ðại 1,15ab) (S.v,152)
+### 9. IX. Bệnh (Trường 2, Đại 1,15ab) (S.v,152)
 
 1\. Như vầy tôi nghe.
 
@@ -391,7 +391,7 @@ Chánh pháp làm chỗ nương tựa, không nương tựa vào một gì khác
 vị tối thượng trong hàng Tỷ-kheo của Ta, nếu những vị ấy tha thiết học hỏi.
 
 <!--pg-->
-### 10. X. Trú Xứ Tỷ KheoNi (Tạp 24,13, Ðại 2,172,172a) (S.v,154)
+### 10. X. Trú Xứ Tỷ KheoNi (Tạp 24,13, Đại 2,172,172a) (S.v,154)
 
 1\. Tại Sàvatthi...
 
@@ -404,7 +404,7 @@ một bên. Ngồi một bên, các Tỷ-kheo-ni ấy thưa với Tôn giả Ana
 3\. − Ở đây, bạch Thượng tọa Ananda, một số đông Tỷ-kheo-ni sống khéo an trú tâm trên bốn niệm xứ,
 đạt được sự rõ biết (sampajànanti) quảng đại, trước sau thù thắng.
 
-− Như vậy là phải, này các Ðại tỷ! Như vậy là phải, này các Ðại tỷ! Này các Ðại tỷ, Tỷ-kheo hay Tỷ-kheo-ni nào sống với tâm khéo an trú trong bốn niệm xứ, vị ấy được chờ đợi sẽ đạt được sự rõ biết
+− Như vậy là phải, này các Đại tỷ! Như vậy là phải, này các Đại tỷ! Này các Đại tỷ, Tỷ-kheo hay Tỷ-kheo-ni nào sống với tâm khéo an trú trong bốn niệm xứ, vị ấy được chờ đợi sẽ đạt được sự rõ biết
 quảng đại, trước sau thù thắng.
 
 4\. Rồi Tôn giả Ananda với bài pháp thoại, sau khi tuyên thuyết cho các Tỷ-kheo-ni ấy, khích lệ, làm cho
@@ -418,7 +418,7 @@ bạch Thế Tôn:
 đến, con ngồi trên chỗ đã soạn sẵn. Rồi, bạch Thế Tôn, một số đông Tỷ-kheo-ni đi đến con, sau khi đến,
 đảnh lễ con rồi ngồi xuống một bên. Ngồi một bên, bạch Thế Tôn, các Tỷ-kheo-ni ấy thưa với con: "Ở
 đây, bạch Thượng tọa Ananda, một số đông Tỷ-kheo-ni sống khéo an trú tâm trên bốn niệm xứ, đạt
-được sự rõ biết quảng đại, trước sau thù thắng". Khi được nói vậy, bạch Thế Tôn, con nói với các Tỷ-kheo-ni ấy: "Như vậy là phải, này các Ðại tỷ! Như vậy là phải, này các Ðại tỷ! này các Ðại tỷ, Tỷ-kheo
+được sự rõ biết quảng đại, trước sau thù thắng". Khi được nói vậy, bạch Thế Tôn, con nói với các Tỷ-kheo-ni ấy: "Như vậy là phải, này các Đại tỷ! Như vậy là phải, này các Đại tỷ! này các Đại tỷ, Tỷ-kheo
 hay Tỷ-kheo-ni nào sống với tâm khéo an trú trong bốn niệm xứ, vị ấy được chờ đợi sẽ đạt được sự rõ
 biết quảng đại, trước sau thù thắng".
 
@@ -481,13 +481,13 @@ giới của Ta cho các Ông.
 <!--pg-->
 ## II. Phẩm Nàlanda
 
-### 11. I. Ðại Nhân (Tạp 24,12, Ðại 2,172a) (S.v,158)
+### 11. I. Đại Nhân (Tạp 24,12, Đại 2,172a) (S.v,158)
 
 1\. Nhân duyên ở Sàvatthi.
 
 2\. Rồi Tôn giả Sàriputta đi đến Thế Tôn... Ngồi một bên, Tôn giả Sàriputta bạch Thế Tôn:
 
-3\. − "Ðại nhân, đại nhân", bạch Thế Tôn, được nói đến như vậy. Cho đến như thế nào, bạch Thế Tôn,
+3\. − "Đại nhân, đại nhân", bạch Thế Tôn, được nói đến như vậy. Cho đến như thế nào, bạch Thế Tôn,
 được gọi là đại nhân?
 
 − Với tâm giải thoát, này Sàriputta, Ta gọi là đại nhân. Không có tâm giải thoát, Ta không gọi là đại
@@ -503,7 +503,7 @@ pháp, tâm được ly tham, được giải thoát khỏi các lậu hoặc, k
 có tâm giải thoát, Ta không gọi là đại nhân.
 
 <!--pg-->
-### 12. II. Nàlanda (Tạp 18,9 Ðại 2,130c) (S.v,159)
+### 12. II. Nàlanda (Tạp 18,9 Đại 2,130c) (S.v,159)
 
 1\. Một thời, Thế Tôn trú ở Nàlanda, tại rừng Pavàrikamba.
 
@@ -572,7 +572,7 @@ nghi ngờ, hay những do dự đối với Như Lai sau khi nghe pháp thoại
 của họ đối với Như Lai sẽ trừ diệt.
 
 <!--pg-->
-### 13. III. Cunda (Tạp 24,39, Ðại 2,176b) (S.v,161)
+### 13. III. Cunda (Tạp 24,39, Đại 2,176b) (S.v,161)
 
 1\. Một thời Thế Tôn trú ở Sàvatthi, tại Thắng Lâm, khu vườn của ông Cấp Cô Ðộc.
 
@@ -641,7 +641,7 @@ Chánh pháp làm chỗ nương tựa, không nương tựa một điều gì kh
 vị tối thượng trong hàng Tỷ-kheo của Ta, nếu những vị ấy tha thiết học hỏi.
 
 <!--pg-->
-### 14. IV. Celam (Tạp 24, 40, Ðại 2,177a) (S.v,163)
+### 14. IV. Celam (Tạp 24, 40, Đại 2,177a) (S.v,163)
 
 1\. Một thời Thế Tôn trú giữa dân chúng Vajjii, tại Ukkacelà, trên bờ sông Hằng, với đại chúng Tỷ-kheo,
 sau khi Tôn giả Sàriputta và Tôn giả Moggalàna mệnh chung không bao lâu.
@@ -679,7 +679,7 @@ kiện như vậy không thể xảy ra.
 9\. Này các Tỷ-kheo, những ai hiện nay, hay sau khi Ta diệt độ... nếu những vị ấy thiết tha học hỏi.
 
 <!--pg-->
-### 15. V. Bàhiya, hay Bàhika (Tạp 24,24, Ðại 2,175a) (S.v,165)
+### 15. V. Bàhiya, hay Bàhika (Tạp 24,24, Đại 2,175a) (S.v,165)
 
 1\. Nhân duyên ở Sàvatthi.
 
@@ -712,7 +712,7 @@ lui trạng thái này nữa".
 7\. Rồi Tôn giả Bàhiya trở thành một vị A-la-hán nữa.
 
 <!--pg-->
-### 16. VI. Uttiya (Tạp 24,22, Ðại 2,174c) (S.v,166)
+### 16. VI. Uttiya (Tạp 24,22, Đại 2,174c) (S.v,166)
 
 1\. Nhân duyên ở Sàvatthi.
 
@@ -723,7 +723,7 @@ lui trạng thái này nữa".
 5-7. Rồi Tôn giả Uttiya trở thành một vị A-la-hán nữa.
 
 <!--pg-->
-### 17. VII. Bậc Thánh (Tạp 24,23, Ðại 2,176a) (S.v,166)
+### 17. VII. Bậc Thánh (Tạp 24,23, Đại 2,176a) (S.v,166)
 
 1\. Ở Sàvatthi...
 
@@ -738,7 +738,7 @@ nhiệt tâm, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời.
 dẫn những ai thực hành theo, đưa đến chơn chánh đoạn tận khổ đau.
 
 <!--pg-->
-### 18. VIII. Phạm Thiên (Tạp 44,12, Ðại 2,322a; 24.3,171a; 410b; 494a) (S.v,167)
+### 18. VIII. Phạm Thiên (Tạp 44,12, Đại 2,322a; 24.3,171a; 410b; 494a) (S.v,167)
 
 1\. Một thời Thế Tôn trú ở Uruvelà, trên bờ sông Neranjarà,tại cây bàng ajapàla, sau khi mới giác ngộ.
 
@@ -777,7 +777,7 @@ _Tương lai sẽ vượt qua,_\
 _Nay vượt khỏi bộc lưu._
 
 <!--pg-->
-### 19. IX. Sedaka, hay Ekantaka (Tạp 24,17, Ðại 2,173b) (S.v,168)
+### 19. IX. Sedaka, hay Ekantaka (Tạp 24,17, Đại 2,173b) (S.v,168)
 
 1\. Một thời Thế Tôn trú ở giữa dân chúng Sumbha, tại Desakà, một thị trấn của dân chúng Sumbhà.
 
@@ -816,7 +816,7 @@ sẽ hộ trì người khác", tức là niệm xứ cần phải thực hành.
 hộ trì người khác. Trong khi hộ trì người khác, là hộ trì cho mình.
 
 <!--pg-->
-### 20. X. Quốc Ðộ (hay Ekantaka) (Tạp 24,21, Ðại 2,174b) (S.v,169)
+### 20. X. Quốc Ðộ (hay Ekantaka) (Tạp 24,21, Đại 2,174b) (S.v,169)
 
 1\. Như vầy tôi nghe.
 
@@ -845,7 +845,7 @@ tập, làm cho khéo có hiệu năng (susamàraddhà)". Như vậy, này các 
 <!--pg-->
 ## III. Phẩm Giới Trú
 
-### 21. I. Giới (Tạp 24,27, Ðại 2,175b) (S.v,171)
+### 21. I. Giới (Tạp 24,27, Đại 2,175b) (S.v,171)
 
 1\. Như vầy tôi nghe.
 
@@ -874,7 +874,7 @@ nhiệt tâm, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời. N
 được Thế Tôn nói đến, những thiện giới này, chính do tu tập bốn niệm xứ đưa lại, như Thế Tôn đã nói.
 
 <!--pg-->
-### 22. II. Trú (Tạp 24,29, Ðại 2,173c) (S.v,172)
+### 22. II. Trú (Tạp 24,29, Đại 2,173c) (S.v,172)
 
 1\. Nhân duyên ở Sàvatthi.
 
@@ -904,7 +904,7 @@ do làm cho sung mãn bốn niệm xứ này, này Hiền giả, khi Như Lai nh
 tại lâu dài.
 
 <!--pg-->
-### 23. III. Tổn Giảm (Parihànam) (Tạp 24,28, Ðại 2,175b) (S.v,173)
+### 23. III. Tổn Giảm (Parihànam) (Tạp 24,28, Đại 2,175b) (S.v,173)
 
 1-2. Trú tại Pàtaliputta, tại khu vườn Kukkuta...
 
@@ -914,7 +914,7 @@ duyên gì, này Hiền giả Ananda, khiến cho Diệu pháp không bị tổn
 ... (giống như kinh trước, chỉ thay đổi câu hỏi và câu trả lời).
 
 <!--pg-->
-### 24. IV. Thanh Tịnh (Tạp 24,2, Ðại 2,171a) (S.v,173)
+### 24. IV. Thanh Tịnh (Tạp 24,2, Đại 2,171a) (S.v,173)
 
 1\. Nhân duyên ở Sàvatthi.
 
@@ -946,7 +946,7 @@ tồn tại lâu dài? Do nhân gì, do duyên gì, thưa Tôn giả Gotama, khi
 − Thật vi diệu thay, thưa Tôn giả Gotama!... từ nay cho đến mạng chung, con trọn đời quy ngưỡng.
 
 <!--pg-->
-### 26. VI. Một Phần (Tạp 24,26, Ðại 2,175a) (S.v,174)
+### 26. VI. Một Phần (Tạp 24,26, Đại 2,175a) (S.v,174)
 
 1\. Một thời Tôn giả Sàriputta, Tôn giả Mahà Moggalàna và Tôn giả Anuruddha trú ở Sàketa, tại rừng
 Kantakii.
@@ -994,7 +994,7 @@ Hiền giả, tôi đạt được đại thắng trí).
 5\. Và thưa Hiền giả, do tu tập, làm cho sung mãn bốn niệm xứ này, tôi thắng tri được ngàn thế giới.
 
 <!--pg-->
-### 29. IX. Sirivaddha (Tạp 37,13, Ðại 2,270b) (S.v,176)
+### 29. IX. Sirivaddha (Tạp 37,13, Đại 2,270b) (S.v,176)
 
 1\. Một thời Tôn giả Ananda trú ở Vương Xá, tại Trúc Lâm, chỗ nuôi dưỡng các con sóc.
 
@@ -1047,7 +1047,7 @@ mà không được đoạn tận ở nơi con.
 Gia chủ đã tuyên bố về quả Bất lai.
 
 <!--pg-->
-### 30. X. Mànadinna (Tạp 37,16, Ðại 2,270c) (S.v,178)
+### 30. X. Mànadinna (Tạp 37,16, Đại 2,270c) (S.v,178)
 
 1\. Nhân duyên giống như trên.
 
@@ -1087,7 +1087,7 @@ pháp đã được tu tập này, này các Tỷ-kheo, đối với các pháp 
 sanh, trí sanh, minh sanh, quang sanh.
 
 <!--pg-->
-### 32. II. Ly Tham (Tạp 24,34, Ðại 2,276a) (S.v,179)
+### 32. II. Ly Tham (Tạp 24,34, Đại 2,276a) (S.v,179)
 
 1-2. Tại Sàvatthi...
 
@@ -1193,7 +1193,7 @@ phục tham ưu ở đời. Do vị ấy trú, quán thân trên thân, thân đ
 được bất tử... (Cũng vậy, đối với thọ, đối với tâm, đối với pháp).
 
 <!--pg-->
-### 39. IX. Tu Tập (Tạp 24,2, Ðại 2,171a) (S.v,182)
+### 39. IX. Tu Tập (Tạp 24,2, Đại 2,171a) (S.v,182)
 
 1\....
 
@@ -1235,7 +1235,7 @@ ngành, tức là chánh tri kiến... chánh định. Này các Tỷ-kheo, đâ
 <!--pg-->
 ## V. Phẩm Bất Tử
 
-### 41. I. Bất Tử (Tạp 24,4 Ðại 2,171a) (S.v,184)
+### 41. I. Bất Tử (Tạp 24,4 Đại 2,171a) (S.v,184)
 
 1\. Tại Sàvatthi...
 
@@ -1250,7 +1250,7 @@ pháp, nhiệt tâm, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đ
 tử.
 
 <!--pg-->
-### 42. II. Tập Khởi (Tạp 24,5, Ðại 2,171a) (S.v,184)
+### 42. II. Tập Khởi (Tạp 24,5, Đại 2,171a) (S.v,184)
 
 1\.. ..
 
@@ -1324,7 +1324,7 @@ Như vậy, này các Tỷ-kheo, là Tỷ-kheo chánh niệm.
 4\. Này các Tỷ-kheo, Tỷ-kheo hãy trú chánh niệm. Ðây là lời giáo giới của Ta cho các Ông.
 
 <!--pg-->
-### 45. V. Ðống Thiện (Tạp 24. 8, Ðại 2,171b) (S.v,186)
+### 45. V. Ðống Thiện (Tạp 24. 8, Đại 2,171b) (S.v,186)
 
 1\....
 
@@ -1371,7 +1371,7 @@ giảm.
 9\. Rồi Tỷ-kheo ấy trở thành một vị A-la-hán nữa.
 
 <!--pg-->
-### 47. VII. Ác Hành (Tạp 24,11, Ðại 2,172a) (S.v,188)
+### 47. VII. Ác Hành (Tạp 24,11, Đại 2,172a) (S.v,188)
 
 1\....
 

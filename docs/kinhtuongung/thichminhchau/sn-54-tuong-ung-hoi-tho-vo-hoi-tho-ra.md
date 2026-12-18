@@ -290,7 +290,7 @@ mạng". Khi thân hoại mạng chung, vị ấy rõ biết: "Ở đây, tất 
 
 1\. Như vầy tôi nghe.
 
-Một thời, Thế Tôn ở giữa dân chúng Vesàli, tại Ðại Lâm, ngôi nhà có nóc nhọn.
+Một thời, Thế Tôn ở giữa dân chúng Vesàli, tại Đại Lâm, ngôi nhà có nóc nhọn.
 
 2\. Lúc bấy giờ Thế Tôn dùng nhiều phương tiện giảng về bất tịnh, nêu rõ về bất tịnh, tán thán sự tu tập
 bất tịnh.

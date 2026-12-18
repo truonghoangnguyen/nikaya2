@@ -8,7 +8,7 @@ title: Trưởng Lão Tăng Kệ - Chương 21 – Phẩm Bẩy Mươi Kệ
 
 -ooOoo-
 
-### **Phẩm Bảy Mươi Mốt Kệ (Ðại Tập)**
+### **Phẩm Bảy Mươi Mốt Kệ (Đại Tập)**
 
 ### **(CCLXIV) Vangìsa (Thera. 109)** {#264}
 
@@ -216,7 +216,7 @@ Bậc Thánh đoạn kiết phược,\
 Vô phiền, dứt tái sanh.
 
 1235. Như vua chuyển luân vương\
-Ðại thần hầu xung quanh,\
+Đại thần hầu xung quanh,\
 Du hành khắp bốn phương,\
 Ðất này đến hải biên.
 
@@ -257,7 +257,7 @@ Mưa móc ban đệ tử.
 
 1241. Con từ nghỉ trưa đến,\
 Muốn yết kiến Ðạo Sư,\
-Ôi bậc Ðại anh hùng,\
+Ôi bậc Đại anh hùng,\
 Con là đệ tử Ngài,\
 Con tên Vangìsa,\
 Ðảnh lễ dưới chân Ngài.
@@ -320,7 +320,7 @@ Sống viễn ly liên tục.
 Tất cả ngài chứng được,\
 Nhờ tu học tinh tấn.
 
-1248. Ðại uy lực ba minh,\
+1248. Đại uy lực ba minh,\
 Thiện xảo tâm tư người,\
 Phật tử Kondannà\
 Ðảnh lễ chân Ðạo Sư.
@@ -336,7 +336,7 @@ Các đệ tử hầu hạ,\
 Bậc Thánh giả Mâu-ni,\
 Ðã vượt qua đau khổ.
 
-1250. Ðại thần lực Mục-liên,\
+1250. Đại thần lực Mục-liên,\
 Quán tâm các vị ấy\
 Biết họ được giải thoát\
 Không còn có sanh y.
@@ -356,7 +356,7 @@ Mây mù được quét sạch,\
 Chói sáng như mặt trời,\
 Thanh tịnh không cấu uế,\
 Cũng vậy Ngài thật là,\
-Ðại Mâu-ni Hiền thánh,\
+Đại Mâu-ni Hiền thánh,\
 Danh xưng ngài sáng chói,\
 Vượt qua mọi thế giới.
 
@@ -411,7 +411,7 @@ Lời Phật dạy làm xong.
 Trong các pháp phân tích,\
 Pháp tối thượng, ta đến.
 
-1262. Ðại thắng trí tuyệt đích,\
+1262. Đại thắng trí tuyệt đích,\
 Thế giới được thanh tịnh,\
 Ðạt Ba minh, thần lực,\
 Thiện xảo biết tâm người.
@@ -562,7 +562,7 @@ Thế lực thật khó vượt.
 Con đảnh lễ kính Ngài!\
 Con đảnh lễ con Ngài!\
 Bậc tối thượng hai chân\
-Bậc Hậu duệ, Ðại hùng!\
+Bậc Hậu duệ, Đại hùng!\
 Bậc Long tượng đích tôn.
 
 Như vậy, Tôn giả Vangìsa nói lên những câu kệ của mình.

@@ -25,7 +25,7 @@ Có làng đất rộng rãi,\
 Với tài sản thâu thập,\
 Tổ chức tế đàn lớn.
 
-979. Ðại tế đàn lễ xong, {#979}\
+979. Đại tế đàn lễ xong, {#979}\
 Vị ấy trở về am,\
 Trong khi bước vào am,\
 Một Phạm-chí khác đến.
@@ -192,7 +192,7 @@ Bàvarim:
 1000. Trong những kệ bùa chú, {#1000}\
 Ðược truyền lại đến nay,\
 Có nói đến tướng tốt,\
-Của một bậc Ðại nhân,\
+Của một bậc Đại nhân,\
 Có nói ba mươi hai,\
 Trọn đủ, được liên tục.
 
@@ -665,7 +665,7 @@ Vượt tham ái ở đời.
 
 Mettagu:
 
-1054. Thưa bậc Ðại ẩn sĩ, {#1054}\
+1054. Thưa bậc Đại ẩn sĩ, {#1054}\
 Con hết sức hoan hỷ,\
 Chánh pháp vô thượng ấy,\
 Sau khi biết pháp ấy,\
@@ -695,7 +695,7 @@ Hãy từ bỏ đau khổ.
 Mettagu:
 
 1057. Con cảm thấy hoan hỉ, {#1057}\
-Lời nói bậc Ðại sĩ;\
+Lời nói bậc Đại sĩ;\
 Ðoạn tận được sanh y,\
 Ðược Ngài khéo tuyên thuyết.\
 Chắc chắn đức Thế Tôn,\
@@ -741,7 +741,7 @@ Dhotaka:
 Con xin hỏi Thế Tôn,\
 Mong Ngài trả lời cho,\
 Con chờ đợi lời Ngài,\
-Kính thưa bậc Ðại sĩ,\
+Kính thưa bậc Đại sĩ,\
 Nghe lời Ngài tuyên bố,\
 Chúng con sẽ tự mình,\
 Học tập giới Niết-bàn.
@@ -803,7 +803,7 @@ Vượt tham ái ở đời.
 Dhotaka:
 
 1067. Con cảm thấy hoan hỷ, {#1067}\
-Pháp bậc Ðại sĩ giảng,\
+Pháp bậc Đại sĩ giảng,\
 Pháp tịch tịnh vô thượng;\
 Sau khi biết pháp này,\
 Con sẽ sống chánh niệm,\
@@ -1015,7 +1015,7 @@ Vượt qua được bộc lưu.
 Nanda:
 
 1083. Con cảm thấy hoan hỷ, {#1083}\
-Lời Ðại sĩ Cù-đàm,\
+Lời Đại sĩ Cù-đàm,\
 Ðược Ngài khéo thuyết giảng,\
 Về chấm dứt sanh y,\
 Những ai ở đời này,\

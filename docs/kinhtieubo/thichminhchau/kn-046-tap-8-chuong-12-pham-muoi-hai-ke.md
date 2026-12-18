@@ -31,7 +31,7 @@ Ta kính lễ quần chúng.
 
 622. Rồi ta thấy đức Phật,\
 Thượng thủ chúng Tỷ-kheo,\
-Bậc Ðại Hùng vào thành,\
+Bậc Đại Hùng vào thành,\
 Magadha tối thượng.
 
 623. Ta quăng bỏ đòn gánh,\
@@ -46,7 +46,7 @@ Bậc tối thượng mọi loài.\
 Bậc Ðạo Sư từ bi,\
 Từ mẫn khắp thế giới,\
 Nói: ‘Hãy đến Tỷ-kheo’,\
-Ðại giới, ta thọ vậy.\
+Đại giới, ta thọ vậy.\
 Rồi ta sống trong rừng,\
 Một mình không biếng nhác,\
 Ta theo lời Ðạo Sư,\

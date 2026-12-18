@@ -1,8 +1,8 @@
 ---
-title: Trưởng Lão Ni Kệ - Phẩm 16 – Ðại Phẩm
+title: Trưởng Lão Ni Kệ - Phẩm 16 – Đại Phẩm
 ---
 
-# Phẩm 16 – Ðại Phẩm
+# Phẩm 16 – Đại Phẩm
 
 ### (LXXIII) Sumedhà (Therì. 167) {#73}
 

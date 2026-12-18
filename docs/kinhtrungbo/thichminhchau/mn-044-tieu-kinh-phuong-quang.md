@@ -259,7 +259,7 @@ Thế Tôn tất cả câu chuyện đàm đạo với Tỷ-kheo-ni Dhammadinna.
 nam cư sĩ Visakha:
 
 -- Này Visakha, Tỷ-kheo-ni Dhammadinna là bậc Hiền trí! Này Visakha, Tỷ-kheo-ni Dhammadinna là
-bậc Ðại tuệ. Này Visakha, nếu Ông hỏi Ta ý nghĩa ấy, Ta cũng trả lời như Tỷ-kheo-ni Dhammadinna đã
+bậc Đại tuệ. Này Visakha, nếu Ông hỏi Ta ý nghĩa ấy, Ta cũng trả lời như Tỷ-kheo-ni Dhammadinna đã
 
 trả lời. Ông đối với nghĩa này, hãy như vậy thọ trì.
 

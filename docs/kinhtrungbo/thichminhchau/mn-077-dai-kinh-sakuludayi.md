@@ -1,4 +1,4 @@
-# MN 77. ÐẠI KINH SAKULUDÀYI
+# MN 77. ĐẠI KINH SAKULUDÀYI
 
 ***(Mahàsakuludàyin Sutta)***
 
@@ -209,7 +209,7 @@ tôn trọng, kính lễ, cúng dường Ta, và sau khi cung kính, tôn trọn
 Udayi, có những đệ tử của Ta sống trong rừng núi, tại các trú xứ xa vắng. Sau khi đi sâu vào trong rừng
 núi, trong các trú xứ xa vắng, sống tại các chỗ ấy, và nửa tháng một lần mới trở về giữa Tăng chúng để
 tụng đọc Giới bổn. Còn Ta, này Udayi, đôi khi ta sống đoanh vây xung quanh bởi các Tỷ-kheo, Tỷ-
-kheo-ni, Cư sĩ nam, Cư sĩ nữ, Quốc vương, Ðại thần, Ngoại đạo, đệ tử các ngoại đạo. "Sa-môn Gotama
+kheo-ni, Cư sĩ nam, Cư sĩ nữ, Quốc vương, Đại thần, Ngoại đạo, đệ tử các ngoại đạo. "Sa-môn Gotama
 là vị sống viễn ly và tán thán hạnh viễn ly"; và nếu vì vậy, này Udayi, các đệ tử cung kính, tôn trọng
 kính lễ, cúng dường Ta, và sau khi cung kính, tôn trọng, sống nương tựa vào Ta, thời này Udayi, các vị
 đệ tử ấy của Ta, sống trong rừng núi, tại các trú xứ xa vắng. Sau khi đi sâu vào trong núi, trong các trú

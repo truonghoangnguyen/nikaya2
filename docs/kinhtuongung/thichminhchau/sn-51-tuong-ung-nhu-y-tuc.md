@@ -3,7 +3,7 @@
 <!--pg-->
 ## I. Phẩm Càpàla
 
-### 1.I. Bờ Bên Kia (Tăng 29. 7 Ðại 2, 658a) (S.v,254)
+### 1.I. Bờ Bên Kia (Tăng 29. 7 Đại 2, 658a) (S.v,254)
 
 1\. ...
 
@@ -149,11 +149,11 @@ lên, tuệ khởi lên, minh khởi lên, quang khởi lên.
 7\. ... (như trên, chỉ khác đây là tư duy định) ...
 
 <!--pg-->
-### 10.X. Cetiya (Ðền thờ) (Trường 2, Ðại 1, 15 b-c) (S.v,258)
+### 10.X. Cetiya (Ðền thờ) (Trường 2, Đại 1, 15 b-c) (S.v,258)
 
 1\. Như vầy tôi nghe.
 
-Một thời Thế Tôn ở Vesàli, tại Ðại Lâm, tại ngôi nhà có nóc nhọn.
+Một thời Thế Tôn ở Vesàli, tại Đại Lâm, tại ngôi nhà có nóc nhọn.
 
 2\. Rồi Thế Tôn, vào buổi sáng, đắp y, cầm y bát đi vào Vesàli để khất thực. Sau khi vào Vesàli để khất
 thực, sau buổi ăn, trên con đường khất thực trở về, Thế Tôn gọi Tôn giả Ananda:
@@ -539,7 +539,7 @@ việc không chấm dứt.
 chung, con trọn đời quy ngưỡng!
 
 <!--pg-->
-### 16\.VI. Sa-Môn, Bà-La-Môn hay Ðại Thần Thông (S.v,273)
+### 16\.VI. Sa-Môn, Bà-La-Môn hay Đại Thần Thông (S.v,273)
 
 1\. ...
 

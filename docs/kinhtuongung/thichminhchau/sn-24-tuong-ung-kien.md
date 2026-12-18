@@ -3,7 +3,7 @@
 <!--pg-->
 ## I. Phẩm Dự Lưu
 
-### I. Gió (Tạp 7, Ðại 2,45a) (S.iii,202)
+### I. Gió (Tạp 7, Đại 2,45a) (S.iii,202)
 1-2\. Nhân duyên ở Sàvatthi...
 
 Thế Tôn nói với các Tỷ-kheo:
@@ -223,7 +223,7 @@ không có ta, thời đã không có của ta. Nếu sẽ không có ta, thời
 _(Như kinh trên, chỉ có sự sai khác về "tà kiến")._
 
 <!--pg-->
-### V. Không Có (Tạp 7, Ðại 2,43c) (S.iii,206)
+### V. Không Có (Tạp 7, Đại 2,43c) (S.iii,206)
 
 − Do có cái gì, này các Tỷ-kheo, do chấp thủ cái gì, do thiên chấp cái gì, (tà) kiến này khởi lên: "Không
 có bố thí, không có lễ hy sinh, không có tế tự, không có quả dị thục các nghiệp thiện ác, không có đời
@@ -242,7 +242,7 @@ diệt, tiêu thất, không còn tồn tại sau khi chết"?
 4\. _(Như kinh trên, chỉ khác ở "tà kiến")._
 
 <!--pg-->
-### VI. Ðối Với Người Hành Ðộng (Tạp 7, Ðại 2,44b) (S.iii,208)
+### VI. Ðối Với Người Hành Ðộng (Tạp 7, Đại 2,44b) (S.iii,208)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -263,7 +263,7 @@ không vì vậy mà có phước báo. Bố thí, điều phục, cấm giới,
 _(Như kinh trên, chỉ khác phần tà kiến")._
 
 <!--pg-->
-### VII. Nhân (Tạp 7, Ðại 2,44a) (S.iii,210)
+### VII. Nhân (Tạp 7, Đại 2,44a) (S.iii,210)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -280,7 +280,7 @@ hưởng thọ khổ, lạc, y theo sáu loại thác sanh của họ"?
 _(Như các kinh trên, chỉ khác phần "tà kiến")_ .
 
 <!--pg-->
-### VIII. Ðạt Tà Kiến (Tạp 7, Ðại 2,44b, 44c) (S.iii,211)
+### VIII. Ðạt Tà Kiến (Tạp 7, Đại 2,44b, 44c) (S.iii,211)
 
 1-2. Nhân duyên ở Sàvatthi...
 

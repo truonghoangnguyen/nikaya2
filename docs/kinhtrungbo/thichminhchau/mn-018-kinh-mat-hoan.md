@@ -13,10 +13,10 @@ Một thời, Thế Tôn sống giữa các vị dòng họ Sakka (Thích-ca), t
 Nigrodharama.
 
 Rồi Thế Tôn vào buổi sáng, đắp y, cầm y bát vào thành Kapilavatthu để khất thực. Sau khi khất thực ở
-Kapilavatthu, khi ăn xong, trên đường khất thực trở về, Thế Tôn đi đến Ðại Lâm để nghỉ trưa. Sau khi
-vào rừng Ðại Lâm, Ngài ngồi nghỉ trưa dưới gốc cây beluvalatthika.
+Kapilavatthu, khi ăn xong, trên đường khất thực trở về, Thế Tôn đi đến Đại Lâm để nghỉ trưa. Sau khi
+vào rừng Đại Lâm, Ngài ngồi nghỉ trưa dưới gốc cây beluvalatthika.
 
-Có vị Gậy cầm tay (Dandapani) Sakka (Thích-ca), kéo bộ khắp nơi, ngao du thiên hạ, đến tại rừng Ðại
+Có vị Gậy cầm tay (Dandapani) Sakka (Thích-ca), kéo bộ khắp nơi, ngao du thiên hạ, đến tại rừng Đại
 Lâm, đi sâu vào ngôi rừng, đến tại Beluvalatthika chỗ Thế Tôn ở, khi đến xong nói lên những lời hỏi
 thăm xã giao thân hữu, rồi đứng một bên, dựa trên cây gậy, đứng một bên. Gậy cầm tay Sakka nói với
 Thế Tôn: "Sa-môn có quan điểm thế nào, giảng thuyết những gì?"
@@ -34,9 +34,9 @@ Rồi Thế Tôn vào buổi chiều từ Thiền tịnh độc cư đứng dậ
 trên chỗ đã soạn sẵn. Sau khi ngồi, Thế Tôn gọi các Tỷ-kheo:
 
 -- Chư Tỷ-kheo, ở đây, Ta vào buổi sáng, đắp y, cầm y bát vào thành Kapilavatthu để khất thực. Sau khi
-khất thực ở Kapilavatthu, ăn xong, trên đường khất thực trở về, Ta đi đến Ðại Lâm để nghỉ trưa. Sau khi
-vào rừng Ðại Lâm, Ta ngồi nghỉ trưa dưới gốc cây beluvalatthika. Có vị Gậy cầm tay Sakka kéo bộ khắp
-nơi, ngao du thiên hạ, đến tại rừng Ðại Lâm, đi sâu vào ngôi rừng, đến tại Beluvalatthika chỗ Ta ở, khi
+khất thực ở Kapilavatthu, ăn xong, trên đường khất thực trở về, Ta đi đến Đại Lâm để nghỉ trưa. Sau khi
+vào rừng Đại Lâm, Ta ngồi nghỉ trưa dưới gốc cây beluvalatthika. Có vị Gậy cầm tay Sakka kéo bộ khắp
+nơi, ngao du thiên hạ, đến tại rừng Đại Lâm, đi sâu vào ngôi rừng, đến tại Beluvalatthika chỗ Ta ở, khi
 đến xong, nói lên những lời hỏi thăm xã giao thân hữu, rồi đứng một bên, dựa trên cây gậy. Ðứng một
 bên, Gậy cầm tay Sakka nói với Ta như sau: "Sa-môn có quan điểm thế nào, giảng thuyết những gì?"
 Chư Tỷ-kheo, được nói vậy, Ta trả lời Gậy cầm tay Sakka: "Này Hiền giả, theo lời Ta dạy trong thế giới
@@ -67,7 +67,7 @@ Sau khi Thế Tôn đi chẳng bao lâu, các Tỷ-kheo ấy suy nghĩ: "Chư Hi
 tóm tắt này cho chúng ta, không giải thích rộng rãi ý nghĩa, từ chỗ ngồi đứng dậy và đã đi vào tịnh xá:
 "Này Tỷ-kheo, do bất cứ nhân duyên gì... không còn dư tàn". Nay ai có thể giải thích rộng rãi ý nghĩa lời
 giảng được Thế Tôn nói lên một cách vắn tắt, và không giải thích rõ ràng ý nghĩa". Rồi những Tỷ-kheo
-ấy suy nghĩ: "Nay có Tôn giả Mahakaccana (Ðại Ca-chiên-diên) là vị được Thế Tôn tán dương và được
+ấy suy nghĩ: "Nay có Tôn giả Mahakaccana (Đại Ca-chiên-diên) là vị được Thế Tôn tán dương và được
 các vị đồng phạm hạnh có trí kính trọng. Tôn giả Mahakaccana có thể giải thích rộng rãi ý nghĩa lời
 giảng dạy này được Thế Tôn nói lên một cách vắn tắt, và không giải thích rõ ràng ý nghĩa. Vậy chúng ta
 hãy đi đến chỗ Tôn giả Mahakaccana ở, sau khi đến, sẽ hỏi Tôn giả Mahakaccana ý nghĩa này".
@@ -184,7 +184,7 @@ hỏi Tôn giả Mahakaccana ý nghĩa này". Bạch Thế Tôn, rồi chúng co
 đã giải thích ý nghĩa ấy cho chúng con với những phương pháp này, với những văn cú này, với những
 văn tự này.
 
--- Chư Tỷ-kheo, Tôn giả Mahakaccana là bậc Hiền trí. Chư Tỷ-kheo, Tôn giả Mahakaccana là bậc Ðại
+-- Chư Tỷ-kheo, Tôn giả Mahakaccana là bậc Hiền trí. Chư Tỷ-kheo, Tôn giả Mahakaccana là bậc Đại
 tuệ. Chư Tỷ-kheo, nếu các Người hỏi Ta ý nghĩa này, Ta cũng trả lời như Mahakaccana đã trả lời. Như
 vậy là chính nghĩa lời dạy ấy, hãy như vậy thọ trì.
 

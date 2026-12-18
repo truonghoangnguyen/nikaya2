@@ -46,11 +46,11 @@ title: Chuyện Tiền Thân Phần IV
 
 *Ngài đáp:*
 
-*– Thưa Ðại vương, thực phẩm của bằng hữu là tối thắng, ngay cả món cháo thiu được thân hữu đem cho cũng trở thành ngon ngọt.*
+*– Thưa Đại vương, thực phẩm của bằng hữu là tối thắng, ngay cả món cháo thiu được thân hữu đem cho cũng trở thành ngon ngọt.*
 
 *– Như vậy, bạch Thế Tôn, Tăng chúng tìm được tình bằng hữu ở những người nào?*
 
-*– Thưa Ðại vương, với các thân tộc của họ hay các dòng họ Thích-ca (Sakya).*
+*– Thưa Đại vương, với các thân tộc của họ hay các dòng họ Thích-ca (Sakya).*
 
 *Sau đó vua suy nghĩ giá như ngài chọn một thiếu nữ dòng Thích – ca làm chánh hậu, rồi Tăng chúng sẽ là thân hữu của vua, cũng như đối với thân tộc của Tăng chúng vậy.*
 
@@ -270,7 +270,7 @@ title: Chuyện Tiền Thân Phần IV
 
 *Khi ông lên đường, bọn cướp đánh thuê ấy biết tin đại tướng đến, liền bỏ chạy. Vị tướng quân định cư lập nghiệp cho dân khu vực ấy rồi dẹp yên thành phố xong lên đường về. Sau đó khi ông đến gần kinh đô, các tùy tướng kia lại cắt đầu ông cùng các công tử.*
 
-*Ngày hôm ấy Mallikà mời hai vị Ðại đệ tử cùng với năm trăm vị Tỷ-kheo. Từ sáng sớm đã có thư đưa vào cho bà báo tin chồng bà và các công tử đã mất đầu. Khi nghe vậy bà không nói với ai một lời, bà nhét thư vào áo, và lo dọn bữa cơm mời chúng Tỷ-kheo. Khi các gia nhân của bà đã cúng dường cho các Tỷ-kheo xong, lại mang vào một chén đựng bơ tươi, vô ý làm vỡ cái chén ấy ngay trước Tăng chúng. Lúc ấy vị tướng quân Chánh pháp (Sàriputta) bảo:*
+*Ngày hôm ấy Mallikà mời hai vị Đại đệ tử cùng với năm trăm vị Tỷ-kheo. Từ sáng sớm đã có thư đưa vào cho bà báo tin chồng bà và các công tử đã mất đầu. Khi nghe vậy bà không nói với ai một lời, bà nhét thư vào áo, và lo dọn bữa cơm mời chúng Tỷ-kheo. Khi các gia nhân của bà đã cúng dường cho các Tỷ-kheo xong, lại mang vào một chén đựng bơ tươi, vô ý làm vỡ cái chén ấy ngay trước Tăng chúng. Lúc ấy vị tướng quân Chánh pháp (Sàriputta) bảo:*
 
 *– Chén bát được làm ra để đánh vỡ, xin bà đừng buồn phiền việc ấy.*
 
@@ -308,7 +308,7 @@ title: Chuyện Tiền Thân Phần IV
 
 *Khi đêm vừa sáng dần, cô nữ tỳ bắt đầu gào khóc:*
 
-*– Trời ơi! Ðại vương Kosala đã vô phương cứu chữa rồi!*
+*– Trời ơi! Đại vương Kosala đã vô phương cứu chữa rồi!*
 
 *Có người nghe tiếng kêu than liền đưa tin đến vua xứ ấy (tức Ajàtasattu). Vua này liền cử hành tang lễ cho cậu mình rất trọng thể.*
 
@@ -320,7 +320,7 @@ title: Chuyện Tiền Thân Phần IV
 
 *Ngài đáp:*
 
-*– Thưa Ðại vương, cứ để mặc Ta. Bóng cây của thân tộc Ta khiến cho Ta mát mẻ.*
+*– Thưa Đại vương, cứ để mặc Ta. Bóng cây của thân tộc Ta khiến cho Ta mát mẻ.*
 
 *Vua suy nghĩ: “Chắc hẳn bậc Ðạo Sư đến đây để che chở cho thân tộc Ngài”.*
 
@@ -386,7 +386,7 @@ Mắt ngài sao đẫm lệ tuôn tràn?*
 Nghe vậy, vị chúa tể Thần cây ngâm hai vần kệ:
 
 *2. Ở trong quốc độ, hỡi quân vương,\
-Người biết danh cây: Ðại Cát Tường,\
+Người biết danh cây: Đại Cát Tường,\
 Ðã sáu mươi ngàn năm vẫn đứng,\
 Toàn dân đều cúng bái ta luôn.*
 
@@ -433,7 +433,7 @@ Lạc thú gì ngài cảm thấy chăng?\
 Sao, lý do gì ngài ước muốn\
 Thân cây được xẻ nhỏ từng phần?*
 
-Ðại thọ Cát tường liền đáp lời qua hai vần kệ:
+Đại thọ Cát tường liền đáp lời qua hai vần kệ:
 
 *10. Vì lý do nào cao cả thay,\
 Cớ sao ta muốn xẻ thân này,\
@@ -474,7 +474,7 @@ Vị Thần chúa, sau khi thuyết giáo vua xong, liền ra đi. Còn vua an 
 
 *Chuyện này bậc Ðạo Sư kể trong khi trú tại Kỳ Viên về Devadatta (Ðề-bà-đạt-đa) khi ông bị đọa xuống địa ngục, kéo theo năm trăm gia đình bị đọa luôn.*
 
-*Bấy giờ, lúc hai Ðại đệ tử là Sàriputta (Xá-lợi-phất) và Moggallàna (Mục-kiền-liên) đưa các Tỷ-kheo đã theo vị ấy trở về cùng mình, Ðề-bà-đạt-đa không thể nào chịu đựng khổ đau, nên đã khạc ra máu và sắp từ giã cõi đời, ông tự nhủ: “Trong chín tháng ròng ta đã nghĩ xấu về đức Như Lai, song trong tâm của đức Như Lai không hề có một ác ý đối với ta, trong tám mươi vị trưởng lão cũng không ai làm gì hại ta, bởi chính vì những hành động của ta mà ta thành kẻ bơ vơ lạc lõng, ta đã bị bậc Ðạo Sư từ bỏ rồi, các Trưởng lão, Tôn giả La-hầu trưởng tộc, cùng tất cả hoàng tộc dòng họ Thích-Ca, nên ta muốn đến gặp bậc Ðạo Sư và hòa giải với Ngài. “Vì thế ra hiệu cho các đệ tử, ông bảo họ mang ông trên chiếc cáng, rồi du hành suốt ngày đêm đến kinh thành xứ Kosala.*
+*Bấy giờ, lúc hai Đại đệ tử là Sàriputta (Xá-lợi-phất) và Moggallàna (Mục-kiền-liên) đưa các Tỷ-kheo đã theo vị ấy trở về cùng mình, Ðề-bà-đạt-đa không thể nào chịu đựng khổ đau, nên đã khạc ra máu và sắp từ giã cõi đời, ông tự nhủ: “Trong chín tháng ròng ta đã nghĩ xấu về đức Như Lai, song trong tâm của đức Như Lai không hề có một ác ý đối với ta, trong tám mươi vị trưởng lão cũng không ai làm gì hại ta, bởi chính vì những hành động của ta mà ta thành kẻ bơ vơ lạc lõng, ta đã bị bậc Ðạo Sư từ bỏ rồi, các Trưởng lão, Tôn giả La-hầu trưởng tộc, cùng tất cả hoàng tộc dòng họ Thích-Ca, nên ta muốn đến gặp bậc Ðạo Sư và hòa giải với Ngài. “Vì thế ra hiệu cho các đệ tử, ông bảo họ mang ông trên chiếc cáng, rồi du hành suốt ngày đêm đến kinh thành xứ Kosala.*
 
 *Trưởng lão Ànanda thưa với bậc Ðạo Sư:*
 
@@ -746,7 +746,7 @@ Một thời, vua Brahmadatta trị vì ở Ba la nại có hai vương tử. Ng
 
 – Ta chẳng màng giang sơn quốc độ, hãy để vương đệ ta trị nước.
 
-Ðại chúng van xin cầu khẩn thái tử, song chàng chẳng muốn chuyện đó, nên vị vương đệ được quán đảnh phong vương. Thái tử cũng không màng ngôi vị phó vương hay chức tước gì cả, khi triều thần xin chàng ở lại, sinh sống trên mảnh đất trù phú này, chàng đáp:
+Đại chúng van xin cầu khẩn thái tử, song chàng chẳng muốn chuyện đó, nên vị vương đệ được quán đảnh phong vương. Thái tử cũng không màng ngôi vị phó vương hay chức tước gì cả, khi triều thần xin chàng ở lại, sinh sống trên mảnh đất trù phú này, chàng đáp:
 
 – Không, ta không làm gì được trong kinh thành này cả.
 
@@ -780,11 +780,11 @@ Vì vậy ngài giả dạng một thanh niên Bà-la-môn, đứng ở cửa c
 
 Chàng đáp:
 
-– Tâu Ðại vương, tiểu sinh có chuyện cần tâu với Ðại vương, song tiểu sinh muốn được giữ cẩn mật.
+– Tâu Đại vương, tiểu sinh có chuyện cần tâu với Đại vương, song tiểu sinh muốn được giữ cẩn mật.
 
 Nhờ thần lực của Ðế Thích Thiên chủ, ngay lúc ấy mọi người rút lui cả. Sau đó chàng thanh niên nói:
 
-– Tâu Ðại vương, tiểu sinh biết ba kinh thành trù phú, đông dân, quân đội, chiến mã đều hùng cường, tiểu sinh nhờ quyền lực của mình sẽ làm chủ ba kinh thành ấy, và sẽ dâng tặng Ðại vương. Song Ðại vương không được trì hoãn mà phải đi liền lập tức.
+– Tâu Đại vương, tiểu sinh biết ba kinh thành trù phú, đông dân, quân đội, chiến mã đều hùng cường, tiểu sinh nhờ quyền lực của mình sẽ làm chủ ba kinh thành ấy, và sẽ dâng tặng Đại vương. Song Đại vương không được trì hoãn mà phải đi liền lập tức.
 
 Vua đầy lòng tham nên đồng ý ngay.
 
@@ -796,7 +796,7 @@ Sau đó vua triệu quần thần lại, và bảo họ:
 
 Quần thần đáp:
 
-– Tâu Ðại vương, thế Ðại vương có tiếp đãi thanh niên ấy, hoặc hỏi xem chàng ở đâu chăng?
+– Tâu Đại vương, thế Đại vương có tiếp đãi thanh niên ấy, hoặc hỏi xem chàng ở đâu chăng?
 
 -Không, không, trẫm không tiếp đãi chàng, cũng không hỏi chàng ở đâu cả, vậy cứ đi tìm chàng!
 
@@ -818,7 +818,7 @@ Thanh niên ấy đáp:
 
 Khi vua nghe vậy, liền chấp thuận cho chàng vào. Chàng thanh niên kính lễ vua:
 
-– Tâu Ðại vương, chớ sợ gì! Chàng bảo – thần sẽ trị lành bệnh Ðại vương, song xin Ðại vương nói cho thần nghe nguyên cớ căn bệnh của Ngài.
+– Tâu Đại vương, chớ sợ gì! Chàng bảo – thần sẽ trị lành bệnh Đại vương, song xin Đại vương nói cho thần nghe nguyên cớ căn bệnh của Ngài.
 
 Vua nổi thịnh nộ đáp:
 
@@ -826,7 +826,7 @@ Vua nổi thịnh nộ đáp:
 
 Chàng bảo:
 
-– Tâu Ðại vương, đây là phương cách của y sĩ, trước tiên phải biết vì sao sinh bệnh tật, sau đó mới làm thuốc chữa cho thích hợp.
+– Tâu Đại vương, đây là phương cách của y sĩ, trước tiên phải biết vì sao sinh bệnh tật, sau đó mới làm thuốc chữa cho thích hợp.
 
 Vua phán bảo:
 
@@ -838,13 +838,13 @@ Và vua bắt đầu kể nguồn gốc căn bệnh, từ lúc thanh niên hứ
 
 Chàng đáp:
 
-– Sao, tâu Ðại vương, có chiếm được các kinh thành ấy nhờ buồn phiền chăng?
+– Sao, tâu Đại vương, có chiếm được các kinh thành ấy nhờ buồn phiền chăng?
 
 – Không đâu, bé con.
 
-– Nếu vậy thì tại sao Ðại vương lại buồn phiền? Mọi vật dù vô tri hay có tri giác, đều phải hủy diệt, bỏ lại tất cả, ngay cả thân xác của mình. Dù cho Ðại vương có cai trị cả bốn kinh thành đi nữa. Ðại vương cũng không thể cùng một lúc ăn bốn mâm cơm, ngủ bốn tọa sàng, mặc bốn bộ y phục. Ðại vương không nên làm nô lệ cho tham dục, vì khi tham dục tăng trưởng thì ta không thể thoát được bốn cảnh khổ.
+– Nếu vậy thì tại sao Đại vương lại buồn phiền? Mọi vật dù vô tri hay có tri giác, đều phải hủy diệt, bỏ lại tất cả, ngay cả thân xác của mình. Dù cho Đại vương có cai trị cả bốn kinh thành đi nữa. Đại vương cũng không thể cùng một lúc ăn bốn mâm cơm, ngủ bốn tọa sàng, mặc bốn bộ y phục. Đại vương không nên làm nô lệ cho tham dục, vì khi tham dục tăng trưởng thì ta không thể thoát được bốn cảnh khổ.
 
-Sau khi đã khuyến giáo như vậy xong, bậc Ðại Sĩ thuyết pháp qua các vần kệ sau:
+Sau khi đã khuyến giáo như vậy xong, bậc Đại Sĩ thuyết pháp qua các vần kệ sau:
 
 *1. Người nào mong muốn việc trong lòng,\
 Khi ước nguyện kia được vẹn toàn,\
@@ -902,7 +902,7 @@ Nhưng trong khi Bồ-tát ngâm các vần kệ này, tâm ngài chuyên chú v
 Rồi vua ngâm vần kệ thứ mười:
 
 *10. Tám khúc chàng ngâm đáng tám ngàn,\
-Ngàn vàng mỗi khúc, Ðại La-môn,\
+Ngàn vàng mỗi khúc, Đại La-môn,\
 Xin chàng nhận số vàng, vì lẽ\
 Lời nói chàng nay thật dịu dàng.*
 
@@ -913,7 +913,7 @@ Ngàn vàng, ta cũng chẳng mơ màng,\
 Như lời kệ cuối vừa ngâm ấy,\
 Tham dục tâm ta đã lụi tàn.*
 
-Vua càng hân hoan hơn nữa, liền ngâm vần kệ cuối cùng để tán thán bậc Ðại Sĩ:
+Vua càng hân hoan hơn nữa, liền ngâm vần kệ cuối cùng để tán thán bậc Đại Sĩ:
 
 *12. Quả thiếu sinh này thiện trí nhân,\
 Am tường mọi kiến thức trần gian,\
@@ -922,7 +922,7 @@ Của khổ đau, chàng mới vạch trần.*
 
 Bồ-tát lại bảo:
 
-– Tâu Ðại vương, ngài phải biết tinh cần và bước vào chánh đạo.
+– Tâu Đại vương, ngài phải biết tinh cần và bước vào chánh đạo.
 
 Thuyết giáo cho vua xong, ngài bay qua không gian đến Tuyết Sơn, và sống suốt đời làm một ẩn sĩ tu hành. Ngài chuyên chú hành trì Tứ Vô lượng tâm và được sinh lên cõi Phạm thiên.
 
@@ -938,7 +938,7 @@ Thuyết giáo cho vua xong, ngài bay qua không gian đến Tuyết Sơn, và
 
 -ooOoo-
 
-### 468. Chuyện Ðại vương Janasandha (Tiền thân Janasandha) {#468}
+### 468. Chuyện Đại vương Janasandha (Tiền thân Janasandha) {#468}
 
 ***Chúa tể Ja-na nói thế này…,***
 
@@ -946,7 +946,7 @@ Thuyết giáo cho vua xong, ngài bay qua không gian đến Tuyết Sơn, và
 
 *Có một thời, dân chúng bảo rằng vua mê đắm quyền lực buông mình vào các ác dục, không trị nước công minh, và ngày càng xao lãng việc đến yết kiến đức Phật. Một ngày kia, vua nhớ đến đấng Thập Lực liền suy nghĩ: “Ta phải đến viếng Ngài.” Vì vậy, sau khi điểm tâm, vua ngự lên chiếc vương xa lộng lẫy, tiến về tinh xá, đảnh lễ Ngài và ngồi xuống. Ðức Phật hỏi:*
 
-*– Thưa Ðại vương, thế nào? Ðã lâu Ðại vương không đến đây?*
+*– Thưa Đại vương, thế nào? Ðã lâu Đại vương không đến đây?*
 
 *Vua đáp:*
 
@@ -954,7 +954,7 @@ Thuyết giáo cho vua xong, ngài bay qua không gian đến Tuyết Sơn, và
 
 *Ðức Phật bảo:*
 
-*– Thưa Ðại vương, xao lãng việc đến gặp các bậc Chánh Ðẳng Giác như Ta thật là không đúng, Ta là một vị Phật ở ngay một tinh xá trước mặt, có thể khuyến giáo Ðại vương. Một vị vua phải cai trị sáng suốt, trong mọi phận sự quân vương, đối với thần dân như cha mẹ đối với con, từ bỏ mọi ác đạo, không bao giờ quên lãng Thập vương pháp (Mười Ðức hạnh của một vị vua). Khi một vị vua chân chính, đám triều thần vây quanh cũng chân chính noi gương. Thật thế, nếu theo lời giáo huấn của Ta mà Ðại vương đã phải cai trị chân chính thì cũng không lạ gì. Nhưng còn những bậc hiền tài ngày xưa, ngay cả thời chưa có một bậc Ðạo Sư để giáo hóa vua chúa, mà nhờ tri kiến riêng của chính mình, các vua đó đã được an trú vào việc thực hành ba thiện nghiệp, thuyết Pháp cho một đám đông dân chúng và cùng các đoàn tùy tùng lên cộng trú với các hội chúng ở cõi Trời.*
+*– Thưa Đại vương, xao lãng việc đến gặp các bậc Chánh Ðẳng Giác như Ta thật là không đúng, Ta là một vị Phật ở ngay một tinh xá trước mặt, có thể khuyến giáo Đại vương. Một vị vua phải cai trị sáng suốt, trong mọi phận sự quân vương, đối với thần dân như cha mẹ đối với con, từ bỏ mọi ác đạo, không bao giờ quên lãng Thập vương pháp (Mười Ðức hạnh của một vị vua). Khi một vị vua chân chính, đám triều thần vây quanh cũng chân chính noi gương. Thật thế, nếu theo lời giáo huấn của Ta mà Đại vương đã phải cai trị chân chính thì cũng không lạ gì. Nhưng còn những bậc hiền tài ngày xưa, ngay cả thời chưa có một bậc Ðạo Sư để giáo hóa vua chúa, mà nhờ tri kiến riêng của chính mình, các vua đó đã được an trú vào việc thực hành ba thiện nghiệp, thuyết Pháp cho một đám đông dân chúng và cùng các đoàn tùy tùng lên cộng trú với các hội chúng ở cõi Trời.*
 
 *Cùng với các lời này, theo sự thỉnh cầu của vua, bậc Ðạo Sư kể một chuyện quá khứ.*
 
@@ -1038,13 +1038,13 @@ Sẽ không hề phải chịu ăn năn.*
 
 \*
 
-Như vậy, cứ mỗi tháng hai lần, bậc Ðại Sĩ thuyết giáo theo đường lối ấy cho đại chúng. Và đại chúng được an trú vào Giáo pháp của ngài và hoàn thành Mười thiện pháp này, nên được sinh lên Thiên giới.
+Như vậy, cứ mỗi tháng hai lần, bậc Đại Sĩ thuyết giáo theo đường lối ấy cho đại chúng. Và đại chúng được an trú vào Giáo pháp của ngài và hoàn thành Mười thiện pháp này, nên được sinh lên Thiên giới.
 
 \*
 
 *Khi bậc Ðạo Sư đã chấm dứt Pháp thoại này, Ngài bảo:*
 
-*– Thưa Ðại vương, như vậy các bậc trí nhân ngày xưa, dù chưa được dạy bảo mà chỉ do trí tuệ riêng của mình, đã thuyết Pháp và an trú đại chúng vào con đường đưa đến thiên giới.*
+*– Thưa Đại vương, như vậy các bậc trí nhân ngày xưa, dù chưa được dạy bảo mà chỉ do trí tuệ riêng của mình, đã thuyết Pháp và an trú đại chúng vào con đường đưa đến thiên giới.*
 
 *Cùng với những lời này, Ngài nhận diện Tiền thân:*
 
@@ -1052,7 +1052,7 @@ Như vậy, cứ mỗi tháng hai lần, bậc Ðại Sĩ thuyết giáo theo �
 
 -ooOoo-
 
-### 469. Chuyện Ðại Hắc Thiên Cẩu (Tiền thân Mahà Kanha) {#469}
+### 469. Chuyện Đại Hắc Thiên Cẩu (Tiền thân Mahà Kanha) {#469}
 
 ***Chó săn đen sẫm buộc năm dây…,***
 
@@ -1060,7 +1060,7 @@ Như vậy, cứ mỗi tháng hai lần, bậc Ðại Sĩ thuyết giáo theo �
 
 *Chuyện kể rằng, một ngày kia, trong lúc các Tỷ-kheo ngồi tại Chánh pháp đường, họ nói chuyện với nhau. Một vị bảo:*
 
-*– Này các Hiền giả, bậc Ðạo Sư bao giờ cũng thực hành từ tâm đối với đại chúng nên đã rời bỏ nơi an trú của Ngài và sống chỉ vì lợi lạc của người đời. Ngài đã đạt Tối thượng trí, song Ngài tự nguyện mang y bát di du hành cả mười tám dặm đường hoặc nhiều hơn nữa. Vì năm vị Trưởng lão ấy (các Tôn giả Kondannas), Ngài đã chuyển Bành xe Pháp; vào ngày mồng năm trong nửa tháng ấy Ngài thuyết Kinh Anattalakkana (Vô Ngã Tướng) và làm cho các vị kia đều đắc Thánh quả A-la-hán. Ngài lại đến Uruvela (Ưu-lâu-tần-loa), và trước các Ðạo Sĩ khổ hạnh bện tóc này (các Tôn giả Kassapa), Ngài thị hiện cho ba ngàn rưởi vị thấy các phép thần thông, cùng thuyết giáo cho các vị ấy gia nhập Tăng chúng; và tại Gayàsìsa (một ngọn núi gần Gayà, nay là Brahmàmayoni), Ngài đã thuyết Pháp về Lửa, khiến cho cả ngàn nhà tu khổ hạnh trong số này đắc Thánh quả A-la-hán. Với Mahà-Kassapa (Ðại Ca-diếp), sau khi Ngài đi cả ba dặm đường để gặp vị ấy và thuyết ba Pháp thoại, Ngài đã truyền Ðại giới cho vị ấy. Rồi một mình sau buổi thọ trai, Ngài ra đi đến bốn mươi lăm dặm đường để đưa một thiện gia nam tử là Pukkusa vào Tam quả Bất Lai. Ngài lại phải đi xa cả hai ngàn dặm để gặp Mahà-Kappina (Ðại Kiếp tân-na) và làm cho vị này đắc Thánh quả. Rồi một mình Ngài vào buổi chiều đi ba mươi dặm đường để đưa con người độc ác tàn bạo đó là Angulimàla (Tướng cướp đeo vòng ngón tay) vào Thánh quả. Ngài đi ba mươi dặm nữa, và đưa Álavaka (một con quỷ ăn thịt người) vào Sơ qủa Dự lưu cùng cứu hoàng tử thoát nạn (khỏi bị quỷ kia ăn thịt). Ngài an trú trên cõi Trời Ba mươi ba suốt ba tháng và giảng toàn bộ Giáo pháp cho tám trăm triệu Thiên tử. Ngài lên cõi Phạm thiên và phá tan tà thuyết của Phạm thiên Baka (số 405. TT Phạm thiên Baka), cùng làm cho mười ngàn vị Phạm thiên đắc Thánh quả. Mỗi năm Ngài du hóa trong ba khu vực, và đối với những ai có đủ căn cơ hiểu đạo, Ngài truyền dạy Tam quy, Ngũ giới và các quả vị khác nhau tùy mức độ khả năng. Ngài còn hành đạo vì lợi lạc của loài Rắn rồng (Nàga) hoặc Kim sí điểu (garula) hoặc nhiều loài khác nữa, theo nhiều phương tiện khác nhau.*
+*– Này các Hiền giả, bậc Ðạo Sư bao giờ cũng thực hành từ tâm đối với đại chúng nên đã rời bỏ nơi an trú của Ngài và sống chỉ vì lợi lạc của người đời. Ngài đã đạt Tối thượng trí, song Ngài tự nguyện mang y bát di du hành cả mười tám dặm đường hoặc nhiều hơn nữa. Vì năm vị Trưởng lão ấy (các Tôn giả Kondannas), Ngài đã chuyển Bành xe Pháp; vào ngày mồng năm trong nửa tháng ấy Ngài thuyết Kinh Anattalakkana (Vô Ngã Tướng) và làm cho các vị kia đều đắc Thánh quả A-la-hán. Ngài lại đến Uruvela (Ưu-lâu-tần-loa), và trước các Ðạo Sĩ khổ hạnh bện tóc này (các Tôn giả Kassapa), Ngài thị hiện cho ba ngàn rưởi vị thấy các phép thần thông, cùng thuyết giáo cho các vị ấy gia nhập Tăng chúng; và tại Gayàsìsa (một ngọn núi gần Gayà, nay là Brahmàmayoni), Ngài đã thuyết Pháp về Lửa, khiến cho cả ngàn nhà tu khổ hạnh trong số này đắc Thánh quả A-la-hán. Với Mahà-Kassapa (Đại Ca-diếp), sau khi Ngài đi cả ba dặm đường để gặp vị ấy và thuyết ba Pháp thoại, Ngài đã truyền Đại giới cho vị ấy. Rồi một mình sau buổi thọ trai, Ngài ra đi đến bốn mươi lăm dặm đường để đưa một thiện gia nam tử là Pukkusa vào Tam quả Bất Lai. Ngài lại phải đi xa cả hai ngàn dặm để gặp Mahà-Kappina (Đại Kiếp tân-na) và làm cho vị này đắc Thánh quả. Rồi một mình Ngài vào buổi chiều đi ba mươi dặm đường để đưa con người độc ác tàn bạo đó là Angulimàla (Tướng cướp đeo vòng ngón tay) vào Thánh quả. Ngài đi ba mươi dặm nữa, và đưa Álavaka (một con quỷ ăn thịt người) vào Sơ qủa Dự lưu cùng cứu hoàng tử thoát nạn (khỏi bị quỷ kia ăn thịt). Ngài an trú trên cõi Trời Ba mươi ba suốt ba tháng và giảng toàn bộ Giáo pháp cho tám trăm triệu Thiên tử. Ngài lên cõi Phạm thiên và phá tan tà thuyết của Phạm thiên Baka (số 405. TT Phạm thiên Baka), cùng làm cho mười ngàn vị Phạm thiên đắc Thánh quả. Mỗi năm Ngài du hóa trong ba khu vực, và đối với những ai có đủ căn cơ hiểu đạo, Ngài truyền dạy Tam quy, Ngũ giới và các quả vị khác nhau tùy mức độ khả năng. Ngài còn hành đạo vì lợi lạc của loài Rắn rồng (Nàga) hoặc Kim sí điểu (garula) hoặc nhiều loài khác nữa, theo nhiều phương tiện khác nhau.*
 
 *Với những lời như trên, các Tỷ-kheo tán thán công đức trong đời sống của đấng Thập Lực vì lợi lạc của cõi trần gian này. Bậc Ðạo Sư bước vào và hỏi Tăng chúng đang nói chuyện gì trong lúc ngồi tại đây. Tăng chúng thưa với Ngài. Ngài bảo:*
 
@@ -1070,7 +1070,7 @@ Như vậy, cứ mỗi tháng hai lần, bậc Ðại Sĩ thuyết giáo theo �
 
 \*
 
-Một thuở nọ, trong thời đức Phật Chánh Ðẳng Giác Kassapa (Ca-diếp) có một vị vua mệnh danh là Usìnara. Một thời gian rất lâu sau khi đức Phật Ca-diếp tuyên thuyết Tứ Ðế (Bốn Sự Thật) và giải thoát cho nhiều hội chúng khỏi khổ ách, cuối cùng đã nhập vào hội chúng chư Phật an trú trong Niết-bàn (Ðại diệt độ) thì Ðạo pháp đã suy tàn. Tăng chúng tìm kế sinh nhai bằng hai mươi mốt cách phi pháp, họ kết giao với các Tỷ-kheo ni và sinh ra nhiều con cái. Các Tỷ-kheo xao lãng phận sự của Tỷ-kheo. Tỷ-kheo ni cũng xao lãng phận sự của Tỷ-kheo ni, nam cư sĩ và nữ cư sĩ cũng vậy, các Bà-la-môn không còn giữ phận sự của Bà-la-môn, phần đông dân chúng theo Mười ác đạo, vì vậy khi mạng chung, họ đều phải vào các đọa xứ thật đông đảo.
+Một thuở nọ, trong thời đức Phật Chánh Ðẳng Giác Kassapa (Ca-diếp) có một vị vua mệnh danh là Usìnara. Một thời gian rất lâu sau khi đức Phật Ca-diếp tuyên thuyết Tứ Ðế (Bốn Sự Thật) và giải thoát cho nhiều hội chúng khỏi khổ ách, cuối cùng đã nhập vào hội chúng chư Phật an trú trong Niết-bàn (Đại diệt độ) thì Ðạo pháp đã suy tàn. Tăng chúng tìm kế sinh nhai bằng hai mươi mốt cách phi pháp, họ kết giao với các Tỷ-kheo ni và sinh ra nhiều con cái. Các Tỷ-kheo xao lãng phận sự của Tỷ-kheo. Tỷ-kheo ni cũng xao lãng phận sự của Tỷ-kheo ni, nam cư sĩ và nữ cư sĩ cũng vậy, các Bà-la-môn không còn giữ phận sự của Bà-la-môn, phần đông dân chúng theo Mười ác đạo, vì vậy khi mạng chung, họ đều phải vào các đọa xứ thật đông đảo.
 
 Lúc ấy Sakka (Ðế Thích) Thiên chủ, nhận thấy không có vị Thiên tử nào mới xuất hiện, ngài nhìn ra cõi trần gian, và thấy loài người bị đọa vào các cõi dữ như thế nào, còn Giáo pháp của đức phật đã suy tàn. Ngài tự hỏi: “Ta phải làm gì? – ta nghĩ ra rồi!” Ngài tự nhủ: “Ta sẽ đe dọa loài người làm cho đại chúng kinh hãi và khi đại chúng đã kinh hãi, ta sẽ trấn an đại chúng và thuyết Pháp, ta sẽ chấn hưng Ðạo pháp đã suy tàn, ta sẽ làm Ðạo pháp tồn tại một ngàn năm nữa!”
 
@@ -1080,7 +1080,7 @@ Cùng với quyết định này, ngài biến vị Thần lái xe của Ngài 
 
 Ngài thét lớn ba lần để đe dọa mọi người và khi vào đến kinh thành, ngài lại thét lên như vậy. Dân chúng thấy con Chó săn liền kinh hoảng bỏ chạy vào thành tâu trình với vua mọi việc. Vua vội vã truyền lệnh đóng các cổng kinh thành. Song Thiên chủ Ðế Thích nhảy qua bức thành cao mười tám cubit (1 cubit = 45cm) cùng con Chó săn, đứng bên trong kinh thành. Dân chúng hoảng hốt chạy vào nhà đóng cửa thật chặt. Con Chó đen khổng lồ rượt theo người nào nó gặp phải và dọa nạt họ, cuối cùng vào đến tận cung vua. Trong cơn khủng khiếp, dân chúng đi ẩn náu khắp sân chầu, vào tận cung điện và đóng cửa lại.
 
-Còn vua cùng các vương phi đi lên thượng lầu. Hắc thiên cẩu đưa chân đặt vào của sổ và rống lên thật kinh hoàng! Tiếng rống vang dội từ địa ngục lên đến tận trời xanh cao ngất: cả vũ trụ vang rền tiếng rống đó. Có ba tiếng rống lớn từng vang dậy khắp cõi Diêm-phù-đề (Ấn Ðộ) là: Tiếng rống của vua Punnaka trong chuyện Tiền thân Punnaka, tiếng rống của Long vương Sudassana trong chuyện Tiền thân Bhùridatta và tiếng rống này trong Tiền thân Mahà-Kanha, hay chuyện Ðại Hắc thiên cẩu.
+Còn vua cùng các vương phi đi lên thượng lầu. Hắc thiên cẩu đưa chân đặt vào của sổ và rống lên thật kinh hoàng! Tiếng rống vang dội từ địa ngục lên đến tận trời xanh cao ngất: cả vũ trụ vang rền tiếng rống đó. Có ba tiếng rống lớn từng vang dậy khắp cõi Diêm-phù-đề (Ấn Ðộ) là: Tiếng rống của vua Punnaka trong chuyện Tiền thân Punnaka, tiếng rống của Long vương Sudassana trong chuyện Tiền thân Bhùridatta và tiếng rống này trong Tiền thân Mahà-Kanha, hay chuyện Đại Hắc thiên cẩu.
 
 Vua thu hết can đảm đến gần cửa sổ, kêu lớn vào Thiên chủ:
 
@@ -1111,18 +1111,18 @@ Nghe vậy Ðế Thích Thiên chủ ngâm vần kệ thứ hai:
 
 *2. Chó đen chẳng đến để săn mồi,\
 Song nó làm công dụng trị người,\
-Ðại đế U-si này, phải biết.\
+Đại đế U-si này, phải biết.\
 Khi ta thả lỏng nó ra thôi.*
 
 Lúc ấy vua bảo:
 
 – Sao, thợ săn, chó này sẽ xé xác hết mọi người hay chỉ xé những kẻ thù của ngươi thôi?
 
-– Tâu Ðại vương, chỉ những kẻ thù của tiểu thần thôi.
+– Tâu Đại vương, chỉ những kẻ thù của tiểu thần thôi.
 
 – Vậy ai là kẻ thù của ngươi?
 
-– Tâu Ðại vương, những kẻ nào thích gian tà và theo đường ác.
+– Tâu Đại vương, những kẻ nào thích gian tà và theo đường ác.
 
 Vua bảo:
 
@@ -1180,11 +1180,11 @@ Những kẻ dối gian, chẳng thật thà,\
 Quanh quẩn vào ra trong thế giới,\
 Thì ta sẽ thả Chó đen mà.*
 
-– Những người này là kẻ thù của ta, tâu Ðại vương!
+– Những người này là kẻ thù của ta, tâu Đại vương!
 
 Ngài làm thể như sắp thả Chó xổ ra xé những kẻ nào làm các hành động của cừu nhân. Song trong lúc cả đám đông đang kinh hoàng, ngài cầm lấy dây xích chó, làm như thể buộc chặt nó vào chỗ đó, rồi ngài trút bỏ bộ dạng thợ săn, dùng thần lực bay lên đứng trên không, sáng rực rỡ, và bảo:
 
-– Này Ðại vương, ta là Ðế Thích Thiên chủ, vì thấy trần gian sắp bị hủy diệt nên ta đến đây. Quả thật bây giờ người chết đọa vào các cõi khổ đầy rẫy, vì chúng làm toàn chuyện độc ác, còn thiên giới thì trống vắng. Từ nay ta sẽ biết cách trừng trị bọn gian ác, song các người phải cố gắng tinh cần.
+– Này Đại vương, ta là Ðế Thích Thiên chủ, vì thấy trần gian sắp bị hủy diệt nên ta đến đây. Quả thật bây giờ người chết đọa vào các cõi khổ đầy rẫy, vì chúng làm toàn chuyện độc ác, còn thiên giới thì trống vắng. Từ nay ta sẽ biết cách trừng trị bọn gian ác, song các người phải cố gắng tinh cần.
 
 Rồi sau khi thuyết Pháp trong bốn vần kệ đáng ghi nhớ và hướng dẫn dân chúng vào các công đức thiện sự như bố thí, ngài tăng cường uy lực của Giáo Pháp đang suy tàn để Giáo pháp được tồn tại thêm một ngàn năm nữa, rồi ngài cùng Thần Màtali trở lại cõi của ngài.
 
@@ -1274,7 +1274,7 @@ Rồi sau khi thuyết Pháp trong bốn vần kệ đáng ghi nhớ và hướ
 
 *Một buổi chiều khi đức Như Lai đang ngồi trên bảo tọa thuyết Pháp, nàng bước vào giữa hội chúng, đứng trước mặt đức Như Lai và nói:*
 
-*– Này Ðại sa-môn, quả thực Ngài đang thuyết Pháp cho nhiều hội chúng; giọng nói của Ngài thật êm ái, nhưng Ngài đã làm cho tiện thiếp có thai và ngày sanh đã gần kề, tuy thế Ngài không sắpđặt phòng bảo sanh cho thiếp, Ngài không cho thiếp bơ tươi hay dầu ăn gì cả. Những việc tự Ngài không muốn làm, Ngài cũng không nhờ một người cư sĩ nào làm thay thế, như vua Kosala, Ông Cấp Cô Ðộc hay nữ cận sự Visàkhà. Tại sao Ngài không bảo một người trong các vị ấy làm những việc cần cho thiếp? Ngài biết cách hưởng dục lạc, song lại không biết cách chăm sóc cái kết quả sẽ phát sinh từ đó!*
+*– Này Đại sa-môn, quả thực Ngài đang thuyết Pháp cho nhiều hội chúng; giọng nói của Ngài thật êm ái, nhưng Ngài đã làm cho tiện thiếp có thai và ngày sanh đã gần kề, tuy thế Ngài không sắpđặt phòng bảo sanh cho thiếp, Ngài không cho thiếp bơ tươi hay dầu ăn gì cả. Những việc tự Ngài không muốn làm, Ngài cũng không nhờ một người cư sĩ nào làm thay thế, như vua Kosala, Ông Cấp Cô Ðộc hay nữ cận sự Visàkhà. Tại sao Ngài không bảo một người trong các vị ấy làm những việc cần cho thiếp? Ngài biết cách hưởng dục lạc, song lại không biết cách chăm sóc cái kết quả sẽ phát sinh từ đó!*
 
 *Thế là nàng ta phỉ báng đức như Lai giữa đại chúng như một người cố ném bùn làm vấy bẩn mặt trăng. Ðức Như Lai ngưng thuyết giảng và thét lên như tiếng rống sư tử vang dội khắp nơi:*
 
@@ -1284,17 +1284,17 @@ Rồi sau khi thuyết Pháp trong bốn vần kệ đáng ghi nhớ và hướ
 
 *– Ðúng thế, quả thực vậy, việc này xảy ra như thế nào, chỉ mình Ngài và thiếp biết thôi.*
 
-*Ngay lúc ấy chiếc ngai vàng của Sakka (Ðế Thích) Thiên chủ nóng rực lên. Khi xem xét kỹ, ngài thấy rõ lý do: “Nàng Cincamànavikà đang vu cáo đức Như Lai về một việc không có thực.” Ngài quyết định làm sáng tỏ vấn đề này, liền cùng bốn Thiên thần đi đến đó. Các Thiên thần giả dạng bầy chuột đồng lập tức cắn sợi dây cột bó gỗ kia, rồi một cơn gió thổi tốc lên chiếc y đỏ nàng mặc, bó gỗ lộ ra và rơi xuống chân nàng, các ngón chân nàng đều bị đứt lìa cả. Ðại chúng la lớn:*
+*Ngay lúc ấy chiếc ngai vàng của Sakka (Ðế Thích) Thiên chủ nóng rực lên. Khi xem xét kỹ, ngài thấy rõ lý do: “Nàng Cincamànavikà đang vu cáo đức Như Lai về một việc không có thực.” Ngài quyết định làm sáng tỏ vấn đề này, liền cùng bốn Thiên thần đi đến đó. Các Thiên thần giả dạng bầy chuột đồng lập tức cắn sợi dây cột bó gỗ kia, rồi một cơn gió thổi tốc lên chiếc y đỏ nàng mặc, bó gỗ lộ ra và rơi xuống chân nàng, các ngón chân nàng đều bị đứt lìa cả. Đại chúng la lớn:*
 
 *– Một con mụ phù thủy đang vu cáo bậc Chánh Ðẳng Giác.*
 
-*Ðại chúng liền khạc nhổ lên đầu nàng, lấy gậy gộc, đất đá xua đuổi nàng ra khỏi Tinh xá Kỳ Viên. Khi nàng đi khuất tầm mắt của đức Như Lai, đại địa liền há miệng ra thành một đường nứt khổng lồ, đám lửa từ dưới địa ngục thấp nhất bốc lên khiến nàng bị bao vây giữa đám lửa như thể trong chiếc hồng y hôn lễ mà đám bạn sẽ phủ lên nàng, rồi nàng rơi xuống tầng địa ngục thấp nhất, và tái sinh tại đó. Danh vọng và lợi dưỡng của đám tà sư vẫn tiêu tan, còn danh và lợi dưỡng của đấng Thập Lực lại tăng trưởng dồi dào hơn nữa.*
+*Đại chúng liền khạc nhổ lên đầu nàng, lấy gậy gộc, đất đá xua đuổi nàng ra khỏi Tinh xá Kỳ Viên. Khi nàng đi khuất tầm mắt của đức Như Lai, đại địa liền há miệng ra thành một đường nứt khổng lồ, đám lửa từ dưới địa ngục thấp nhất bốc lên khiến nàng bị bao vây giữa đám lửa như thể trong chiếc hồng y hôn lễ mà đám bạn sẽ phủ lên nàng, rồi nàng rơi xuống tầng địa ngục thấp nhất, và tái sinh tại đó. Danh vọng và lợi dưỡng của đám tà sư vẫn tiêu tan, còn danh và lợi dưỡng của đấng Thập Lực lại tăng trưởng dồi dào hơn nữa.*
 
 *Ngày hôm sau, Tăng chúng bàn luận trong Chánh pháp đường:*
 
 *– Này hiền hữu Tỷ-kheo, cô ả Cincamànavikà đã vu cáo đức Phật Chánh Giác với công đức cao cả xứng đáng mọi lễ vật cúng dường, và cô ả đã bị đọa đày khủng khiếp!*
 
-*Bậc Ðạo Sư đi vào và hỏi Tăng chúng đang nói chuyện gì khi ngồi tại đây. Ðại chúng trình với Ngài. Ngài bảo:*
+*Bậc Ðạo Sư đi vào và hỏi Tăng chúng đang nói chuyện gì khi ngồi tại đây. Đại chúng trình với Ngài. Ngài bảo:*
 
 *– Không phải chỉ bây giờ nữ nhân này mới vu cáo Ta rồi bị tiêu diệt thảm khốc, mà ngày xưa cũng vậy.*
 
@@ -1370,11 +1370,11 @@ Ngài liền vào nội cung, hỏi nàng:
 
 Nàng cứ làm như thể không nghe gì cả. Vua hỏi đến đôi ba lần nàng mới đáp:
 
-– Tâu Ðại vương, ngài hỏi làm gì thế? Xin Ðại vương hãy im lặng: phụ nữ xuất giá đều phải chịu cảnh như thân thiếp cả.
+– Tâu Đại vương, ngài hỏi làm gì thế? Xin Đại vương hãy im lặng: phụ nữ xuất giá đều phải chịu cảnh như thân thiếp cả.
 
 – Ai đã làm phiền lòng ái hậu? Vua bảo: – Nói nhanh lên rồi trẫm sẽ hạ lệnh chém đầu nó.
 
-– Thế Ðại vương đã để lại kẻ nào thay Ðại vương trong kinh thành này, khi Ðại vương ra đi?
+– Thế Đại vương đã để lại kẻ nào thay Đại vương trong kinh thành này, khi Đại vương ra đi?
 
 – Vương tử Paduma.
 
@@ -1488,7 +1488,7 @@ Xà vương chấp thuận, mang ngài đi đến tận nơi có loài người
 
 Thế là ngài tiến lên vùng Tuyết Sơn, đi theo cuộc đời đạo hạnh, tu tập năng lực Thiền định đem đến an lạc, ngài ở đó nuôi sống mình bằng các thứ củ quả rừng.
 
-Lúc bấy giớ có một người kiểm lâm ở Ba la nại, đi đến chốn ấy, và nhận ra bậc Ðại Sĩ. Gã bảo:
+Lúc bấy giớ có một người kiểm lâm ở Ba la nại, đi đến chốn ấy, và nhận ra bậc Đại Sĩ. Gã bảo:
 
 – Tâu Chúa công, có phải chăng ngài là thái tử Paduma vĩ đại?
 
@@ -1506,7 +1506,7 @@ Vua hỏi:
 
 – Tâu Chúa thượng, chính phải.
 
-Vua liền cùng đám đông tùy tùng đến đó, đóng trại ở ven rừng rồi cùng vài cận thần đi đến đảnh lễ bậc Ðại Sĩ lúc ấy đang ngồi ở ngưỡng cửa am trong mọi vẻ uy nghi rực rỡ, còn vua ngồi xuống một bên; các cận thần cũng đảnh lễ ngài với lời lẽ rất thân ái, xong cùng ngồi một bên cả. Về phần bậc Ðại Sĩ, ngài mời vua dùng trái rừng và đàm đạo rất vui vẻ với vua. Sau đó vua hỏi:
+Vua liền cùng đám đông tùy tùng đến đó, đóng trại ở ven rừng rồi cùng vài cận thần đi đến đảnh lễ bậc Đại Sĩ lúc ấy đang ngồi ở ngưỡng cửa am trong mọi vẻ uy nghi rực rỡ, còn vua ngồi xuống một bên; các cận thần cũng đảnh lễ ngài với lời lẽ rất thân ái, xong cùng ngồi một bên cả. Về phần bậc Đại Sĩ, ngài mời vua dùng trái rừng và đàm đạo rất vui vẻ với vua. Sau đó vua hỏi:
 
 – Này vương nhi, con bị ta thả xuống vực sâu, làm cách nào mà còn sống sót được?
 
@@ -1554,9 +1554,9 @@ Con nói ngựa voi, chính máu đào,\
 Con rút ra nhờ lìa thế tục,\
 Cha cần biết chuyện ấy, muôn tâu.*
 
-– Tâu Ðại vương, như vậy việc làm vua không có nghĩa gì đối vối con cả. Song Ðại vương phải chú tâm đừng vi phạm Thập vương pháp mà phải từ bỏ các ác nghiệp và trị dân thật chân chính.
+– Tâu Đại vương, như vậy việc làm vua không có nghĩa gì đối vối con cả. Song Đại vương phải chú tâm đừng vi phạm Thập vương pháp mà phải từ bỏ các ác nghiệp và trị dân thật chân chính.
 
-Bậc Ðại Sĩ khuyến giáo vua cha qua những lời đó. Vua vừa than khóc vừa từ giã ra đi, và trên đường về kinh, vua hỏi các cận thần:
+Bậc Đại Sĩ khuyến giáo vua cha qua những lời đó. Vua vừa than khóc vừa từ giã ra đi, và trên đường về kinh, vua hỏi các cận thần:
 
 – Vì ai mà ta phải chia lìa với một người con đức độ như thế?
 
@@ -1599,7 +1599,7 @@ Kết thúc Tiền thân ấy của ta.*
 
 *Lúc bấy giờ bậc Ðạo Sư đáp:*
 
-*– Thưa Ðại vương, những người khôn ngoan ngày xưa đã suy nghĩ về vấn đề này và đã hỏi các bậc hiền trí, rồi theo lời khuyến giáo của các vị ấy mà tìm ra chân lý, lánh xa các cừu nhân và chú tâm đến các bạn lành.*
+*– Thưa Đại vương, những người khôn ngoan ngày xưa đã suy nghĩ về vấn đề này và đã hỏi các bậc hiền trí, rồi theo lời khuyến giáo của các vị ấy mà tìm ra chân lý, lánh xa các cừu nhân và chú tâm đến các bạn lành.*
 
 *Nói vậy xong, theo lời thỉnh cầu của vua, ngài kể một chuyện quá khứ.*
 
@@ -1607,7 +1607,7 @@ Kết thúc Tiền thân ấy của ta.*
 
 Một thuở nọ, khu vua Brahmadatta trị vì ở Ba la nại, Bồ-tát là vị cận thần khuyến giáo vua về thế sự cũng như thánh sự.
 
-Thời ấy, đám triều thần kia vu cáo một vị quan chính trực. Vua thấy vị ấy không có lỗi gì liền hỏi bậc Ðại Sĩ:
+Thời ấy, đám triều thần kia vu cáo một vị quan chính trực. Vua thấy vị ấy không có lỗi gì liền hỏi bậc Đại Sĩ:
 
 – Này, bằng cách nào ta có thể phân biệt bạn và thù?
 
@@ -1618,7 +1618,7 @@ Phân biệt làm sao được thực chân,\
 Những việc làm nào tai mắt thấy\
 Tỏ rằng kẻ ấy chính cừu nhân?*
 
-Lúc ấy bậc Ðại Sĩ ngâm măn vần kệ này để giải thích các dấu hiệu của một kẻ thù:
+Lúc ấy bậc Đại Sĩ ngâm măn vần kệ này để giải thích các dấu hiệu của một kẻ thù:
 
 *2. Khi ngài thăm, nó chẳng tươi cười,\
 Nó chẳng tỏ ra muốn đón mời\
@@ -1681,13 +1681,13 @@ Rõ ràng xác định bạn thân tình,\
 Nếu người có trí nào nghe thấy,\
 Có thể nói ngay bạn chí thành.*
 
-Vua hoan hỷ nghe lời thuyết giảng của bậc Ðại Sĩ, nên ban tặng ngài vinh quang tột đỉnh.
+Vua hoan hỷ nghe lời thuyết giảng của bậc Đại Sĩ, nên ban tặng ngài vinh quang tột đỉnh.
 
 \*
 
 *Sau khi chấm dứt Pháp thoại này, bậc Ðạo Sư bảo:*
 
-*– Thưa Ðại vương, như vậy vấn đề này nảy sinh từ ngàn xưa và các bậc trí nhân dạy bảo: Nhờ ba mươi hai biểu hiện trên mà Ta có thể biết được bạn hay thù.*
+*– Thưa Đại vương, như vậy vấn đề này nảy sinh từ ngàn xưa và các bậc trí nhân dạy bảo: Nhờ ba mươi hai biểu hiện trên mà Ta có thể biết được bạn hay thù.*
 
 *Cùng với các lời này Ngài nhận diện Tiền thân:*
 

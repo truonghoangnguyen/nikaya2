@@ -71,7 +71,7 @@ Bồ-tát suy nghĩ: “Một tiếng tốt khởi lên không nên để cho m�
 
 – Này nhà triệu phú, ông đã đi rồi sao còn trở lại?
 
-– Thưa Ðại vương, tôi chưa xuất gia, nhưng dân chúng lại đồn tôi đã xuất gia nên khóc than. Một tiếng tốt đã khởi lên không nên để cho biến mất. Vì thế tôi sẽ xuất gia. Mong Ðại vương cho phép tôi xuất gia.
+– Thưa Đại vương, tôi chưa xuất gia, nhưng dân chúng lại đồn tôi đã xuất gia nên khóc than. Một tiếng tốt đã khởi lên không nên để cho biến mất. Vì thế tôi sẽ xuất gia. Mong Đại vương cho phép tôi xuất gia.
 
 Ðể nói lên ý nghĩa này, Bồ-tát đọc những bài kệ:
 
@@ -330,9 +330,9 @@ Khi biết được sự man trá của con vượn, họ lấy đá và gậy �
 
 *Câu chuyện này, khi ở Kỳ Viên, bậc Ðạo Sư kể về vua Kosala.*
 
-*Một thời, trong mùa mưa, bạo loạn bùng nổ ở biên địa. Quân lính đến đóng đồn tại đó và sau hai ba trận giao chiến, họ không thể đánh bại quân địch, liền dâng sớ trình vua. Mặc dù đang mùa mưa, vua vẫn ra đi và cắm trại trước Kỳ Viên. Rồi vua bắt đầu suy nghĩ: “Khởi binh trong mùa mưa, các khe đá hang đá đều ngập nước, đường sá rất khó đi. Ta sẽ đi đến viếng thăm bậc Ðạo sư”. Khi ngài hỏi: “Thưa Ðại vương, Ðại vương đi đâu?” ta sẽ trình sự việc cho Ngài biết. Bậc Ðạo Sư không chỉ che chở làm lợi ích cho ta trong đời tương lai, mà còn che chở cho ta trong hiện tại. Do vậy, nếu việc ra đi của ta không được thuận tiện, Ngài sẽ nói với ta: “Thưa Ðại vương, nay không đúng thời. Còn nếu việc ra đi được thuận tiện, ngài sẽ im lặng”. Vì vậy, vua đi vào Kỳ Viên, đảnh lễ bậc Ðạo sư và ngồi xuống một bên. Bậc Ðạo Sư hỏi:*
+*Một thời, trong mùa mưa, bạo loạn bùng nổ ở biên địa. Quân lính đến đóng đồn tại đó và sau hai ba trận giao chiến, họ không thể đánh bại quân địch, liền dâng sớ trình vua. Mặc dù đang mùa mưa, vua vẫn ra đi và cắm trại trước Kỳ Viên. Rồi vua bắt đầu suy nghĩ: “Khởi binh trong mùa mưa, các khe đá hang đá đều ngập nước, đường sá rất khó đi. Ta sẽ đi đến viếng thăm bậc Ðạo sư”. Khi ngài hỏi: “Thưa Đại vương, Đại vương đi đâu?” ta sẽ trình sự việc cho Ngài biết. Bậc Ðạo Sư không chỉ che chở làm lợi ích cho ta trong đời tương lai, mà còn che chở cho ta trong hiện tại. Do vậy, nếu việc ra đi của ta không được thuận tiện, Ngài sẽ nói với ta: “Thưa Đại vương, nay không đúng thời. Còn nếu việc ra đi được thuận tiện, ngài sẽ im lặng”. Vì vậy, vua đi vào Kỳ Viên, đảnh lễ bậc Ðạo sư và ngồi xuống một bên. Bậc Ðạo Sư hỏi:*
 
-*– Thưa Ðại vương, Ðại vương đi từ đâu đến quá sớm như vậy?*
+*– Thưa Đại vương, Đại vương đi từ đâu đến quá sớm như vậy?*
 
 *Vua trả lời:*
 
@@ -354,7 +354,7 @@ Trong khi nó đang ăn, một hạt đầu từ tay rơi xuống đất, nó qu
 
 Bồ-tát thưa:
 
-– Thưa Ðại vương, kẻ ngu kém trí bỏ ra nhiều tiền để mua được ít, chính là như vậy.
+– Thưa Đại vương, kẻ ngu kém trí bỏ ra nhiều tiền để mua được ít, chính là như vậy.
 
 Rồi Bồ-tát đọc lên bài kệ đầu:
 
@@ -369,7 +369,7 @@ Sau đó vị đại thần đi đến gần vua và đọc bài kệ thứ hai:
 
 Chúng ta và người khác\
 Tham lam cũng như vậy,\
-Thưa Ðại vương, chúng ta\
+Thưa Đại vương, chúng ta\
 Mất nhiều để được ít,\
 Chẳng khác con vượn ấy\
 Xử sự với hột đậu.
@@ -436,7 +436,7 @@ Sẽ giải tán đám đông,\
 Những gì cây còn lại,\
 Hãy ăn Tin-du-ka.
 
-Bậc Ðại Sĩ an ủi đàn khỉ. Nếu chúng không được sự an ủi như vậy, tất cả sẽ vỡ tim và chết. Bậc Ðại Sĩ an ủi đàn khỉ, rồi bảo họp lại tất cả bọn. Khi chúng đã họp, chúng không thấy con khỉ Senaka, cháu trai của khỉ chúa. Chúng báo cho khỉ chúa biết Senaka không đến, khỉ chúa nói:
+Bậc Đại Sĩ an ủi đàn khỉ. Nếu chúng không được sự an ủi như vậy, tất cả sẽ vỡ tim và chết. Bậc Đại Sĩ an ủi đàn khỉ, rồi bảo họp lại tất cả bọn. Khi chúng đã họp, chúng không thấy con khỉ Senaka, cháu trai của khỉ chúa. Chúng báo cho khỉ chúa biết Senaka không đến, khỉ chúa nói:
 
 – Nếu Senaka không đến, các ngươi chớ lo. Nay nó sẽ đem lại an toàn cho các ngươi đó.
 
@@ -504,7 +504,7 @@ Như vậy, con rùa nói với Bồ-tát rồi chết. Bồ-tát lượm nó l�
 
 – Hãy xem con rùa này! Trong khi các loài cá, loài rùa khác đi ra trên sông lớn, nó không thể cắt đứt sự luyến ái đối với trú xứ, không cùng đi ra sông, đào đất ở chỗ ta đến lấy đất sét, với các cuốc lớn, ta đập vỡ lưng của nó và quăng nó lên mặt đất như một cục đất. Nó nhớ đến việc làm của mình, than khóc với hai bài kệ rồi chết. Như vậy, do luyến ái trú xứ của mình, nó phải chết. Các ngươi chớ làm như con rùa này. Bắt đầu từ nay, đừng nghĩ rằng: “Sắc của ta, tiếng của ta, chớ có tham ái, vì thọ hưởng chấp thủ chúng. Mọi chúng sanh đến phải trải qua ba hiện hữu (dục hữu, sắc hữu, và vô sắc hữu).
 
-Như vậy với sự tinh thông của một bậc Giác ngộ, Bồ-tát khuyên dạy đại chúng. Lời khuyên dạy của Bồ-tát lan rộng toàn cõi Diêm-phù-đề (Ấn Ðộ) và tồn tại đến bảy trăm năm. Ðại chúng nghe lời Bồ-tát khuyên dạy, làm các công đức như bố thí v.v… rồi khi mạng chung, họ sanh lên Thiên giới.
+Như vậy với sự tinh thông của một bậc Giác ngộ, Bồ-tát khuyên dạy đại chúng. Lời khuyên dạy của Bồ-tát lan rộng toàn cõi Diêm-phù-đề (Ấn Ðộ) và tồn tại đến bảy trăm năm. Đại chúng nghe lời Bồ-tát khuyên dạy, làm các công đức như bố thí v.v… rồi khi mạng chung, họ sanh lên Thiên giới.
 
 \*
 

@@ -147,7 +147,7 @@ xe thứ hai... đến được trạm xe thứ tư; từ bỏ trạm xe thứ b
 thứ tư, leo lên trạm xe thứ năm, nhờ trạm xe thứ năm đến được trạm xe thứ sáu; từ bỏ trạm thứ năm, leo
 lên trạm xe thứ sáu, nhờ trạm xe thứ sáu, đến được trạm xe thứ bảy; từ bỏ trạm xe thứ sáu, leo lên trạm
 xe thứ bảy, nhờ trạm xe thứ bảy đến được Saketa, tại cửa nội thành. Khi vua đến tại cửa nội thành, các
-bộ trưởng cận thần, các thân thích cùng huyết thống hỏi như sau:"-- Tâu Ðại vương có phải với trạm xe
+bộ trưởng cận thần, các thân thích cùng huyết thống hỏi như sau:"-- Tâu Đại vương có phải với trạm xe
 này, Bệ hạ đi từ Savatthi đến Saketa tại cửa nội thành?" Hiền giả, vua Pasenadi nước Kosala phải trả lời
 như thế nào mới gọi là trả lời đúng đắn?
 

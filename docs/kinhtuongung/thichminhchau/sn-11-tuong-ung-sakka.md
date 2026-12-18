@@ -782,7 +782,7 @@ _Gọi là bậc Chơn nhơn._
 
 1\. Như vầy tôi nghe.
 
-2\. Một thời Thế Tôn ở Vesàli, Ðại Lâm tại Trùng Các giảng đường.
+2\. Một thời Thế Tôn ở Vesàli, Đại Lâm tại Trùng Các giảng đường.
 
 3\. Rồi Mahàli, người Licchavi, đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên.
 

@@ -30,7 +30,7 @@ Chư Hiền, ở đây, hạng người không có cấu uế và như thật tu
 hai hạng người không có cấu uế, hạng người này vì vậy được gọi là hạng người ưu thắng.
 
 <!--pg-->
-Ðược nói như vậy, Tôn giả Mahamoggallana (Ðại Mục-kiền-liên) nói với Tôn giả Sariputta như sau:
+Ðược nói như vậy, Tôn giả Mahamoggallana (Đại Mục-kiền-liên) nói với Tôn giả Sariputta như sau:
 
 -- Tôn giả Sariputta, do nhân gì, do duyên gì, trong hai hạng người có cấu uế này, một hạng người được
 gọi là hạ liệt, một hạng người được gọi là ưu thắng? Tôn giả Sariputta, do nhân gì, do duyên gì trong hai

@@ -384,16 +384,16 @@ _Chứng cứu cánh Phạm hạnh._
 <!--pg-->
 ### (VIII) (58) Thanh Niên Licchavi
 
-1\. Một thời, Thế Tôn trú ở Vesàli, tại Ðại Lâm, tại giảng đường có nóc nhọn. Rồi Thế Tôn
+1\. Một thời, Thế Tôn trú ở Vesàli, tại Đại Lâm, tại giảng đường có nóc nhọn. Rồi Thế Tôn
 vào buổi sáng đắp y, cầm y bát đi vào Vesàli để khất thực. Sau khi khất thực ở Vesàli xong,
-sau bữa ăn, trên con đường khất thực trở về, Ngài đi sâu vào Ðại lâm, và ngồi xuống một
+sau bữa ăn, trên con đường khất thực trở về, Ngài đi sâu vào Đại lâm, và ngồi xuống một
 gốc cây để nghỉ ban ngày.
 
 Lúc bấy giờ, một số đông thanh niên Licchavi cầm các cung được chuẩn bị sẵn sàng với đàn
-chó bao vây xung quanh, đang đi qua đi lại ở Ðại Lâm, thấy Thế Tôn ngồi dưới một gốc
+chó bao vây xung quanh, đang đi qua đi lại ở Đại Lâm, thấy Thế Tôn ngồi dưới một gốc
 cây. Thấy vậy họ liền bỏ các cung được chuẩn bị sẵn sàng xuống, kéo đàn chó về một phía
 và đi đến Thế Tôn. Sau khi đến đảnh lễ Thế Tôn, rồi yên lặng, yên lặng chắp tay đứng hầu
-Thế Tôn. Lúc bấy giờ, Mahànàma người Licchavi bộ hành đi qua đi lại trong rừng Ðại Lâm,
+Thế Tôn. Lúc bấy giờ, Mahànàma người Licchavi bộ hành đi qua đi lại trong rừng Đại Lâm,
 thấy các thanh niên Licchavi đang yên lặng, yên lặng chắp tay đứng hầu Thế Tôn. Thấy
 vậy, ông đi đến gần Thế Tôn, sau khi đến đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi
 xuống một bên, Mahànàma người Licchavi nói lên lời cảm hứng ngữ:

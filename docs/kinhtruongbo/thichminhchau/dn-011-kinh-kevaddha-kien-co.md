@@ -124,14 +124,14 @@ các vị Bốn Thiên vương thiên: “Này các Hiền giả, bốn đại c
 
 Này Kevaddha, được nghe nói vậy Bốn Thiên vương thiên nói với vị Tỷ-kheo ấy: “Này Tỷ-kheo, chúng
 tôi không được biết bốn đại chủng ấy - địa đại, thủy đại, hỏa đại, phong đại - đi đâu sau khi biến diệt
-hoàn toàn”. Này Tỷ-kheo, có bốn Ðại vương ưu thế hơn và thù thắng hơn chúng tôi. Những vị này có
+hoàn toàn”. Này Tỷ-kheo, có bốn Đại vương ưu thế hơn và thù thắng hơn chúng tôi. Những vị này có
 thể biết bốn đại chủng này, địa đại, thủy đại, hỏa đại, phong đại đi đâu sau khi biến diệt hoàn toàn.
 
-69\. Này Kevaddha, vị Tỷ-kheo đi đến bốn vị Ðại vương, khi đến xong liền hỏi bốn vị Ðại Thiên vương:
+69\. Này Kevaddha, vị Tỷ-kheo đi đến bốn vị Đại vương, khi đến xong liền hỏi bốn vị Đại Thiên vương:
 “Này các Hiền giả, bốn đại chủng này - địa đại, thủy đại, hỏa đại, phong đại - đi đâu sau khi biến diệt
 hoàn toàn?”.
 
-Này Kevaddha, được nghe nói vậy, cả bốn vị Ðại vương nói với vị Tỷ-kheo ấy: “Này Tỷ-kheo, chúng
+Này Kevaddha, được nghe nói vậy, cả bốn vị Đại vương nói với vị Tỷ-kheo ấy: “Này Tỷ-kheo, chúng
 tôi không được biết bốn đại chủng ấy - địa đại, thủy đại, hỏa đại, phong đại - đi đâu sau khi biến diệt
 hoàn toàn. Này vị Tỷ-kheo, có Ba mươi ba thiên ưu thế hơn, thù thắng hơn chúng tôi. Những vị này có
 thể biết bốn đại chủng này - địa đại... phong đại - đi đâu sau khi biến diệt hoàn toàn”.
@@ -220,42 +220,42 @@ Này Kevaddha, Tỷ-kheo ấy đi đến chư Thiên Brahmà Kayikà: “Này c�
 
 Này Kevaddha, được nghe nói vậy, chư Thiên Brahmà Kayikà nói với Tỷ-kheo ấy: “Này Tỷ-kheo,
 chúng tôi không được biết bốn đại chủng ấy - địa đại... phong đại - đi đâu, sau khi biến diệt hoàn toàn.
-Này Tỷ-kheo, có vị Phạm thiên, Ðại Phạm thiên, đấng Toàn năng, Tối thắng, Biến nhãn, Thượng tôn,
-Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Ðại tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ phụ các
+Này Tỷ-kheo, có vị Phạm thiên, Đại Phạm thiên, đấng Toàn năng, Tối thắng, Biến nhãn, Thượng tôn,
+Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Đại tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ phụ các
 chúng sanh đã và sẽ sanh. Vị này ưu thế hơn, thù thắng hơn chúng tôi. Vị này có thể biết bốn đại chủng
 này địa đại... phong đại - đi đâu, sau khi biến diệt hoàn toàn”.
 
-− Này Hiền giả, hiện nay Ðại Phạm thiên ấy ở đâu?
+− Này Hiền giả, hiện nay Đại Phạm thiên ấy ở đâu?
 
 − Này Tỷ-kheo, chúng tôi không biết Phạm thiên ở đâu, vì sao có Phạm thiên và Phạm thiên từ đâu đến.
 Nhưng này Tỷ-kheo, khi nào triệu tướng hiện, khi nào ánh sáng sanh, khi nào hào quang hiển, thời
 Phạm thiên xuất hiện. Ánh sáng xanh, hào quang hiển là tướng Phạm thiên xuất hiện từ trước là như
 vậy.
 
-81\. Này Kevaddha, không bao lâu, Ðại Phạm thiên xuất hiện. Lúc bấy giờ, này Kevaddha, Tỷ-kheo ấy
-đến Ðại Phạm thiên. Khi đến xong, liền hỏi Phạm thiên: “Này Hiền giả, bốn đại chủng này - địa đại...
-phong đại - đi đâu, sau khi biến diệt hoàn toàn?” - Này Kevaddha, được nghe nói vậy, Ðại Phạm thiên
-nói với Tỷ-kheo ấy: “Này Tỷ-kheo, Ta là Phạm thiên, Ðại Phạm thiên, đấng Toàn năng, Tối thắng, Biến
-nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Ðại tôn, Chúa tể mọi định mạng, đấng Tự
+81\. Này Kevaddha, không bao lâu, Đại Phạm thiên xuất hiện. Lúc bấy giờ, này Kevaddha, Tỷ-kheo ấy
+đến Đại Phạm thiên. Khi đến xong, liền hỏi Phạm thiên: “Này Hiền giả, bốn đại chủng này - địa đại...
+phong đại - đi đâu, sau khi biến diệt hoàn toàn?” - Này Kevaddha, được nghe nói vậy, Đại Phạm thiên
+nói với Tỷ-kheo ấy: “Này Tỷ-kheo, Ta là Phạm thiên, Đại Phạm thiên, đấng Toàn năng, Tối thắng, Biến
+nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Đại tôn, Chúa tể mọi định mạng, đấng Tự
 tại, Tổ phụ các chúng sanh đã và sẽ sanh”.
 
 82\. Này Kevaddha, lần thứ hai Tỷ-kheo ấy nói với Phạm thiên: “Này Hiền giả, tôi không hỏi: “Ngài có
-phải là Phạm thiên, Ðại Phạm thiên, đấng Toàn năng, Tối thắng, Biến nhãn, Thượng tôn, Thượng đế,
-Sáng tạo chủ, Hóa sanh chủ, Ðại tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ phụ các chúng sanh đã và
+phải là Phạm thiên, Đại Phạm thiên, đấng Toàn năng, Tối thắng, Biến nhãn, Thượng tôn, Thượng đế,
+Sáng tạo chủ, Hóa sanh chủ, Đại tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ phụ các chúng sanh đã và
 sẽ sanh”. Này Hiền giả, tôi hỏi: “Này Hiền giả, bốn đại chủng này - địa đại... phong đại - đi đâu, sau khi
 biến diệt hoàn toàn?”.
 
-Này Kevaddha, lần thứ hai, Ðại Phạm thiên ấy nói với Tỷ-kheo ấy: “Này Tỷ-kheo, ta là Phạm thiên, Ðại
+Này Kevaddha, lần thứ hai, Đại Phạm thiên ấy nói với Tỷ-kheo ấy: “Này Tỷ-kheo, ta là Phạm thiên, Đại
 Phạm thiên, đấng Toàn năng, Tối thắng, Biến nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh
-chủ, Ðại tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ phụ các chúng sanh đã và sẽ sanh”.
+chủ, Đại tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ phụ các chúng sanh đã và sẽ sanh”.
 
 83\. Này Kevaddha, lần thứ ba, Tỷ-kheo ấy nói với Phạm thiên: “Này Hiền giả, tôi không hỏi: “Ngài có
-phải là Phạm thiên, Ðại Phạm thiên, đấng Toàn năng, Tối thắng, Biến nhãn, Thượng tôn, Thượng đế,
-Sáng tạo chủ, Hóa sanh chủ, Ðại tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ phụ các chúng sanh đã và
+phải là Phạm thiên, Đại Phạm thiên, đấng Toàn năng, Tối thắng, Biến nhãn, Thượng tôn, Thượng đế,
+Sáng tạo chủ, Hóa sanh chủ, Đại tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ phụ các chúng sanh đã và
 sẽ sanh”. Này Hiền giả, tôi hỏi: “Này Hiền giả, bốn đại chủng ấy, - địa đại... phong đại - đi đâu, sau khi
 biến diệt hoàn toàn?”.
 
-Này Kevaddha, khi bấy giờ Ðại Phạm thiên cầm tay Tỷ-kheo ấy, kéo ra một bên rồi nói với Tỷ-kheo:
+Này Kevaddha, khi bấy giờ Đại Phạm thiên cầm tay Tỷ-kheo ấy, kéo ra một bên rồi nói với Tỷ-kheo:
 “Này Tỷ-kheo, chư Thiên Brahmà Kayikà xem rằng không có gì Phạm thiên không thấy, không có gì
 Phạm thiên không hiểu, không có gì Phạm thiên không chứng. Do vậy, trước mặt chúng, ta không có trả
 lời: “Này Tỷ-kheo, ta không được biết bốn đại chủng ấy - địa đại... phong đại - đi đâu, sau khi biến diệt

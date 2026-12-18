@@ -1,4 +1,4 @@
-# MN 117. ÐẠI KINH BỐN MƯƠI
+# MN 117. ĐẠI KINH BỐN MƯƠI
 
 ***(Mahàcattàrìsaka Sutta)***
 
@@ -15,6 +15,7 @@ chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn,
 phàm có nhất tâm nào (ekaggata) được tư trợ với bảy chi phần này, này các Tỷ-kheo, như vậy gọi là
 Thánh chánh định cùng với các cận duyên và các tư trợ.
 
+<!--pg-->
 ***(Chánh kiến)***
 
 Ở đây, này các Tỷ-kheo, chánh kiến đi hàng đầu. Và như thế nào là, các Tỷ-kheo, chánh kiến đi hàng
@@ -44,6 +45,7 @@ Ai tinh tấn đoạn trừ tà kiến, thành tựu chánh kiến; như vậy l
 đoạn trừ tà kiến, chánh niệm đạt được và an trú chánh kiến; như vậy là chánh niệm của vị ấy. Như vậy
 ba pháp này chạy theo, chạy vòng theo chánh kiến, tức là chánh kiến, chánh tinh tấn, chánh niệm.
 
+<!--pg-->
 ***(Chánh tư duy)***
 
 Ở đây, này các Tỷ-kheo, chánh kiến đi hàng đầu. Và như thế nào, này các Tỷ-kheo, chánh kiến đi hàng
@@ -71,6 +73,7 @@ niệm đoạn trừ tà tư duy, chánh niệm đạt được và an trú chá
 Như vậy ba pháp này chạy theo, chạy vòng theo chánh tư duy, tức là chánh kiến, chánh tinh tấn, chánh
 niệm.
 
+<!--pg-->
 ***(Chánh ngữ)***
 
 Ở đây, này các Tỷ-kheo, chánh kiến đi hàng đầu. Và như thế nào, này các Tỷ-kheo chánh kiến đi hàng
@@ -96,6 +99,7 @@ Ai tinh tấn đoạn trừ tà ngữ, thành tựu chánh ngữ; như vậy là
 đoạn trừ tà ngữ, chánh niệm đạt được và an trú chánh ngữ; như vậy là chánh niệm của vị ấy. Như vậy,
 ba pháp này chạy theo, chạy vòng theo chánh ngữ, tức là chánh kiến, chánh tinh tấn, chánh niệm.
 
+<!--pg-->
 ***(Chánh nghiệp)***
 
 Ở đây, này các Tỷ-kheo, chánh kiến đi hàng đầu. Và như thế nào, này các Tỷ-kheo, chánh kiến đi hàng
@@ -124,6 +128,7 @@ niệm đoạn trừ tà nghiệp, chánh niệm đạt được và an trú ch�
 Như vậy ba pháp này chạy theo, chạy vòng theo chánh nghiệp, tức là chánh kiến, chánh tinh tấn, chánh
 niệm.
 
+<!--pg-->
 ***(Chánh mạng)***
 
 Ở đây, này các Tỷ-kheo, chánh kiến đi hàng đầu. Và như thế nào, này các Tỷ-kheo, chánh kiến đi hàng
@@ -150,7 +155,8 @@ Ai tinh tấn đoạn trừ tà mạng, thành tựu chánh mạng; như vậy l
 đoạn trừ tà mạng, chánh niệm đạt được và an trú chánh mạng, như vậy là chánh niệm của vị ấy. Như vậy
 là ba pháp này chạy theo, chạy vòng theo chánh mạng, tức là chánh kiến, chánh tinh tấn, chánh niệm.
 
-***(Ðại pháp môn Bốn mươi)***
+<!--pg-->
+***(Đại pháp môn Bốn mươi)***
 
 Ở đây, này các Tỷ-kheo chánh kiến đi hàng đầu. Và thế nào, này Tỷ-kheo, chánh kiến đi hàng đầu?
 Chánh tư duy, này các Tỷ-kheo, do chánh kiến, được khởi lên. Chánh ngữ do chánh tư duy được khởi
@@ -201,7 +207,7 @@ Tà giải thoát, này các Tỷ-kheo, do chánh giải thoát làm cho tiêu d
 tà giải thoát duyên khởi, các pháp ấy được tiêu diệt trong người có chánh giải thoát. Và các thiện pháp
 sai biệt được chánh giải thoát duyên khởi, các pháp ấy được phát triển và trở thành viên mãn.
 
-Như vậy, này các Tỷ-kheo, có hai mươi thiện phần, hai mươi bất thiện phần. Ðại pháp môn Bốn mươi
+Như vậy, này các Tỷ-kheo, có hai mươi thiện phần, hai mươi bất thiện phần. Đại pháp môn Bốn mươi
 
 đã được chuyển vận không bị chận đứng lại bởi một Sa-môn, Bà-la-môn, Thiên, Ma, Phạm thiên hay
 một ai ở đời.

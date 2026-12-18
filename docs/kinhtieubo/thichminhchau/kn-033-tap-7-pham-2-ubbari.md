@@ -138,7 +138,7 @@ Tôn giả, nay con về cõi đất\
 
 Bậc Ðạo Sư kể chuyện này trong lúc đang trú tại Veluvana (Trúc Lâm).
 
-Một hôm, các Tôn giả Sàriputta (Xá-lợi-phất), Mahà-Moggallàna (Ðại Mục-kiền-liên), Anurudha (A-na-luật-đà) và Kapppina (Kiếp-tân-na) đang trú tại một nơi trong khu rừng không xa thành Ràjagaha (Vương Xá).
+Một hôm, các Tôn giả Sàriputta (Xá-lợi-phất), Mahà-Moggallàna (Đại Mục-kiền-liên), Anurudha (A-na-luật-đà) và Kapppina (Kiếp-tân-na) đang trú tại một nơi trong khu rừng không xa thành Ràjagaha (Vương Xá).
 
 Bấy giờ ở Benares (Ba-la-nại) có một Bà-la-môn đại phú gia, vốn là một giếng nước đầy đối với các Sa-môn, Bà-la-môn, đám dân nghèo, du sĩ, lữ khách, hành khất; vị ấy cúng dường bố thí thực phẩm, y phục, sàng tọa và nhiều vật dụng khác.
 
@@ -196,7 +196,7 @@ Vì ta, ngài bố thí ban ân,\
 Ðể cho ta hưởng phần công đức,\
 Giải thoát ta từ máu, mủ, phân.
 
-Ngày hôm sau, Tôn giả Sàriputta cùng ba vị Tỷ-kheo kia khất thực trong thành Vương Xá, đến tận cung Ðại vương Bimbisàra (Tần-bà-sa).
+Ngày hôm sau, Tôn giả Sàriputta cùng ba vị Tỷ-kheo kia khất thực trong thành Vương Xá, đến tận cung Đại vương Bimbisàra (Tần-bà-sa).
 
 Nhà vua hỏi:
 
@@ -617,7 +617,7 @@ Chuyện này đã được kể ở Tập “Chuyện Thiên Cung”, Phẩm II
 
 ---
 
-### **6. (18) Chuyện Ðại Vương Kanha (Kanha)**
+### **6. (18) Chuyện Đại Vương Kanha (Kanha)**
 
 Bậc Ðạo Sư kể chuyện này trong lúc đang trú tại Jetavana.
 
@@ -637,7 +637,7 @@ Khi Ngài thấy vị ấy ngồi một bên, Ngài bảo:
 
 Rồi theo lời thỉnh cầu của người gia chủ, Ngài kể chuyện cổ tích này.
 
-Thời xưa trong thành Dvàravati, có mười huynh đệ hoàng gia: Vàsudeva, Baladeva, Candadeva, Suriyadeva, Aggideva, Varunadeva, Ajjuna, Pajjuna, Ghatapandita và Ankura. Trong số này, có con trai của Ðại Vương Vàsudeva từ trần.
+Thời xưa trong thành Dvàravati, có mười huynh đệ hoàng gia: Vàsudeva, Baladeva, Candadeva, Suriyadeva, Aggideva, Varunadeva, Ajjuna, Pajjuna, Ghatapandita và Ankura. Trong số này, có con trai của Đại Vương Vàsudeva từ trần.
 
 Vị vua ấy tràn ngập nỗi sầu bi, xao lãng mọi phận sự quân vương, cứ nằm dài trên giường, chắp tay lên đầu và nói lảm nhảm. Lúc ấy Ghatapandita (Trí giả Ghata) suy nghĩ: ‘Không ai ngoài ta có thể xua tan nỗi ưu phiền của Hoàng huynh. Ta sẽ dùng mưu kế dẹp bỏ nỗi sầu của Hoàng huynh’.
 
@@ -647,10 +647,10 @@ Vì thế vị ấy làm ra vẻ điên khùng vừa nhìn lên trời, vừa la
 
 Lúc ấy dân chúng toàn thành suy nghĩ: ‘Ghatapandita đã phát điên rồi!’.
 
-Lúc ấy vị quốc sư tên là Rohineyya đi đến Ðại vương Vàsudeva và mở đầu câu chuyện với vần kệ này:
+Lúc ấy vị quốc sư tên là Rohineyya đi đến Đại vương Vàsudeva và mở đầu câu chuyện với vần kệ này:
 
-1. Ðứng lên! Tâu Ðại đến Kan-ha,\
-Sao Ðại đế nằm mãi thế kia?\
+1. Ðứng lên! Tâu Đại đến Kan-ha,\
+Sao Đại đế nằm mãi thế kia?\
 Ích lợi gì khi ngài ngủ thiếp?\
 Chàng là bào đệ của ngài mà,\
 Là tim, mắt phải ngài yêu quý,\
@@ -659,7 +659,7 @@ Gió cuốn Gha-ta hóa dại khờ!
 Bậc Ðạo Sư tiếp tục câu chuyện với vần kệ này:
 
 2. Khi nghe lời của Ro-hi-ya,\
-Ðại đế Ke-sa, dáng xót xa,\
+Đại đế Ke-sa, dáng xót xa,\
 Nặng trĩu sầu tư, liền đứng dậy\
 Chỉ vì bào đệ của nhà vua.
 
@@ -991,7 +991,7 @@ Trước mặt quân vương, quỷ hiện hình:\
 Không người nào sánh kịp uy danh.
 
 11. Hãy nhìn ta hưởng đại vinh quang\
-Do Ðại vương vừa mới phát ban,\
+Do Đại vương vừa mới phát ban,\
 Khi đã cúng Tăng-già đại lễ,\
 Từ đây ta được mãi hân hoan,\
 Vì có biết bao nhiêu phước lộc,\
@@ -1054,7 +1054,7 @@ Thành tựu khi ta gặp Dạ-xoa,\
 Thần ấy cho ta bao ước muốn,\
 Bắt thần cùng ở với đoàn ta.
 
-2. Hãy bắt lấy ngay Ðại lực thần,\
+2. Hãy bắt lấy ngay Đại lực thần,\
 Cho dù cưỡng bách hoặc bằng lòng,\
 Hãy đưa thần ấy lên xe gấp,\
 Trở lại Dvà-ra vội bước chân.
@@ -1502,7 +1502,7 @@ Phong phú như gieo hạt đất lành.
 
 ### **10. (22) Chuyện Mẹ Của Uttara (Uttaramàtu)**
 
-Sau khi bậc Ðạo Sư diệt độ, vào thời Ðại hội kết tập Kinh điển đầu tiên đang diễn tiến, Tôn giả Mahà-Kaccayàna (Ðại Ca-chiên-diên) cùng mười hai Tỷ-kheo đang cư trú trong ngôi rừng nọ gần Kosambi (Kiều-thưởng-di).
+Sau khi bậc Ðạo Sư diệt độ, vào thời Đại hội kết tập Kinh điển đầu tiên đang diễn tiến, Tôn giả Mahà-Kaccayàna (Đại Ca-chiên-diên) cùng mười hai Tỷ-kheo đang cư trú trong ngôi rừng nọ gần Kosambi (Kiều-thưởng-di).
 
 Thời ấy Uttara, vị nam tử thừa kế của vị quốc sư triều vua Udena, đang cùng đám thợ mộc đi tìm gỗ để sửa nhà, và được Trưởng lão này thuyết pháp.
 
@@ -1727,7 +1727,7 @@ Thuở ấy, vua Ba-la-nại đang tắm trên sông Hằng và được một t
 
 Khi các cận vệ của vua nhìn thấy trái xoài tiên to lớn tuyệt hảo về màu sắc lẫn hương vị, họ liền đem dâng vua. Ðể thử xoài, nhà vua cắt một lát và đưa cho một tên cướp khét tiếng đã bị giam vào ngục. Khi ăn xong, tên cướp trình:
 
-– Tâu Ðại vương, tiểu tử chưa bao giờ ăn được thứ xoài như vậy. Có lẽ đây là xoài tiên.
+– Tâu Đại vương, tiểu tử chưa bao giờ ăn được thứ xoài như vậy. Có lẽ đây là xoài tiên.
 
 Nhà vua cho gã một lát nữa. Sau khi ăn xong, làn da nhăn nheo và râu tóc hoa râm của gã biến mất; gã trở thành một chàng trai tuấn tú và có thể nói gã đã hồi xuân.
 

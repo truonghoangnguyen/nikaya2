@@ -7,9 +7,9 @@ Như vầy tôi nghe.
 
 Một thời Thế Tôn ở Savatthi (Xá-vệ), tại Ðông Viên (Pubbarama), giảng đường Lộc Mẫu
 (Migaramatupasade), cùng với rất nhiều Thượng tọa có thời danh, có danh xưng như Tôn giả Sariputta
-(Xá-lợi-phất), Tôn giả Mahamoggallana (Ðại Mục-kiền-liên), Tôn giả Mahakaccayana (Ðại Ca-chiên-
-diên), Tôn giả Mahakotthita (Ðại Câu-hy-la), Tôn giả Mahakappina (Ðại Kiếp-tân-na), Tôn giả
-Mahacunda (Ðại Thuần-đà), Tôn giả Anuruddha (A-na-luật), Tôn giả Revata (Ly-bà-đa) và Tôn giả
+(Xá-lợi-phất), Tôn giả Mahamoggallana (Đại Mục-kiền-liên), Tôn giả Mahakaccayana (Đại Ca-chiên-
+diên), Tôn giả Mahakotthita (Đại Câu-hy-la), Tôn giả Mahakappina (Đại Kiếp-tân-na), Tôn giả
+Mahacunda (Đại Thuần-đà), Tôn giả Anuruddha (A-na-luật), Tôn giả Revata (Ly-bà-đa) và Tôn giả
 Ananda (A-nan), cùng với nhiều bậc Thượng tọa đệ tử khác có thời danh, có danh xưng.
 
 Lúc bấy giờ, các Thượng tọa Tỷ-kheo khuyến giáo, giảng dạy các tân Tỷ-kheo. Một số Thượng tọa Tỷ-
@@ -100,6 +100,7 @@ thường tưởng. Các bậc Tỷ-kheo như vậy, này các Tỷ-kheo, có m�
 Tỷ-kheo, trong chúng Tỷ-kheo này, có những Tỷ-kheo sống chuyên tâm, chú tâm tu tập nhập tức xuất
 tức niệm.
 
+<!--pg-->
 ***(Quán niệm hơi thở)***
 
 Nhập tức xuất tức niệm, này các Tỷ-kheo, được tu tập, được làm cho sung mãn, đưa đến quả lớn, công
@@ -179,6 +180,7 @@ Tỷ-kheo trú, nhiệt tâm, tỉnh giác, chánh niệm để chế ngự tham
 Nhập tức xuất tức niệm, này các Tỷ-kheo, được tu tập như vậy được làm cho sung mãn như vậy, khiến
 cho bốn niệm xứ được viên mãn.
 
+<!--pg-->
 ***(Làm viên mãn bảy giác chi)***
 
 Và bốn niệm xứ, này các Tỷ-kheo, tu tập như thế nào, làm cho sung mãn như thế nào, khiến cho bảy

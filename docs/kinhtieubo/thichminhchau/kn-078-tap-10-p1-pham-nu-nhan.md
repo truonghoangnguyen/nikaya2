@@ -48,7 +48,7 @@ Rồi vận may cũng đổi chiều, chính vị Tế sư thắng cuộc và nh
 
 Khi xét kỹ vấn đề trên, Bồ-tát nghi ngờ vị Tế sư có giấu kín một cô gái đức hạnh trong nhà, nên ngài cho người dò tìm và quả đúng như vậy. Thế là để làm cho cô bé kia phải sa ngã và phạm lỗi, ngài truyền đưa tới một gã điếm đàng giảo quyệt, và hỏi gã có cách quyến rủ cô gái chăng.
 
-– Tâu Ðại vương, chắc chắn là được. Gã kia đáp.
+– Tâu Đại vương, chắc chắn là được. Gã kia đáp.
 
 Nghe vậy, nhà vua cho gã tiền và bảo gã thi hành lệnh ngài ngay, chớ để mất thì giờ lâu.
 
@@ -455,11 +455,11 @@ Lập tức ngài đánh mất Thiền lực, ngài chẳng khác gì con quạ 
 
 Vào ngày thứ bảy, nhà vua trở về sau khi đã bình định biên thùy. Vừa ngự vương xa giữa đám rước linh đình quanh hoàng thành xong, vua đi vào cung. Rồi vua muốn thăm vị ẩn sĩ kia ngay, bèn đi đến hoa viên. Tại am thất, vua thấy Bồ-tát đang nằm trên sàng tọa. Tưởng vị ẩn sĩ bị bệnh, vua ra lệnh quét dọn sạch sẽ am thất và vừa vỗ vào chân ẩn sĩ ấy vừa hỏi ngài bị bệnh gì.
 
-– Tâu Ðại vương, tâm ta đang bị dục tham trói buộc: đó là căn bệnh duy nhất của ta.
+– Tâu Đại vương, tâm ta đang bị dục tham trói buộc: đó là căn bệnh duy nhất của ta.
 
 – Ngài có tham dục đối với ai?
 
-– Tâu Ðại vương, với hàng hậu Từ Tâm đấy.
+– Tâu Đại vương, với hàng hậu Từ Tâm đấy.
 
 – Vậy thì từ nay Hoàng hậu thuộc về ngài, trẫm ban nàng cho ngài đấy. Nhà vua bảo.
 
@@ -467,7 +467,7 @@ Sau đó, nhà vua cùng vị ẩn sĩ đến cung điện ra lệnh cho hoàng 
 
 – Xin Thánh thượng đừng lo ngại, thần thiếp sẽ đi cứu ngài.
 
-Thế là cùng với hoàng hậu, vị tu khổ hạnh ra khỏi cung điện. Sau khi đã vượt qua Ðại hoàng môn, hoàng hậu kêu lên rằng hai người phải có một ngôi nhà để ở, thế là ngài phải trở lại để xin vua một cái nhà. Và vua ban cho hai vị một túp lều đổ nát mà khách qua đường dùng làm nhà tắm. Vị ẩn sĩ đưa hoàng hậu đến đó nhưng bà không chịu bước vào trong vì nó dơ bẩn quá.
+Thế là cùng với hoàng hậu, vị tu khổ hạnh ra khỏi cung điện. Sau khi đã vượt qua Đại hoàng môn, hoàng hậu kêu lên rằng hai người phải có một ngôi nhà để ở, thế là ngài phải trở lại để xin vua một cái nhà. Và vua ban cho hai vị một túp lều đổ nát mà khách qua đường dùng làm nhà tắm. Vị ẩn sĩ đưa hoàng hậu đến đó nhưng bà không chịu bước vào trong vì nó dơ bẩn quá.
 
 Ngài kêu lên:
 
@@ -489,7 +489,7 @@ Thế là sau khi hồi tỉnh, ngài suy nghĩ thấy rõ bằng cách nào, kh
 
 Ngài liền cùng hoàng hậu đến yết kiến vua và nói:
 
-– Tâu Ðại vương, ta không còn ham muốn hoàng hậu nữa, chính vì hoàng hậu mà trước đây khát ái đã bừng dậy trong lòng ta.
+– Tâu Đại vương, ta không còn ham muốn hoàng hậu nữa, chính vì hoàng hậu mà trước đây khát ái đã bừng dậy trong lòng ta.
 
 Nói vậy xong, ngài ngâm kệ:
 
@@ -498,7 +498,7 @@ Lòng ta chỉ một ước mong: chiếm nàng.\
 Ðến khi nhan sắc nữ hoàng\
 Ngự trong tâm trí, ta càng đắm mê,\
 Dục tham dồn dập tứ bề,\
-Ðại vương, ta quyết bay về núi xưa.
+Đại vương, ta quyết bay về núi xưa.
 
 Lập tức Thiền lực trước kia đã mất nay trở lại với ngài. Nhảy vụt lên từ mặt đất và trụ giữa hư không, ngài thuyết pháp cho vua và phi hành qua không gian đến dãy Tuyết Sơn. Ngài không bao giờ trở lại đường thế tục nữa, mà tu tập phát khởi Từ Bi tâm cùng với Thiền quán không gián đoạn, cho đến khi ngài mệnh chung và tái sanh vào Phạm thiên giới.
 
@@ -522,7 +522,7 @@ Một thuở nọ, trong quốc lộ Kosala, có ba người đang cày ruộng 
 
 Thế là họ kéo cả ba tội nhân đến trình vua Kosala. Lúc bấy giờ có một người đàn bà đến cung vua khóc than kể lễ thảm thiết xin có được cái gì đó để che thân. Nghe tiếng kêu than, nhà vua ra lệnh ban cho người đàn bà ấy một tấm áo, nhưng nàng từ chối bảo rằng đấy không phải là thứ nàng muốn xin. Vì vậy thị nữ của vua trở lại trình rằng người đàn bà ấy không cần áo quần mà cần một tấm chồng! Sau đó vua truyền đưa người đàn bà vào chầu và hỏi có phải nàng muốn kiếm chồng thật chăng.
 
-– Tâu Ðại vương, đúng thế, người đàn bà đáp. Vì người chồng mới thực sự là vật che thân cho đàn bà, còn người đàn bà nào không có chồng thì dù cho nàng ấy mặc áo quần đáng giá cả ngàn đồng tiền, cũng chẳng khác gì mình trần thân trụi!
+– Tâu Đại vương, đúng thế, người đàn bà đáp. Vì người chồng mới thực sự là vật che thân cho đàn bà, còn người đàn bà nào không có chồng thì dù cho nàng ấy mặc áo quần đáng giá cả ngàn đồng tiền, cũng chẳng khác gì mình trần thân trụi!
 
 Và để làm cho lý lẽ này thêm vững mạnh, nàng lại ngâm câu tục ngữ này:
 
@@ -537,7 +537,7 @@ Vua hài lòng với lời giải đáp của người đàn bà, nên vua hỏi
 
 – Này, hãy nhận lấy một đặc ân của trẫm, vua bảo, trẫm sẽ ban cho nàng một trong ba người ấy, nàng chọn người nào?
 
-– Tâu Ðại vương, nàng đáp, nếu tiện thiếp còn sống, tiện thiếp có thể lấy chồng khác sinh con khác; song nay cha mẹ thiếp đã mất rồi, chẳng bao giờ thiếp có anh em nào khác nữa. Vậy tâu Ðại vương, thiếp xin chọn người anh.
+– Tâu Đại vương, nàng đáp, nếu tiện thiếp còn sống, tiện thiếp có thể lấy chồng khác sinh con khác; song nay cha mẹ thiếp đã mất rồi, chẳng bao giờ thiếp có anh em nào khác nữa. Vậy tâu Đại vương, thiếp xin chọn người anh.
 
 Nhà vua đẹp ý với nàng, bèn thả cả ba người, vậy chính người đàn bà này là phương tiện cứu nguy cho ba người đàn ông.
 
@@ -553,13 +553,13 @@ Một thuở nọ khi vua Brahamadatta trị vì ở Ba-la-nại, ba người đ
 
 Khi được vua hỏi muốn chọn người nào trong ba người, nàng đáp:
 
-– Tâu Ðại vương, Ðại vương có thể gia ân ban cho tiện thiếp cả ba người chăng?
+– Tâu Đại vương, Đại vương có thể gia ân ban cho tiện thiếp cả ba người chăng?
 
 Vua đáp:
 
 – Không, trẫm không thể.
 
-– Vậy tâu Ðại vương, nếu tiện thiếp không thể xin tha cả ba, thì mong Ðại vương ban cho thiếp người anh trai.
+– Vậy tâu Đại vương, nếu tiện thiếp không thể xin tha cả ba, thì mong Đại vương ban cho thiếp người anh trai.
 
 Vua đáp:
 
@@ -649,7 +649,7 @@ Vị ấy nói:
 
 – Thưa Tôn giả, chúng ta đều thích đồ ngọt cả.
 
-Bậc Ðại Trưởng lão cảm thấy xúc động, phiền lòng và quyết định từ lúc ấy trở đi không ăn bánh làm bằng bột nữa. Bắt đầu từ đấy, người ta đồn Trưởng lão Xá-lợi-phất không ăn bánh làm bằng bột như trước nữa. Sự không ăn bánh ấy của Trưởng lão được chúng Tỷ-kheo biết rõ. Các Tỷ-kheo nói về vấn đề này trong khi ngồi họp ở Pháp đường. Rồi bậc Ðạo Sư hỏi:
+Bậc Đại Trưởng lão cảm thấy xúc động, phiền lòng và quyết định từ lúc ấy trở đi không ăn bánh làm bằng bột nữa. Bắt đầu từ đấy, người ta đồn Trưởng lão Xá-lợi-phất không ăn bánh làm bằng bột như trước nữa. Sự không ăn bánh ấy của Trưởng lão được chúng Tỷ-kheo biết rõ. Các Tỷ-kheo nói về vấn đề này trong khi ngồi họp ở Pháp đường. Rồi bậc Ðạo Sư hỏi:
 
 – Này các Tỷ-kheo, các ông đang ngồi bàn tán về vấn đề gì?
 
@@ -755,7 +755,7 @@ Lúc bấy giờ, vua Ba-la-nại, vừa dẹp xong loạn ở biên giới tr�
 
 Bồ-tát thưa:
 
-– Thưa Ðại vương, một ngàn hay một trăm ngàn chiến trận được Ðại vương chiến thắng đều vô ích, nếu Ðại vương không tự mình chiến thắng các phiền não. Chính do chiến thắng tham dục trong nội tâm, ta đã chiến thắng các phiền não.
+– Thưa Đại vương, một ngàn hay một trăm ngàn chiến trận được Đại vương chiến thắng đều vô ích, nếu Đại vương không tự mình chiến thắng các phiền não. Chính do chiến thắng tham dục trong nội tâm, ta đã chiến thắng các phiền não.
 
 Trong khi nói vậy, Bồ-tát nhìn con sông lớn, khởi lên Thiền quán với đối tượng về nước, đắc Thiền chứng, ngồi trên hư không thuyết pháp cho vua, và đọc bài kệ này:
 

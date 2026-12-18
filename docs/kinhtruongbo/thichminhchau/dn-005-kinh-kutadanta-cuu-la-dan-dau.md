@@ -49,7 +49,7 @@ nói như vầy: “Này các Hiền giả, hãy chờ đợi Bà-la-môn Kùtad
 Gotama”.
 
 <!--pg-->
-5\. Lúc bấy giờ có khoảng vài trăm Bà-la-môn ở Khànumata với ý định: “Chúng tôi sẽ dự lễ Ðại tế đàn
+5\. Lúc bấy giờ có khoảng vài trăm Bà-la-môn ở Khànumata với ý định: “Chúng tôi sẽ dự lễ Đại tế đàn
 của Bà-la-môn Kùtadanta”. Khi các vị Bà-la-môn này nghe: “Bà-la-môn Kùtadanta sẽ đến yết kiến Samôn Gotama”, những Bà-la-môn này đến Bà-la-môn Kùtadanta, khi đến nơi liền nói với Bà-la-môn
 Kùtadanta:
 
@@ -234,7 +234,7 @@ và sống an trú như vậy. Ta hãy tổ chức đại tế đàn, và nhờ 
 ngày”. Này Bà-la-môn, ta muốn tổ chức đại tế đàn, khanh hãy khuyên ta như thế nào để ta được hưởng
 hạnh phúc an lạc lâu ngày?”
 
-11\. Này Bà-la-môn, khi nghe nói vậy, vị Bà-la-môn chủ tế tâu với vua Mahàvijita như sau: “Ðại vương,
+11\. Này Bà-la-môn, khi nghe nói vậy, vị Bà-la-môn chủ tế tâu với vua Mahàvijita như sau: “Đại vương,
 vương quốc (này) chịu tai ương, chịu ách nạn, đầy rẫy bọn cướp làng, đầy rẫy bọn cướp ấp, đầy rẫy bọn
 cướp đô thị, đầy rẫy bọn cướp đường. Trong quốc độ chịu tai ương, chịu ách nạn như vậy, nếu Tôn
 vương đánh thuế má mới, như vậy Tôn vương có ý nghĩ: “Ta hãy trừ diệt bọn giặc cỏ này, hoặc bằng tử
@@ -273,13 +273,13 @@ mời những vị ấy và nói: “Này các khanh, Ta muốn tổ chức đ�
 Này Bà-la-môn, vua Mahàvijita nghe theo vị Bà-la-môn chủ tế cho mời tất cả những vị Sát-đế-lỵ trong
 quốc độ nhà vua cùng với các chư hầu cả tại tỉnh thành và ngoài tỉnh thành và nói: “Này các khanh, ta
 muốn tổ chức đại tế đàn. Các khanh hãy tán thành để ta được hưởng hạnh phúc an lạc lâu ngày”. - “Tôn
-vương hãy tổ chức tế đàn. Ðại vương, tế đàn này là hợp thời”.
+vương hãy tổ chức tế đàn. Đại vương, tế đàn này là hợp thời”.
 
 Ðối với tất cả những đại thần trong quốc độ nhà vua cùng với quyến thuộc cả tại tỉnh thành và ngoài tỉnh
 thành... tất cả những vị Bà-la-môn và đại gia chủ cả tại tỉnh thành và ngoài tỉnh thành... tất cả những gia
 chủ phú hào cả tại tỉnh thành và ngoài tỉnh thành, vua Mahàvijita mời những vị ấy và nói: “Này các
 khanh ta muốn tổ chức đại tế đàn. Các khanh hãy tán thành để ta được hưởng hạnh phúc an lạc lâu
-ngày”. - “Ðại vương hãy tổ chức tế đàn, Ðại vương, tế đàn này là hợp thời”.
+ngày”. - “Đại vương hãy tổ chức tế đàn, Đại vương, tế đàn này là hợp thời”.
 
 Như vậy bốn đại chúng đã thừa nhận tế đàn trở thành những yếu kiện cho lễ tế đàn này.
 
@@ -393,8 +393,8 @@ miếng.
 
 19\. Này Bà-la-môn, các Sát-đế-lỵ thân tộc ở tỉnh thành và ngoài tỉnh thành, các đại thần quyến thuộc ở
 tỉnh thành và ở ngoài tỉnh thành, các Bà-la-môn đại gia ở tỉnh thành và ngoài tỉnh thành, các cư sĩ phú
-hào ở tỉnh thành và ngoài tỉnh thành đem theo nhiều tiền bạc của cải đến Mahàvijita và thưa: “Ðại
-vương, tiền bạc của cải rất nhiều này được đem đến để Ðại vương dùng, Ðại vương hãy lấy dùng”. “Này các khanh, tiền bạc của cải rất nhiều được súc tích một cách chính đáng này đối với ta đã vừa đủ.
+hào ở tỉnh thành và ngoài tỉnh thành đem theo nhiều tiền bạc của cải đến Mahàvijita và thưa: “Đại
+vương, tiền bạc của cải rất nhiều này được đem đến để Đại vương dùng, Đại vương hãy lấy dùng”. “Này các khanh, tiền bạc của cải rất nhiều được súc tích một cách chính đáng này đối với ta đã vừa đủ.
 Các khanh hãy giữ các của cải ấy cho các khanh; các khanh có thể đem theo nhiều hơn thế nữa !”.
 
 Các vị bị vua từ khước như vậy đứng qua một bên và bàn luận như sau: “Tài sản này của chúng ta, nếu

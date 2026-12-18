@@ -156,7 +156,7 @@ người thợ đóng xe:
 − “Này người đóng xe, sau sáu tháng, sẽ có trận chiến. Này người đóng xe, ông có thể làm cho ta một
 cặp bánh xe mới được không?”
 
-− “Thưa Ðại Vương, có thể được”.
+− “Thưa Đại Vương, có thể được”.
 
 Người đóng xe trả lời cho vua Pacetana.
 
@@ -165,22 +165,22 @@ Pacetana bảo người đóng xe:
 
 − “Sau sáu ngày, này người đóng xe, sẽ có trận chiến. Ðôi bánh xe mới có thể làm xong được không?”
 
-− “Thưa Ðại vương, sau sáu tháng trừ sáu ngày, một bánh xe đã làm xong”.
+− “Thưa Đại vương, sau sáu tháng trừ sáu ngày, một bánh xe đã làm xong”.
 
 − “Này người đóng xe, Ông có thể, với sáu ngày (còn lại) này, làm xong bánh xe thứ hai?”
-− “Thưa Ðại vương, con có thể làm được”.
+− “Thưa Đại vương, con có thể làm được”.
 
 Người đóng xe trả lời cho vua Pacetana.
 
 2\. Rồi này các Tỷ-kheo, người đóng xe trong sáu ngày, sau khi làm xong bánh xe thứ hai, cầm cặp bánh
 xe mới, đi đến vua Pacetana; sau khi đến, thưa với vua Pacetana:
 
-− “Thưa Ðại vương, cặp bánh xe mới này đã làm xong cho Ngài”.
+− “Thưa Đại vương, cặp bánh xe mới này đã làm xong cho Ngài”.
 
 − “Này người đóng xe, cái bánh xe này làm xong trong sáu tháng trừ sáu ngày và cái bánh xe này làm
 xong trong sáu ngày, có cái gì sai khác giữa hai cái này, ta không thấy có các gì sai khác hết”.
 
-− “Có sự sai khác giữa hai cái này, thưa Ðại vương. Thưa Ðại vương, hãy nhìn sự sai khác”.
+− “Có sự sai khác giữa hai cái này, thưa Đại vương. Thưa Đại vương, hãy nhìn sự sai khác”.
 
 Rồi, này các Tỷ-kheo, người đóng xe đẩy cho chạy bánh xe được làm xong trong sáu ngày. Bánh xe ấy
 tiếp tục chạy cho đến khi sức đẩy (ban đầu) còn tồn tại rồi xoay quanh vài vòng và rơi xuống đất. Rồi nó
@@ -192,11 +192,11 @@ sức đẩy (ban đầu) còn tồn tại, rồi nó đứng lại như đang m
 đóng xe, do duyên gì cái bánh xe được làm trong sáu tháng trừ sáu ngày, tiếp tục chạy cho đến khi sức
 đẩy (ban đầu) còn tồn tại, rồi nó đứng lại như mắc vào trục xe?”
 
-− “Thưa Ðại vương, cái bánh xe này được làm xong sau sáu ngày, vành xe bị cong, có chỗ hỏng, có
+− “Thưa Đại vương, cái bánh xe này được làm xong sau sáu ngày, vành xe bị cong, có chỗ hỏng, có
 khuyết điểm; các căm xe bị cong, có chỗ hỏng, có khuyết điểm, trục xe bị cong, có chỗ hỏng, có khuyết
 điểm. Vì rằng vành xe bị cong, có chỗ hỏng, có khuyết điểm; vì rằng các căm xe bị cong, có chỗ hỏng,
 có khuyết điểm, vì rằng trục xe bị cong, có chỗ hỏng, có khuyết điểm nên bánh xe ấy tiếp tục chạy cho
-đến khi sức đẩy (ban đầu) còn tồn tại, rồi xoay quanh vài vòng rồi rơi xuống đất. Còn bánh kia, thưa Ðại
+đến khi sức đẩy (ban đầu) còn tồn tại, rồi xoay quanh vài vòng rồi rơi xuống đất. Còn bánh kia, thưa Đại
 Vương, được làm xong sau sáu tháng trừ sáu ngày, bánh xe ấy không bị cong, không có chỗ hỏng,
 không có khuyết điểm; trục xe ấy không bị cong, không có chỗ hỏng, không có khuyết điểm. Vì rằng
 vành xe không bị cong, không có chỗ hỏng, không có khuyết điểm; vì rằng các căm xe không bị cong,

@@ -19,7 +19,7 @@ rễ, đều lấy vô minh làm điểm tựa, đều châu đầu vào vô min
 5\. Do vậy, này các Tỷ-kheo, các Ông cần phải học tập như sau: "Chúng ta hãy sống không phóng dật".
 
 <!--pg-->
-### II. Ðầu Ngón Tay (Tạp, Ðại 2. 345a) (Ðơn tạp 22. Trảo Thổ, Ðại 2, 498a) (S.ii,263)
+### II. Ðầu Ngón Tay (Tạp, Đại 2. 345a) (Ðơn tạp 22. Trảo Thổ, Đại 2, 498a) (S.ii,263)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -40,7 +40,7 @@ chúng sanh phải tái sanh ra ngoài loài Người!
 Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### III. Gia Ðình (Tạp, 47.14, Nhơn Gia, Ðại 2, 344c) (S.ii,263)
+### III. Gia Ðình (Tạp, 47.14, Nhơn Gia, Đại 2, 344c) (S.ii,263)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -62,7 +62,7 @@ làm cho sung mãn, làm thành cỗ xe, làm thành căn cứ địa, an trú, 
 Như vậy, này các Tỷ-kheo các Ông cần phải học tập.
 
 <!--pg-->
-### IV. Cái Nồi (Tạp, Ðại 2, 344b) (S.ii,264)
+### IV. Cái Nồi (Tạp, Đại 2, 344b) (S.ii,264)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -78,7 +78,7 @@ làm cho sung mãn, làm thành cỗ xe, làm thành căn cứ địa, an trú, 
 Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### V. Cây Lao (Satti) (Tạp, Ðại 2, 344c) Sakti, S.(Hoernh, 1.44-45. (S.ii,265)
+### V. Cây Lao (Satti) (Tạp, Đại 2, 344c) Sakti, S.(Hoernh, 1.44-45. (S.ii,265)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -106,7 +106,7 @@ làm cho sung mãn, làm thành cỗ xe, làm thành căn cứ địa, an trú, 
 Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### VI. Người Bắn Cung (Tạp 24.9, Cung, Ðại 2, 171c) (S.ii,265)
+### VI. Người Bắn Cung (Tạp 24.9, Cung, Đại 2, 171c) (S.ii,265)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -136,7 +136,7 @@ của các sự vật).
 Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### VII. Cái Chốt Trống (Tạp 47.18, Cổ, Ðại 2, 315b) (S.ii,166)
+### VII. Cái Chốt Trống (Tạp 47.18, Cổ, Đại 2, 315b) (S.ii,166)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -166,11 +166,11 @@ pháp ấy cần phải học thuộc lòng, cần phải học thấu đáo".
 Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### VIII. Cỏ Rơm (Tạp, Ðại 2, 344b) (S.ii,267)
+### VIII. Cỏ Rơm (Tạp, Đại 2, 344b) (S.ii,267)
 
 1\. Như vầy tôi nghe.
 
-Một thời Thế Tôn ở Vesàli (Tỳ-xá-ly), Mahàvana (Ðại Lâm), Kuutàgàrasàlà (Trùng Các giảng đường).
+Một thời Thế Tôn ở Vesàli (Tỳ-xá-ly), Mahàvana (Đại Lâm), Kuutàgàrasàlà (Trùng Các giảng đường).
 
 2\. Ở đấy, Thế Tôn gọi các Tỷ-kheo: "Này các Tỷ-kheo". − "Thưa vâng bạch Thế Tôn".
 
@@ -197,7 +197,7 @@ không phóng dật, nhiệt tâm trong nỗ lực".
 Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### IX. Voi (Tạp, Ðại 2, 284a) (Biệt Tạp 122. Ðại 2, 380c) (S.ii,268)
+### IX. Voi (Tạp, Đại 2, 284a) (Biệt Tạp 122. Đại 2, 380c) (S.ii,268)
 
 1\. Tại ngôi vườn ở Sàvatthi.
 
@@ -248,7 +248,7 @@ không tham đắm, không say mê, không phạm tội, thấy những nguy hi�
 Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### X. Con Mèo (Tạp, Ðại 2, 345c) (S.ii,270)
+### X. Con Mèo (Tạp, Đại 2, 345c) (S.ii,270)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -288,7 +288,7 @@ phòng hộ tâm, an trú chánh niệm, chế ngự các căn, chúng tôi sẽ
 Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### XI. Con Chó Rừng (Giả-can) (Tạp 47.22. Ðại 2, 346a) (S.ii,271)
+### XI. Con Chó Rừng (Giả-can) (Tạp 47.22. Đại 2, 346a) (S.ii,271)
 
 1\. ... Trú ở Sàvatthi.
 

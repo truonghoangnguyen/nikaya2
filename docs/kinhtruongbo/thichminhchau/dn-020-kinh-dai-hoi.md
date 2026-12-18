@@ -1,14 +1,14 @@
-# 20. KINH ÐẠI HỘI
+# 20. KINH ĐẠI HỘI
 **_(Mahàsamaya Sutta)_**
 
 1\. Như vậy tôi nghe.
 
-Một thời, Thế Tôn trú tại bộ lạc Sakka (Thích-ca), thành Kapilavatthu (Ca-tỳ-la-vệ), ở Ðại Lâm
+Một thời, Thế Tôn trú tại bộ lạc Sakka (Thích-ca), thành Kapilavatthu (Ca-tỳ-la-vệ), ở Đại Lâm
 (Mahàvana), cùng với đại chúng Tỷ-kheo khoảng năm trăm vị, tất cả đều là bậc A-la-hán. Và chư Thiên
 ở mười phương thế giới phần lớn cũng thường tập hội để chiêm ngưỡng Thế Tôn và chúng Tỷ-kheo.
 
 2\. Lúc bấy giờ, bốn vị Tịnh Cư thiên (Suddhàvàsa) suy nghĩ như sau: “Thế Tôn nay trú tại bộ lạc Sakka,
-thành Kapilavatthu, ở Ðại Lâm, cùng với Ðại chúng Tỷ-kheo khoảng năm trăm vị, tất cả đều là bậc Ala-hán. Và chư Thiên ở mười phương thế giới phần lớn cũng thường tập hội để chiêm ngưỡng Thế Tôn
+thành Kapilavatthu, ở Đại Lâm, cùng với Đại chúng Tỷ-kheo khoảng năm trăm vị, tất cả đều là bậc Ala-hán. Và chư Thiên ở mười phương thế giới phần lớn cũng thường tập hội để chiêm ngưỡng Thế Tôn
 và chúng Tỷ-kheo. Vậy chúng ta hãy đến tại chỗ Thế Tôn ở, khi đến xong mỗi chúng ta sẽ đọc một bài
 kệ dâng lên Thế Tôn”.
 
@@ -16,7 +16,7 @@ kệ dâng lên Thế Tôn”.
 Cư thiên và hiện ra trước mặt Thế Tôn. Chư Thiên ấy đảnh lễ Thế Tôn và đứng một bên. Sau khi đứng
 một bên, một vị Thiên đọc bài kệ trước Thế Tôn:
 
-_Ðại hội tại Ðại Lâm_\
+_Đại hội tại Đại Lâm_\
 _Chư Thiên đồng tụ tập._\
 _Chúng con đến Pháp hội_\
 _Ðảnh lễ chúng Bất Thắng._
@@ -73,7 +73,7 @@ _Chúng đệ tử thích nghe:_\
 _“Các Tỷ-kheo, hãy xem_\
 _Chư Thiên chúng đến gần”._\
 _Nghe lời dạy đức Phật_\
-_Ðại chúng nhiệt tình xem._
+_Đại chúng nhiệt tình xem._
 
 6\.
 
@@ -146,7 +146,7 @@ _Trị vì tại phương Ðông,_\
 _Chúa tể Càn-thát-bà_\
 _Bậc đại vương danh tiếng._\
 _Vị này có nhiều con,_\
-_Ðại lực, tên Indra_\
+_Đại lực, tên Indra_\
 _Có thần lực, hào quang,_\
 _Có sắc tướng, danh xưng,_\
 _Hoan hỷ đến rừng này_
@@ -161,7 +161,7 @@ _Trị vì tại phương Nam,_\
 _Chúa tể Cưu-bàn-trà (Kumbhanda)_\
 _Bậc đại vương danh tiếng,_\
 _Vị này có nhiều con,_\
-_Ðại lực, tên Indra_\
+_Đại lực, tên Indra_\
 _Có thần lực, hào quang._\
 _Có sắc tướng, danh xưng,_\
 _Hoan hỷ đến rừng này_\
@@ -172,7 +172,7 @@ _Trị vì tại phương Tây,_\
 _Chúa tể loài Nàgà_\
 _Bậc đại vương danh tiếng._\
 _Vị này có nhiều con_\
-_Ðại lực, tên Indra,_\
+_Đại lực, tên Indra,_\
 _Có thần lực, hào quang,_\
 _Có sắc tướng, danh xưng,_\
 _Hoan hỷ đến rừng này,_\
@@ -183,7 +183,7 @@ _Trị vì tại phương Bắc,_\
 _Chúa tể, loài Dạ-xoa,_\
 _Bậc đại vương, danh tiếng._\
 _Vị này có nhiều con,_\
-_Ðại lực, tên Indra,_\
+_Đại lực, tên Indra,_\
 _Có thần lực, hào quang,_\
 _Có sắc tướng, danh xưng,_\
 _Hoan hỷ đến rừng này,_\
@@ -385,7 +385,7 @@ _Subrahmà, Paramatta,_\
 _Con các vị thần lực,_\
 _Sanamkumàra Tissa,_\
 _Ðến hội tại ngôi rừng._\
-_Ðại Phạm thiên, chúa tể,_\
+_Đại Phạm thiên, chúa tể,_\
 _Ngự trị ngàn Phạm giới,_\
 _Thác sanh có hào quang,_\
 _Dị hình có danh xưng,_\
@@ -402,7 +402,7 @@ _“Hãy đến và bắt trói,_\
 _Những ai bị tham triền,_\
 _Hãy bao vây bốn phía,_\
 _Chớ để ai thoát ly!”_\
-_Như vậy Ðại Tướng quân,_\
+_Như vậy Đại Tướng quân,_\
 _Truyền lệnh đoàn Hắc quỷ,_\
 _Với bàn tay vỗ đất,_\
 _Tiếng dội vang khiếp đảm._\
@@ -418,7 +418,7 @@ _Chúng đệ tử thích nghe:_\
 _“Ma quân đã tiến đến;_\
 _Tỷ-kheo hãy biết chúng”._\
 _Nghe lời dạy đức Phật,_\
-_Ðại chúng tâm nhiệt tình._\
+_Đại chúng tâm nhiệt tình._\
 _Kẻ thù đã bỏ đi,_\
 _Xa vô tham, vô úy._\
 _Tất cả đều chiến thắng,_\

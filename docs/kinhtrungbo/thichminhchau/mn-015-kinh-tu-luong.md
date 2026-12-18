@@ -5,7 +5,7 @@
 Như vầy tôi nghe.
 
 Một thời, Tôn giả Mahamoggallana sống giữa những người thuộc dòng họ Bhagga, tại núi
-Sumsumaragira, rừng Bhesakala, vườn Lộc Uyển. Ở đây, Tôn giả Mahamoggallana (Ðại Mục-kiền-liên)
+Sumsumaragira, rừng Bhesakala, vườn Lộc Uyển. Ở đây, Tôn giả Mahamoggallana (Đại Mục-kiền-liên)
 gọi các Tỷ-kheo:
 
 --"Chư Hiền Tỷ-kheo."

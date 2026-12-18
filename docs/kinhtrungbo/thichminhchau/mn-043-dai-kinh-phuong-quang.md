@@ -1,11 +1,11 @@
-# MN 43. ÐẠI KINH PHƯƠNG QUẢNG
+# MN 43. ĐẠI KINH PHƯƠNG QUẢNG
 
 ***(Mahàvedalla Sutta)***
 
 Như vầy tôi nghe.
 
 Một thời Thế Tôn ở Savatthi, tại Jetavana, tịnh xá ông Anathapindika. Lúc bấy giờ, Tôn giả Maha
-Kotthita (Ðại Câu-hy-la), vào buổi chiều, khi thiền định xong, đứng dậy, đi đến chỗ Tôn giả Sariputta ở,
+Kotthita (Đại Câu-hy-la), vào buổi chiều, khi thiền định xong, đứng dậy, đi đến chỗ Tôn giả Sariputta ở,
 sau khi đến nói lên với Tôn giả Sariputta những lời chào đón, hỏi thăm xã giao rồi ngồi xuống một bên.
 Sau khi ngồi xuống một bên, Tôn giả Maha Kotthita nói với Tôn giả Sariputta:
 

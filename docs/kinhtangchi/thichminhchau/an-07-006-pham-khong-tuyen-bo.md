@@ -262,7 +262,7 @@ từ bỏ gia đình, sống không gia đình”. Như vậy, này Moggallàna,
 ### (IV) (54) Sìha
 
 1\. Như vầy tôi nghe:
-Một thời Thế Tôn trú ở Vesali, tại Ðại Lâm, ở ngôi nhà có nóc nhọn. Rồi tướng quân Sìha đi đến Thế
+Một thời Thế Tôn trú ở Vesali, tại Đại Lâm, ở ngôi nhà có nóc nhọn. Rồi tướng quân Sìha đi đến Thế
 Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, tướng quân Sìha bạch
 Thế Tôn:
 
@@ -517,7 +517,7 @@ Này các Tỷ-kheo, chớ có sợ hãi các công đức. Này các Tỷ-kheo,
 thành khả ái, khả hỷ, khả ý lâu ngày. Trong bảy năm Ta tu tập từ tâm, sau khi tu tập từ tâm bảy năm,
 trong bảy thành kiếp hoại kiếp, Ta không trở lui lại thế giới này. Khi thế giới ở trong thành kiếp, này các
 Tỷ-kheo, Ta đi đến thế giới Quang âm thiên. Khi thế giới ở trong kiếp đấy, này các Tỷ-kheo, Ta là Phạm
-thiên, là Ðại phạm thiên, vị Chiến thắng, vị Vô năng thắng, vị Biến tri, vị Tự tại. Ba mươi sáu lần, này
+thiên, là Đại phạm thiên, vị Chiến thắng, vị Vô năng thắng, vị Biến tri, vị Tự tại. Ba mươi sáu lần, này
 các Tỷ-kheo, Ta là Thiên chủ Sakka. Nhiều lần bảy lần, Ta là vị Chuyển luân vương theo Chánh pháp,
 là vị Pháp vương, bậc Chiến thắng bốn phương, đạt được sự thanh bình cho quốc độ, đầy đủ bảy món
 báu. Này các Tỷ-kheo, Ta có bảy loại châu báu này, như là xe báu, voi báu, ngựa báu, châu báu, nữ báu,
@@ -537,7 +537,7 @@ vì quả đất này không dùng trượng, không dùng đao, đúng với Ch
  _Khi thế giới hoại kiếp_\
  _Sanh Phạm cung trống rỗng._\
  _Bảy lần, Ta đóng vai,_\
- _Ðại Phạm thiên, Tự tại,_\
+ _Đại Phạm thiên, Tự tại,_\
  _Trong ba mươi sáu lần,_\
  _Làm Thiên chủ Thiên giới._\
  _Ta làm vua Chuyển luân,_\

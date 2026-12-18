@@ -147,7 +147,7 @@ Bậc Ðạo sư đi trước,\
 Giữa Tăng chúng Tỷ-kheo,\
 Vừa đi vừa diễn giảng,\
 Chánh pháp thật vi diệu,\
-Rồi bậc Ðại Sĩ đến,\
+Rồi bậc Đại Sĩ đến,\
 Tại khu vực rừng xoài,\
 Cho gọi vị Tỷ-kheo,\
 Tên họ Cundaka;\

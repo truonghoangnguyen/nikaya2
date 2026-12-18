@@ -1,4 +1,4 @@
-# IV. Ðại Phẩm
+# IV. Đại Phẩm
 
 ### (I) (32) Chín Thứ Ðệ Trú (1)
 
@@ -621,11 +621,11 @@ Uruvelakappa. Rồi Thế Tôn, vào buổi sáng, đắp y, cầm y bát, đi v
 thực ở Uruvelakappa xong, sau bữa ăn, trên con đường khất thực trở về, Thế Tôn bảo Tôn giả Ananda,
 nói rằng:
 
-− Này Ananda, Thầy hãy ở đây, chờ cho Ta vào trong rừng Ðại Lâm để nghỉ ban ngày.
+− Này Ananda, Thầy hãy ở đây, chờ cho Ta vào trong rừng Đại Lâm để nghỉ ban ngày.
 
 − Thưa vâng, bạch Thế Tôn.
 
-Tôn giả Ananda vâng đáp Thế Tôn. Thế Tôn đi vào rừng Ðại Lâm ngồi nghi ban ngày tại một gốc cây.
+Tôn giả Ananda vâng đáp Thế Tôn. Thế Tôn đi vào rừng Đại Lâm ngồi nghi ban ngày tại một gốc cây.
 
 2\. Rồi gia chủ Tapussa đi đến Tôn giả Ananda, sau khi đến, đảnh lễ Tôn giả Ananda và ngồi xuống một
 bên. Ngồi xuống một bên, gia chủ Tapussa thưa với Tôn giả Ananda:

@@ -11,7 +11,7 @@ Hãy để cho mọi người …,
 
 Câu chuyện này khi ở Kỳ Viên, bậc Ðạo Sư kể về một người bạn chân thật của ông Cấp Cô Ðộc. Các thân hữu, bạn bè quen biết, các thân tộc của ông Cấp Cô Ðộc ngăn chận ông:
 
-– Thưa Ðại trưởng giả, người này không ngang bằng, không hơn Trưởng giả về thọ sanh, dòng họ, tài sản, ngũ cốc. Trưởng giả chớ chơi thân với người ấy.
+– Thưa Đại trưởng giả, người này không ngang bằng, không hơn Trưởng giả về thọ sanh, dòng họ, tài sản, ngũ cốc. Trưởng giả chớ chơi thân với người ấy.
 
 Cấp Cô Ðộc trả lời:
 
@@ -33,7 +33,7 @@ Lúc bấy giờ, vua sống trong lâu đài được một cột trụ chống
 
 Tốp thợ mộc vâng theo lời vua, đi tìm một cây thích hợp, nhưng chưa tìm được. Họ đi vào công viên, thấy cây ước mơ liền đến yết kiến vua. Khi vua hỏi có tìm được cây nào thích hợp không, họ thưa:
 
-– Tâu Ðại vương, chúng tôi đã thấy, nhưng không dám đốn cây ấy.
+– Tâu Đại vương, chúng tôi đã thấy, nhưng không dám đốn cây ấy.
 
 Ðược vua hỏi vì sao, họ thưa:
 
@@ -82,9 +82,9 @@ Kẻ ngu được danh xưng …,
 
 Câu chuyện này, khi ở Trúc lâm, bậc Ðạo Sư kể về Ðề-bà-đạt-đa. Trong Chánh pháp đường, các Tỷ-kheo nói về ác đức của Ðề-bà-đạt-đa:
 
-– Này các Hiền giả, khi Ðề-bà-đạt-đa nhìn lên tự thân chói sáng tối thượng của Như Lai với gương mặt sáng như trăng rằm, thân vẹn toàn ba mươi hai tướng tốt và tám mươi vẻ đẹp của bậc Ðại nhân sáng tỏa rộng một tầm, với hào quang chói sáng của đức Phật, phóng ra chiếu từng đôi vòng, từng cặp một. Ðề-bà-đạt-đa không hoan hỷ và khởi lòng ganh ghét. Ðề-bà-đạt-đa không chịu nổi những lời tán thán đức Phật đầy đủ Giới, Ðịnh, Tuệ, Giải thoát, Giải thoát tri kiến và càng ganh ghét hơn.
+– Này các Hiền giả, khi Ðề-bà-đạt-đa nhìn lên tự thân chói sáng tối thượng của Như Lai với gương mặt sáng như trăng rằm, thân vẹn toàn ba mươi hai tướng tốt và tám mươi vẻ đẹp của bậc Đại nhân sáng tỏa rộng một tầm, với hào quang chói sáng của đức Phật, phóng ra chiếu từng đôi vòng, từng cặp một. Ðề-bà-đạt-đa không hoan hỷ và khởi lòng ganh ghét. Ðề-bà-đạt-đa không chịu nổi những lời tán thán đức Phật đầy đủ Giới, Ðịnh, Tuệ, Giải thoát, Giải thoát tri kiến và càng ganh ghét hơn.
 
-Bậc Ðại Sư đến và hỏi:
+Bậc Đại Sư đến và hỏi:
 
 – Này các Tỷ-kheo, nay các ông ngồi họp ở đây và nói lên vấn đề gì?
 
@@ -96,7 +96,7 @@ Nói vậy xong, bậc Ðạo Sư kể câu chuyện quá khứ.
 
 \*
 
-Thuở xưa, khi vua Ma-kiệt-đà trị vì ở thành Vương Xá, Bồ-tát sanh ra làm con voi trắng, đầy đủ dung sắc tuyệt hảo. Vì đầy đủ các tướng như vậy, nhà vua phong nó lên địa vị vương tượng. Trong một ngày lễ, thành phố được trang hoàng toàn bộ như thành phố chư Thiên, vua ngự lên vương tượng được trang điểm đẹp đẽ, đi diễn hành khắp thành phố với uy lực của bậc Ðại vương. Quần chúng, đứng chỗ này chỗ kia, thấy thân hình dung sắc tuyệt đẹp của vương tượng, liền tán thán:
+Thuở xưa, khi vua Ma-kiệt-đà trị vì ở thành Vương Xá, Bồ-tát sanh ra làm con voi trắng, đầy đủ dung sắc tuyệt hảo. Vì đầy đủ các tướng như vậy, nhà vua phong nó lên địa vị vương tượng. Trong một ngày lễ, thành phố được trang hoàng toàn bộ như thành phố chư Thiên, vua ngự lên vương tượng được trang điểm đẹp đẽ, đi diễn hành khắp thành phố với uy lực của bậc Đại vương. Quần chúng, đứng chỗ này chỗ kia, thấy thân hình dung sắc tuyệt đẹp của vương tượng, liền tán thán:
 
 – Ôi dung sắc! Ôi cử chỉ! Ôi dáng đi uyển chuyển làm sao! Ôi các tướng được thành tựu, một con voi toàn trắng như vậy xứng đáng thuộc về vua Chuyển luân.
 
@@ -104,15 +104,15 @@ Nhà vua nghe lời tán thán vương tượng, không thể chịu đựng n�
 
 – Con voi này được người huấn luyện như thế nào?
 
-– Thưa Ðại vương, nó được khéo huấn luyện!
+– Thưa Đại vương, nó được khéo huấn luyện!
 
 – Nó không được khéo huấn luyện, nó được huấn luyện dở.
 
-– Thưa Ðại vương, nó được khéo huấn luyện!
+– Thưa Đại vương, nó được khéo huấn luyện!
 
 – Nếu nó được khéo huấn luyện, ngươi có thể cho nó leo lên đỉnh núi Vepulle không?
 
-– Thưa được, tâu Ðại vương.
+– Thưa được, tâu Đại vương.
 
 – Vậy hãy đi lên.
 
@@ -126,7 +126,7 @@ Và với cái gậy thúc, người ấy làm dấu cho con voi. Rồi vua nói
 
 – Hãy làm cho nó đứng với hai chân trước.
 
-Bậc Ðại Sĩ giơ hai chân sau lên, và đứng hai chân trước. Vua truyền:
+Bậc Đại Sĩ giơ hai chân sau lên, và đứng hai chân trước. Vua truyền:
 
 – Hãy đứng với bàn chân sau.
 
@@ -146,9 +146,9 @@ Vì vậy người nài nói thầm vào tai con voi:
 
 – Này bạn thân, vua muốn bạn rơi xuống vực thẳm và giết bạn. Nó không xứng đáng với bạn. Nếu bạn có sức mạnh bay lên hư không và cho tôi ngồi trên lưng, hãy bay trên hư không về Ba-la-nại.
 
-Bậc Ðại sĩ đầy đủ thần lực vô úy, ngay lúc ấy, đứng trên hư không. Người nài thưa:
+Bậc Đại sĩ đầy đủ thần lực vô úy, ngay lúc ấy, đứng trên hư không. Người nài thưa:
 
-– Thưa Ðại vương, con voi này đầy đủ thần lực vô úy, không tương xứng với một người ngu si yếu kém như Ðại vương. Con voi chỉ xứng đáng với một vị vua đầy đủ công đức và hiền trí. Nếu những người có công đức yếu kém như Ðại vương làm chủ con voi như thế này, họ sẽ không biết được đức tánh của nó. Vì vậy họ sẽ mất con voi ấy và hủy diệt mọi danh vọng còn lại.
+– Thưa Đại vương, con voi này đầy đủ thần lực vô úy, không tương xứng với một người ngu si yếu kém như Đại vương. Con voi chỉ xứng đáng với một vị vua đầy đủ công đức và hiền trí. Nếu những người có công đức yếu kém như Đại vương làm chủ con voi như thế này, họ sẽ không biết được đức tánh của nó. Vì vậy họ sẽ mất con voi ấy và hủy diệt mọi danh vọng còn lại.
 
 Nói như vậy xong, ngồi trên lưng voi, người nài đọc bài kệ:
 
@@ -159,7 +159,7 @@ Tự mình gây nguy hiểm,\
 
 Sau khi thuyết pháp khiển trách vua, người nài nói:
 
-– Nay Ðại vương hãy đứng ở đây, xin từ biệt.
+– Nay Đại vương hãy đứng ở đây, xin từ biệt.
 
 Người nài và voi cùng bay lên hư không về Ba-la-nại, và đứng trên hư không giữa sân chầu của cung vua. Toàn thành náo động cả lên, mọi người đều la to:
 
@@ -181,7 +181,7 @@ Nhà vua hân hoan, truyền lệnh trang hoàng thành phố, đặt con voi v�
 
 \*
 
-Thuyết pháp thoại này xong, bậc Ðại Sư nhận diện Tiền thân:
+Thuyết pháp thoại này xong, bậc Đại Sư nhận diện Tiền thân:
 
 – Thời ấy vua nước Ma-kiệt-đà là Ðề-bà-đạt-đa, vua Ba-la-nại là Xá-lợi-phất, người nài voi là Ànanda, và con voi là Ta vậy.
 
@@ -468,7 +468,7 @@ Sau khi nói vậy, vua lại suy nghĩ: “Cháu ta là con cháu ta rồi. Hã
 
 – Bà làm cách nào cho tôi được nàng. Bà hãy bày cho một mưu kế, nhờ vậy tôi đem được công chúa ra khỏi nhà.
 
-– Thưa, ngài được. Tôi sẽ đi đến hầu đức vua và nói như sau: – Thưa Ðại vương, công chúa bị ma quỷ ám ảnh, đợi khi nào ma quỷ bỏ đi không để ý, vào ngày ấy, tôi sẽ chở công chúa lên xe, đem theo nhiều người tay cầm vũ khí, với một số tùy tùng đông đúc đưa đến nghĩa địa, tại đây, trong một vòng tròn có bùa phép, sau khi đặt một người chết nằm trên giường phía dưới, tôi sẽ đặt công chúa nằm phía trên ấy, và với một trăm lẻ tám bình nước thơm, tôi sẽ làm cho ma quỷ rời công chúa”. Nói vậy xong, tôi sẽ đưa công chúa đến nghĩa địa. Trong ngày chúng tôi đi đến, xin ngài đi đến sớm một chút, cầm theo một ít bột tiêu với một số tùy tùng của ngài mang vũ khí cầm tay vây quanh leo lên xe. Khi đến nghĩa địa, ngài hãy cho đậu xe vào một phía cổng, rồi đưa những người có vũ khí vào trong rừng nghĩa địa. Còn ngài tự mình đi đến chỗ có vòng tròn bùa phép và nằm trên ấy, che phủ lại như người chết. Rồi tôi đến chỗ ấy, trải một chỗ nằm nhỏ trên ngài, và bảo công chúa nằm lên. Khi ấy, ngài sẽ bỏ hột tiêu vào lỗ mũi hắt hơi ba lần. Khi ngài hắt hơi, chúng tôi sẽ bỏ công chúa lại và chạy trốn. Khi ấy ngài đến, hãy an ủi công chúa rồi đem công chúa về nhà.
+– Thưa, ngài được. Tôi sẽ đi đến hầu đức vua và nói như sau: – Thưa Đại vương, công chúa bị ma quỷ ám ảnh, đợi khi nào ma quỷ bỏ đi không để ý, vào ngày ấy, tôi sẽ chở công chúa lên xe, đem theo nhiều người tay cầm vũ khí, với một số tùy tùng đông đúc đưa đến nghĩa địa, tại đây, trong một vòng tròn có bùa phép, sau khi đặt một người chết nằm trên giường phía dưới, tôi sẽ đặt công chúa nằm phía trên ấy, và với một trăm lẻ tám bình nước thơm, tôi sẽ làm cho ma quỷ rời công chúa”. Nói vậy xong, tôi sẽ đưa công chúa đến nghĩa địa. Trong ngày chúng tôi đi đến, xin ngài đi đến sớm một chút, cầm theo một ít bột tiêu với một số tùy tùng của ngài mang vũ khí cầm tay vây quanh leo lên xe. Khi đến nghĩa địa, ngài hãy cho đậu xe vào một phía cổng, rồi đưa những người có vũ khí vào trong rừng nghĩa địa. Còn ngài tự mình đi đến chỗ có vòng tròn bùa phép và nằm trên ấy, che phủ lại như người chết. Rồi tôi đến chỗ ấy, trải một chỗ nằm nhỏ trên ngài, và bảo công chúa nằm lên. Khi ấy, ngài sẽ bỏ hột tiêu vào lỗ mũi hắt hơi ba lần. Khi ngài hắt hơi, chúng tôi sẽ bỏ công chúa lại và chạy trốn. Khi ấy ngài đến, hãy an ủi công chúa rồi đem công chúa về nhà.
 
 Hoàng tử chấp thuận, cho đó là một mưu chước tuyệt điệu.
 
@@ -496,7 +496,7 @@ Như vậy với bài kệ này, vua kể sự việc cũ, và trọn đời là
 
 \*
 
-Với bài thuyết pháp này, bậc Ðại Sư nêu rõ không có vấn đề hoàn toàn thiện hay hoàn toàn ác như thế gian nghĩ. Rồi bậc Ðạo Sư nhận diện Tiền thân:
+Với bài thuyết pháp này, bậc Đại Sư nêu rõ không có vấn đề hoàn toàn thiện hay hoàn toàn ác như thế gian nghĩ. Rồi bậc Ðạo Sư nhận diện Tiền thân:
 
 – Lúc bấy giờ, vị đại thần giỏi đoán tướng kiếm là vị giỏi đoán tướng kiếm ngày nay, còn Ta là người cháu vua được vương vị.
 

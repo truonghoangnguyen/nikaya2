@@ -3,7 +3,7 @@
 <!--pg-->
 ## I. Phẩm Phật Ðà.
 
-### I. Thuyết Pháp − (Tạp 12.16, Ðại 2,85a) (S.ii,1)
+### I. Thuyết Pháp − (Tạp 12.16, Đại 2,85a) (S.ii,1)
 Như vầy tôi nghe.
 
 Một thời Thế Tôn ở Sàvatthi (Xá-vệ), tại Jetavana (Thắng Lâm), trong vườn ông Anàthapindika (Cấp
@@ -37,7 +37,7 @@ diệt. Này các Tỷ-kheo, như vậy gọi là đoạn diệt.
 5\. Thế Tôn nói như vậy. Các Tỷ-kheo ấy hoan hỷ tín thọ lời Thế Tôn dạy.
 
 <!--pg-->
-### II. Phân Biệt − (Tạp 12.16, Ðại 2,85a) (S.ii,2)
+### II. Phân Biệt − (Tạp 12.16, Đại 2,85a) (S.ii,2)
 
 1\. Trú ở Sàvatthi (Xá-vệ).
 
@@ -127,7 +127,7 @@ hành diệt. Do hành diệt nên thức diệt... (như trên)... Như vậy l
 Tỷ-kheo, đây gọi là chánh đạo.
 
 <!--pg-->
-### IV. Vipassì (Tỳ-bà-thi) (Tạp 15.2-3, Ðại 2,101a) (S.ii,5)
+### IV. Vipassì (Tỳ-bà-thi) (Tạp 15.2-3, Đại 2,101a) (S.ii,5)
 
 1\. Trú ở Sàvatthi.
 
@@ -274,7 +274,7 @@ tát Vipassì, nhãn khởi nên, trí khởi lên, tuệ khởi lên, minh kh�
 − Rồi này các Tỷ-kheo, với Thế Tôn Kassapa, bậc A-la-hán, Chánh Ðẳng Giác... (như trên)...
 
 <!--pg-->
-### X. Mahà Sakya Muni Gotama: Ðại Thích-ca-mâu-ni Cù-đàm. (S.ii,10)
+### X. Mahà Sakya Muni Gotama: Đại Thích-ca-mâu-ni Cù-đàm. (S.ii,10)
 
 1\. Tại Sàvatthi.
 
@@ -319,7 +319,7 @@ Ta nhãn khởi lên, trí khởi lên, tuệ khởi lên, minh khởi lên, qua
 <!--pg-->
 ## II. Phẩm Ðồ Ăn
 
-### XI. Các Loại Ðồ Ăn (Tạp 15,9 Thực Ðại 2, 101c) (S.ii,11)
+### XI. Các Loại Ðồ Ăn (Tạp 15,9 Thực Đại 2, 101c) (S.ii,11)
 
 1\. Như vầy tôi nghe.
 
@@ -367,7 +367,7 @@ khổ uẩn này tập khởi.
 thức diệt...(như trên)...như vậy là toàn bộ khổ uẩn này đoạn diệt.
 
 <!--pg-->
-### XII. Moliya Phagguna (Tạp 15,10. Ðại 2,102) (S.ii,12).
+### XII. Moliya Phagguna (Tạp 15,10. Đại 2,102) (S.ii,12).
 
 1\....Trú Tại Sàvatthi.
 
@@ -431,7 +431,7 @@ thọ diệt. Do thọ diệt nên ái diệt. Do ái diệt nên thủ diệt. 
 diệt. Do sanh diệt nên già chết, sầu, bi, khổ, ưu, não diệt. Như vậy là toàn bộ khổ uẩn này đoạn diệt.
 
 <!--pg-->
-### XIII. Sa Môn, Bà La Môn (Tạp 14.10-11. Ðại 2,99a) (S.ii,14)
+### XIII. Sa Môn, Bà La Môn (Tạp 14.10-11. Đại 2,99a) (S.ii,14)
 
 1\. Trú ở Sàvatthi...
 
@@ -491,7 +491,7 @@ tại, với thắng trí, tự mình chứng ngộ, chứng đạt và an trú 
 hạnh.
 
 <!--pg-->
-### XV. Kaccàyanagotta: (Ca-chiên-diên Thị) (Tạp 12.19 Ðại 2,85c) (S.ii,16)
+### XV. Kaccàyanagotta: (Ca-chiên-diên Thị) (Tạp 12.19 Đại 2,85c) (S.ii,16)
 
 1\. Trú ở Sàvatthi (Xá-vệ)...
 
@@ -523,7 +523,7 @@ Nhưng do ly tham, đoạn diệt vô minh một cách hoàn toàn, nên các h�
 diệt... (như trên)... Như vậy là toàn bộ khổ uẩn này đoạn diệt.
 
 <!--pg-->
-### XVI. Vị Thuyết Pháp (Tạp 14.23-4. Thuyết Pháp, Ðại 2,100c) (S.ii,18)
+### XVI. Vị Thuyết Pháp (Tạp 14.23-4. Thuyết Pháp, Đại 2,100c) (S.ii,18)
 
 1\. Tại Sàvatthi.
 
@@ -553,7 +553,7 @@ thực hành các pháp và tùy pháp.
 được gọi là Tỷ-kheo đã đạt được Niết-bàn ngay trong đời sống hiện tại.
 
 <!--pg-->
-### XVII. Loã Thể (Tạp 12.20, Ðại 2,86a Ðại 14,768) (S.ii,18)
+### XVII. Loã Thể (Tạp 12.20, Đại 2,86a Đại 14,768) (S.ii,18)
 
 1\. Như vầy tôi nghe.
 
@@ -671,7 +671,7 @@ Phạm hạnh đã thành, những gì nên làm đã làm, không còn trở l�
 21\. Và Tôn giả Kassapa trở thành một vị A-la-hán nữa.
 
 <!--pg-->
-### XVIII. Timbaruka (Tạp 12.21 Ðại 2, 86b) (S.ii,22)
+### XVIII. Timbaruka (Tạp 12.21 Đại 2, 86b) (S.ii,22)
 
 1\. Trú ở Sàvatthi...
 
@@ -745,7 +745,7 @@ chúng Tỷ-kheo Tăng. Xin Tôn giả Gotama nhận con làm đệ tử cư sĩ
 trọn đời quy ngưỡng.
 
 <!--pg-->
-### XIX. Bậc Hiền So Sánh Với Kẻ Ngu (Tạp 12.12, Ðại 2, 83c) (S.ii,23)
+### XIX. Bậc Hiền So Sánh Với Kẻ Ngu (Tạp 12.12, Đại 2, 83c) (S.ii,23)
 
 1\.. .. Trú Tại Sàvatthi.
 
@@ -787,7 +787,7 @@ già, chết, sầu, bi, khổ, ưu, não. Ta nói rằng: "Vị ấy thoát kh�
 ngu.
 
 <!--pg-->
-### XX. Duyên (Tạp 12.14, Ðại 2, 84b) (S.ii,25)
+### XX. Duyên (Tạp 12.14, Đại 2, 84b) (S.ii,25)
 
 1\. Trú ở Sàvatthi.
 
@@ -853,7 +853,7 @@ duyên khởi này với các pháp duyên sanh này.
 <!--pg-->
 ## III. Phẩm Mười Lực
 
-### I. Mười Lực (Tăng 46,3, Ðại 2,776a) (S.ii,27)
+### I. Mười Lực (Tăng 46,3, Đại 2,776a) (S.ii,27)
 
 1\.. .. Trú ở Sàvatthi.
 
@@ -873,7 +873,7 @@ khởi.
 Như vậy là toàn bộ khổ uẩn này đoạn diệt.
 
 <!--pg-->
-### II. Mười Lực (Tạp 14.6 Thập Lực, Ðại 2,98a) (S.ii,28)
+### II. Mười Lực (Tạp 14.6 Thập Lực, Đại 2,98a) (S.ii,28)
 
 1\.. .. Trú Tại Sàvatthi.
 
@@ -1139,7 +1139,7 @@ sanh diệt; do sanh diệt, già chết, sầu, bi, khổ, ưu, não diệt. Nh
 này". Ðược hỏi vậy, Bạch Thế Tôn, con trả lời như vậy.
 
 <!--pg-->
-### V- Bhùmija** (Tạp 14.1 Phù di, Ðại 2.95b) (S.ii,37)
+### V- Bhùmija** (Tạp 14.1 Phù di, Đại 2.95b) (S.ii,37)
 
 1\....Trú ở Sàvatthi.
 
@@ -1302,7 +1302,7 @@ như vậy; biết rõ con đường đưa đến đoạn diệt như vậy, nà
 đủ hữu học minh, đã nhập được pháp lưu, là bậc Thánh minh đạt tuệ, đã đứng gõ vào cửa bất tử.
 
 <!--pg-->
-### VIII. Vị Tỷ Kheo (Tạp 14.14, Lão Tử, Ðại 2,99c) (S.ii.43)
+### VIII. Vị Tỷ Kheo (Tạp 14.14, Lão Tử, Đại 2,99c) (S.ii.43)
 
 1\.. .. Trú ở Sàvatthi.
 
@@ -1363,7 +1363,7 @@ hành đoạn diệt như vậy.
 Thánh minh đạt tuệ, đã đứng gõ vào cửa bất tử.
 
 <!--pg-->
-### IX. Sa Môn, Bà La Môn (Tạp 14,12-3, Sa-môn, Bà-la-môn, Ðại 2,99b) (S.ii,42)
+### IX. Sa Môn, Bà La Môn (Tạp 14,12-3, Sa-môn, Bà-la-môn, Đại 2,99b) (S.ii,42)
 
 1\....Trú ở Sàvatthi.
 
@@ -1413,7 +1413,7 @@ sự kiện như vậy có xảy ra.
 <!--pg-->
 ## IV. Phẩm Kalara - Vị Sát Ðế Lị
 
-### I. Sanh (Tạp 14.3 Tập sanh, Ðại 2,95b) (S.ii.47)
+### I. Sanh (Tạp 14.3 Tập sanh, Đại 2,95b) (S.ii.47)
 
 1\. Một thời Thế Tôn ở Sàvatthi.
 
@@ -1743,7 +1743,7 @@ với những pháp môn sai khác, Sàriputta có thể trả lời cho Ta về
 ngày với những văn cú sai khác, với những pháp môn sai khác.
 
 <!--pg-->
-### III. Những Căn Bản Của Trí (Tạp 14.15 Chủng Trí, Ðại 2, 99c) (S.ii,56)
+### III. Những Căn Bản Của Trí (Tạp 14.15 Chủng Trí, Đại 2, 99c) (S.ii,56)
 
 1\.... Ở Sàvatthi.
 
@@ -1853,7 +1853,7 @@ diệu pháp này, đầy đủ hữu học trí, đã đầy đủ hữu học 
 đạt tuệ, đã đứng gõ vào cửa bất tử.
 
 <!--pg-->
-### IV. Những Căn Bản Của Trí (Tạp 14.16 Chủng Trí, Ðại 2, 99c) ( S.ii.59)
+### IV. Những Căn Bản Của Trí (Tạp 14.16 Chủng Trí, Đại 2, 99c) ( S.ii.59)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -1892,7 +1892,7 @@ diệt pháp.
 14\. Này các Tỷ-kheo, đây gọi là bảy mươi bảy căn bản của trí.
 
 <!--pg-->
-### V. Do Duyên Vô Minh (Tạp 14.17-8 Vô Minh Tăng, Ðại 2, 100a) (S.ii,60)
+### V. Do Duyên Vô Minh (Tạp 14.17-8 Vô Minh Tăng, Đại 2, 100a) (S.ii,60)
 
 1\. ... Trú ở Sàvatthi...
 
@@ -2057,7 +2057,7 @@ liên hệ này được đoạn tận, cắt đứt từ gốc rễ, làm cho n
 khiến cho trong tương lai không thể sanh khởi.
 
 <!--pg-->
-### VII. Không Phải Của Ông (Tạp 12.13, Phi Nhữ Sở Hữu, Ðại 2, 84a) (S.ii,64)
+### VII. Không Phải Của Ông (Tạp 12.13, Phi Nhữ Sở Hữu, Đại 2, 84a) (S.ii,64)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -2076,7 +2076,7 @@ hoàn toàn, các hành diệt. Do các hành diệt nên thức diệt... như 
 này.
 
 <!--pg-->
-### VIII. Cetanà: Tư Tâm Sở (Tạp 14.19, Tư Lường. Ðại 2,100a) (S.ii,65)
+### VIII. Cetanà: Tư Tâm Sở (Tạp 14.19, Tư Lường. Đại 2,100a) (S.ii,65)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -2097,7 +2097,7 @@ mặt trong tương lai, nên sanh, già chết, sầu, bi, ưu, não được �
 bộ khổ uẩn này.
 
 <!--pg-->
-### IX. Tư Tâm Sở (Tạp 14.20 Tư Lường, Ðại 2, 100b) (S.ii,66)
+### IX. Tư Tâm Sở (Tạp 14.20 Tư Lường, Đại 2, 100b) (S.ii,66)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -2120,7 +2120,7 @@ không tăng trưởng nên danh sắc không hạ sanh. Do danh sắc diệt n�
 diệt của toàn bộ khổ uẩn này.
 
 <!--pg-->
-### X. Tư Tâm Sở (Tạp 14.21 Tư Lường, Ðại 2, 100b) (S.ii,66)
+### X. Tư Tâm Sở (Tạp 14.21 Tư Lường, Đại 2, 100b) (S.ii,66)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -2423,7 +2423,7 @@ nên hữu diệt... Như vậy là sự đoạn diệt của toàn bộ khổ u
 Này Tỷ-kheo, pháp môn (này) liên hệ đến mục đích và căn bản Phạm hạnh.
 
 <!--pg-->
-### VI. Một Vị (Bà-La-Môn) (Tạp 12.18 Tha, Ðại 2,85c) (S.ii,75)
+### VI. Một Vị (Bà-La-Môn) (Tạp 12.18 Tha, Đại 2,85c) (S.ii,75)
 
 1\. ... Trú Tại Sàvatthi.
 
@@ -2519,7 +2519,7 @@ vậy là sự đoạn diệt của toàn bộ khổ uẩn này.
 − Thật là vi diệu, thưa Tôn giả Gotama!... con xin trọn đời quy ngưỡng.
 
 <!--pg-->
-### IX. Thánh Ðệ Tử (Tạp 14,8 Thánh đệ tử. Ðại 2,98b) (S.ii,77)
+### IX. Thánh Ðệ Tử (Tạp 14,8 Thánh đệ tử. Đại 2,98b) (S.ii,77)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -2593,7 +2593,7 @@ tuệ, là vị đã đứng gõ cửa bất tử.
 <!--pg-->
 ## VI. Phẩm Cây
 
-### I. Tư Lường (Tạp 12.10, Ðại 2,82c) (S.ii,80)
+### I. Tư Lường (Tạp 12.10, Đại 2,82c) (S.ii,80)
 
 1\. Như vầy tôi nghe.
 
@@ -2737,7 +2737,7 @@ Hãy tin ở Ta, này các Tỷ-kheo! Hãy quyết định, chớ có nghi ngờ
 đoạn tận.
 
 <!--pg-->
-### II. Thủ (Tạp 12.4 Thủ, Ðại 2,80b) (S.ii,84)
+### II. Thủ (Tạp 12.4 Thủ, Đại 2,80b) (S.ii,84)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -2766,7 +2766,7 @@ tiêu diệt, do (nhiên liệu) khác không được đem lại, không đư�
 diệt. Do ái diệt nên thủ diệt... (như trên)... Như vậy là toàn bộ khổ uẩn này đoạn diệt.
 
 <!--pg-->
-### III. Kiết Sử (Tạp 12.3, Phật Phước, Ðại 2,79c) (S.ii,86)
+### III. Kiết Sử (Tạp 12.3, Phật Phước, Đại 2,79c) (S.ii,86)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -2811,7 +2811,7 @@ dưỡng, sẽ bị tắt. Cũng vậy, này các Tỷ-kheo, ai sống thấy s�
 đoạn diệt. Do ái diệt nên thủ diệt. .. (như trên)... Như vậy là toàn bộ khổ uẩn này đoạn diệt.
 
 <!--pg-->
-### V. Cây Lớn (Tạp 12,2 Ðại Thọ, Ðại 2,79b) (S.ii,87)
+### V. Cây Lớn (Tạp 12,2 Đại Thọ, Đại 2,79b) (S.ii,87)
 
 1\. ... Trú tại Sàvatthi.
 
@@ -2861,7 +2861,7 @@ không thể sống lại được.
 diệt. Do ái diệt nên thủ diệt... (như trên)... Như vậy là toàn bộ khổ uẩn này đoạn diệt.
 
 <!--pg-->
-### VII. Cây Non (Tạp 12,1 Chủng Thọ, Ðại 2, 79a) (S.ii.89)
+### VII. Cây Non (Tạp 12,1 Chủng Thọ, Đại 2, 79a) (S.ii.89)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -2984,9 +2984,9 @@ diệt nên thủ diệt. Do thủ diệt nên hữu diệt. Do hữu diệt nê
 khổ, ưu, não đều diệt. Như vậy là toàn bộ khổ uẩn này đoạn diệt.
 
 <!--pg-->
-## VII. Ðại Phẩm Thứ Bảy
+## VII. Đại Phẩm Thứ Bảy
 
-### I. Hạng Người Ít Nghe (Tạp 12.7 Vô Văn, Ðại 2, 81c)
+### I. Hạng Người Ít Nghe (Tạp 12.7 Vô Văn, Đại 2, 81c)
 
 1\. Như vầy tôi nghe.
 
@@ -3036,7 +3036,7 @@ ly; do viễn ly nên giải thoát. Trong sự giải thoát, trí khởi lên 
 "Sanh đã tận, Phạm hạnh đã thành, những gì nên làm đã làm, không còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### II. Hạng Người Ít Nghe (Tạp 12,8 Vô Văn, Ðại 2, 82a) (S.ii,95)
+### II. Hạng Người Ít Nghe (Tạp 12,8 Vô Văn, Đại 2, 82a) (S.ii,95)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -3097,7 +3097,7 @@ Trong sự giải thoát trí khởi lên, biết rằng: "Ta đã giải thoát
 thành, những gì nên làm đã làm, không còn trở lại trạng thái này nữa".
 
 <!--pg-->
-### III. Thịt Ðứa Con (Tạp 15.11 Tử Nhục, Ðại 2, 102b) (S.ii,97)
+### III. Thịt Ðứa Con (Tạp 15.11 Tử Nhục, Đại 2, 102b) (S.ii,97)
 
 1\. ...Ở Sàvatthi.
 
@@ -3169,15 +3169,15 @@ biết, Ta nói rằng vị Thánh đệ tử không có gì cần phải làm t
 19\. Và này các Tỷ-kheo, thức thực cần phải nhận xét như thế nào?
 
 20\. Ví như, này các Tỷ-kheo, người ta bắt một người ăn trộm, một người phạm tội, dẫn đến vua và thưa:
-"Thưa Ðại vương, người này là người ăn trộm, một người phạm tội. Hãy trừng phạt người ấy nếu như
+"Thưa Đại vương, người này là người ăn trộm, một người phạm tội. Hãy trừng phạt người ấy nếu như
 Ngài muốn". Vị vua nói như sau về người ấy: "Các Ông hãy đi và đánh người này với một trăm hèo vào
 buổi sáng". Và họ đánh người ấy với một trăm hèo vào buổi sáng.
 
-21\. Rồi vị vua vào buổi trưa nói: "Này các Ông, người ấy như thế nào?" − "Thưa Ðại vương, người ấy
+21\. Rồi vị vua vào buổi trưa nói: "Này các Ông, người ấy như thế nào?" − "Thưa Đại vương, người ấy
 vẫn còn sống". Rồi vua nói về người ấy: "Này các Ông, các Ông hãy đi và đánh người này một trăm hèo
 vào buổi trưa". Và họ đánh người ấy một trăm hèo vào buổi trưa.
 
-22\. Rồi vị vua vào buổi chiều nói: "Này các Ông, người ấy như thế nào?" − "Thưa Ðại vương, người ấy
+22\. Rồi vị vua vào buổi chiều nói: "Này các Ông, người ấy như thế nào?" − "Thưa Đại vương, người ấy
 vẫn còn sống". Rồi vua nói về người ấy: "Này các Ông, các Ông hãy đi và đánh người này một trăm hèo
 vào buổi chiều".
 
@@ -3193,7 +3193,7 @@ trăm hèo!
 rõ, thời Ta nói rằng vị Thánh đệ tử không làm gì thêm nữa.
 
 <!--pg-->
-### IV. Có Tham (Tạp 15.12-4. Ðại 2,102c) (S.ii,101)
+### IV. Có Tham (Tạp 15.12-4. Đại 2,102c) (S.ii,101)
 
 1\. ...Trú ở Sàvatthi.
 
@@ -3291,7 +3291,7 @@ chết trong tương lai. Chỗ nào không có sanh, già chết trong tương 
 không có khổ, không có não.
 
 <!--pg-->
-### V. Thành Ấp (Tạp 12.5, Ðại 2,80b) (Tăng 384, Ðại 2) (S.ii,104)
+### V. Thành Ấp (Tạp 12.5, Đại 2,80b) (Tăng 384, Đại 2) (S.ii,104)
 
 1\. ...Tại Sàvatthi.
 
@@ -3388,7 +3388,7 @@ Này các Tỷ-kheo, tức là Phạm hạnh này, phồn vinh, thịnh vượng
 được chư Thiên, loài Người khéo léo trình bày.
 
 <!--pg-->
-### VI. Xúc Chạm, Biết Rõ (Tạp 12.9, Xúc Pháp. Ðại 2.82a) (S.ii,107)
+### VI. Xúc Chạm, Biết Rõ (Tạp 12.9, Xúc Pháp. Đại 2.82a) (S.ii,107)
 
 1\. Như vầy tôi nghe.
 
@@ -3561,7 +3561,7 @@ khổ. Những ai từ bỏ đau khổ, những người ấy được giải th
 Ta nói rằng họ được giải thoát khỏi đau khổ.
 
 <!--pg-->
-### VII.Bó Lau (Tạp 12.6 Lô, Ðại 2,81a) (S.ii,112)
+### VII.Bó Lau (Tạp 12.6 Lô, Đại 2,81a) (S.ii,112)
 
 1\. Một thời, Tôn giả Sàriputta và Tôn giả Mahàkotthita trú ở Bàrànasi (Ba-la-nại), tại Isipatana (chư
 Tiên đọa xứ) ở Migàdàya (rừng nai).
@@ -3642,7 +3642,7 @@ chán, ly tham, đoạn diệt, vô minh được giải thoát, không có ch�
 đạt được hiện tại Niết-bàn.
 
 <!--pg-->
-### VIII. Kosambi (Tạp 14.9, Miệt-sư-la. Ðại 2,98c) (S.ii,115)
+### VIII. Kosambi (Tạp 14.9, Miệt-sư-la. Đại 2,98c) (S.ii,115)
 
 1\. Một thời Tôn giả Musìla, Tôn giả Sàvittha, Tôn giả Nàrada, Tôn giả Ananda trú ở Kosambi, vườn
 Ghosità.
@@ -3781,7 +3781,7 @@ không dâng lên; thủ không dâng lên thời hữu không dâng lên; hữu
 lên; sanh không dâng lên thời già chết không dâng lên.
 
 <!--pg-->
-### X. Susìma (Tạp 14.5 Ðại 2,96b) (S.ii,119)
+### X. Susìma (Tạp 14.5 Đại 2,96b) (S.ii,119)
 
 1\. Như vậy tôi nghe.
 
@@ -3874,7 +3874,7 @@ nhân, có thể nghe hai loại tiếng: chư Thiên và loài Người, xa và
 chúng sanh khác, các loài Người khác: Tâm có tham biết là tâm có tham; tâm không tham biết là tâm
 không tham; tâm có sân biết là tâm có sân; tâm không sân biết là tâm không sân; tâm có si biết là tâm có
 si; tâm không si biết là tâm không si; tâm chuyên chú biết là tâm chuyên chú; tâm tán loạn biết là tâm
-tán loạn. Ðại hành tâm biết là đại hành tâm; không phải đại hành tâm biết không phải là đại hành tâm.
+tán loạn. Đại hành tâm biết là đại hành tâm; không phải đại hành tâm biết không phải là đại hành tâm.
 Tâm chưa vô thượng biết là tâm chưa vô thượng; tâm vô thượng biết là tâm vô thượng. Tâm Thiền định
 biết là tâm Thiền định; tâm không Thiền định biết là tâm không Thiền định. Tâm giải thoát biết là tâm
 giải thoát; tâm không giải thoát biết là tâm không giải thoát?
@@ -4082,8 +4082,8 @@ tội lỗi này là một tội lỗi để con ngăn ngừa trong tương lai!
 người ăn trộm pháp trong Pháp và Luật khéo giảng này.
 
 60\. Ví như, này Susìma, người ta bắt được một người ăn trộm, một người phạm tội, dắt đến cho vua và
-thưa: "Thưa Ðại vương, đây là người ăn trộm, người phạm tội. Ðại vương hãy gia phạt người ấy theo
-hình phạt nào như Ðại vương muốn". Vua ấy nói như sau: "Các Ông hãy đem người này, lấy dây thật
+thưa: "Thưa Đại vương, đây là người ăn trộm, người phạm tội. Đại vương hãy gia phạt người ấy theo
+hình phạt nào như Đại vương muốn". Vua ấy nói như sau: "Các Ông hãy đem người này, lấy dây thật
 chắc trói cánh tay người này thật chặt về phía sau, cạo đầu người ấy đi, dắt người ấy đi xung quanh trên
 một xe nhỏ với một cái trống, đi từ đường này tới đường khác, từ ngả ba này đến ngả ba khác, dắt người
 ấy ra khỏi cửa thành phía Nam, và hãy chặt đầu người ấy tại thành phía Nam".
@@ -4108,7 +4108,7 @@ như pháp phát lộ để ngăn giữ trong tương lai.
 <!--pg-->
 ## VIII. Sa Môn, Bà La Môn: Phẩm Thứ Tám
 
-### 71. I. Sa Môn, Bà La Môn (Tạp 14.12-3, Sa-môn, Bà-la-môn, Ðại 2,99b) (S.ii,129)
+### 71. I. Sa Môn, Bà La Môn (Tạp 14.12-3, Sa-môn, Bà-la-môn, Đại 2,99b) (S.ii,129)
 
 1\. Như vầy tôi nghe.
 
@@ -4197,12 +4197,12 @@ hành đoạn diệt. Ðối với ai không như thật biết và thấy con �
 phải tìm đến bậc Ðạo Sư để có như thật trí đối với con đường đưa đến các hành đoạn diệt.
 
 <!--pg-->
-### II. Học Tập (Tạp 15.4 Tu Tập, Ðại 2,101b) (S.ii,131)
+### II. Học Tập (Tạp 15.4 Tu Tập, Đại 2,101b) (S.ii,131)
 
 ... Này các Tỷ-kheo, đối với ai không như thật biết và thấy già chết, người ấy cần phải học tập để có như
 thật trí đối với già chết...(I.11)
 
-### III. Tu Tập (Yoga) (Tạp 15.5, Tam-ma-đề, Ðại 2,101b) (S.ii,131)
+### III. Tu Tập (Yoga) (Tạp 15.5, Tam-ma-đề, Đại 2,101b) (S.ii,131)
 
 ... Này các Tỷ-kheo, đối với ai không như thật biết và thấy già chết, người ấy cần phải tu tập để có như
 thật trí đối với già chết...(I.11)

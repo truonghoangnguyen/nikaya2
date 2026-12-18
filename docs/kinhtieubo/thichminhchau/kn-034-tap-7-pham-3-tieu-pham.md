@@ -55,7 +55,7 @@ Như vậy vị đại thần Koliya cảm thấy xót thương ngạ quỷ ấy
 
 Ðức Thế Tôn du hành qua không gian để đón mừng hội chúng và đứng trên bờ.
 
-Ðại thần Koliya vô cùng hoan hỷ, thỉnh cầu đức Thế Tôn thọ trai tại nhà vị ấy. Ðức Thế Tôn im lặng nhận lời.
+Đại thần Koliya vô cùng hoan hỷ, thỉnh cầu đức Thế Tôn thọ trai tại nhà vị ấy. Ðức Thế Tôn im lặng nhận lời.
 
 Với tâm thanh thản, đại thần Koliya cúng dường thực phẩm lên đức Phật và chúng Tăng. Sau đó, khi một đám đông dân chúng tụ họp lại, đức Thế Tôn vì lòng lân mẫn chúng sanh đã làm phép mầu khiến cho một số ngạ quỷ xuất hiện trước quần chúng và kể chuyện chúng đã đọa lạc như vậy bằng cách nào.
 
@@ -129,7 +129,7 @@ Không phải để dành cho những ai\
 Chẳng tạo tác nên nhiều phước nghiệp,\
 Mà dành riêng biệt để cho người\
 Ðã hoàn thành được nhiều công đức,\
-Là Ðại Lâm Viên của cõi trời\
+Là Đại Lâm Viên của cõi trời\
 Tam thập tam thiên đầy lạc thú,\
 Không vì phiền não, mãi vui tươi.
 
@@ -515,7 +515,7 @@ Quăng vào nghĩa địa ở trong rừng.
 Thấy trẻ cựa mình như một đống\
 Sanh tô, trong cảnh ngộ nguy nan,\
 Chỉ còn sức sống thêm đôi chút\
-Khi Ðại Trí Nhân thấy, bảo rằng:\
+Khi Đại Trí Nhân thấy, bảo rằng:\
 ‘Ðứa trẻ này nhờ tài sản lớn\
 Sẽ thành đại phú hộ trong vùng’.
 
@@ -776,7 +776,7 @@ Thời ấy, vua Bimbisàra (Tần-bà-sa) hành trì Trai giới (Bồ-tát gi�
 
 Thế rồi có một người kia đã được bổ nhiệm làm phán quan, một kẻ lừa dối, bất lương, thường nhận hối lộ và hung bạo nhưng lại sợ nói ra: ‘Tôi không phải là người giữ giới’. Vì vậy, y nói:
 
-– Tâu Ðại vương, hạ thần có giữ giới.
+– Tâu Đại vương, hạ thần có giữ giới.
 
 Khi đã ra về sau buổi triều kiến vua, một người bạn hỏi y:
 

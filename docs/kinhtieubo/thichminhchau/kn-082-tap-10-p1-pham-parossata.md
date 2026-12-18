@@ -267,7 +267,7 @@ Vua bèn hỏi người què ở đâu. Chúng đi tìm, thấy nó nằm dướ
 
 – Chúng ta có một vị ấy Bà-la-môn lắm mồm lắm miệng, người có thể làm cho nó ngưng nói được không?
 
-– Thưa Ðại Vương, có thể được, nếu tôi có hột phân dê khô đầy một ống thổi.
+– Thưa Đại Vương, có thể được, nếu tôi có hột phân dê khô đầy một ống thổi.
 
 Vua đem người què về cung, bảo nó ngồi sau lưng một cái màn có một lỗ hở, đặt ghế ngồi của vị Bà-la-môn hướng về lỗ hở ấy và cho đặt gần người què một ống thổi đầy phân dê khô. Vị Bà-la-môn đi đến hầu vua, ngồi trên cái ghế riêng của ông ta và bắt đầu câu chuyện. Cũng như bao lần trước, ông ta không cho ai khác có cơ hội để nói.
 
@@ -283,7 +283,7 @@ Vua cho nó bốn làng trong bốn phương hướng Ðông, Tây, Nam, Bắc, 
 
 Sau đó Bồ tát đi đến hầu vua và thưa:
 
-– Thưa Ðại Vương, nghề này, các bậc hiền trí ở đời cần phải học. Chỉ nghề ném đá đã đem lại cho người què kết quả vinh hiển như vậy.
+– Thưa Đại Vương, nghề này, các bậc hiền trí ở đời cần phải học. Chỉ nghề ném đá đã đem lại cho người què kết quả vinh hiển như vậy.
 
 Nói xong, Bố-tát đọc bài kệ:
 
@@ -304,7 +304,7 @@ Sau khi kể pháp thoại này, bậc Ðạo Sư nhận diện Tiền thân nh�
 
 Hãy học điều cần học…,
 
-Câu chuyện này, khi trú ở ngôi phòng lớn có nóc nhọn tại Ðại Lâm, gần Tỳ-xá-ly, bậc Ðạo Sư đã kể về một người Licchavi. Nghe nói, vị vua Licchavi này có lòng tin, hoan hỷ mời chúng Tỷ-kheo với đức Phật là vị cầm đầu, và tổ chức một lễ cúng dường lớn tại trú xứ của mình. Bà vợ của vua, tay chân béo mập, như có tướng phát phì ra và ăn mặc lôi thôi. Bậc Ðạo Sư dùng cơm xong, nói lời tùy hỷ, rồi đi về tinh xá. Sau khi giáo giới các Tỷ-kheo ngài vào Hương phòng. Các Tỷ-kheo ngồi họp tại Chánh pháp đường bắt đầu câu chuyện.
+Câu chuyện này, khi trú ở ngôi phòng lớn có nóc nhọn tại Đại Lâm, gần Tỳ-xá-ly, bậc Ðạo Sư đã kể về một người Licchavi. Nghe nói, vị vua Licchavi này có lòng tin, hoan hỷ mời chúng Tỷ-kheo với đức Phật là vị cầm đầu, và tổ chức một lễ cúng dường lớn tại trú xứ của mình. Bà vợ của vua, tay chân béo mập, như có tướng phát phì ra và ăn mặc lôi thôi. Bậc Ðạo Sư dùng cơm xong, nói lời tùy hỷ, rồi đi về tinh xá. Sau khi giáo giới các Tỷ-kheo ngài vào Hương phòng. Các Tỷ-kheo ngồi họp tại Chánh pháp đường bắt đầu câu chuyện.
 
 – Này các Hiền giả, vua Licchavi ấy đẹp trai như vậy, lại có bà vợ tay chân béo mập, ăn mặc lôi thôi. Sao vua có thể thương một người như vậy?
 
@@ -326,7 +326,7 @@ Lúc bấy giờ, vua Ba-la-nại tình cờ đang nhìn xuống ngang qua cửa
 
 Sau khi biết được nữ nhân này chưa thuộc sở hữu của ai, vua bèn cho gọi nữ nhân ấy đến và đặt nàng vào địa vị hoàng hậu. Nàng trở thành người được vua yêu thương và thân thiết. Không bao lâu, nàng sanh được con trai. Nhà vua đặt con trai nàng lên làm Chuyển luân vương. Bồ tát nghe câu chuyện về sự may mắn của nàng, liền dùng cơ hội này thưa với vua:
 
-– Thưa đại vương, phàm việc gì cần phải làm cho được tốt đẹp, sao lại không học tập? Sự việc này, do nữ nhân có đức hạnh lớn, khi giải tỏa sự bức bách của thân, vẫn không từ bỏ tâm quý, biết dùng phương tiện che đậy, khiến Ðại vương đẹp lòng và ban cho nàng phước lớn như vậy.
+– Thưa đại vương, phàm việc gì cần phải làm cho được tốt đẹp, sao lại không học tập? Sự việc này, do nữ nhân có đức hạnh lớn, khi giải tỏa sự bức bách của thân, vẫn không từ bỏ tâm quý, biết dùng phương tiện che đậy, khiến Đại vương đẹp lòng và ban cho nàng phước lớn như vậy.
 
 Rồi để tán thán mọi việc cần phải làm cho được tốt đẹp, Bồ tát đọc bài kệ này:
 

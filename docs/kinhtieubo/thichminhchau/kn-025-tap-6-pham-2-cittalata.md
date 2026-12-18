@@ -103,7 +103,7 @@ Không phải để dành cho những ai\
 Chẳng tạo tác nên nhiều phước nghiệp,\
 Mà dành riêng biệt để cho người\
 Ðã hoàn thành được nhiều công đức,\
-Là Ðại Lâm viên của cõi trời\
+Là Đại Lâm viên của cõi trời\
 Tam thập tam thiên đầy lạc thú,\
 Không gì phiền não, mãi vui tươi.
 
@@ -203,7 +203,7 @@ Bấy giờ, đức Thế Tôn trú tại thành Ràjagaha (Vương Xá), ở ch
 
 Vì không ai giúp đỡ, nàng đến nhà một gia đình khác, xin ở nhờ phía sau. Người trong nhà ấy thương hại nàng đem cho nàng cháo gạo, cơm chín và cơm cháy cùng các thứ còn sót lại trong nồi niêu. Nhờ lòng rộng lượng của họ, nàng có thể sống tại đó.
 
-Vào thời ấy Tôn giả Mahà-Kassapa (Ðại Ca-diếp) đã nhập Diệt Ðịnh suốt bảy ngày và đã xuất định, trong lúc Tôn giả suy nghĩ: ‘Hôm nay ta sẽ làm ơn cho ai bằng cách nhận thức ăn? Ta sẽ giải thoát sầu bi cho ai?’, Tôn giả thấy nữ nhân kia gần mạng chung và một ác nghiệp đưa đến địa ngục đã xuất hiện cho nàng.
+Vào thời ấy Tôn giả Mahà-Kassapa (Đại Ca-diếp) đã nhập Diệt Ðịnh suốt bảy ngày và đã xuất định, trong lúc Tôn giả suy nghĩ: ‘Hôm nay ta sẽ làm ơn cho ai bằng cách nhận thức ăn? Ta sẽ giải thoát sầu bi cho ai?’, Tôn giả thấy nữ nhân kia gần mạng chung và một ác nghiệp đưa đến địa ngục đã xuất hiện cho nàng.
 
 Tôn giả suy nghĩ: ‘Khi ta đến gần, nữ nhân này sẽ cho ta cơm cháy mà nàng nhận được cho phần mình, và do chính hành động ấy nàng sẽ được tái sanh vào Hóa Lạc thiên giới. Khi ta đã giải thoát cho nàng khỏi tái sinh vào địa ngục như vậy, chắc chắn ta sẽ tạo hạnh phúc thiên giới cho nàng’.
 
@@ -291,9 +291,9 @@ Trưởng lão Mahà-Kassapa trình lên đức Thế Tôn tất cả mọi sự
 
 ### **4. (21) Chuyện thứ tư – Lâu Ðài Của Nàng Chiên-Ðà-La (Candàlì-Vimàna)**
 
-Trong lúc đức Thế Tôn đang trú ngụ tại Ràjagaha, Ngài nhập định Ðại bi mà chư Phật thường trú, sau đó xuất định và quán sát thế gian. Ngài thấy ngay trong thành phố ấy tại khu vực của dân chúng Candàla (Chiên-đà-la, hạng người vô loại khốn cùng không ai tiếp xúc) có một bà lão sắp mạng chung và một ác nghiệp đưa đến địa ngục đã xuất hiện cho bà.
+Trong lúc đức Thế Tôn đang trú ngụ tại Ràjagaha, Ngài nhập định Đại bi mà chư Phật thường trú, sau đó xuất định và quán sát thế gian. Ngài thấy ngay trong thành phố ấy tại khu vực của dân chúng Candàla (Chiên-đà-la, hạng người vô loại khốn cùng không ai tiếp xúc) có một bà lão sắp mạng chung và một ác nghiệp đưa đến địa ngục đã xuất hiện cho bà.
 
-Với tâm Ðại bi, muốn làm cho bà tạo một nghiệp lành đưa đến cõi trời, Ngài suy nghĩ: ‘Ta sẽ an trú kẻ ấy vào thiên giới’, Ngài liền cùng đại chúng Tỷ-kheo vào Ràjagaha khất thực.
+Với tâm Đại bi, muốn làm cho bà tạo một nghiệp lành đưa đến cõi trời, Ngài suy nghĩ: ‘Ta sẽ an trú kẻ ấy vào thiên giới’, Ngài liền cùng đại chúng Tỷ-kheo vào Ràjagaha khất thực.
 
 Vào lúc ấy, bà lão Chiên-đà-la chống gậy ra khỏi thành, thấy đức Thế Tôn đến gần, và khi bà đối diện Ngài, bà dừng lại. Ðức Thế Tôn cũng dừng lại và đứng ngay trước mặt bà như thể cản bà tiến lên.
 
@@ -386,7 +386,7 @@ Bấy giờ, Thế Tôn trú tại Sàvatthi ở Kỳ Viên trong tinh xá ông 
 
 Bấy giờ cha mẹ Rohaka cầu hôn nàng Bhaddà cho con trai mình. Khi đúng ngày lành, họ rước nàng về và cử hành hôn lễ, hai người sống đời hòa thuận. Vì có đức hạnh hoàn toàn, người vợ nổi danh là Phu nhân Khả ái.
 
-Thời ấy, hai vị Ðại đệ tử cùng đoàn hộ tống năm trăm Tỷ-kheo đang du hành trong nước đến thành Kimbila. Rohaka biết tin chư vị đến đó, hân hoan đón chư Trưởng lão, cung kính đảnh lễ chư vị và mời chư vị thọ trai ngày hôm sau.
+Thời ấy, hai vị Đại đệ tử cùng đoàn hộ tống năm trăm Tỷ-kheo đang du hành trong nước đến thành Kimbila. Rohaka biết tin chư vị đến đó, hân hoan đón chư Trưởng lão, cung kính đảnh lễ chư vị và mời chư vị thọ trai ngày hôm sau.
 
 Vào hôm ấy, khi đã thiết đãi chư Trưởng lão cùng hội chúng tùy tùng, Rohaka cùng vợ và các con nghe pháp, thọ Tam quy và nguyện tuân hành Ngũ giới. Còn vợ chàng thực hành các ngày Bát quan trai giới cùng giữ gìn giới đức toàn vẹn, nên nàng được chư Thiên thần ái mộ đặc biệt.
 
@@ -583,7 +583,7 @@ Chuyện hai Lâu đài thứ tám và thứ chín có nguồn gốc ở Ràjaga
 
 Bấy giờ, đức Thế Tôn trú tại Sàvatthi. Thời ấy tại Uttaramadhurà có một nữ nhân thọ mạng đã hết và phải tái sanh vào đọa xứ.
 
-Vào lúc rạng đông, đức Thế Tôn vừa xuất khỏi định Ðại bi, và quán sát thế gian, Ngài thấy nữ nhân ấy.
+Vào lúc rạng đông, đức Thế Tôn vừa xuất khỏi định Đại bi, và quán sát thế gian, Ngài thấy nữ nhân ấy.
 
 Muốn an trú kẻ ấy vào thiện thú, Ngài ra đi một mình xuống Madhurà vào vùng ngoại ô của thành phố để khất thực.
 

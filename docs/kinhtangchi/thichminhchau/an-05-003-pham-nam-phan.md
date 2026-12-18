@@ -77,7 +77,7 @@ xứ nào.
 khác, tâm của loài Người khác nhau như sau: “Tâm có tham, biết là tâm có tham. Tâm không tham, biết
 là tâm không tham. Tâm có sân biết là tâm có sân. Tâm không sân, biết là tâm không sân. Tâm có si biết
 là tâm có si. Tâm không si biết là tâm không si. Tâm chuyên chú biết là tâm chuyên chú. Tâm tán loạn
-biết là tâm tán loạn. Ðại hành tâm biết là đại hành tâm. Không phải đại hành tâm biết là không phải đại
+biết là tâm tán loạn. Đại hành tâm biết là đại hành tâm. Không phải đại hành tâm biết là không phải đại
 hành tâm. Tâm chưa vô thượng biết là tâm chưa vô thượng. Tâm vô thượng biết là tâm vô thượng. Tâm
 Thiền định biết là tâm thiền định. Tâm không thiền định biết là tâm không Thiền định. Tâm giải thoát
 biết là tâm giải thoát. Tâm không giải thoát biết là tâm không giải thoát””. Tại đấy, tại đấy, vị ấy có khả

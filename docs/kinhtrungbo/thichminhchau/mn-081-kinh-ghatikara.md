@@ -191,7 +191,7 @@ hán, Chánh Ðẳng Giác:
 -- "Bạch Thế Tôn, mong Thế Tôn nhận lời mời của con an cư mùa mưa tại Baranasi; sẽ có sự cúng
 dường như vậy cho chúng Tỷ-kheo".
 
--- "Thôi vừa rồi, Ðại vương, Ta đã nhận lời an cư mùa mưa rồi"
+-- "Thôi vừa rồi, Đại vương, Ta đã nhận lời an cư mùa mưa rồi"
 
 Lần thứ hai, này Ananda,... Lần thứ ba, này Ananda, Kiki, vua xứ Kasi, bạch Thế Tôn Kassapa, bậc A-
 la-hán, Chánh Ðẳng Giác:
@@ -199,7 +199,7 @@ la-hán, Chánh Ðẳng Giác:
 -- "Bạch Thế Tôn, mong Thế Tôn nhận lời mời của con, an cư mùa mưa tại Baranasi; sẽ có sự cúng
 dường như vậy cho chúng Tỷ-kheo".
 
--- "Thôi vừa rồi Ðại vương, Ta đã nhận lời an cư trong mùa mưa rồi".
+-- "Thôi vừa rồi Đại vương, Ta đã nhận lời an cư trong mùa mưa rồi".
 
 Rồi này Ananda, Kiki, vua xứ Kasi, suy nghĩ như sau: "Thế Tôn Kassapa, bậc A-la-hán, Chánh Ðẳng
 
@@ -208,26 +208,26 @@ này Ananda, Kiki, vua xứ Kasi, bạch Thế Tôn Kassapa, bậc A-la-hán, Ch
 
 -- "Bạch Thế Tôn, Thế Tôn có người đàn tín hộ trì hơn con?"
 
--- "Ðại vương, có một thị trấn tên là Vebhalinga. Tại đấy có thợ gốm tên là Ghatikara. Người ấy là đàn
-tín hộ trì của Ta, một đàn tín hộ trì tối thượng. Ðại vương, Ðại vương có nghĩ như sau: "Thế Tôn
+-- "Đại vương, có một thị trấn tên là Vebhalinga. Tại đấy có thợ gốm tên là Ghatikara. Người ấy là đàn
+tín hộ trì của Ta, một đàn tín hộ trì tối thượng. Đại vương, Đại vương có nghĩ như sau: "Thế Tôn
 Kassapa, bậc A-la-hán, Chánh Ðẳng Giác không nhận lời mời của ta an cư mùa mưa ở Baranasi", do
-vậy, Ðại vương cảm thấy thất vọng, ưu phiền. Nhưng thợ gốm Ghatikara không có như vậy, và không sợ
-như vậy. Này Ðại vương, thợ gốm Ghatikara đã quy y Phật, quy y Pháp, quy y Tăng. Này Ðại vương,
+vậy, Đại vương cảm thấy thất vọng, ưu phiền. Nhưng thợ gốm Ghatikara không có như vậy, và không sợ
+như vậy. Này Đại vương, thợ gốm Ghatikara đã quy y Phật, quy y Pháp, quy y Tăng. Này Đại vương,
 thợ gốm Ghatikara từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà dâm, từ bỏ nói láo, từ bỏ rượu men,
-rượu nấu. Này Ðại vương, thợ gốm Ghatikara thành tựu lòng tin bất thối chuyển đối với Phật, đối với
-Pháp, đối với Tăng, thành tựu các giới được bậc Thánh ái lạc. Này Ðại vương, thợ gốm Ghatikara không
+rượu nấu. Này Đại vương, thợ gốm Ghatikara thành tựu lòng tin bất thối chuyển đối với Phật, đối với
+Pháp, đối với Tăng, thành tựu các giới được bậc Thánh ái lạc. Này Đại vương, thợ gốm Ghatikara không
 có nghi ngờ đối với Khổ, không có nghi ngờ đối với Khổ tập, không có nghi ngờ đối với Khổ diệt,
-không có nghi ngờ đối với con Ðường đưa đến khổ diệt. Này Ðại vương, thợ gốm Ghatikara, ăn một
-ngày một bữa, sống Phạm hạnh, có giới hạnh, theo thiện pháp. Này Ðại vương, thợ gốm Ghatikara từ bỏ
-ngọc và vàng, không có vàng và bạc. Này Ðại vương, thợ gốm Ghatikara không có tự tay đào đất hay
+không có nghi ngờ đối với con Ðường đưa đến khổ diệt. Này Đại vương, thợ gốm Ghatikara, ăn một
+ngày một bữa, sống Phạm hạnh, có giới hạnh, theo thiện pháp. Này Đại vương, thợ gốm Ghatikara từ bỏ
+ngọc và vàng, không có vàng và bạc. Này Đại vương, thợ gốm Ghatikara không có tự tay đào đất hay
 đào với cái cuốc. Vị này vui lòng làm thành ghè bát với đất lấy từ bờ đê bị sập xuống hay do chuột và
 chó đào lên, và nói như sau: "Ở đây, nếu ai muốn, hãy bỏ vào từng nhúm các loại gạo có vỏ, từng nhúm
 các loại đậu que (mugga), từng nhúm các loại đậu hột (kalaya), và có thể lấy cái gì mình muốn". Này
-Ðại vương, thợ gốm Ghatikara nuôi dưỡng cha mẹ già và mù lòa. Này Ðại vương, thợ gốm Ghatikara
+Đại vương, thợ gốm Ghatikara nuôi dưỡng cha mẹ già và mù lòa. Này Đại vương, thợ gốm Ghatikara
 sau khi đoạn trừ năm hạ phần kiết sử, được hóa sanh, nhập Niết-bàn từ chỗ ấy, không phải trở lui đời
 này nữa.
 
-"Một thời, này Ðại vương, Ta ở tại thị trấn Vabhalinga. Rồi này Ðại vương, Ta vào buổi sáng đắp y,
+"Một thời, này Đại vương, Ta ở tại thị trấn Vabhalinga. Rồi này Đại vương, Ta vào buổi sáng đắp y,
 cầm y bát, đi đến cha mẹ của thợ gốm Ghatikara, sau khi đến nói với cha mẹ thợ gốm Ghatikara như
 sau:
 
@@ -236,52 +236,52 @@ sau:
 -- "Bạch Thế Tôn, người đàn tín hộ trì cho Thế Tôn đã đi khỏi và có dặn như sau: Hãy lấy cháo từ nơi
 nồi, hãy lấy đồ ăn từ nơi chảo mà dùng".
 
-"Rồi ta, này Ðại vương, sau khi lấy cháo từ nơi nồi, lấy đồ ăn từ nơi chảo, ăn xong từ chỗ ngồi đứng dậy
-rồi đi. Rồi này Ðại vương, thợ gốm Ghatikara đi đến cha mẹ sau khi đến, nói với cha mẹ như sau:
+"Rồi ta, này Đại vương, sau khi lấy cháo từ nơi nồi, lấy đồ ăn từ nơi chảo, ăn xong từ chỗ ngồi đứng dậy
+rồi đi. Rồi này Đại vương, thợ gốm Ghatikara đi đến cha mẹ sau khi đến, nói với cha mẹ như sau:
 
 -- "Ai đã lấy cháo từ nơi nồi, lấy đồ ăn từ nơi chảo, ăn xong từ chỗ ngồi đứng dậy rồi đi?"
 
 -- "Này con, Thế Tôn Kassapa, bậc A-la-hán, Chánh Ðẳng Giác, sau khi lấy cháo từ nơi nồi, lấy đồ ăn từ
 nơi chảo, ăn xong, từ chỗ ngồi đứng dậy rồi đi".
 
-"Rồi này Ðại vương, thợ gốm Ghatikara suy nghĩ như sau: "Thật là lợi ích cho ta, thật là khéo lợi ích
-cho ta, đã được Thế Tôn Kassapa, bậc A-la-hán, Chánh Ðẳng Giác tin tưởng ta như vậy". Rồi này Ðại
+"Rồi này Đại vương, thợ gốm Ghatikara suy nghĩ như sau: "Thật là lợi ích cho ta, thật là khéo lợi ích
+cho ta, đã được Thế Tôn Kassapa, bậc A-la-hán, Chánh Ðẳng Giác tin tưởng ta như vậy". Rồi này Đại
 vương, cho đến nửa tháng, hỷ lạc không rời khỏi thợ gốm Ghatikara, hay cho đến một tuần (không rời
 khỏi) cha mẹ (người thợ gốm).
 
-"Một thời, này Ðại Vương. Ta trú ở thị trấn Vebhalinga, lúc bấy giờ, các cốc bị mưa dột, rồi Ta, này Ðại
+"Một thời, này Đại Vương. Ta trú ở thị trấn Vebhalinga, lúc bấy giờ, các cốc bị mưa dột, rồi Ta, này Đại
 vương, gọi các Tỷ-kheo:
 
 -- "Hãy đi, này các Tỷ-kheo, và xem tại nhà của thợ gốm Ghatikara có cỏ hay không?
 
-"Khi được nghe nói vậy, này Ðại vương, các Tỷ-kheo bạch với Ta:
+"Khi được nghe nói vậy, này Đại vương, các Tỷ-kheo bạch với Ta:
 
 -- "Bạch Thế Tôn, tại nhà của thợ gốm Ghatikara không có cỏ, nhưng nhà người ấy có mái cỏ".
 
 -- "Này các Tỷ-kheo, hãy đi và rút cỏ từ ngôi nhà thợ gốm Ghatikara.
 
-"Rồi này Ðại vương, các Tỷ-kheo ấy rút cỏ từ ngôi nhà thợ gốm Ghatikara. Này Ðại vương, cha mẹ thợ
+"Rồi này Đại vương, các Tỷ-kheo ấy rút cỏ từ ngôi nhà thợ gốm Ghatikara. Này Đại vương, cha mẹ thợ
 gốm Ghatikara nói với các Tỷ-kheo ấy:
 
 -- "Quý vị là ai lại rút cỏ ngôi nhà?"
 
--- "Này Ðại tỷ, ngôi nhà của Thế Tôn Kassapa, bậc A-la-hán, Chánh Ðẳng Giác bị mưa dột".
+-- "Này Đại tỷ, ngôi nhà của Thế Tôn Kassapa, bậc A-la-hán, Chánh Ðẳng Giác bị mưa dột".
 
 -- "Hãy lấy đi, chư Hiền giả! Hãy lấy đi chư Hiền giả!"
 
-"Rồi này Ðại vương, thợ gốm Ghatikara đi đến cha mẹ, sau khi đến thưa với cha mẹ như sau:
+"Rồi này Đại vương, thợ gốm Ghatikara đi đến cha mẹ, sau khi đến thưa với cha mẹ như sau:
 
 -- "Những ai đã rút cỏ khỏi ngôi nhà?"
 
 -- "Này Con, các Tỷ-kheo có nói: Ngôi nhà của Thế Tôn Kassapa, bậc A-la-hán, Chánh Ðẳng Giác bị
 mưa dột".
 
-"Rồi này Ðại vương, thợ gốm Ghatikara suy nghĩ như sau: "Thật là lợi ích cho ta, thật là khéo lợi ích
+"Rồi này Đại vương, thợ gốm Ghatikara suy nghĩ như sau: "Thật là lợi ích cho ta, thật là khéo lợi ích
 cho ta đã được Thế Tôn Kassapa, bậc A-la-hán, Chánh Ðẳng Giác tin tưởng ta như vậy".
 
-"Rồi này Ðại vương, cho đến nửa tháng hỷ lạc không rời khỏi thợ gốm Ghatikara, hay cho đến một tuần,
+"Rồi này Đại vương, cho đến nửa tháng hỷ lạc không rời khỏi thợ gốm Ghatikara, hay cho đến một tuần,
 (không rời khỏi) cha mẹ thợ gốm. Rồi suốt cả ba tháng trời, ngôi nhà đứng lấy bầu trời làm mái, nhưng
-không có mưa rơi vào. Và như vậy, này Ðại vương, là người thợ gốm, Ghatikara.
+không có mưa rơi vào. Và như vậy, này Đại vương, là người thợ gốm, Ghatikara.
 
 -- "Lợi ích thay, bạch Thế Tôn, cho thợ gốm Ghatikara; thật khéo lợi ích thay, bạch Thế Tôn cho thợ
 gốm Ghatikara, đã được Thế Tôn Kassapa, bậc A-la-hán, Chánh Ðẳng Giác tin tưởng!"

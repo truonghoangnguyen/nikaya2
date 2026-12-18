@@ -157,19 +157,19 @@ sóc. Rồi Bà-la-môn Vassakàra, vị đại thần xứ Magadha, đi đến 
 Tôn những lời chào đón hỏi thăm, sau khi lên những lời chào đón hỏi thăm thân hữu, liền ngồi xuống
 một bên. Ngồi xuống một bên, Bà-la-môn Vassakàra nói với Thế Tôn:
 
-− Người nào thành tựu bốn pháp, thưa Tôn giả Gotama, chúng tôi tuyên bố là bậc Ðại tuệ, là bậc Ðại
+− Người nào thành tựu bốn pháp, thưa Tôn giả Gotama, chúng tôi tuyên bố là bậc Đại tuệ, là bậc Đại
 nhân. Thế nào là bốn?
 
 2\. Ở đây, này Tôn giả Gotama, người nghe nhiều, được nghe điều gì, điều gì, vị ấy biết ý nghĩa của lời
 ấy: “Ðây là ý nghĩa của lời này. Ðây là ý nghĩa của lời này”; có chánh niệm, ức niệm nhớ đến điều đã
 làm từ lâu, đã nói từ lâu; lại trong các công việc của gia chủ, những công việc gì cần phải làm, vị ấy ở
 đây có thiện xảo, không có thụ động, thành tựu với sự quán sát về phương tiện, vừa đủ để làm, vừa đủ
-để tổ chức. Thưa Tôn giả Gotama, thành tựu với bốn pháp này, chúng tôi tuyên bố là bậc Ðại tuệ, là bậc
-Ðại nhân. Nếu Tôn giả Gotama nghĩ con đáng được tùy hỷ, mong Tôn giả Gotama hãy tùy hỷ con! Nếu
+để tổ chức. Thưa Tôn giả Gotama, thành tựu với bốn pháp này, chúng tôi tuyên bố là bậc Đại tuệ, là bậc
+Đại nhân. Nếu Tôn giả Gotama nghĩ con đáng được tùy hỷ, mong Tôn giả Gotama hãy tùy hỷ con! Nếu
 Tôn giả Gotama nghĩ con đáng bị bài xích, Tôn giả Gotama hãy bài xích con!
 
 3\. - Này Bà-la-môn, Ta không tùy hỷ, Ta không bài xích Ông. Này Bà-la-môn, thành tựu với bốn pháp
-này, Ta tuyên bố là bậc Ðại tuệ, bậc Ðại nhân. Thế nào là bốn?
+này, Ta tuyên bố là bậc Đại tuệ, bậc Đại nhân. Thế nào là bốn?
 
 Ở đây, này Bà-la-môn, có người thực hiện hướng đến hạnh phúc cho nhiều người, hướng đến an lạc cho
 nhiều người. Với người này, nhiều người được an lập trên Thánh lý, tức là hiền thiện pháp tánh, thiện
@@ -180,7 +180,7 @@ Như vậy, vị ấy đạt được tâm tự tại trong các đường hư�
 tâm, hiện tại lạc trú, vị ấy được không khó khăn, được không mệt nhọc, được không phí sức. Do đoạn
 diệt các lậu hoặc, vị ấy ngay trong hiện tại, với thắng trí tự mình chứng ngộ, chứng đạt và an trú vô lậu
 tâm giải thoát, tuệ giải thoát. Này Bà-la-môn, Ta không tùy hỷ, Ta không bài xích Ông. Thành tựu với
-bốn pháp này, này Bà-la-môn, Ta tuyên bố là bậc Ðại tuệ, là bậc Ðại nhân.
+bốn pháp này, này Bà-la-môn, Ta tuyên bố là bậc Đại tuệ, là bậc Đại nhân.
 
 4\. - Thật vi diệu thay, thưa Tôn giả Gotama! thật hy hữu thay, thưa Tôn giả Gotama! Cho đến như vậy,
 Tôn giả Gotama đã khéo nói. Chúng con thọ trì rằng Tôn giả Gotama đã thành tựu bốn pháp này, Tôn
@@ -220,7 +220,7 @@ _Việc nên làm đã làm,_\
 _Vô lậu bậc Giác ngộ,_\
 _Với thân này thân cuối,_\
 _Ngài được gọi tôn xưng,_\
-_Bậc Ðại tuệ, Ðại nhân._\
+_Bậc Đại tuệ, Đại nhân._\
 
 <!--pg-->
 ### (VI) (36) Tùy Thuộc Thế Giới
@@ -424,7 +424,7 @@ _Không đem lại quả lớn._\
 _Chỗ nào giết dê cừu,_\
 _Bò và sinh vật khác,_\
 _Các bậc theo Chánh đạo,_\
-_Các bậc Ðại ẩn sĩ,_\
+_Các bậc Đại ẩn sĩ,_\
 _Tại tế đàn như vậy_\
 _Họ không có đi tới._\
 _Tế đàn không sát sanh,_\
@@ -432,7 +432,7 @@ _Thường cầu phước gia đình,_\
 _Không giết dê, cừu, bò,_\
 _Không giết sinh vật khác,_\
 _Các bậc theo Chánh đạo,_\
-_Các bậc Ðại ẩn sĩ,_\
+_Các bậc Đại ẩn sĩ,_\
 _Tại tế đàn như vậy,_\
 _Họ đến tế đàn ấy,_\
 _Lễ ấy bậc trí làm,_\

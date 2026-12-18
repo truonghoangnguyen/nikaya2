@@ -394,7 +394,7 @@ cung kính, không chống đối sự tiếp đón niềm nở. Ðó là sáu p
 vii) Thế nào là sáu pháp rất khó thể nhập? Sáu xuất ly giới. Này các Hiền giả, ở đây vị Tỷ
 kheo nói như sau: “Ta đã tu tập từ tâm giải thoát, làm cho sung mãn, làm thành cỗ xe, làm
 thành căn cứ, an trú, chất chứa và khéo léo tinh cần. Tuy vậy sân tâm vẫn ngự trị tâm ta”. Vị
-ấy cần phải được nói như sau: “Chớ có như vậy, chớ nói như vậy, Ðại đức! Chớ có hiểu lầm
+ấy cần phải được nói như sau: “Chớ có như vậy, chớ nói như vậy, Đại đức! Chớ có hiểu lầm
 Thế Tôn, vu khống Thế Tôn như vậy thật không tốt. Thế Tôn không nói như vậy”. Này các
 Hiền giả, sự kiện không phải như vậy, trường hợp không phải như vậy. Ai tu tập từ tâm giải
 thoát, làm cho sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo léo
@@ -404,7 +404,7 @@ giả, từ tâm giải thoát có khả năng giải thoát sân tâm.
 Này các Hiền giả, ở đây vị Tỷ kheo nói như sau: “Ta đã tu tập bi tâm giải thoát, làm cho
 sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo léo tinh cần. Tuy
 vậy hại tâm vẫn ngự trị tâm ta”. Vị ấy cần phải được nói như sau: “Chớ có như vậy, chớ nói
-như vậy, Ðại đức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy thật không tốt.
+như vậy, Đại đức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy thật không tốt.
 Thế Tôn không nói như vậy”. Này các Hiền giả, sự kiện không phải như vậy. Trường hợp
 không phải như vậy. Nếu tu tập bi tâm giải thoát, làm cho sung mãn, làm thành cỗ xe, làm
 thành căn cứ, an trú, chất chứa và khéo léo tinh cần, mà hại tâm vẫn ngự trị an trú, sự kiện
@@ -413,7 +413,7 @@ không xảy ra như vậy. Này các Hiền giả, bi tâm giải thoát có kh
 Này các Hiền giả, ở đây vị Tỷ kheo nói như sau: “Ta đã tu tập hỷ tâm giải thoát, làm cho
 sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo léo tinh cần. Tuy
 vậy bất lạc tâm vẫn ngự trị tâm ta”. Vị ấy cần phải được nói như sau: “Chớ có như vậy, chớ
-nói như vậy, Ðại đức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy”. Này các
+nói như vậy, Đại đức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy”. Này các
 Hiền giả, sự kiện không phải như vậy. Trường hợp không phải như vậy. Nếu tu tập hỷ tâm
 giải thoát, làm cho sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo
 léo tinh cần, bất lạc tâm vẫn ngự trị an trú, sự kiện không xảy ra như vậy. Này các Hiền giả,
@@ -422,7 +422,7 @@ hỷ tâm giải thoát có khả năng giải thoát bất lạc tâm.
 Này các Hiền giả, ở đây vị Tỷ kheo nói như sau: “Ta đã tu tập xả tâm giải thoát, làm cho
 sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo léo tinh cần. Tuy
 vậy tham tâm vẫn ngự trị tâm ta”. Vị ấy cần được nói như sau: “Chớ có như vậy, chớ nói
-như vậy, Ðại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy thật không tốt.
+như vậy, Đại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy thật không tốt.
 Thế Tôn không nói như vậy”. Này các Hiền giả, sự kiện không phải như vậy. Trường hợp
 không phải như vậy. Nếu tu tập xả tâm giải thoát, làm cho sung mãn, làm thành cỗ xe, làm
 thành căn cứ, an trú, chất chứa và khéo léo tinh cần mà tham tâm vẫn ngự trị an trú, sự kiện
@@ -431,7 +431,7 @@ không xảy ra như vậy. Này các Hiền giả, xả tâm giải thoát, có
 Này các Hiền giả, lại nữa ở đây vị Tỷ kheo nói như sau: “Ta đã tu tập vô tướng tâm giải
 thoát, làm cho sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo léo
 tinh cần. Tuy vậy thức của tôi vẫn chạy theo các tướng”. Vị ấy cần phải được nói như sau:
-“Chớ có như vậy, chớ nói như vậy, Ðại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn
+“Chớ có như vậy, chớ nói như vậy, Đại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn
 như vậy không tốt. Thế Tôn không nói như vậy”. Này các Hiền giả, sự kiện không phải như
 vậy. Trường hợp không phải như vậy. Nếu tu tập vô tướng tâm giải thoát, làm cho sung
 mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo léo tinh cần, mà thức vẫn
@@ -443,7 +443,7 @@ tâm giải thoát có khả năng giải thoát tất cả tướng.
 Này các Hiền giả, lại nữa, ở đây vị Tỷ kheo nói như sau: “Quan điểm “tôi có mặt” bị tôi từ
 khước. Quan điểm “tôi là cái này” không được tôi chấp nhận. Tuy vậy mũi tên nghi ngờ do
 dự vẫn ám ảnh an trú nơi tôi”. Vị ấy cần phải được nói như sau: “Chớ có như vậy, chớ nói
-như vậy, Ðại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy không tốt. Thế
+như vậy, Đại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy không tốt. Thế
 Tôn không nói như vậy”. Này các Hiền giả, sự kiện không phải như vậy. Trường hợp không
 phải như vậy. “Quan điểm “tôi có mặt” bị tôi từ khước. Quan điểm “tôi là cái này” không
 được tôi chấp thuận. Tuy vậy nghi ngờ, do dự vẫn ám ảnh, an trú nơi tôi”. Sự kiện không
@@ -770,7 +770,7 @@ hạnh trú, bất thời bất tiết thứ tám.
 
 Như vậy là tám pháp rất khó thể nhập.
 
-viii) Thế nào là tám pháp cần được sanh khởi? Tám Ðại nhân tầm: Pháp này cho người
+viii) Thế nào là tám pháp cần được sanh khởi? Tám Đại nhân tầm: Pháp này cho người
 thiểu dục, pháp này không phải cho người đa dục; pháp này cho người tri túc, pháp này
 không phải cho người không tri túc; pháp này cho người an tịnh độc cư, pháp này không
 phải cho người ưa tụ hội; pháp này cho người siêng năng tinh tấn, pháp này không phải cho

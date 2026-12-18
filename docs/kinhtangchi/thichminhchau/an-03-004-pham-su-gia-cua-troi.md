@@ -228,7 +228,7 @@ _Với tâm đạt an tịnh._
 Tỳ kheo, những người lính địa ngục với hai cánh tay bắt người ấy dẫn đến Vua Yama (Diêm vương) và
 thưa:
 
-− “Thưa Ðại vương, người này không kính mẹ, không kính cha, không kính Sa-môn, không kính Bà-lamôn, không tôn kính các bậc lớn tuổi trong gia đình, Ðại vương hãy hình phạt nó”
+− “Thưa Đại vương, người này không kính mẹ, không kính cha, không kính Sa-môn, không kính Bà-lamôn, không tôn kính các bậc lớn tuổi trong gia đình, Đại vương hãy hình phạt nó”
 
 Rồi vua Yama chất vấn người ấy:, cật vấn, nạn vấn người ấy về Thiên sứ thứ nhất:
 
@@ -351,7 +351,7 @@ phía dưới và quăng người ấy vào một vạc dầu bằng đồng nun
 rực, Người ấy ở đây, bị nấu với bọt nước sôi sùng sục, khi thì trôi nổi lên, khi thì chìm xuống đáy, khi
 thì trôi dạt ngang. Người ấy ở đây thọ lãnh các cảm giác đau đớn, cực khổ, thống khổ, khốc liệt. Nhưng
 người ấy không thể mệnh chung cho đến khi ác nghiệp của người ấy được tiêu trừ. Rồi này các Tỷ-kheo,
-những người lính địa ngục quăng người ấy vào Ðại địa ngục. Này các Tỷ-kheo, Ðại địa ngục ấy:
+những người lính địa ngục quăng người ấy vào Đại địa ngục. Này các Tỷ-kheo, Đại địa ngục ấy:
 
 _Có bốn góc, bốn cửa_\
 _Chia thành phần bằng nhau,_\
@@ -392,9 +392,9 @@ _Mọi đau đớn khổ sầu_\
 _Thảy đều được siêu thoát._
 
 <!--pg-->
-### 36.- Bốn Bậc Ðại Vương
+### 36.- Bốn Bậc Đại Vương
 
-− Này các Tỷ-kheo, trong ngày thứ tám của nửa tháng, các vị Ðại thần cố vấn cho bốn Ðại vương, đi du
+− Này các Tỷ-kheo, trong ngày thứ tám của nửa tháng, các vị Đại thần cố vấn cho bốn Đại vương, đi du
 hành trong thế giới này để xem trong loài người, có nhiều người có hiếu với mẹ, có hiếu với cha, có kính
 Sa-môn, Bà-là-môn, có tôn trọng các vị gia trưởng, có làm lễ Uposatha (Bố-tát), có đề cao cảnh giác, có
 làm các công đức.
@@ -406,7 +406,7 @@ Này các Tỷ-kheo, trong ngày rằm lễ Uposatha, bốn vị Thiên vương 
 này để xem trong loài người, có nhiều người có hiếu với mẹ, ... có làm các công đức.
 
 Nếu chỉ có ít người giữa loài người, này các Tỷ-kheo, có hiếu với mẹ, ... là các công đức, thời này các
-Tỷ-kheo, bốn vị Ðại vương liền báo với chư Thiên ở cõi trời thứ ba mươi ba, đang ngồi tụ họp tại hội
+Tỷ-kheo, bốn vị Đại vương liền báo với chư Thiên ở cõi trời thứ ba mươi ba, đang ngồi tụ họp tại hội
 trường Sudhammà:
 
 − “Thưa chư vị, có ít người giữa loài người có hiếu với mẹ, ... có làm các công đức”.
@@ -416,7 +416,7 @@ Rồi này các Tỷ-kheo, chư Thiên ở cõi trời thứ ba mươi ba không
 − “Thật vậy, Thiên chúng sẽ bị tổn giảm và Asura chúng (A-tu-la) sẽ được sung mãn.”
 
 Nhưng này các Tỷ-kheo, nếu có nhiều người giữa loài người, có hiếu với mẹ, ... có làm các công đức,
-thời này các Tỷ-kheo, bốn vị Ðại vương liền báo với chư Thiên ở cõi trời thứ ba mươi ba, đang ngồi tụ
+thời này các Tỷ-kheo, bốn vị Đại vương liền báo với chư Thiên ở cõi trời thứ ba mươi ba, đang ngồi tụ
 họp tại hội trường Sudhammà:
 
 − “Thưa chư Vị, có nhiều người giữa loài người, có hiếu với mẹ, ... có làm các công đức”.
@@ -637,7 +637,7 @@ _Vị thế giới tăng thượng_\
 _Hãy khôn khéo, Thiền tịnh_\
 _Với vị pháp tăng thượng_\
 _Hãy sống theo tùy pháp_\
-_Ðại sĩ không thối thất_\
+_Đại sĩ không thối thất_\
 _Tinh cần theo chân lý_\
 _Nhiếp phục được ma quân_\
 _Chiến thắng được tử thần_\

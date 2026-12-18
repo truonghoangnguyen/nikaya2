@@ -11,7 +11,7 @@ title: Chuyện Tiền Thân Phần VI
 
 # [11] Chương XXII – Đại Phẩm (tt) - Phần 9
 
-### 547. CHUYỆN ÐẠI VƯƠNG VESSANTARA (Tiền thân Vessantara) {#547}
+### 547. CHUYỆN ĐẠI VƯƠNG VESSANTARA (Tiền thân Vessantara) {#547}
 
 ***Phu-sa-tì, mỹ hậu huy hoàng...***
 
@@ -103,7 +103,7 @@ Mười ước nguyện nay trẫm tặng nàng,\
 Hãy chọn điều gì nàng nhận thấy\
 Ðược nàng quý báu giữa trần gian.*
 
-Như vậy nàng đã được an trú trên thiên giới theo lời thuyết giáo trong Ðại Tiền thân Vessantara.
+Như vậy nàng đã được an trú trên thiên giới theo lời thuyết giáo trong Đại Tiền thân Vessantara.
 
 Nhưng nàng không biết cảnh giới sắp tái sinh của mình nên nàng hốt hoảng ngâm vần kệ thứ hai:
 
@@ -158,7 +158,7 @@ Khăn quàng tung vẫy giữa không gian.
 
 *11. Khi ngõ nhẹ nhàng cánh cửa hoa\
 Nô tỳ cất tiếng lớn trình thưa:\
-“Vạn tuế Ðại vương! Giờ ngự thiện!”\
+“Vạn tuế Đại vương! Giờ ngự thiện!”\
 Thiếp mong làm chánh hậu hoàng gia!*
 
 *Thiên chủ Sakka đáp:*
@@ -184,17 +184,17 @@ Cùng với Sañ-ja kết mối tình.*
 
 Vua Sañjaya vô cùng sủng ái nàng. Bấy giờ Thiên chủ Sakka nhớ lại thấy chín điều ước nguyện ngài ban cho Phusatì đã trọn vẹn, ngài nghĩ thầm: “Chỉ còn một điều ước chưa trọn đó là một thiện nam tử. Ta sẽ ban nguyện ước này cho nàng.”
 
-Thời ấy bậc Ðại Sĩ đang ở trên cõi trời Ba mươi ba, và thọ mạng ngài đã tận; nhận thấy điều này, Thiên chủ đến gần ngài và bảo:
+Thời ấy bậc Đại Sĩ đang ở trên cõi trời Ba mươi ba, và thọ mạng ngài đã tận; nhận thấy điều này, Thiên chủ đến gần ngài và bảo:
 
 – Thưa Tôn giả, ngài phải sinh vào thế giới loài người, ngài phải nhập mẫu thai chánh hậu Phusatì của vua Sivi, xin đừng chậm trễ.
 
-Cùng với những lời này yêu cầu bậc Ðại Sĩ chấp thuận và sáu mươi ngàn vị Thiên tử sắp được tái sinh, Thiên chủ trở về cung của ngài.
+Cùng với những lời này yêu cầu bậc Đại Sĩ chấp thuận và sáu mươi ngàn vị Thiên tử sắp được tái sinh, Thiên chủ trở về cung của ngài.
 
-Bậc Ðại Sĩ giáng trần và tái sinh tại đó, cùng sáu mươi ngàn thiên tử tái sinh vào gia đình của sáu mươi ngàn triều thần.
+Bậc Đại Sĩ giáng trần và tái sinh tại đó, cùng sáu mươi ngàn thiên tử tái sinh vào gia đình của sáu mươi ngàn triều thần.
 
-Khi bậc Ðại Sĩ nhập mẫu thai, hoàng hậu Phusatì biết mình đã có thai, liền ước nguyện xây sáu bố thí đường, mỗi nhà ở một trong bốn cửa thành, một nhà ở giữa kinh thành và một nhà ở ngay cửa cung của nàng. Mỗi ngày nàng phát sáu trăm ngàn đồng tiền. Vua biết được việc làm ấy của nàng liền hỏi ý các vị xem tướng số, họ đáp:
+Khi bậc Đại Sĩ nhập mẫu thai, hoàng hậu Phusatì biết mình đã có thai, liền ước nguyện xây sáu bố thí đường, mỗi nhà ở một trong bốn cửa thành, một nhà ở giữa kinh thành và một nhà ở ngay cửa cung của nàng. Mỗi ngày nàng phát sáu trăm ngàn đồng tiền. Vua biết được việc làm ấy của nàng liền hỏi ý các vị xem tướng số, họ đáp:
 
-– Tâu Ðại vương, chánh hậu đang mang thai một bậc chuyên tâm bố thí, ngài sẽ không bao giờ thỏa mãn với việc bố thí cả.
+– Tâu Đại vương, chánh hậu đang mang thai một bậc chuyên tâm bố thí, ngài sẽ không bao giờ thỏa mãn với việc bố thí cả.
 
 Nghe vậy vua hoan hỷ và thực hành hạnh bố thí như trên.
 
@@ -207,7 +207,7 @@ Bấy giờ lúc chánh hậu mang thai, nàng vẫn ở chung cùng đám th�
 Khi đến khu dân cư Vệ-xá,\
 Vì con, mẫu hậu phải lâm bồn.*
 
-Bậc Ðại Sĩ từ lòng mẹ sinh ra không bị cấu uế, mở lớn mắt và một lát đưa tay cho mẹ, ngài nói:
+Bậc Đại Sĩ từ lòng mẹ sinh ra không bị cấu uế, mở lớn mắt và một lát đưa tay cho mẹ, ngài nói:
 
 – Thưa mẫu hậu, con muốn bố thí, có gì không?
 
@@ -217,7 +217,7 @@ Bà mẹ đáp:
 
 Rồi bà đặt túi tiền một ngàn đồng vào bàn tay mở rộng của con.
 
-Có ba lần bậc Ðại Sĩ nói ngay khi giáng sinh: Ðó là trong Tiền thân Ummagga, trong Tiền thân này và trong đời cuối cùng của ngài.
+Có ba lần bậc Đại Sĩ nói ngay khi giáng sinh: Ðó là trong Tiền thân Ummagga, trong Tiền thân này và trong đời cuối cùng của ngài.
 
 Vào ngày lễ đặt tên, vì ngài sinh ra ở phố Vessa, ngài được đặt tên Vessantara, do đó có chuyện kể:
 
@@ -226,7 +226,7 @@ Cũng chẳng phát từ quý tộc cha,\
 Vì được sinh trên đường Vệ-xá,\
 Nên tên ta gọi Ves-san-ta.*
 
-Vào đúng ngày ngài ra đời, một con voi cái sinh được một voi con, được xem là có điềm lành, toàn thân màu trắng và được đặt vào chuồng nhà vua. Vì con voi này ra đời đáp ứng một nhu cầu của bậc Ðại Sĩ, nó được đặt tên Paccaya (Phương tiện).
+Vào đúng ngày ngài ra đời, một con voi cái sinh được một voi con, được xem là có điềm lành, toàn thân màu trắng và được đặt vào chuồng nhà vua. Vì con voi này ra đời đáp ứng một nhu cầu của bậc Đại Sĩ, nó được đặt tên Paccaya (Phương tiện).
 
 Vua cha ban ngài hai trăm bốn mươi nhũ mẫu không quá cao cũng không quá thấp, không bệnh tật gì và có sữa ngọt. Ngài cũng ban các nhũ mẫu cho sáu mươi ngàn hài nhi kia, vì thế vương tử lớn lên giữa đám sáu mươi ngàn ấu nhi hầu hạ quanh mình.
 
@@ -238,7 +238,7 @@ Và vua truyền làm chiếc vòng cổ khác. Nhưng trong thời thơ ấu, v
 
 Khi ngài lên tám, trong lúc nằm trên vương sàng, vương tử suy nghĩ: “Tất cả các vật ta cho đều có từ bên ngoài. Ðiều này không làm ta hài lòng. Ta muốn cho cái gì của chính thân ta. Nếu có người xin quả tim ta, ta sẽ cắt lồng ngực và xé tim ra cho. Nếu ai xin đôi mắt, ta sẽ móc mắt ra cho. Nếu ai muốn xin thịt, ta sẽ lóc hết thịt trên thân ta và cho họ.”
 
-Ngài suy nghĩ như vậy với tất cả tâm hồn lẫn thể xác mình; vì thế quả đất này với bề rộng bốn mươi ngàn tỷ triệu dặm và hai trăm ngàn dặm chiều sâu, rúng động ầm ầm như một con voi khổng lồ điên loạn. Ngọn núi Sineru (Tu-di) chúa tể núi non, cúi rạp xuống như một cây con trong dòng nước nóng và dường như nhảy múa rồi đứng nghiêng mình về phía kinh thành Jettutara. Giữa lúc quả đất rúng động, bầu trời sấm sét vang dội và đổ mưa, tia chớp sáng lòa, đại dương sôi sục lên, Sakka Thiên chủ vỗ tay, Ðại Phạm thiên tán đồng, toàn thể chấn động lên đến Phạm Thiên giới, vì thế có chuyện kể:
+Ngài suy nghĩ như vậy với tất cả tâm hồn lẫn thể xác mình; vì thế quả đất này với bề rộng bốn mươi ngàn tỷ triệu dặm và hai trăm ngàn dặm chiều sâu, rúng động ầm ầm như một con voi khổng lồ điên loạn. Ngọn núi Sineru (Tu-di) chúa tể núi non, cúi rạp xuống như một cây con trong dòng nước nóng và dường như nhảy múa rồi đứng nghiêng mình về phía kinh thành Jettutara. Giữa lúc quả đất rúng động, bầu trời sấm sét vang dội và đổ mưa, tia chớp sáng lòa, đại dương sôi sục lên, Sakka Thiên chủ vỗ tay, Đại Phạm thiên tán đồng, toàn thể chấn động lên đến Phạm Thiên giới, vì thế có chuyện kể:
 
 *17. Khi ta còn trẻ, tuổi còn thơ\
 Chỉ khoảng chừng lên tám tuổi dư,\
@@ -263,7 +263,7 @@ Vào năm mười sáu tuổi, Bồ-tát đã tinh thông mọi môn học thu�
 
 Sau đó chánh hậu Maddì sinh một vương tử được đặt vào một chiếc võng bằng vàng, vì thế vương tộc đặt tên vương tử Jàli (chiếc võng). Vào thời vương tử chập chững biết đi, chánh hậu lại sinh một công chúa, được đặt vào một tấm da đen nên họ gọi tên cô là Kanhàjinà.
 
-Mỗi tháng bậc Ðại Sĩ ngự đến sáu bố thí đường sáu lần trên con voi lộng lẫy của ngài.
+Mỗi tháng bậc Đại Sĩ ngự đến sáu bố thí đường sáu lần trên con voi lộng lẫy của ngài.
 
 Lúc bấy giờ quốc độ Kàlinga có hạn hán, lúa không mọc, nạn đói tràn lan, dân chúng không sống nổi sinh trộm cướp. Bị cơn túng quẩn bức bách, dân chúng tụ tập trước sân chầu và phỉ báng vua. Nghe vậy, vua hỏi:
 
@@ -287,9 +287,9 @@ Vua chấp thuận, triệu các vị Bà-la-môn đến chọn tám người t
 
 Vì sứ mạng này, họ lên đường đến Jetuttara. Tại bố thí đường, họ được tiếp đãi ân cần. Rồi rảy bụi bặm và phết bùn dơ khắp thân mình, vào ngày trăng rằm, họ đi xin voi báu của vua. Từ sáng sớm, vua định đi thăm bố thí đường, nên đã tắm rửa bằng mười sáu bình nước hoa thơm và dùng điểm tâm, rồi ngự lên lưng bảo tượng được trang hoàng rực rỡ tiến về cổng phía Ðông. Các Bà-la-môn không tìm được cơ hội ở đó, liền đi về cổng nam, đứng trên một mô đất cao nhìn vua bố thí ở cổng Ðông. Khi ngài đến cổng Nam, họ đưa tay ra và kêu lên:
 
-– Ðại vương Vessantara vạn tuế!
+– Đại vương Vessantara vạn tuế!
 
-Khi thấy các Bà-la-môn, bậc Ðại Sĩ thúc voi về phía họ đứng và ngâm vần kệ:
+Khi thấy các Bà-la-môn, bậc Đại Sĩ thúc voi về phía họ đứng và ngâm vần kệ:
 
 *20. Các đạo sĩ kia, rậm tóc, lông,\
 Răng dơ, đầu phủ bụi màu hồng,\
@@ -303,7 +303,7 @@ Cứu toàn dân tộc ấy, muôn tâu,\
 Con voi tối thượng phò nguy khốn,\
 Ngà trắng dài như một chiếc sào.*
 
-Bậc Ðại Sĩ nghe vậy, nghĩ thầm: “Ta đang muốn bố thí bất cứ vật gì của chính ta, từ đầu trở xuống, thế mà họ đòi một vật ở ngoài thân ta. Thôi ta sẽ cho họ thỏa nguyện”. Và từ lưng voi, ngài đáp:
+Bậc Đại Sĩ nghe vậy, nghĩ thầm: “Ta đang muốn bố thí bất cứ vật gì của chính ta, từ đầu trở xuống, thế mà họ đòi một vật ở ngoài thân ta. Thôi ta sẽ cho họ thỏa nguyện”. Và từ lưng voi, ngài đáp:
 
 *22. Bố thí, ta không hề chối từ\
 Vật kia Ðạo sĩ muốn ta cho,\
@@ -352,7 +352,7 @@ Cả kinh thành Jetuttara đều rúng động. Chuyện kể rằng các Bà-
 
 Bọn họ đáp:
 
-– Ðại vương Vessantara đã ban voi cho chúng ta. Còn các người là ai?
+– Đại vương Vessantara đã ban voi cho chúng ta. Còn các người là ai?
 
 Bộ điệu họ hống hách với quần chúng như vậy, rồi họ băng qua kinh thành và ra khỏi cổng phía Bắc nhờ sự hỗ trợ của chư Thần.
 
@@ -389,7 +389,7 @@ Quản tượng, bộ binh, kỵ mã, quản xa,*
 31\. Ðiền chủ, toàn dân Si-vi vội đến,\
 Thấy tượng vương đi, tìm vua yết kiến:
 
-32\. – Quốc độ suy tàn rồi, tấu Ðại vương,\
+32\. – Quốc độ suy tàn rồi, tấu Đại vương,\
 Sao Ves-san-ta, Thái tử vinh quang,\
 Bố thí tượng vương mọi người quý trọng?
 
@@ -409,7 +409,7 @@ Sau đó, dân chúng còn nói thêm:
 36\. Ban y phục, lửa, xe, thức uống ăn,\
 Là cúng dường xứng với Bà-la-môn.
 
-37\. Tâu Ðại vương, bạn của toàn dân chúng,\
+37\. Tâu Đại vương, bạn của toàn dân chúng,\
 Xin cho biết sao xảy ra hành động\
 Bởi vương nhi là dòng dõi vương gia,\
 Chính người là Thái tử Ves-san-ta?
@@ -493,7 +493,7 @@ Chung quanh ngài quần thần đang hầu hạ.
 
 55\. Gã đến nơi thật nhanh chân vội vã,\
 Và đến bên Thái tử, gã thưa trình:\
-– Tâu Ðại vương, tin mang đến chẳng lành,\
+– Tâu Đại vương, tin mang đến chẳng lành,\
 Xin ngài chớ vì hạ thần phẫn nộ.
 
 56-57. Kính lễ ngài với bao hàng lệ đổ,\
@@ -516,7 +516,7 @@ Khi bình minh vừa đến rạng ngày mai\
 Ðã quyết lòng đến từng đám đông người\
 Và sẽ đuổi ngài đi xa xứ sở.*
 
-Bậc Ðại Sĩ nói:
+Bậc Đại Sĩ nói:
 
 *61. Sao với ta, thần dân đang phẫn nộ?\
 Vì ta không thấy phạm lỗi lầm chi,\
@@ -531,7 +531,7 @@ Kéo về kinh và nổi trận lôi đình\
 Về việc ngài đã đem cho báu vật,\
 Cho nên định đưa ngài ra tống xuất.*
 
-Nghe vậy, bậc Ðại Sĩ đầy hân hoan đáp:
+Nghe vậy, bậc Đại Sĩ đầy hân hoan đáp:
 
 *64. Chính mắt và tim ta cũng muốn cho,\
 Sao chẳng cho gì không phải của ta,\
@@ -568,11 +568,11 @@ Ta mong dân cho phép một ngày trường.*
 
 – Tốt lắm – Vị sứ giả đáp – Thần sẽ trình việc này với dân chúng.
 
-Khi người ấy đi rồi, bậc Ðại Sĩ triệu một tùy tướng của ngài đến và bảo:
+Khi người ấy đi rồi, bậc Đại Sĩ triệu một tùy tướng của ngài đến và bảo:
 
 – Ngày mai ta sẽ làm lễ bố thí gọi là Lễ bố thí bảy trăm món. Khanh hãy sắp đặt sẵn sàng bảy trăm voi, cùng bảy trăm ngựa, xe, con gái, bò cái, nam nô, nữ tỳ và đủ mọi thức ăn uống ngay cả rượu nồng, đủ mọi vật xứng đáng đem bố thí.
 
-Như vậy, sau khi đã chuẩn bị Ðại lễ bố thí bảy trăm món, ngài bảo quần thần lui về. Rồi một mình ngài đi đến cung thất vương hậu Maddì, tại đó, trong lúc ngồi trên vương tọa, ngài bảo nàng.
+Như vậy, sau khi đã chuẩn bị Đại lễ bố thí bảy trăm món, ngài bảo quần thần lui về. Rồi một mình ngài đi đến cung thất vương hậu Maddì, tại đó, trong lúc ngồi trên vương tọa, ngài bảo nàng.
 
 *\**
 
@@ -616,7 +616,7 @@ Và nàng hỏi ngài:
 
 – Tâu Chúa thượng, tại sao ngài nói với thần thiếp những điều không nên nói?
 
-Bậc Ðại Sĩ đáp:
+Bậc Đại Sĩ đáp:
 
 – Này vương hậu, dân chúng Si-vi phẫn nộ vì ta đã bố thí con voi báu, nên muốn đuổi ta đi ra khỏi đất nước. Vậy ngày mai ta sẽ làm Lễ bố thí bảy trăm món, và ngày kế đó ta sẽ rời kinh thành.
 
@@ -822,8 +822,8 @@ Khi các nguồn suối nước cạn khô dần,\
 Bị bỏ rơi bởi tất cả quần thần,\
 Ngài sẽ sống trong khổ đau cô độc.
 
-115\. Tâu Ðại Vương, thiếp trình ngài chân thật:\
-Ðừng để nguồn phúc lộc Ðại vương tàn,\
+115\. Tâu Đại Vương, thiếp trình ngài chân thật:\
+Ðừng để nguồn phúc lộc Đại vương tàn,\
 Ðừng đuổi con vô tội bởi dân than.\
 Nghe vậy, phụ vương đáp:
 
@@ -937,7 +937,7 @@ Làn nước kia nay biến mất, cạn khô,\
 Thiếp sẽ hóa dại cuồng khi thấy mất\
 Ðứa con trai mà thiếp yêu thương nhất.
 
-*141. Và nếu Ðại vương đành tống xuất đi\
+*141. Và nếu Đại vương đành tống xuất đi\
 Khỏi quê hương, dù vô tội, vương nhi,\
 Mặc dù thiếp đang khổ đau than thở\
 Cuộc đời thiếp e rằng đành từ bỏ.*
@@ -999,7 +999,7 @@ Vị vua đã nuôi Si-vi quốc độ.
 153-154. Bà cốt, hoạn quan, cung nữ khóc thương\
 Và thét gào suốt cả một ngày trường\
 Ðồng giơ các cánh tay ra phía trước,\
-Khi Ðại vương sẵn sàng rời đất nước,\
+Khi Đại vương sẵn sàng rời đất nước,\
 Ngài đã nuôi dưỡng quốc độ Si-vi.
 
 155\. Trong kinh thành tất cả bọn nữ nhi\
@@ -1078,9 +1078,9 @@ Bị đày đi khỏi đất nước quê nhà!
 Khi giờ đây Chúa thượng Ves-san-ta\
 Bị đày đi khỏi đất nước quê nhà!*
 
-Bấy giờ một vị thần báo tin cho các vua chúa khắp cõi Diêm-phù-đề việc vua Vessantàra đã làm Ðại lễ bố thí các phụ nữ cao sang cùng các tặng vật khác ra sao. Vì thế các vị quý tộc Sát-đế-ly nhờ thần lực hỗ trợ đã đến kịp bằng xe và trở về cung với các phụ nữ cao sang cùng các tặng vật khác mà họ nhận được. Nhờ đấy, các Sát-đế-ly (quý tộc), Bà-la-môn (Ðạo sĩ), Vệ xá (thương nhân), Thủ-đà (công nhân) đều nhận quà từ chính tay ngài trước khi họ ra về.
+Bấy giờ một vị thần báo tin cho các vua chúa khắp cõi Diêm-phù-đề việc vua Vessantàra đã làm Đại lễ bố thí các phụ nữ cao sang cùng các tặng vật khác ra sao. Vì thế các vị quý tộc Sát-đế-ly nhờ thần lực hỗ trợ đã đến kịp bằng xe và trở về cung với các phụ nữ cao sang cùng các tặng vật khác mà họ nhận được. Nhờ đấy, các Sát-đế-ly (quý tộc), Bà-la-môn (Ðạo sĩ), Vệ xá (thương nhân), Thủ-đà (công nhân) đều nhận quà từ chính tay ngài trước khi họ ra về.
 
-Ngài vẫn đang phân phát thí vật thì trời tối, vì thế ngài trở về cung thất để từ giã song thân và lên đường đêm ấy. Ngài ngự trên chiếc vương xa lộng lẫy đến cung của cha mẹ cùng nàng Maddì để nàng cùng ngài từ giã hai vị. Bậc Ðại Sĩ kính lễ vua cha và thưa trình việc ngài cùng vương phi đến hầu.
+Ngài vẫn đang phân phát thí vật thì trời tối, vì thế ngài trở về cung thất để từ giã song thân và lên đường đêm ấy. Ngài ngự trên chiếc vương xa lộng lẫy đến cung của cha mẹ cùng nàng Maddì để nàng cùng ngài từ giã hai vị. Bậc Đại Sĩ kính lễ vua cha và thưa trình việc ngài cùng vương phi đến hầu.
 
 *\**
 
@@ -1107,7 +1107,7 @@ Tuy thế, con vẫn muốn làm công đức.*
 
 *\**
 
-Bậc Ðại Sĩ ngâm bốn vần kệ này với vua cha rồi ngài quay sang mẹ xin phép là được rời thế tục với các lời này:
+Bậc Đại Sĩ ngâm bốn vần kệ này với vua cha rồi ngài quay sang mẹ xin phép là được rời thế tục với các lời này:
 
 *175- 176. Thưa mẹ hiền, con xin phép giã từ,\
 Con bị đày ra khỏi xứ biệt cư,\
@@ -1157,7 +1157,7 @@ Liền đáp lời thưa với phụ vương nàng:\
 – Ðược diễm phúc kia con cũng chẳng màng\
 Nếu không có Ves-san-ta Thái tử.
 
-184\. Rồi Ðại vương Si-vi nuôi-quốc-độ\
+184\. Rồi Đại vương Si-vi nuôi-quốc-độ\
 Lại nói thêm với nàng nữa như vầy:\
 – Này Mad-dì con hỡi, hãy nghe đây,\
 Khi cha giảng nỗi gian nan rừng thẳm:
@@ -1224,47 +1224,47 @@ Và sẵn sàng ăn bữa đói bữa no.
 198\. Nàng phải siêng năng chăm lo ngọn lửa\
 Và phải chuyên cần lọc trong nước nữa.\
 Song cuộc đời quả phụ thật kinh hoàng,\
-Con quyết ra đi, tâu bậc Ðại vương.
+Con quyết ra đi, tâu bậc Đại vương.
 
 199\. Việc vặt vãnh cũng làm nàng lo lắng,\
 Nàng thường ăn thứ cơm thừa canh cặn,\
 Vì cuộc đời quả phụ thật kinh hoàng,\
-Con quyết ra đi, tâu bậc Ðại vương.
+Con quyết ra đi, tâu bậc Đại vương.
 
 200-201. Bị quật ngã và dìm trong bụi bặm,\
 Bị nắm tóc lôi thật là tàn nhẫn,\
 Ðàn ông đều có thể đả thương nàng,\
 Mọi người ngoài chỉ đứng ngắm bàng quan.\
 Ôi hãi hùng là cuộc đời sương phụ!\
-Tâu Ðại vương, con quyết đi khỏi xứ.
+Tâu Đại vương, con quyết đi khỏi xứ.
 
 202-203. Bọn đàn ông vây đánh trẻ mồ côi\
 Thật bạo tàn vì đấm đá tả tơi\
 Như bầy quạ thường vồ chim cú nhỏ.\
 Dù mỹ miều và tự cao quyến rủ,\
 Ôi cuộc đời quả phụ thật kinh hoàng!\
-Con quyết ra đi, tâu bậc Ðại vương.
+Con quyết ra đi, tâu bậc Đại vương.
 
 204-205. Ngay cả trong nhà giàu sang thịnh vượng\
 Sáng ngời lên với bạc vàng vô tận,\
 Lời đắng cay tuôn chảy mãi không ngừng\
 Từ đám anh em hoặc các thân bằng,\
 Ôi hãi hùng là cuộc đời sương phụ!\
-Tâu Ðại vương, con quyết đi khỏi xứ.
+Tâu Đại vương, con quyết đi khỏi xứ.
 
 206-207. Chẳng khác dòng sông suối nước cạn khô.\
 Chẳng khác gì vương quốc thiếu vị vua,\
 Người sương phụ dù có mười anh ruột\
 Cũng chỉ là tấm thân trần trùng trục,\
 Ôi cuộc đời sương phụ thật kinh hoàng!\
-Con quyết ra đi, tâu bậc Ðại vương.
+Con quyết ra đi, tâu bậc Đại vương.
 
 208-209. Dấu hiệu cỗ xe: lá cờ phấp phới,\
 Lửa được khói xông nên người biết tới,\
 Ðất nước sáng danh nhờ các quốc vương,\
 Người vợ có tên nhờ chính phu quân.\
 Ôi hãi hùng là cuộc đời sương phụ!\
-Tâu Ðại vương, con quyết đi khỏi xứ.
+Tâu Đại vương, con quyết đi khỏi xứ.
 
 210-211. Người vợ chia chung số phận với chồng,\
 Dù được giàu sang hay chịu bần cùng,\
@@ -1275,7 +1275,7 @@ Lúc hoạn nạn nàng cũng đành an phận.
 Dù khoác hoàng y con cũng chẳng màng,\
 Làm hoàng hậu khắp thế gian chẳng thiết\
 Ðời sương phụ than ôi, đầy kinh khiếp,\
-Tâu Ðại vương, con sẽ quyết ra đi.
+Tâu Đại vương, con sẽ quyết ra đi.
 
 214\. Quả thật vô tâm là những nữ nhi\
 Lòng sắt đá nên không sao nhận thức\
@@ -1287,7 +1287,7 @@ Lại ước mong vui hưởng cảnh giàu sang.
 Con quyết sẽ cùng theo chàng cất bước,\
 Vì chàng ban mọi hỷ lạc, hân hoan.
 
-216-217. Lúc bấy giờ cất tiếng vị Ðại vương\
+216-217. Lúc bấy giờ cất tiếng vị Đại vương\
 Nói với Mad-dì huy hoàng diễm lệ:\
 – Nhưng hãy để lại đây hai con trẻ\
 Vì chúng làm gì được ở nơi kia,\
@@ -1301,7 +1301,7 @@ Với lòng con thật vô cùng quý giá,\
 Chúng sẽ cùng con vào rừng cư trú,\
 Và làm con vơi nhẹ nỗi sầu bi.
 
-220-221. Vị Ðại vương nuôi-quốc-độ Si-vi,\
+220-221. Vị Đại vương nuôi-quốc-độ Si-vi,\
 Vị chúa tể đáp lời ngay lập tức:\
 – Trước giờ ăn thịt hầm, cơm thơm phức,\
 Nếu phải dùng quả dại ở rừng hoang,\
@@ -1336,7 +1336,7 @@ Hay quạt đuôi trâu rừng phủ rậm lông,\
 Nay bị muỗi ruồi bọ sâu đốt cắn,\
 Bọn trẻ thơ sẽ làm gì cho đặng?*
 
-Trong khi các vị bàn luận như vậy thì bình minh đến và sau đó mặt trời lên. Quân hầu mang một cỗ xe lộng lẫy cùng một đoàn bốn ngựa Sindh thuần chủng đến cho bậc Ðại Sĩ và đặt ở cửa.
+Trong khi các vị bàn luận như vậy thì bình minh đến và sau đó mặt trời lên. Quân hầu mang một cỗ xe lộng lẫy cùng một đoàn bốn ngựa Sindh thuần chủng đến cho bậc Đại Sĩ và đặt ở cửa.
 
 Mad-dì kính lễ song thân của ngài và chào từ biệt các bà phu nhân kia, rồi ra đi cùng với hai con đến trước Vessantara và lên ngồi trong xe ấy.
 
@@ -1374,7 +1374,7 @@ Cho bà con thân tộc, vậy giã từ!*
 
 **V. CUỘC HÀNH TRÌNH LÊN NÚI VAMKA**
 
-Khi nói các lời này với quần chúng, bậc Ðại Sĩ khuyên nhủ họ tinh cần bố thí, và làm các thiện sự.
+Khi nói các lời này với quần chúng, bậc Đại Sĩ khuyên nhủ họ tinh cần bố thí, và làm các thiện sự.
 
 Khi ngài đi xa, mẹ Bồ-tát nói:
 
@@ -1412,7 +1412,7 @@ Vì thế họ quyết định đi xin bầy ngựa. Maddì thấy những ngư
 
 – Tâu Chúa công, có các vị hành khất- Nàng nói.
 
-Bậc Ðại Sĩ dừng xe lại. Họ tiến đến xin bầy ngựa và bậc Ðại Sĩ cho ngựa.
+Bậc Đại Sĩ dừng xe lại. Họ tiến đến xin bầy ngựa và bậc Đại Sĩ cho ngựa.
 
 *\**
 
@@ -1425,14 +1425,14 @@ Mỗi hành khất được một con tuấn mã.*
 
 Bầy ngựa được lấy đi rồi, dây cương của cỗ xe vẫn còn treo lơ lửng trên không. Nhưng chẳng bao lâu sau khi các Bà-la-môn vừa đi, thì bốn vị thần giả dạng bầy hươu đỏ tía đến kéo xe đi.
 
-Bậc Ðại Sĩ biết chúng là thần linh liền ngâm kệ này:
+Bậc Đại Sĩ biết chúng là thần linh liền ngâm kệ này:
 
 *238. Này Mad-dì, hãy ngắm việc diệu kỳ,\
 Này nhìn xem việc hy hữu, Mad-dì:\
 Những con ngựa này đây thông minh quá,\
 Ðội lốt hồng dương kéo xe ta đó!*
 
-Nhưng khi ngài tiến lên thì một Bà-la-môn khác đến xin cỗ xe. Bậc Ðại Sĩ đưa vợ con xuống và cho ông cỗ xe. Khi ngài cho xe xong, các vị thần cũng biến mất.
+Nhưng khi ngài tiến lên thì một Bà-la-môn khác đến xin cỗ xe. Bậc Đại Sĩ đưa vợ con xuống và cho ông cỗ xe. Khi ngài cho xe xong, các vị thần cũng biến mất.
 
 *\**
 
@@ -1446,7 +1446,7 @@ Và ban xe cho kẻ đến xin quà.*
 
 *\**
 
-Sau đó cả đoàn đều đi bộ. Bậc Ðại Sĩ bảo Maddì:
+Sau đó cả đoàn đều đi bộ. Bậc Đại Sĩ bảo Maddì:
 
 *241. Này Mad-dì, nàng hãy bế Kan-hà\
 Vì nó nhẹ và hãy còn thơ dại,\
@@ -1477,7 +1477,7 @@ Nhìn các ngài trên con đường rảo bước,\
 Và bảo ngài nhiệm vụ quá nặng nề:\
 – Con đường còn xa lắc ở đằng kia.*
 
-Ðôi trẻ reo lên khi thấy đủ loại trái cây mọc hai bên đường. Nhờ thần lực của bậc Ðại Sĩ, cây cối rạp mình xuống đưa trái đến tầm tay họ hái được và hai vị hái những quả chín nhất đưa cho các con.
+Ðôi trẻ reo lên khi thấy đủ loại trái cây mọc hai bên đường. Nhờ thần lực của bậc Đại Sĩ, cây cối rạp mình xuống đưa trái đến tầm tay họ hái được và hai vị hái những quả chín nhất đưa cho các con.
 
 Lúc ấy Maddì reo lên:
 
@@ -1525,7 +1525,7 @@ Phú cường, thịnh vượng cõi sơn hà.*
 
 *\**
 
-Bấy giờ trong kinh thành của vị quốc cửu ấy có sáu mươi ngàn võ tướng (Sát-đế-ly) cư trú. Bậc Ðại Sĩ không vào thành, mà chỉ ngồi ở sảnh đường ở cổng thành. Maddì phủi bụi trên chân bậc Ðại Sĩ và xoa bóp chân ngài, rồi với ý định thông báo việc ngài đến, nàng đi ra khỏi sảnh đường và đứng lại để người ta nhìn thấy. Vì thế những phụ nữ vào ra kinh thành trông thấy nàng và đến vây quanh.
+Bấy giờ trong kinh thành của vị quốc cửu ấy có sáu mươi ngàn võ tướng (Sát-đế-ly) cư trú. Bậc Đại Sĩ không vào thành, mà chỉ ngồi ở sảnh đường ở cổng thành. Maddì phủi bụi trên chân bậc Đại Sĩ và xoa bóp chân ngài, rồi với ý định thông báo việc ngài đến, nàng đi ra khỏi sảnh đường và đứng lại để người ta nhìn thấy. Vì thế những phụ nữ vào ra kinh thành trông thấy nàng và đến vây quanh.
 
 *\**
 
@@ -1560,7 +1560,7 @@ Không ngựa xe, ngài cất bước hành trình,\
 Có phải chăng ngài đi đến một mình\
 Vì đã bị đám quân thù đánh bại?*
 
-Lúc ấy bậc Ðại Sĩ nói cho các vương tử biết nguyên nhân ngài đến đây:
+Lúc ấy bậc Đại Sĩ nói cho các vương tử biết nguyên nhân ngài đến đây:
 
 *257. Xin cám ơn các ngài đầy ưu ái,\
 Hãy bình tâm: ta thịnh vượng, khang an,\
@@ -1605,15 +1605,15 @@ Xin các ngài chỉ ta nơi cư trú.*
 
 Các vương tử đáp:
 
-*267. Xin Ðại vương ở lại xứ Ce-ta\
+*267. Xin Đại vương ở lại xứ Ce-ta\
 Cho đến khi dâng sớ tấu đức vua\
 Si-vi quốc điều chúng thần biết được!*
 
 *268. Lúc ấy dân đi theo ngài lũ lượt\
 Hộ tống ngài, đầy tin tưởng hân hoan,\
-Ðiều này thần xin thông báo Ðại vương.*
+Ðiều này thần xin thông báo Đại vương.*
 
-Bậc Ðại Sĩ nói:
+Bậc Đại Sĩ nói:
 
 *269. Ta không muốn nhờ các ngài dâng sớ\
 Trình phụ vương nơi đây ta cư trú,\
@@ -1629,7 +1629,7 @@ Các vương tử đáp:
 *271. Nếu trong xứ kia có thể xảy ra\
 Một sự việc đầy kinh hoàng như thế,\
 Ngài được dân xứ Ce-ta hộ vệ,\
-Xin ở đây và làm bậc Ðại vương.*
+Xin ở đây và làm bậc Đại vương.*
 
 272\. Ðất nước này đang thịnh vượng, phú cường\
 Với dân chúng thật hào hùng, vĩ đại,\
@@ -1657,7 +1657,7 @@ Ta ra đi đến vùng đồi Vạn-cổ,\
 Xin các ngài hãy nói rõ cho ta,\
 Một nơi đâu có thể gọi là nhà.*
 
-Như vậy dù có nhiều lời thỉnh cầu, bậc Ðại Sĩ vẫn chối từ vương quốc. Sau đó các vương tử ấy tiếp đón ngài trọng thể. Nhưng ngài không muốn đi vào thành, vì thế họ trang hoàng sảnh đường mà ngài đang ở, giăng màn quanh đó và soạn một chiếc tọa sàng lớn, rồi họ canh phòng cẩn mật chung quanh.
+Như vậy dù có nhiều lời thỉnh cầu, bậc Đại Sĩ vẫn chối từ vương quốc. Sau đó các vương tử ấy tiếp đón ngài trọng thể. Nhưng ngài không muốn đi vào thành, vì thế họ trang hoàng sảnh đường mà ngài đang ở, giăng màn quanh đó và soạn một chiếc tọa sàng lớn, rồi họ canh phòng cẩn mật chung quanh.
 
 Ngài cư trú trong sảnh đường ấy một đêm một ngày, được canh phòng cẩn mật. Ðến hôm sau, vào lúc tảng sáng, sau một bữa cơm đầy cao lương thượng vị, được các vương tử hộ tống, ngài rời sảnh đường. Sáu mươi ngàn võ tướng Sát-đế-ly ấy đưa tiễn ngài suốt mười lăm dặm đường, rồi dừng lại ở lối vào khu rừng, họ nói về mười lăm dặm đường còn lại của cuộc hành trình:
 
@@ -1666,12 +1666,12 @@ Làm cách nào một vị vua xuất thế\
 Nhờ lửa thiêng được an tịnh, tốt lành,\
 Mọi sự đều trôi êm ả, thanh bình.*
 
-279\. Gan-dha-mà, tâu Ðại vương, núi đá\
+279\. Gan-dha-mà, tâu Đại vương, núi đá\
 Là nơi ngài cùng vợ con cư trú.
 
 280\. Dân Ce-ta với vẻ mặt thảm sầu\
 Tất cả đều tuôn chảy những dòng châu,\
-Khuyên Ðại vương đi thẳng đường phương Bắc,\
+Khuyên Đại vương đi thẳng đường phương Bắc,\
 Nơi các đỉnh núi non cao chất ngất.
 
 281\. Nơi kia ngài thấy núi Vi-pu-la,\
@@ -1735,7 +1735,7 @@ Còn vua Vessantara cùng vợ con tiến lên đỉnh Gandhamàdana (Hương S
 
 Với tâm thanh thản, ngài vượt qua dòng sông, nghỉ chân một lát dưới gốc đa mọc trên một khoảng đất bằng phẳng của núi này. Sau khi ăn trái đa xong, ngài đứng lên và đi tiếp đến đồi Nàlika. Vẫn tiếp tục tiến lên, ngài đi dọc theo bờ hồ Mucalinda về phía Ðông bắc, từ đó nhờ con đường mòn hẹp ngài đi sâu vào rừng rậm, và xuyên suốt rừng cây dọc theo dòng suối phát ra từ núi ấy cho đến khi ngài gặp chiếc hồ vuông góc.
 
-Lúc bấy giờ, Thiên chủ Sakka nhìn xuống cõi trần và xem xét những việc đã xảy ra. Ngài suy nghĩ: “Bậc Ðại Sĩ đã vào núi Himavat (Tuyết Sơn), và chắc người phải có nơi cư trú”. Vì thế ngài ra lệnh cho Vissakamma (Thần xây dựng):
+Lúc bấy giờ, Thiên chủ Sakka nhìn xuống cõi trần và xem xét những việc đã xảy ra. Ngài suy nghĩ: “Bậc Đại Sĩ đã vào núi Himavat (Tuyết Sơn), và chắc người phải có nơi cư trú”. Vì thế ngài ra lệnh cho Vissakamma (Thần xây dựng):
 
 – Xin hiền hữu hãy đi vào vùng thung lũng núi Vam ka và xây ẩn am trên một địa điểm an lạc.
 
@@ -1745,11 +1745,11 @@ Vissakamma ra đi làm hai am tranh với hai lối đi có mái che, có phò
 
 Và xua đuổi các loài phi nhân (ma quỷ) cùng các loài chim thú có giọng kêu khó chịu đi nơi khác, vị ấy trở về cõi của mình.
 
-Khi nhìn thấy con đường mòn, bậc Ðại Sĩ biết chắc chắn nó phải dẫn đến khu vực của các ẩn sĩ cư trú. Ngài liền để Maddì và hai con ở trước cổng vào am tranh, và tự bước vào: khi thấy câu ghi chú kia, ngài nhận ra Sakka Thiên chủ đang để mắt đến ngài.
+Khi nhìn thấy con đường mòn, bậc Đại Sĩ biết chắc chắn nó phải dẫn đến khu vực của các ẩn sĩ cư trú. Ngài liền để Maddì và hai con ở trước cổng vào am tranh, và tự bước vào: khi thấy câu ghi chú kia, ngài nhận ra Sakka Thiên chủ đang để mắt đến ngài.
 
 Ngài mở cửa, bước vào, đặt cung kiếm xuống cùng xiêm áo mà ngài đang mặc, ngài khoác bộ áo tu hành của ẩn sĩ, cầm cây gậy đi ra mái hiên lui lui tới tới với vẻ thanh tịnh của một vị Ðộc Giác Phật và đến gần vợ con. Maddì quỳ xuống chân ngài, mắt đẫm lệ rồi cùng ngài đi vào am, nàng đến am thất riêng của mình và khoác áo ẩn sĩ. Sau đó hai vị cùng bảo các con làm như vậy. Thế là cả bốn ẩn sĩ cao quý kia ở lại trong vùng thung lũng của đồi Vamka.
 
-Bấy giờ Maddì thỉnh cầu bậc Ðại Sĩ:
+Bấy giờ Maddì thỉnh cầu bậc Đại Sĩ:
 
 – Tâu Chúa thượng, xin chàng ở lại đây với các con, đừng ra ngoài hái quả dại, xin để thiếp đi thế.
 
@@ -1759,7 +1759,7 @@ Từ đó, nàng thường tìm các thứ quả rừng về nuôi cả ba. B�
 
 Nàng ưng thuận ngay.
 
-Nhờ uy lực lòng từ bi của bậc Ðại Sĩ, ngay cả thú rừng trong khoảng ba dặm đất này đều có lòng thương xót lẫn nhau. Hằng ngày vào lúc rạng đông, Maddì thức dậy, đem nước uống và thức ăn cùng nước rửa và đồ chải răng để súc miệng, quét sạch thảo am. Rồi để hai con ở lại với cha chúng, nàng cầm thúng, xẻng và cào đi vào rừng kiếm củ quả dại, và chất đầy thúng. Buổi chiều nàng trở về đặt quả rừng vào am xong, liền tắm rửa các con và cả bốn người ngồi ở cửa am ăn trái cây. Sau đó Maddì đem hai con lui vào trong nội thất của nàng.
+Nhờ uy lực lòng từ bi của bậc Đại Sĩ, ngay cả thú rừng trong khoảng ba dặm đất này đều có lòng thương xót lẫn nhau. Hằng ngày vào lúc rạng đông, Maddì thức dậy, đem nước uống và thức ăn cùng nước rửa và đồ chải răng để súc miệng, quét sạch thảo am. Rồi để hai con ở lại với cha chúng, nàng cầm thúng, xẻng và cào đi vào rừng kiếm củ quả dại, và chất đầy thúng. Buổi chiều nàng trở về đặt quả rừng vào am xong, liền tắm rửa các con và cả bốn người ngồi ở cửa am ăn trái cây. Sau đó Maddì đem hai con lui vào trong nội thất của nàng.
 
 Theo cách này họ sống trong vùng thung lũng của núi rừng được bảy tháng.
 
@@ -1984,7 +1984,7 @@ Bậc Ðạo Sư ngâm kệ giải thích việc này:
 
 325-326. Lão đi đến tận nơi xa,\
 Hỏi thăm dân chúng vào ra quây quần:\
-– Xin cho tôi biết Ðại vương\
+– Xin cho tôi biết Đại vương\
 Ves-san-ta ấy tìm phương hướng nào?\
 Ðáp ngay cho lão đôi câu,\
 Ðám đông tụ họp cùng nhau trả lời:
@@ -1999,7 +1999,7 @@ Chỉ vì bố thí lũ tà như ngươi,\
 Ngài vừa bị đuổi đi rồi,\
 Ðem con vợ đến ở đồi Vam-ka.
 
-– Thế là các ngươi đã hủy hoại Ðại vương của ta, nay còn vác mặt đến đây nữa ư? Ngươi hãy đứng yên đấy!
+– Thế là các ngươi đã hủy hoại Đại vương của ta, nay còn vác mặt đến đây nữa ư? Ngươi hãy đứng yên đấy!
 
 Rồi lấy gậy gộc, sỏi đá, họ đánh đuổi lão ra.
 
@@ -2148,11 +2148,11 @@ Món quà thân thiện đón mừng:\
 Ân nhân tìm kiếm cách nào\
 Ta đây sẽ nói làm sao bây giờ.
 
-Nói xong, y cho lão Bà-la-môn thức ăn, cùng một bầu mật ong và một đùi nai nướng, rồi để lão lên đường, vừa đưa tay phải lên chỉ nơi bậc Ðại Sĩ đang ở, y vừa ngâm kệ:
+Nói xong, y cho lão Bà-la-môn thức ăn, cùng một bầu mật ong và một đùi nai nướng, rồi để lão lên đường, vừa đưa tay phải lên chỉ nơi bậc Đại Sĩ đang ở, y vừa ngâm kệ:
 
 357\. Ðạo sĩ ôi, núi đằng xa,\
 Gan-dha-mà ấy chính là Hương Sơn,\
-Nơi Ves-san-ta Ðại vương\
+Nơi Ves-san-ta Đại vương\
 Hiện đang sống với vợ con một đoàn.
 
 358\. Với y của bậc La-môn,\
@@ -2364,7 +2364,7 @@ Xin cho tôi biết nơi ngài ẩn thân.*
 
 Vị khổ hạnh đáp:
 
-403\. Ông tìm Si-vi Ðại vương\
+403\. Ông tìm Si-vi Đại vương\
 Mà không có ý thiện lương trong đầu,\
 Chắc ông cố ý mong cầu\
 Chiếm vương phi của ngài đâu khó gì.*
@@ -2398,7 +2398,7 @@ Vị ấy lại ngâm các vần kệ như trước:
 
 408\. Ðạo sĩ ôi, núi đằng xa\
 Gan-dha-mà ấy chính là Hương Sơn,\
-Nơi Ves-san-ta Ðại vương\
+Nơi Ves-san-ta Đại vương\
 Hiện đang sống với vợ con một đoàn.
 
 409\. Với y của bậc La-môn,\
@@ -2567,7 +2567,7 @@ Sẵn sàng cung cấp đủ đầy khách thăm.
 Nơi kia đói khát không ai,\
 Cũng không hề thấy mảy may chán chường.\
 Nơi kia cùng với các con.\
-Ves-san-ta bậc Ðại vương lánh trần.
+Ves-san-ta bậc Đại vương lánh trần.
 
 443\. Với y của bậc La-môn,\
 Bát, thìa, tóc bện, đạo nhân khác nào.\
@@ -2589,7 +2589,7 @@ Thế là lão trèo lên ngọn đồi bằng phẳng không xa mấy, và n�
 
 Bấy giờ khoảng rạng ngày hôm sau, Maddì nằm mộng thấy như vầy: một người đàn ông da đen mặc hai áo vàng, đeo đôi hoa tai đỏ, bước vào lều cỏ và chụp lấy tóc trên đầu Maddì và lôi nàng ra ngoài ném nàng nằm sấp xuống đất và trong lúc nàng kêu thét, gã móc hai mắt nàng ra, chặt hai tay, cắt xẻ lồng ngực nàng, kéo tim nàng ra máu chảy ròng ròng và đem quả tim đi mất.
 
-Nàng kinh hoàng thức dậy, và nghĩ: “Ta vừa thấy một cơn ác mộng. Ta không có ai ở đây trừ Vessantara giải thích mộng này, vậy ta phải hỏi ngài việc này”. Rồi nàng đi đến lều của bậc Ðại Sĩ và gõ cửa.
+Nàng kinh hoàng thức dậy, và nghĩ: “Ta vừa thấy một cơn ác mộng. Ta không có ai ở đây trừ Vessantara giải thích mộng này, vậy ta phải hỏi ngài việc này”. Rồi nàng đi đến lều của bậc Đại Sĩ và gõ cửa.
 
 – Ai đó?
 
@@ -2601,7 +2601,7 @@ Nàng kinh hoàng thức dậy, và nghĩ: “Ta vừa thấy một cơn ác m�
 
 – Vậy nàng hãy nói cho ta biết, Maddì.
 
-Nàng kể lại giấc mộng đã hiện ra. Bậc Ðại Sĩ hiểu ngay ý nghĩa giấc này và suy nghĩ: “Sự bố thí của ta sắp thành tựu viên mãn. Hôm nay sẽ có người đến cầu xin các con ta. Ta sẽ an ủi Maddì và để nàng ra về”, vì thế ngài bảo:
+Nàng kể lại giấc mộng đã hiện ra. Bậc Đại Sĩ hiểu ngay ý nghĩa giấc này và suy nghĩ: “Sự bố thí của ta sắp thành tựu viên mãn. Hôm nay sẽ có người đến cầu xin các con ta. Ta sẽ an ủi Maddì và để nàng ra về”, vì thế ngài bảo:
 
 – Tâm trí nàng chắc hẳn bị xao động vì ngủ không an giấc hay ăn khó tiêu đó thôi. Ðừng sợ gì cả.
 
@@ -2611,9 +2611,9 @@ Khi trời sáng dần, nàng làm tất cả mọi việc xong, hôn các con v
 
 – Hôm qua mẹ gặp cơn ác mộng, các con hãy cẩn thận nhé.
 
-Rồi đem hai con giao cho bậc Ðại Sĩ, nàng xin ngài chăm sóc các con rồi lấy thúng, cuốc xẻng, lau nước mắt và đi vào rừng hái củ quả.
+Rồi đem hai con giao cho bậc Đại Sĩ, nàng xin ngài chăm sóc các con rồi lấy thúng, cuốc xẻng, lau nước mắt và đi vào rừng hái củ quả.
 
-Còn Jùjaka nghĩ lúc ấy nàng đã đi rồi, liền từ đồi đi xuống theo con đường mòn tiến về phía am lá. Bậc Ðại Sĩ vừa ra khỏi am và ngồi xuống trên một phiến đá như một bức tượng bằng vàng. “Bây giờ người cầu ân sắp đến rồi!” Ngài suy nghĩ, như một người say rượu đang khát nước và ngồi ngắm con đường mà kẻ kia sắp đến, còn các con ngài đang chơi đùa quanh quẩn bên chân ngài.
+Còn Jùjaka nghĩ lúc ấy nàng đã đi rồi, liền từ đồi đi xuống theo con đường mòn tiến về phía am lá. Bậc Đại Sĩ vừa ra khỏi am và ngồi xuống trên một phiến đá như một bức tượng bằng vàng. “Bây giờ người cầu ân sắp đến rồi!” Ngài suy nghĩ, như một người say rượu đang khát nước và ngồi ngắm con đường mà kẻ kia sắp đến, còn các con ngài đang chơi đùa quanh quẩn bên chân ngài.
 
 Và trong lúc ngài ngắm con đường, ngài thấy lão Bà-la-môn đang đến, như thể gánh nặng bố thí trong suốt bảy tháng được đặt xuống nay ngài lại mang lên, ngài reo mừng:
 
@@ -2692,7 +2692,7 @@ Chọn ngay hạng nhất, La-môn, ăn nào.
 Xin mời, hỡi bậc Thánh nhân,\
 Uống vào cho thỏa tấm lòng ước mong.
 
-Nói lời này xong, bậc Ðại Sĩ suy nghĩ: “Chẳng phải lão Bà-la-môn đến khu rừng rậm này mà không có duyên cớ. Ta phải hỏi lão lý do ngay lập tức”. Rồi ngài ngâm kệ:
+Nói lời này xong, bậc Đại Sĩ suy nghĩ: “Chẳng phải lão Bà-la-môn đến khu rừng rậm này mà không có duyên cớ. Ta phải hỏi lão lý do ngay lập tức”. Rồi ngài ngâm kệ:
 
 456\. Nói cho ta biết nguyên nhân,\
 Lý do nào khiến tôn ông lên đường,\
@@ -2706,7 +2706,7 @@ Và không hề có một ngày nào vơi,\
 Thần nay muốn đến xin ngài\
 Ban cho thần được cả hai con nhà.
 
-Nghe điều này, bậc Ðại Sĩ hân hoan trong lòng và ngài nói như thể người dang tay đưa ra chiếc túi cả ngàn đồng tiền:
+Nghe điều này, bậc Đại Sĩ hân hoan trong lòng và ngài nói như thể người dang tay đưa ra chiếc túi cả ngàn đồng tiền:
 
 458\. Ban ân, ta chẳng chần chừ,\
 Ông là chủ chúng từ giờ trở đi.\
@@ -2727,7 +2727,7 @@ Cùng nhiều củ quả dồi dào thức ăn.*
 
 Jùjaka đáp:
 
-462\. Thưa không, trình tấu Ðại vương,\
+462\. Thưa không, trình tấu Đại vương,\
 Thần đi, chẳng dám vấn vương nơi này,\
 E rằng trở ngại gì đây\
 Sẽ ngăn cản bước chân ngay trên đường.
@@ -2804,7 +2804,7 @@ Và Jùjaka, khi chẳng thấy bóng dáng đôi trẻ đâu liền quở trá
 
 – Này Vessantara, khi ngài vừa cho ta đôi trẻ bây giờ, ngay lúc ta bảo ngài là ta không muốnđến thành Jetuttara, mà chỉ muốn đôi trẻ về hầu hạ vợ ta, thì ngài ra hiệu cho chúng và khiến chúng chạy trốn mất, rồi ngồi đó làm ra vẻ chẳng biết gì! Ta chắc trên đời chẳng có ai dối trá như vậy!
 
-Bậc Ðại Sĩ thấy lòng xúc động: “Chắc chắn chúng nó đã chạy trốn”. Ngài suy nghĩ và nói to:
+Bậc Đại Sĩ thấy lòng xúc động: “Chắc chắn chúng nó đã chạy trốn”. Ngài suy nghĩ và nói to:
 
 – Ðừng lo gì việc ấy, này tôn ông, ta sẽ dò tìm chúng về.
 
@@ -2826,9 +2826,9 @@ Cha nguyền qua đến bến miền tự do.*
 
 – Này Jàli, hãy đến đây con ơi? Ngài kêu to.
 
-Cậu bé nghe giọng cha nghĩ thầm: “Cứ để lão Bà-la-môn làm gì ta mặc ý, ta không muốn cãi cọ với cha ta”. Cậu bé ngẩng đầu lên, rẽ các lá sen và bước ra khỏi nước, nhào đến trên chân phải của bậc Ðại Sĩ ôm lấy mắt cá chân và khóc.
+Cậu bé nghe giọng cha nghĩ thầm: “Cứ để lão Bà-la-môn làm gì ta mặc ý, ta không muốn cãi cọ với cha ta”. Cậu bé ngẩng đầu lên, rẽ các lá sen và bước ra khỏi nước, nhào đến trên chân phải của bậc Đại Sĩ ôm lấy mắt cá chân và khóc.
 
-Sau đó bậc Ðại Sĩ nói:
+Sau đó bậc Đại Sĩ nói:
 
 – Này con, em gái con đâu?
 
@@ -2836,7 +2836,7 @@ Cậu đáp:
 
 – Mọi vật đều biết tự bảo vệ mình lúc gặp hiểm nguy.
 
-Bậc Ðại Sĩ nhận ra rằng chắc hẳn đôi trẻ đã giao kết với nhau rồi, nên ngài kêu to:
+Bậc Đại Sĩ nhận ra rằng chắc hẳn đôi trẻ đã giao kết với nhau rồi, nên ngài kêu to:
 
 – Ðến đây Kanhà?
 
@@ -2852,7 +2852,7 @@ Cho cha vượt biển sinh tồn bình yên,\
 Vượt lên thế giới Nhân Thiên,\
 Cha nguyền qua đến bến miền tự do.*
 
-Cô bé cũng suy nghĩ: “Ta không muốn cãi cọ với cha ta”, và chỉ chốc lát, cô hiện ra ngã vào chân phải cha, nắm chặt mắt cá chân và khóc. Nước mắt hai trẻ thơ nhỏ xuống chân bậc Ðại Sĩ có màu như lá sen, và nước mắt ngài chảy xuống lưng chúng có màu như phiến vàng. Sau đó bậc Ðại Sĩ nâng hai con lên và an ủi chúng:
+Cô bé cũng suy nghĩ: “Ta không muốn cãi cọ với cha ta”, và chỉ chốc lát, cô hiện ra ngã vào chân phải cha, nắm chặt mắt cá chân và khóc. Nước mắt hai trẻ thơ nhỏ xuống chân bậc Đại Sĩ có màu như lá sen, và nước mắt ngài chảy xuống lưng chúng có màu như phiến vàng. Sau đó bậc Đại Sĩ nâng hai con lên và an ủi chúng:
 
 – Này con Jàli, con không biết cha đã hoan hỷ bố thí con sao? Hãy làm thế cho ước nguyện của cha được thành tựu.
 
@@ -2872,7 +2872,7 @@ Ngài kêu lớn làm cho cõi đất vang dội, rồi ngài đem hai con là
 
 Ðể giải thích việc này, bậc Ðạo Sư ngâm kệ:
 
-*479. Người bảo dưỡng dân, vị Ðại vương\
+*479. Người bảo dưỡng dân, vị Đại vương\
 Si-vi quốc độ dẫn hai con\
 Và đem tặng vật cao sang nhất\
 Cho đạo sĩ kia, thật sẵn lòng.*
@@ -2887,7 +2887,7 @@ Cõi đất lớn này đã chuyển rung\
 Khi chúa Si-vi đem quý tử\
 Sẵn lòng cho lão Bà-la-môn.*
 
-Khi bậc Ðại Sĩ đã bố thí xong, ngài đầy hân hoan, nghĩ rằng tặng vật ngài ban thật tuyệt hảo làm sao, trong khi ngài đứng nhìn hai con. Còn lão Jùjaka đi vào rừng, cắt một nhánh cây leo, lấy buộc tay bên phải cậu bé vào tay trái cô bé và vừa xua chúng đi vừa đánh chúng bằng đầu dây leo ấy.
+Khi bậc Đại Sĩ đã bố thí xong, ngài đầy hân hoan, nghĩ rằng tặng vật ngài ban thật tuyệt hảo làm sao, trong khi ngài đứng nhìn hai con. Còn lão Jùjaka đi vào rừng, cắt một nhánh cây leo, lấy buộc tay bên phải cậu bé vào tay trái cô bé và vừa xua chúng đi vừa đánh chúng bằng đầu dây leo ấy.
 
 *\**
 
@@ -2963,7 +2963,7 @@ Cho em ở lại, bé Kan-hà\
 Giống như nai nhỏ đang còn bú\
 Kêu khóc vì đi lạc cả nhà.*
 
-Nghe những lời này, bậc Ðại Sĩ không đáp lại tiếng nào. Sau đó cậu bé lại khóc than vì cha mẹ mình:
+Nghe những lời này, bậc Đại Sĩ không đáp lại tiếng nào. Sau đó cậu bé lại khóc than vì cha mẹ mình:
 
 *496. Con chẳng lo gì chết khổ thân,\
 Ðó là số phận mọi thường nhân,\
@@ -3030,7 +3030,7 @@ Sẽ làm sầu khổ mẹ dần nguôi.*
 
 *\**
 
-Bây giờ nỗi khổ đau thống thiết vì các con chợt nổi lên trong lòng bậc Ðại Sĩ khiến tim ngài nóng bừng: ngài run rẩy dữ dội như con voi bị sư tử có bờm chụp lấy, hoặc như mặt trăng bị nuốt trửng trong móng vuốt của thần Ràhu [La-hầu: vua của loài Asura (A-tu-la) thường nuốt mặt trăng, trời gây nên nhật thực, nguyệt thực]. Không còn đủ nghị lực chịu đựng nữa, ngài đi vào lều, nước mắt ràn rụa và ngài khóc lên thảm thiết.
+Bây giờ nỗi khổ đau thống thiết vì các con chợt nổi lên trong lòng bậc Đại Sĩ khiến tim ngài nóng bừng: ngài run rẩy dữ dội như con voi bị sư tử có bờm chụp lấy, hoặc như mặt trăng bị nuốt trửng trong móng vuốt của thần Ràhu [La-hầu: vua của loài Asura (A-tu-la) thường nuốt mặt trăng, trời gây nên nhật thực, nguyệt thực]. Không còn đủ nghị lực chịu đựng nữa, ngài đi vào lều, nước mắt ràn rụa và ngài khóc lên thảm thiết.
 
 *\**
 
@@ -3041,7 +3041,7 @@ Bố thí như vầy lũ trẻ thơ,\
 Vội bước đi vào lều cỏ lá,\
 Ngồi kia than khóc lẫn buồn lo.*
 
-Sau đây là các vần kệ than khóc của bậc Ðại Sĩ:
+Sau đây là các vần kệ than khóc của bậc Đại Sĩ:
 
 *509. Vào lúc sáng mai hoặc xế chiều,\
 Ðói ăn, lũ trẻ phải kêu rêu,\
@@ -3068,7 +3068,7 @@ Nhưng lão đánh đau lũ trẻ nhà\
 Như thể cá nằm trong chiếc bẫy,\
 Ta đây bất lực đứng trơ ra!*
 
-Vì thương con, những tư tưởng này hiện ra trong trí bậc Ðại Sĩ, ngài không thể chịu được nỗi đau khổ khi nghĩ lão Bà-la-môn đánh đập tàn nhẫn con ngài như thế nào, nên ngài định đi tìm lão và giết lão, rồi đem các con về. Nhưng không, ngài lại nghĩ: “Làm thế là sai lầm. Bố thí rồi lại hối tiếc vì nỗi khổ của con trẻ quá lớn lao, thì đó không phải là cách của người chân chánh”.
+Vì thương con, những tư tưởng này hiện ra trong trí bậc Đại Sĩ, ngài không thể chịu được nỗi đau khổ khi nghĩ lão Bà-la-môn đánh đập tàn nhẫn con ngài như thế nào, nên ngài định đi tìm lão và giết lão, rồi đem các con về. Nhưng không, ngài lại nghĩ: “Làm thế là sai lầm. Bố thí rồi lại hối tiếc vì nỗi khổ của con trẻ quá lớn lao, thì đó không phải là cách của người chân chánh”.
 
 Hai vần kệ sau đây chứa đựng những suy tư trên soi sáng vấn đề này:
 
@@ -3171,7 +3171,7 @@ Trẻ con bị bắt để ma ăn?*
 
 *\**
 
-Trong khi con gái bé bỏng than khóc run rẩy bước đi, nỗi đau đớn xót xa bùng dậy trong lòng bậc Ðại Sĩ, tim ngài nóng bừng, mũi ngài không đủ sức để thở, vì thế từ miệng ngài thoát ra tiếng thở hổn hển và dòng lệ như những giọt máu tuôn ra từ mắt ngài. Rồi ngài suy nghĩ: “Tất cả nỗi đau đớn này đều do tình thân yêu chứ không vì cớ gì khác, ta phải xoa dịu tình cảm này và giữ bình thản”.
+Trong khi con gái bé bỏng than khóc run rẩy bước đi, nỗi đau đớn xót xa bùng dậy trong lòng bậc Đại Sĩ, tim ngài nóng bừng, mũi ngài không đủ sức để thở, vì thế từ miệng ngài thoát ra tiếng thở hổn hển và dòng lệ như những giọt máu tuôn ra từ mắt ngài. Rồi ngài suy nghĩ: “Tất cả nỗi đau đớn này đều do tình thân yêu chứ không vì cớ gì khác, ta phải xoa dịu tình cảm này và giữ bình thản”.
 
 Như vậy là nhờ trí lực, ngài dứt được nỗi đau buồn sâu sắc này và ngồi yên như cũ.
 
@@ -3397,7 +3397,7 @@ Chốn này sao quá lặng câm như vầy?\
 Quạ kia cũng chẳng kêu bầy\
 Chim kia im tiếng trên cây cả rồi!*
 
-Than khóc như vậy xong, nàng đến gần bậc Ðại Sĩ và đặt thúng trái cây xuống. Thấy ngài ngồi yên lặng và không có hai con bên cạnh, nàng nói:
+Than khóc như vậy xong, nàng đến gần bậc Đại Sĩ và đặt thúng trái cây xuống. Thấy ngài ngồi yên lặng và không có hai con bên cạnh, nàng nói:
 
 *571. Sao chàng cứ lặng yên ngồi\
 Thế mà ác mộng tái hồi trong tâm:\
@@ -3419,7 +3419,7 @@ Tay chân mặt mũi cùng là tóc tai,\
 Hay là chim chụp mất người?\
 Kẻ nào mang chúng đi rồi phải chăng?*
 
-Nghe vậy, bậc Ðại Sĩ vẫn không đáp lại. Sau đó nàng hỏi:
+Nghe vậy, bậc Đại Sĩ vẫn không đáp lại. Sau đó nàng hỏi:
 
 – Này phu quân, sao chàng không nói gì với thiếp? Thiếp có lỗi gì chăng?
 
@@ -3440,7 +3440,7 @@ Nhưng chàng lại chẳng nói năng một lời.
 Thiếp xem đời thiếp đã xong,\
 Rồi chàng sẽ thấy thiếp vong thân mà.*
 
-Bậc Ðại Sĩ nghĩ rằng ngài sẽ làm dịu nỗi đau đớn của mình vì các con bằng cách nói năng gay gắt, nên ngài ngâm vần kệ:
+Bậc Đại Sĩ nghĩ rằng ngài sẽ làm dịu nỗi đau đớn của mình vì các con bằng cách nói năng gay gắt, nên ngài ngâm vần kệ:
 
 *578. Mad-dì, công chúa vương gia,\
 Vinh danh nàng quả thật là lớn thay,\
@@ -3474,7 +3474,7 @@ Cả ba dã thú nằm chờ đằng xa,\
 Cản đường của thiếp về nhà,\
 Cho nên thiếp phải dần dà tới khuya.*
 
-Bậc Ðại Sĩ chỉ nói bấy nhiêu lời với nàng từ đó cho đến tảng sáng. Vì thế nàng Maddì lại than vãn thật lâu:
+Bậc Đại Sĩ chỉ nói bấy nhiêu lời với nàng từ đó cho đến tảng sáng. Vì thế nàng Maddì lại than vãn thật lâu:
 
 *584. Phu quân và các con thơ,\
 Thiếp thường tận tụy chăm lo đêm ngày\
@@ -3501,7 +3501,7 @@ Sen xanh để tặng Jà-li của chàng,\
 Rồi xem chúng múa ca vang,\
 Vòng hoa tô điểm, xin chàng gọi ngay!
 
-589\. Ðại vương ơi, hỡi lắng tai,\
+589\. Đại vương ơi, hỡi lắng tai,\
 Âm thanh thích thú tuyệt vời biết bao,\
 Kan-hà hát thật ngọt ngào,\
 Và con đang bước chân vào lều ta.
@@ -3518,7 +3518,7 @@ Trí đầy kiến thức nhiệm mầu sâu xa,\
 Nên Jà-li với Kan-hà\
 Thiếp không còn thấy ở nhà hôm nay!*
 
-Nghe nàng than thở như vậy, bậc Ðại Sĩ vẫn không đáp một lời. Vì ngài không nói gì, nàng run rẩy đi tìm các con dưới ánh trăng, ở những nơi chúng thường chơi đùa, dưới các cây hồng đào và cả những nơi chúng không đến, nàng vừa tìm chúng vừa khóc than:
+Nghe nàng than thở như vậy, bậc Đại Sĩ vẫn không đáp một lời. Vì ngài không nói gì, nàng run rẩy đi tìm các con dưới ánh trăng, ở những nơi chúng thường chơi đùa, dưới các cây hồng đào và cả những nơi chúng không đến, nàng vừa tìm chúng vừa khóc than:
 
 *593. Khóm cây đào đỏ thắm này\
 La đà vẫn mọc bủa vây quanh hồ,\
@@ -3569,7 +3569,7 @@ Và nhiều cây mọc như cành san hô,\
 Nơi con thơ vẫn chơi đùa,\
 Nhưng không còn chúng bây giờ ở đây.*
 
-Nhưng nàng cũng không thấy các con đâu cả. Rồi trở lại bên bậc Ðại Sĩ, nàng thấy ngài ngồi cúi mặt xuống, nàng bảo:
+Nhưng nàng cũng không thấy các con đâu cả. Rồi trở lại bên bậc Đại Sĩ, nàng thấy ngài ngồi cúi mặt xuống, nàng bảo:
 
 *603. Củi chàng không bổ ban ngày,\
 Lửa chàng không đốt tối nay trong nhà,\
@@ -3581,14 +3581,14 @@ Thiếp liền vội vã ước mong về nhà,\
 Nhưng Jà-li với Kan-hà\
 Thiếp không thấy chúng nô đùa hôm nay.*
 
-Nhưng bậc Ðại Sĩ vẫn ngồi im lặng, và nàng đau khổ vì sự im lặng ấy, nên run rẩy như con chim bị thương, nàng lại đi quanh những nơi nàng đã tìm kiếm trước kia, rồi trở về nói:
+Nhưng bậc Đại Sĩ vẫn ngồi im lặng, và nàng đau khổ vì sự im lặng ấy, nên run rẩy như con chim bị thương, nàng lại đi quanh những nơi nàng đã tìm kiếm trước kia, rồi trở về nói:
 
 *605. Hỡi phu quân, thiếp chẳng hay\
 Vì ai tạo cái chết này cho con,\
 Chính bầy quạ chẳng kêu vang,\
 Chính bầy chim cũng lặng câm bây giờ.*
 
-Bậc Ðại Sĩ vẫn không nới lời nào. Còn nàng nóng lòng đi tìm con, lần thứ ba trở lại tìm con ở những nơi nàng đã tìm, nàng chạy nhanh như gió. Trong một đêm nàng đã đi qua một khoảng đường tìm con dài mươi lăm dặm. Rồi bóng đêm nhường chỗ cho ánh bình minh, vừa lúc rạngđông, nàng lại đến trước bậc Ðại Sĩ và đứng than khóc.
+Bậc Đại Sĩ vẫn không nới lời nào. Còn nàng nóng lòng đi tìm con, lần thứ ba trở lại tìm con ở những nơi nàng đã tìm, nàng chạy nhanh như gió. Trong một đêm nàng đã đi qua một khoảng đường tìm con dài mươi lăm dặm. Rồi bóng đêm nhường chỗ cho ánh bình minh, vừa lúc rạngđông, nàng lại đến trước bậc Đại Sĩ và đứng than khóc.
 
 *\**
 
@@ -3613,11 +3613,11 @@ Nàng liền ngã xuống đất bằng mê man.*
 
 – Ôi nàng đã chết!
 
-Bậc Ðại Sĩ run rẩy nghĩ thầm: “Ôi, đây không phải là nơi để cho Maddì chết! Nếu nàng chết ở thành Jetuttara, thì tang lễ sẽ linh đình biết bao, vì cả hai vương quốc đều chấn động. Nhưng ở đây ta chỉ một mình trong rừng, ta biết làm gì bây giờ?”. Nỗi lo âu tràn ngập lòng ngài, rồi cố trấn tĩnh đôi chút, ngài quyết định làm hết sức mình.
+Bậc Đại Sĩ run rẩy nghĩ thầm: “Ôi, đây không phải là nơi để cho Maddì chết! Nếu nàng chết ở thành Jetuttara, thì tang lễ sẽ linh đình biết bao, vì cả hai vương quốc đều chấn động. Nhưng ở đây ta chỉ một mình trong rừng, ta biết làm gì bây giờ?”. Nỗi lo âu tràn ngập lòng ngài, rồi cố trấn tĩnh đôi chút, ngài quyết định làm hết sức mình.
 
 Ngài đứng lên đặt tay trên ngực nàng, và thấy nó vẫn còn ấm, ngài liền lấy nước trong bình đến, và mặc dù bảy tháng qua ngài không đụng chạm thân nàng, nay gặp lúc nguy khốn, ngài không thể giữ giới khổ hạnh, mà nước mắt tuôn tràn, ngài nâng đầu nàng lên đặt trên lòng mình, rảy nước và xoa bóp mặt nàng cùng ngực nàng trong lúc ngài ngồi đó.
 
-Một lát sau, Maddì tỉnh dậy, bối rối vừa đứng lên, vừa kính lễ bậc Ðại Sĩ và hỏi:
+Một lát sau, Maddì tỉnh dậy, bối rối vừa đứng lên, vừa kính lễ bậc Đại Sĩ và hỏi:
 
 – Tâu Chúa thượng Vessantara, các con đi đâu rồi?
 
@@ -3638,7 +3638,7 @@ Nàng hỏi ngài:
 
 – Này phu quân, nếu chàng đem hai con cho một Bà-la-môn, tại sao chàng để thiếp than khóc đi tìm quanh quẩn suốt đêm mà không nói một lời?
 
-Bậc Ðại Sĩ đáp lại:
+Bậc Đại Sĩ đáp lại:
 
 *610-611. Ta không thể nói tức thì\
 Vì ta không muốn hiền phi đau buồn.\
@@ -3664,12 +3664,12 @@ Không gì hơn lễ cúng dường các con,\
 Nhờ đây tâm trí bình an,\
 Xin chàng cứ mãi phát ban cúng dường.*
 
-*615. Vì chàng là vị Ðại vương\
+*615. Vì chàng là vị Đại vương\
 Của Si-vi, cả giang sơn oai hùng,\
 Giữa đời ích kỷ nhân quần,\
 Riêng chàng bố thí phát phân rộng lòng.*
 
-Nghe vậy, bậc Ðại Sĩ đáp:
+Nghe vậy, bậc Đại Sĩ đáp:
 
 – Tại sao nàng nói thế, Maddì? Nếu ta đã không thể giữ tâm thanh thản khi bố thí các con, thì những việc thần kỳ hy hữu kia đã không xảy ra.
 
@@ -3695,7 +3695,7 @@ Vương phi quí tộc dần vơi nỗi buồn,\
 Cùng ngài tràn ngập hân hoan:\
 Không gì hơn lễ cúng dường các con.*
 
-Bậc Ðại Sĩ mô tả việc bố thí của ngài như vậy và Maddì cũng lập lại chuyện ấy, công nhận ngài đã ban một thí vật cao quí. Nàng ngồi đó hoan hỷ về việc bố thí kia.
+Bậc Đại Sĩ mô tả việc bố thí của ngài như vậy và Maddì cũng lập lại chuyện ấy, công nhận ngài đã ban một thí vật cao quí. Nàng ngồi đó hoan hỷ về việc bố thí kia.
 
 *\**
 
@@ -3733,7 +3733,7 @@ Vì loài rắn rít, bọ ong quấy hoài,\
 Hoặc bầy dã thú tìm mồi,\
 Chẳng hay ngài tránh mọi loài được chăng?*
 
-Bậc Ðại Sĩ đáp:
+Bậc Đại Sĩ đáp:
 
 *624. Cám ơn ông, hỡi đạo nhân,\
 Ta nay thịnh vượng an khương mọi bề\
@@ -3774,16 +3774,16 @@ Ta xin ông giải điều này cho hay.*
 
 Thiên chủ đáp:
 
-– Tâu Ðại vương, thần già rồi, nhưng thần đến đây xin ngài ban cho thần Vương hậu Maddì. Mong ngài ban nàng cho thần.
+– Tâu Đại vương, thần già rồi, nhưng thần đến đây xin ngài ban cho thần Vương hậu Maddì. Mong ngài ban nàng cho thần.
 
 Và Thiên chủ ngâm vần kệ này:
 
 *631. Giống như hồng thủy ngập đầy\
 Và không hề có một ngày nào vơi,\
-Ðại vương thần đến van nài\
+Đại vương thần đến van nài\
 Xin ban Vương hậu của ngài, thần mong.*
 
-Nghe vậy, bậc Ðại Sĩ không đáp: “Hôm qua ta đã cho một Bà-la-môn cả hai con ta rồi. Nay làm sao ta cho ông nàng Maddì để rồi phải ở lại một mình trong rừng hoang?” Không, ngài như thể đang cầm cái túi đựng một ngàn đồng tiền trong tay: bình thản, không tham luyến, không chút vướng mắc trong tâm tư, ngài làm cho núi rừng vang dội với lời kệ này:
+Nghe vậy, bậc Đại Sĩ không đáp: “Hôm qua ta đã cho một Bà-la-môn cả hai con ta rồi. Nay làm sao ta cho ông nàng Maddì để rồi phải ở lại một mình trong rừng hoang?” Không, ngài như thể đang cầm cái túi đựng một ngàn đồng tiền trong tay: bình thản, không tham luyến, không chút vướng mắc trong tâm tư, ngài làm cho núi rừng vang dội với lời kệ này:
 
 *632. Nhọc lòng, ta chẳng giấu ông,\
 Tuy nhiên trong nỗi khổ lòng riêng tư,\
@@ -3797,7 +3797,7 @@ Nói lời này xong, ngài nhanh chóng lấy nước trong bình ra đổ lê
 Bậc Ðạo Sư giải thích việc này như sau:
 
 *633. Thế rồi bình nước vừa nâng,\
-Si-vi quốc độ Ðại vương thuở nào\
+Si-vi quốc độ Đại vương thuở nào\
 Ðem Mad-dì ấy liền trao\
 Bà-la-môn nọ thẳng vào tay kia.*
 
@@ -3821,7 +3821,7 @@ Và hai đứa trẻ con nhà cũng không.\
 Nhưng vì Tuệ Giác viên thông\
 Với tâm ta, thật bội phần thiết thân.*
 
-Lúc ấy bậc Ðại Sĩ nhìn lên mặt Mad-dì để xem nàng có thái độ thế nào, thì nàng liền hỏi ngài tại sao nhìn nàng như thế và thét to với giọng sư tử hống các lời kệ sau:
+Lúc ấy bậc Đại Sĩ nhìn lên mặt Mad-dì để xem nàng có thái độ thế nào, thì nàng liền hỏi ngài tại sao nhìn nàng như thế và thét to với giọng sư tử hống các lời kệ sau:
 
 *638. Vợ chàng từ thuở thanh xuân,\
 Chính chàng là chủ nhân ông suốt đời,\
@@ -4010,12 +4010,12 @@ Thí tài đệ nhất tôn ông nhận vầy?*
 
 Jùjaka đáp:
 
-*667. Ves-san-ta Ðại vương này\
+*667. Ves-san-ta Đại vương này\
 Sống trong rừng thẳm lâu ngày ẩn thân,\
 Cho làm nô lệ, gia nhân,\
 Ngài như đất mẹ rộng lòng phát ban.*
 
-*668. Ves-san-ta, chính Ðại vương\
+*668. Ves-san-ta, chính Đại vương\
 Cho tôi con ruột làm thân tôi đòi.\
 Mọi người cầu phúc đến ngài\
 Như muôn sông đổ biển khơi ngàn trùng.*
@@ -4305,7 +4305,7 @@ Những khi chúng buộc dây cương chặt vào.
 
 717\. Bánh xe dồn dập xôn xao,\
 Rồi bầy ngựa hí giọng cao vang lừng,\
-Ðại quân thẳng tiến lên đường,\
+Đại quân thẳng tiến lên đường,\
 Mịt mù tung đám bụi hồng như mây.
 
 718\. Nhu cầu cung cấp đủ đầy,\
@@ -4330,7 +4330,7 @@ Ves-san-ta Chúa lâu rày ẩn thân.*
 
 Trên bờ hồ Mucalinda, vương tử Jàli bảo đoàn cắm trại, cậu đặt mười bốn ngàn cỗ xe hướng ra phía con đường họ vừa đến và vệ binh đứng rải rác canh phòng sư tử, cọp, tê giác, và các dã thú khác.
 
-Lúc ấy có tiếng voi rống to cùng nhiều tiếng ồn khác. Bậc Ðại Sĩ nghe vậy, sợ mất vía, nghĩ thầm: “Chúng đã giết phụ vương và đến đây tìm ta!”. Ngài liền đưa Mad-dì cùng leo lên một ngọn đồi và quan sát đoàn quân.
+Lúc ấy có tiếng voi rống to cùng nhiều tiếng ồn khác. Bậc Đại Sĩ nghe vậy, sợ mất vía, nghĩ thầm: “Chúng đã giết phụ vương và đến đây tìm ta!”. Ngài liền đưa Mad-dì cùng leo lên một ngọn đồi và quan sát đoàn quân.
 
 *\**
 
@@ -4363,13 +4363,13 @@ Quân thù không hại vương gia đâu nào,\
 Không hề có ngọn lửa cao\
 Ðủ năng lực để tràn vào đại vương.*
 
-Do vậy, bậc Ðại Sĩ được an lòng cùng Mad-dì bước xuống đồi và ngồi trước lều cỏ.
+Do vậy, bậc Đại Sĩ được an lòng cùng Mad-dì bước xuống đồi và ngồi trước lều cỏ.
 
 \*
 
 Bậc Ðạo Sư giải thích việc này:
 
-*727. Ves-san-ta, bậc Ðại vương,\
+*727. Ves-san-ta, bậc Đại vương,\
 Nghe vầy, bước xuống từ vườn đồi hoang,\
 Và ngồi ngay trước thảo am,\
 Nhưng lòng vẫn thấy bàng hoàng bất an.*
@@ -4421,7 +4421,7 @@ Vì loài rắn rít, bọ ong quấy hoài?\
 Hoặc bầy dã thú tìm mồi,\
 Chẳng hay con tránh mọi loài được chăng?*
 
-Bậc Ðại Sĩ đáp lời phụ vương:
+Bậc Đại Sĩ đáp lời phụ vương:
 
 *735. Chúng con sống, tấu phụ thân,\
 Cuộc đời cực khổ khốn cùng vừa qua,\
@@ -4435,7 +4435,7 @@ Nghịch duyên này, tấu phụ vương,\
 
 *737. Nhưng vì xa vắng lâu ngày\
 Song thân khiến chúng con gầy tấm thân,\
-Bị lưu đày, tấu Ðại quân,\
+Bị lưu đày, tấu Đại quân,\
 Và đi vào sống trong rừng hoang sơ.*
 
 Sau đó ngài hỏi cha về số phận của các con:
@@ -4457,7 +4457,7 @@ Giờ đây đã được chuộc về hoàng cung.\
 Ta đem tiền trả đạo nhân,\
 Vậy đừng sợ, hãy yên lòng, con thương!*
 
-Bậc Ðại Sĩ được an tâm khi nghe điều này và vui vẻ đàm đạo với vua cha:
+Bậc Đại Sĩ được an tâm khi nghe điều này và vui vẻ đàm đạo với vua cha:
 
 *741. – Con mong cha được an khương,\
 Và không còn chuyện lo buồn xảy ra,\
@@ -4471,7 +4471,7 @@ Và không còn chuyện đau buồn xảy ra,\
 Mẹ con không phải lệ sa\
 Ðến khi đôi mắt xót xa đỏ bừng.*
 
-Bậc Ðại Sĩ nói:
+Bậc Đại Sĩ nói:
 
 *743. – Con mong vương quốc thịnh hưng\
 Và toàn đất nước giang sơn an toàn,\
@@ -4545,7 +4545,7 @@ Và Mad-dì, thảy cùng la vang lừng:\
 – Hãy làm chúa tể chúng thần,\
 Quốc vương, hoàng hậu, nghe dân gọi vầy!*
 
-Lúc ấy bậc Ðại Sĩ nói với vua cha:
+Lúc ấy bậc Đại Sĩ nói với vua cha:
 
 *754 . Phụ vương, quần chúng lâu nay\
 Dân quê, thành thị lưu đày thần nhi,\
@@ -4568,10 +4568,10 @@ Cho dù ta phải hiến dâng cuộc đời.*
 
 Bồ-tát đã mong muốn trở lại vương vị, nhưng tránh nói nhiều để tạo niềm kính trọng đối với ngài, bây giờ mới đồng ý. Lập tức sáu mươi ngàn quần thần, các bạn thân của ngài từ bé, đồng la lớn:
 
-*757. Ðại vương, tắm rửa đến thời,\
+*757. Đại vương, tắm rửa đến thời,\
 Tẩy cho sạch hết trần ai bấy giờ!*
 
-Nhưng bậc Ðại Sĩ đáp:
+Nhưng bậc Đại Sĩ đáp:
 
 – Hãy đợi một lát.
 
@@ -4610,7 +4610,7 @@ Thảy đều kính lễ chúa công tức thì.
 
 760\. Cung nga tắm gội Mad-dì,\
 Và đồng cầu chúc vương phi vang lừng:\
-– Ves-san-ta bậc Ðại vương\
+– Ves-san-ta bậc Đại vương\
 Sañ-ja Thái thượng bảo toàn nương nương!
 
 761\. Thế là mọi sự phục hoàn,\
@@ -4694,7 +4694,7 @@ Ngà dài, chẳng sợ chiến trường giao tranh.*
 
 Như vậy cả hai vị tiến về doanh trại trong cảnh đại huy hoàng. Phụ vương Sañjaya và đoàn tùy tùng đông vô số bày đủ trò tiêu khiển hai vị trên đồi và trong rừng suốt một tháng.
 
-Suốt thời gian ấy, nhờ uy danh của bậc Ðại Sĩ, không một dã thú hay chim muông nào gây tai hại gì trong khu rừng bao la ấy.
+Suốt thời gian ấy, nhờ uy danh của bậc Đại Sĩ, không một dã thú hay chim muông nào gây tai hại gì trong khu rừng bao la ấy.
 
 *[\*] Nandana: Thiên Lạc Viên ở cõi trời Ba mươi ba.*
 
@@ -4782,7 +4782,7 @@ Hôm sau, vua phân chia các phần đất này nọ cho nhiều gia đình v
 Bậc Ðạo Sư giải thích việc này như sau:
 
 *785. Khi Ves-san chúa tái hồi\
-Ðại vương bảo hộ mọi người Si-vi,\
+Đại vương bảo hộ mọi người Si-vi,\
 Trời cho mưa báu tràn trề\
 Ở trên đất nước là quê hương này.*
 

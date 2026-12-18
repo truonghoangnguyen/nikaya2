@@ -160,7 +160,7 @@ Lại nữa này các Tỷ-kheo, đệ tử của bậc Ðạo Sư ấy, bậc A
 Lại nữa, này các Tỷ-kheo, đệ tử bậc Ðạo Sư ấy là bậc hữu học, đang đi trên con đường, vị nghe nhiều, giới cấm được gìn giữ. Vị ấy cũng thuyết pháp sơ thiện, trung thiện, hậu thiện, có nghĩa, có văn, trình bày Phạm hạnh hoàn toàn viên mãn thanh tịnh. Này các Tỷ-kheo, đây là hạng người thứ ba xuất hiện ở đời, xuất hiện đem đến hạnh phúc cho nhiều người, an lạc cho nhiều người, vì lòng thương tưởng cho đời, vì lợi ích, vì hạnh phúc, vì an lạc cho chư Thiên và loài Người. Này các Tỷ-kheo, có ba hạng người xuất hiện ở đời, xuất hiện đem đến hạnh phúc cho nhiều người, an lạc cho nhiều người, vì lòng thương tưởng cho đời, vì lợi ích, vì hạnh phúc, vì an lạc cho chư Thiên và loài Người.
 
 *Bậc Ðạo Sư ở đời,\
-Ðại ẩn sĩ thứ nhất,\
+Đại ẩn sĩ thứ nhất,\
 Tiếp nối theo vị ấy\
 Là đệ tử Ðạo Sư,\
 Ðã tu tập tự ngã,\

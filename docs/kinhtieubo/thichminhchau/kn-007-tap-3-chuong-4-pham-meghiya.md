@@ -215,11 +215,11 @@ Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông An�
 
 Nữ du sĩ Sundari, sau khi vâng đáp các du sĩ ngoại đạo ấy thường xuyên đi đến Jetavana. Khi các du sĩ ngoại đạo ấy được biết rằng nữ du sĩ Sundari được nhiều người thấy thường xuyên đi đến Jetavana, họ đoạt mạng sống của nữ du sĩ Sundari, tại đấy, chôn nàng vào cái hố trong các mương của Jetavana, rồi đi đến Vua Pasenadi nước Kosala, sau khi đến thưa với vua Pasenadi nước Kosala:
 
-– Thưa Ðại vương, nữ du sĩ Sundari không được thấy nữa.
+– Thưa Đại vương, nữ du sĩ Sundari không được thấy nữa.
 
 – Nhưng các Người nghĩ ở tại đâu?
 
-– Ở tại Jetavana, thưa Ðại vương.
+– Ở tại Jetavana, thưa Đại vương.
 
 – Vậy hãy đi tìm ở Jetavana.
 

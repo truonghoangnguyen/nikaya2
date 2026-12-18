@@ -462,7 +462,7 @@ Khi người chồng về, không thấy nàng, hỏi người láng giềng, bi
 
 Cả hai đồng ý rằng mục đích đi về nhà là để sinh đẻ, nhưng giữa đường việc ấy đã giải quyết xong nay còn đi về làm gì nữa. Họ liền trở về chỗ trọ cũ.
 
-Vì đứa con sinh ra giữa đường, nên được đặt tên là Panthaka (Lữ khách). Không bao lâu, người vợ lại có thai. Tất cả sự việc như lần trước đã diễn tiến lại. Vì đứa con thứ hai này cũng được sinh giữa đường, họ đặt tên đứa đầu là Mahàpanthaka (Ðại Lữ Khách) và đứa sau là Cullapanthaka (Tiểu Lữ Khách). Rồi họ đem cả hai đứa con trở về nhà của họ. Trong khi họ sống tại chỗ ấy, đứa trẻ Panthaka nghe các đứa trẻ khác gọi các cậu, các ông nội, bà nội, nó về hỏi mẹ:
+Vì đứa con sinh ra giữa đường, nên được đặt tên là Panthaka (Lữ khách). Không bao lâu, người vợ lại có thai. Tất cả sự việc như lần trước đã diễn tiến lại. Vì đứa con thứ hai này cũng được sinh giữa đường, họ đặt tên đứa đầu là Mahàpanthaka (Đại Lữ Khách) và đứa sau là Cullapanthaka (Tiểu Lữ Khách). Rồi họ đem cả hai đứa con trở về nhà của họ. Trong khi họ sống tại chỗ ấy, đứa trẻ Panthaka nghe các đứa trẻ khác gọi các cậu, các ông nội, bà nội, nó về hỏi mẹ:
 
 – Thưa mẹ, các đứa trẻ khác gọi các cậu, các ông nội, bà nội. Vậy chúng ta không có bà con sao?
 
@@ -496,7 +496,7 @@ Người con gái vị triệu phú lấy số tiền cha mẹ cho, và giao hai
 
 – Bạch Thế Tôn! Ðứa trẻ này là cháu của con, nó muốn xuất gia với Thế Tôn.
 
-Bậc Ðạo Sư bảo một vị Khất sĩ cho đứa trẻ xuất gia. Vị Trưởng lão, đọc đề tài Thiền quán gồm năm phần, từ da trở đi … và làm phép xuất gia cho đứa trẻ. Ðứa trẻ học nhiều lời dạy của đức Phật, và khi cậu đến tuổi, cậu được thọ Ðại giới. Nhờ chuyên tâm tinh cần, làm đủ các bổn phận tu tập, Mahapanthaka chứng quả A-la-hán. Trong khi thọ hưởng an lạc Thiền định và an lạc Thánh đạo, người anh nghĩ nên cho em là Culla-panthaka cũng hưởng được an lạc ấy. Rồi người anh đi đến gọi ông ngoại triệu phú và nói:
+Bậc Ðạo Sư bảo một vị Khất sĩ cho đứa trẻ xuất gia. Vị Trưởng lão, đọc đề tài Thiền quán gồm năm phần, từ da trở đi … và làm phép xuất gia cho đứa trẻ. Ðứa trẻ học nhiều lời dạy của đức Phật, và khi cậu đến tuổi, cậu được thọ Đại giới. Nhờ chuyên tâm tinh cần, làm đủ các bổn phận tu tập, Mahapanthaka chứng quả A-la-hán. Trong khi thọ hưởng an lạc Thiền định và an lạc Thánh đạo, người anh nghĩ nên cho em là Culla-panthaka cũng hưởng được an lạc ấy. Rồi người anh đi đến gọi ông ngoại triệu phú và nói:
 
 – Nếu ông ngoại chấp thuận, con sẽ làm lễ xuất gia cho Cullpanthaka.
 
@@ -576,7 +576,7 @@ Hãy từ bỏ bụi này,\
 Hãy sống trong Giáo Pháp\
 Của vị không bụi bẩn.
 
-Cuối câu kệ, Cullapanthaka chứng quả A-la-hán với Bốn Vô ngại giải, vị ấy thấu hiểu tất cả Tạng kinh điển. Tương truyền rằng, trong thời quá khứ, vị ấy làm vua, và khi đang đi bộ xung quanh thành phố, mồ hôi chảy từ trán, vị ấy lấy một miếng vải sạch lau trán. Miếng vải trở thành bẩn. Vị ấy suy nghĩ: “Do thân này của ta, miếng vải đã bỏ nguyên trạng trong trắng và trở thành dơ bẩn. Thật sự các hành là vô thường”. Vị ấy nắm được tướng vô thường. Như vậy chính nhờ sự đoạn trừ bụi bẩn này tạo thành nhân duyên giải thoát cho vị ấy. Trong khi ấy, Jivaka Komàrabhacca dâng nước bố thí lên đấng Ðại Giác. Bậc Ðạo Sư lấy tay che bình bát và nói:
+Cuối câu kệ, Cullapanthaka chứng quả A-la-hán với Bốn Vô ngại giải, vị ấy thấu hiểu tất cả Tạng kinh điển. Tương truyền rằng, trong thời quá khứ, vị ấy làm vua, và khi đang đi bộ xung quanh thành phố, mồ hôi chảy từ trán, vị ấy lấy một miếng vải sạch lau trán. Miếng vải trở thành bẩn. Vị ấy suy nghĩ: “Do thân này của ta, miếng vải đã bỏ nguyên trạng trong trắng và trở thành dơ bẩn. Thật sự các hành là vô thường”. Vị ấy nắm được tướng vô thường. Như vậy chính nhờ sự đoạn trừ bụi bẩn này tạo thành nhân duyên giải thoát cho vị ấy. Trong khi ấy, Jivaka Komàrabhacca dâng nước bố thí lên đấng Đại Giác. Bậc Ðạo Sư lấy tay che bình bát và nói:
 
 – Này Jivaka, trong tinh xá còn có Tỷ-kheo nào hay không?
 
@@ -734,7 +734,7 @@ Trưởng lão Ànanda yêu cầu Thế Tôn làm sáng tỏ vấn đề này. T
 
 Thuở xưa, ở nước Kàsi, tại thành Ba-la-nại, vua Brahmadatta đang trị vì. Lúc ấy, Bồ-tát của chúng ta làm người đánh giá cho vua. Ngài đánh giá voi ngựa v.v… đánh giá châu báu, vàng v.v… và ngài thường trả cho những người chủ các hàng hóa đúng giá tiền như ngài đã quy định. Nhưng vua là người tham lam và bản tánh tham của vua khiến vua suy nghĩ: “Người đánh giá này với cách đánh giá như vậy, không bao lâu sẽ làm cho tài sản trong nhà của ta khánh kiệt. Ta phải tìm một người đánh giá khác.” Mở cửa sổ, nhìn xuống sân, vua thấy một người quê mùa tham và ngu đang đi qua sân, nghĩ rằng kẻ ấy có thể làm người đánh giá cho mình, bèn cho gọi kẻ ấy lên, và hỏi anh ta có thể làm người đánh giá cho vua được không. Kẻ ấy trả lời:
 
-– Thưa Ðại Vương, tôi có thể làm được.
+– Thưa Đại Vương, tôi có thể làm được.
 
 Vua liền đặt người ngu ấy vào chức vụ người đánh giá, với mục đích bảo vệ tài sản của mình. Từ khi ấy trở đi, người ngu ấy đánh giá voi, ngựa v.v… Không đếm xỉa gì đến giá trị, nói giá tùy theo sở thích. Và vì giữ chức vụ ấy, kẻ ấy nói gì, thì giá tiền là phải như vậy, không thể khác.
 
@@ -744,17 +744,17 @@ Lúc bấy giờ, từ nước phương Bắc, một người buôn ngựa đi �
 
 Người lái buôn nghe theo lời Bồ-tát, cho người đánh giá một số tiền hối lộ, và đặt vấn đề với kẻ ấy. Khi kẻ ấy nhận hối lộ và nói có thể đánh giá đấu gạo được, người buôn ngựa đưa ngay anh ta đến trước mặt vua. Bồ-tát cùng nhiều đại thần khác cũng đi đến. Người buôn ngựa, sau khi đảnh lễ vua, liền thưa:
 
-– Thưa Ðại Vương, con đã biết giá tiền năm trăm con ngựa bằng giá tiền một đấu gạo.
+– Thưa Đại Vương, con đã biết giá tiền năm trăm con ngựa bằng giá tiền một đấu gạo.
 
 – Nhưng giá tiền một đấu gạo là bao nhiêu?
 
-– Ðại Vương hãy hỏi người đánh giá này.
+– Đại Vương hãy hỏi người đánh giá này.
 
 Không biết sự việc đã xảy ra, vua nói:
 
 – Này người đánh giá, khanh nói cho chúng ta biết giá tiền năm trăm con ngựa.
 
-– Thưa Ðại Vương, là giá tiền một đấu gạo.
+– Thưa Đại Vương, là giá tiền một đấu gạo.
 
 – Hãy là vậy, này khanh. Năm trăm con ngựa này trị giá một đấu gạo. Vậy giá trị một đấu gạo là bao nhiêu?
 
@@ -833,7 +833,7 @@ Khi nghe lời bậc Ðạo Sư, tàm quý khởi lên, vị ấy đắp y, đ�
 
 Vào thời, vua Brahmadatta đang trị vì ở nước Kàsi tại Ba-la-nại, Bồ-tát tái sanh làm con bà hoàng hậu của vua, và trong ngày đặt tên, được đặt tên là hoàng tử Mahimsàsa (Ngưu Vương). Khi Bồ-tát bắt đầu đi được, chạy được, một con trai thứ hai ra đời và được đặt tên là Candakumara (Mặt Trăng). Khi đứa trẻ này bắt đầu đi được, chạy được, mẹ Bồ-tát mệnh chung. Vua đặt một người khác lên làm hoàng hậu rất được vua sủng ái. Bà hoàng hậu này, trong tình thương yêu ấy, sanh được một con trai đặt tên là hoàng tử Suriya (Mặt trời). Vua cha thấy con, tâm tư hết sức hoan hỷ, hứa cho bà hoàng hậu một lời yêu cầu nhân danh con bà. Bà hoàng hậu giữ lời hứa lại, mong được thực hiện ý muốn mai sau. Khi con bà lớn lên, bà tâu với vua:
 
-– Khi sanh con của thiếp, Ðại Vương có hứa cho một điều yêu cầu. Vậy hãy cho con thiếp làm vua.
+– Khi sanh con của thiếp, Đại Vương có hứa cho một điều yêu cầu. Vậy hãy cho con thiếp làm vua.
 
 Vua từ chối, và nói:
 
@@ -940,15 +940,15 @@ Thời ấy, Quỷ Dạ-xoa là Tỷ-kheo có nhiều đồ vật, hoàng tử S
 
 ### 7. CHUYỆN NÀNG LƯỢM CỦI (Tiền thân Katthahàri) {#7}
 
-Kính thưa bậc Ðại Vương…
+Kính thưa bậc Đại Vương…
 
 Câu chuyện này được bậc Ðạo Sư kể khi ở Kỳ Viên về nàng Vàsabhakhattiyà. Câu chuyện sẽ được tìm thấy trong Chương mười hai, Tiền thân Bhaddasala (số 465). Truyền thuyết kể rằng nàng là con gái của vị Thích-ca tên Mahànàma với một nữ tỳ lên là Nàgamundà, và về sau trở thành hoàng hậu vua nước Kosala. Nàng sanh một con trai cho vua. Về sau vua biết được dòng họ nữ tỳ của nàng, liền truất phế địa vị của nàng, và truất phế luôn người con trai là Vidudabha. Cả hai chỉ sống ở trong nội cung. Thế Tôn biết được sự việc này, vào buổi sáng, với năm trăm Tỷ-kheo vây quanh, đi đến sự trú xứ của vua, ngồi trên chỗ ngồi đã soạn sẵn, và nói:
 
-– Thưa Ðại Vương, Vàsabhakhattiyà ở đâu?
+– Thưa Đại Vương, Vàsabhakhattiyà ở đâu?
 
 Vua kể lại câu chuyện ấy.
 
-– Thưa Ðại Vương, Vàsabhakhattiyà là con gái của ai?
+– Thưa Đại Vương, Vàsabhakhattiyà là con gái của ai?
 
 – Bạch Thế Tôn, của Mahànàma.
 
@@ -956,7 +956,7 @@ Vua kể lại câu chuyện ấy.
 
 – Bạch Thế Tôn, của tôi.
 
-– Thưa Ðại Vương, nàng là con gái của vua. Nàng đến làm vợ vua. Nàng sanh đứa con trai cho vua. Ðứa con trai ấy, do lý do gì lại không làm chủ vương quốc thuộc sở hữu của người cha? Thuở xưa, một vị vua có đứa con trai từ một người con gái đi lượm củi, và một cuộc gặp gỡ tình cờ đã cho người con trai ấy vương quốc.
+– Thưa Đại Vương, nàng là con gái của vua. Nàng đến làm vợ vua. Nàng sanh đứa con trai cho vua. Ðứa con trai ấy, do lý do gì lại không làm chủ vương quốc thuộc sở hữu của người cha? Thuở xưa, một vị vua có đứa con trai từ một người con gái đi lượm củi, và một cuộc gặp gỡ tình cờ đã cho người con trai ấy vương quốc.
 
 Vua yêu cầu Thế Tôn làm sáng tỏ ý nghĩa câu chuyện. Thế Tôn liền kể câu chuyện quá khứ.
 
@@ -984,21 +984,21 @@ Nghe vậy, Bồ-tát đi đến mẹ và hỏi:
 
 Nàng biết ý định của con, nên đem con đến cửa cung điện và xin ý kiến vua. Khi được gọi vào, nàng đảnh lễ vua và tâu:
 
-– Thưa Ðại Vương, đây là con của Ðại Vương.
+– Thưa Đại Vương, đây là con của Đại Vương.
 
 Vua biết vậy, nhưng cảm thấy xấu hổ trước đông đảo quần chúng nên nói:
 
 – Nó không phải con của ta.
 
-– Tâu Ðại Vương, đây là chiếc nhẫn của ngài. Chắc ngài nhận ra được chiếc nhẫn này?
+– Tâu Đại Vương, đây là chiếc nhẫn của ngài. Chắc ngài nhận ra được chiếc nhẫn này?
 
 – Ðây không phải là chiếc nhẫn của ta!
 
-– Tâu Ðại Vương, tôi không có vật gì khác để bảo chứng cho sự thật. Nếu đứa trẻ này là con ngài, nó sẽ đứng trên hư không. Nếu không phải, nó sẽ rơi xuống đất và chết!
+– Tâu Đại Vương, tôi không có vật gì khác để bảo chứng cho sự thật. Nếu đứa trẻ này là con ngài, nó sẽ đứng trên hư không. Nếu không phải, nó sẽ rơi xuống đất và chết!
 
 Rồi nàng cầm chân Bồ-tát quăng lên hư không. Bồ-tát ngồi kiết-già trên hư không và với âm thanh dịu ngọt, tuyên bố pháp cho phụ vương, đọc bài kệ này:
 
-Kính thưa bậc Ðại Vương.\
+Kính thưa bậc Đại Vương.\
 Tôi là con trai ngài,\
 Kính thưa bậc nhân chủ,\
 Hãy nuôi dưỡng con lớn!\
@@ -1046,7 +1046,7 @@ Sau khi trình bày pháp thoại này, bậc Ðạo Sư thuyết giảng về c
 
 Những tóc bạc đầu ta…,
 
-Câu chuyện này được bậc Ðạo Sư kể khi ở Kỳ Viên, về sự kiện xuất gia lớn đã được kể trong tập Nidana-kahthà. Khi ấy, các Tỷ-kheo đang ngồi tán thán sự ra đi của đấng Ðại Giác, thì Thế Tôn đi đến Pháp đường, ngồi trên Phật tọa, hỏi các Tỷ-kheo:
+Câu chuyện này được bậc Ðạo Sư kể khi ở Kỳ Viên, về sự kiện xuất gia lớn đã được kể trong tập Nidana-kahthà. Khi ấy, các Tỷ-kheo đang ngồi tán thán sự ra đi của đấng Đại Giác, thì Thế Tôn đi đến Pháp đường, ngồi trên Phật tọa, hỏi các Tỷ-kheo:
 
 – Này các Tỷ-kheo, các ông nay ngồi nói chuyện gì?
 
@@ -1058,7 +1058,7 @@ Các Tỷ-kheo yêu cầu Thế Tôn giải thích câu chuyện ấy. Thế Tô
 
 \*
 
-Thuở ấy, tại nước Vidaha, có vị vua tên là Makha-deva ở Mithilà, hành trì đúng pháp của một vị Pháp Vương. Trải qua tám mươi bốn ngàn năm, ngài đã vui chơi trong địa vị Ðại Vương. Sau một thời gian dài, vua sống như vậy. Một hôm, ngài gọi người cắt tóc và nói:
+Thuở ấy, tại nước Vidaha, có vị vua tên là Makha-deva ở Mithilà, hành trì đúng pháp của một vị Pháp Vương. Trải qua tám mươi bốn ngàn năm, ngài đã vui chơi trong địa vị Đại Vương. Sau một thời gian dài, vua sống như vậy. Một hôm, ngài gọi người cắt tóc và nói:
 
 – Này khanh, khi nào khanh thấy tóc bạc trên đầu ta, hãy báo cho ta biết.
 
@@ -1135,13 +1135,13 @@ Nhà vua không hoan hỷ với vị khổ hạnh thấy vua mà không đứng 
 
 – Thưa Tôn giả, người khổ hạnh này có lẽ đã ăn quá đầy đủ nên nằm sung sướng, nói lên lời cảm hứng.
 
-– Thưa Ðại Vương, người khổ hạnh này trước cũng làm vua như ngài. Vị ấy suy nghĩ: “Trước kia còn là cư sĩ, đầy đủ uy quyền nhà vua, được bảo vệ bởi nhiều người có binh khí cầm tay, nhưng không được hạnh phúc như thế này. Nay do tự mình được hạnh phúc xuất gia, được hạnh phúc thiền định, nên nói lên lời cảm hứng như vậy”.
+– Thưa Đại Vương, người khổ hạnh này trước cũng làm vua như ngài. Vị ấy suy nghĩ: “Trước kia còn là cư sĩ, đầy đủ uy quyền nhà vua, được bảo vệ bởi nhiều người có binh khí cầm tay, nhưng không được hạnh phúc như thế này. Nay do tự mình được hạnh phúc xuất gia, được hạnh phúc thiền định, nên nói lên lời cảm hứng như vậy”.
 
 Ðể giảng pháp thoại cho nhà vua, Bồ-tát đọc bài kệ này:
 
 Người không được bảo vệ,\
 Không bảo vệ người khác,\
-Thưa Ðại Vương, người ấy.\
+Thưa Đại Vương, người ấy.\
 Thật sự được an lạc.\
 Vì không chờ đợi gì,\
 Ðối với các dục vọng.

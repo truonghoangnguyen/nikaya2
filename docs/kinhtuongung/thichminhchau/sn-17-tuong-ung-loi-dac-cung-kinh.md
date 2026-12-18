@@ -112,7 +112,7 @@ này, chỗ kia, vị ấy bị rơi vào bất hạnh, tai họa.
 6\. Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### V. Trùng Phẩn (Tạp, Ðại 2, 346a) (S.ii,228)
+### V. Trùng Phẩn (Tạp, Đại 2, 346a) (S.ii,228)
 
 1\. ... Tại Sàvatthi.
 
@@ -173,7 +173,7 @@ nhiệt thành, khi bị các lợi đắc, cung kính, danh vọng chạm đế
 6\. Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### VIII. Con Giả Can (Tạp, Ðại 2, 346a) (S.ii,230)
+### VIII. Con Giả Can (Tạp, Đại 2, 346a) (S.ii,230)
 
 1\. ... Tại Sàvatthi.
 
@@ -198,7 +198,7 @@ tại các chỗ ấy, vị ấy cảm thấy bất hạnh, tai họa.
 7\. Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### IX. Cuồng Phong (Tăng, Ðại 2, 634b) (S.ii,231)
+### IX. Cuồng Phong (Tăng, Đại 2, 634b) (S.ii,231)
 
 1\. ... Tại Sàvatthi.
 
@@ -255,7 +255,7 @@ _Ðược gọi bậc Chơn nhơn._
 <!--pg-->
 ## II. Phẩm Thứ Hai
 
-### I. Bình Bát (Tăng, Ðại 2, 566-567. (S.ii,233)
+### I. Bình Bát (Tăng, Đại 2, 566-567. (S.ii,233)
 
 1\. ... Tại Sàvatthi.
 
@@ -367,7 +367,7 @@ kính, danh vọng chạm đến, như vậy là chướng ngại cho vị ấy.
 9\. Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 <!--pg-->
-### IV. Con Gái Một (Tăng, Ðại 2, 562) (S.ii,236)
+### IV. Con Gái Một (Tăng, Đại 2, 562) (S.ii,236)
 
 1\. ... Tại Sàvatthi.
 
@@ -441,7 +441,7 @@ kính, danh vọng, không biết sự đoạn diệt của lợi đắc, cung k
 mục đích của Bà-la-môn hạnh.
 
 <!--pg-->
-### VIII. Da (Tăng, Ðại 2, 570c) (S.ii,237)
+### VIII. Da (Tăng, Đại 2, 570c) (S.ii,237)
 
 1\. ... Tại Sàvatthi.
 
@@ -609,7 +609,7 @@ _Như con lừa mang thai,_\
 _Mang thai đem tự hại._
 
 <!--pg-->
-### VI. Xe (Tạp, Ðại 2, 276b, Biệt Tạp, Ðại 2, 347b, Tăng, Ðại 2, 570b; 614a) (S.ii,242)
+### VI. Xe (Tạp, Đại 2, 276b, Biệt Tạp, Đại 2, 347b, Tăng, Đại 2, 570b; 614a) (S.ii,242)
 
 1\. Một thời Thế Tôn ở Ràjagaha (Vương Xá), Veluvana (Trúc Lâm), tại chỗ nuôi dưỡng sóc.
 

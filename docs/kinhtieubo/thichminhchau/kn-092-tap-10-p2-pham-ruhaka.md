@@ -192,7 +192,7 @@ Bấy giờ Bồ-tát thường hay ngồi trên lưng voi với trang sức l�
 
 – Người này là ai vậy?
 
-– Thưa Ðại vương, một người vợ trung tín.
+– Thưa Đại vương, một người vợ trung tín.
 
 Vua cho gọi nàng đến, nhận diện nàng, liền bảo đưa người què ra khỏi cái giỏ, và hỏi:
 
@@ -212,7 +212,7 @@ Và họ tán thán nữ nhân ác hạnh ấy. Vua hỏi thêm:
 
 Nữ nhân ấy không nhận diện được vua nên mạnh dạn nói:
 
-– Thưa Ðại vương, đúng vậy.
+– Thưa Đại vương, đúng vậy.
 
 – Và đây có phải là con vua Ba-la-nại không? Nàng có phải là con gái của một vị vua, là vợ của hoàng tử Paduma?
 
@@ -376,7 +376,7 @@ Như vậy, Ðế Thích thuyết giáo đại quần chúng xong, liền trở 
 
 *Bậc Ðạo Sư hỏi:*
 
-*– Thưa Ðại vương, đại thần ấy có giúp ích Ðại vương không, và Ðại vương có thương nữ nhân ấy không?*
+*– Thưa Đại vương, đại thần ấy có giúp ích Đại vương không, và Đại vương có thương nữ nhân ấy không?*
 
 *Vua đáp:*
 
@@ -384,7 +384,7 @@ Như vậy, Ðế Thích thuyết giáo đại quần chúng xong, liền trở 
 
 *Khi nghe nói vậy, bậc Ðạo Sư nói:*
 
-*– Thưa Ðại vương, khi các người hầu cận có lợi ích cho mình và khi các nữ nhân được thương yêu thì không có thể hại họ được. Thuở xưa, các vua nghe theo lời các bậc hiền trí đã giữ một thái độ thản nhiên đối với các việc như vậy.*
+*– Thưa Đại vương, khi các người hầu cận có lợi ích cho mình và khi các nữ nhân được thương yêu thì không có thể hại họ được. Thuở xưa, các vua nghe theo lời các bậc hiền trí đã giữ một thái độ thản nhiên đối với các việc như vậy.*
 
 *Rồi theo lời yêu cầu của vua, bậc Ðạo Sư kể câu chuyện quá khứ.*
 
@@ -394,7 +394,7 @@ Thuở xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-tát sanh ra tr
 
 – Thưa bậc Hiền trí, trẫm muốn hỏi một câu.
 
-– Thưa Ðại vương, xin hãy nói đi và thần sẽ trả lời.
+– Thưa Đại vương, xin hãy nói đi và thần sẽ trả lời.
 
 Vua liền hỏi qua bài kệ đầu:
 
@@ -410,7 +410,7 @@ Tất cả loài có chân,\
 Sông vẫn là con sông,\
 Nếu quý, hãy kham nhẫn.
 
-Bậc Ðại Sĩ khuyên bảo vua như vậy. Vua vâng theo lời chỉ dạy của Bồ-tát và nói:
+Bậc Đại Sĩ khuyên bảo vua như vậy. Vua vâng theo lời chỉ dạy của Bồ-tát và nói:
 
 – Chớ làm tội lỗi như vậy nữa.
 

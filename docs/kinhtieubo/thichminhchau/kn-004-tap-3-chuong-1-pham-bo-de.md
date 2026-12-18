@@ -87,7 +87,7 @@ Bất cứ ở nơi nào.
 
 Như vầy tôi nghe:
 
-Một thời Thế Tôn trú ở Sàvatthi (Xá-vệ) tại Jetavana (Kỳ-đà-lâm), khu vườn ông Anàthapindika (Cấp Cô Ðộc). Lúc bấy giờ, Tôn giả Sàriputta (Xá-lợi-phất), Tôn giả Mahàmoggallàna (Ðại Mục-kiền-liên) Tôn giả Mahàkassapa (Ðại Ca-diếp), Tôn giả Mahàkaccayàna (Ðại Ca-chiên-diên), Tôn giả Mahàkotthita (Ðại Câu-thi-la), Tôn giả Mahàkappina (Ðại kiếp-tân-na), Tôn giả Mahàcunda (Ðại-Thuần-đà), Tôn giả Anuruddha (A-na-luật-đà), Tôn giả Revata (Ly-bà-đà), Tôn giả Devadatta (Ðề-bà-đạt-đa), Tôn giả Ananda (A-nan) đi đến Thế Tôn. Thế Tôn thấy các Tôn giả ấy từ xa đi đến, thấy vậy liền nói với các Tỳ-kheo:
+Một thời Thế Tôn trú ở Sàvatthi (Xá-vệ) tại Jetavana (Kỳ-đà-lâm), khu vườn ông Anàthapindika (Cấp Cô Ðộc). Lúc bấy giờ, Tôn giả Sàriputta (Xá-lợi-phất), Tôn giả Mahàmoggallàna (Đại Mục-kiền-liên) Tôn giả Mahàkassapa (Đại Ca-diếp), Tôn giả Mahàkaccayàna (Đại Ca-chiên-diên), Tôn giả Mahàkotthita (Đại Câu-thi-la), Tôn giả Mahàkappina (Đại kiếp-tân-na), Tôn giả Mahàcunda (Đại-Thuần-đà), Tôn giả Anuruddha (A-na-luật-đà), Tôn giả Revata (Ly-bà-đà), Tôn giả Devadatta (Ðề-bà-đạt-đa), Tôn giả Ananda (A-nan) đi đến Thế Tôn. Thế Tôn thấy các Tôn giả ấy từ xa đi đến, thấy vậy liền nói với các Tỳ-kheo:
 
 – Này các Tỳ-kheo, các Bà-la-môn này đang đi đến. Này các Tỳ-kheo, các Bà-la-môn này đang đi đến.
 

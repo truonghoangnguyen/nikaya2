@@ -292,19 +292,19 @@ nghĩa với trí tuệ. Như vậy, này các Tỷ-kheo, là vị có nghe vớ
 
 Tỷ-kheo ấy sau khi hoan hỷ, tín thọ lời Thế Tôn dạy, lại hỏi Thế Tôn một câu khác:
 
-− Bậc Hiền trí, Ðại tuệ. Bậc Hiền trí, Ðại tuệ, bạch Thế Tôn, được nói đến như vậy. Cho đến như thế nào
-bạch Thế Tôn, được gọi là Bậc Hiền trí, Ðại tuệ?
+− Bậc Hiền trí, Đại tuệ. Bậc Hiền trí, Đại tuệ, bạch Thế Tôn, được nói đến như vậy. Cho đến như thế nào
+bạch Thế Tôn, được gọi là Bậc Hiền trí, Đại tuệ?
 
 − Lành thay, lành thay, này Tỷ-kheo! Hiền thiện là con đường Thầy đặt vấn đề, hiền thiện là sự biện tài,
-hiền thiện là câu hỏi! Này Tỷ-kheo, có phải Thầy hỏi như sau: “Bậc Hiền trí, Ðại tuệ. Bậc Hiền trí, Ðại
+hiền thiện là câu hỏi! Này Tỷ-kheo, có phải Thầy hỏi như sau: “Bậc Hiền trí, Đại tuệ. Bậc Hiền trí, Đại
 tuệ, bạch Thế Tôn, được nói đến như vậy. Cho đến như thế nào bạch Thế Tôn, được gọi là Bậc Hiền trí,
-Ðại tuệ?”
+Đại tuệ?”
 
 − Thưa vâng, bạch Thế Tôn.
 
-− Ở đây, này Tỷ-kheo, Bậc Hiền trí, Ðại tuệ, không có nghĩ tự làm hại mình, không có nghĩ tự làm hại
+− Ở đây, này Tỷ-kheo, Bậc Hiền trí, Đại tuệ, không có nghĩ tự làm hại mình, không có nghĩ tự làm hại
 người, không có nghĩ tự mình làm hại cả hai, có suy nghĩ điều gì thời suy nghĩ lợi mình, lợi người, lợi cả
-hai, lợi toàn thể thế giới. Như vậy, này Tỷ-kheo, là Bậc Hiền trí, Ðại tuệ.
+hai, lợi toàn thể thế giới. Như vậy, này Tỷ-kheo, là Bậc Hiền trí, Đại tuệ.
 
 <!--pg-->
 ### (VII) (187) Vassakàra

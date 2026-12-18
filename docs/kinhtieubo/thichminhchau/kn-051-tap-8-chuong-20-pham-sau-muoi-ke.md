@@ -71,7 +71,7 @@ Như khi mưa tránh phân.
 
 Người đàn bà ấy cảm thấy hổ thẹn, đảnh lễ vị Truởng lão rồi thưa:
 
-1155. Thật là vậy, Ðại hùng,\
+1155. Thật là vậy, Đại hùng,\
 Như Sa-môn, ngài nói:\
 Ở đây, có kẻ đắm,\
 Như bò già trong bùn.
@@ -172,7 +172,7 @@ Con bậc Vô tỷ ấy,\
 
 ### **IX**
 
-Ði vào Ràjagaha (Vương Xá) để khất thực, ngài khuyến giáo người cháu của Sàriputta, một Bà-la-môn có tà kiến, người này thấy ngài Ðại-ca-diếp, cảm thấy ghê tởm, như thấy được một nữ thần bất hạnh.
+Ði vào Ràjagaha (Vương Xá) để khất thực, ngài khuyến giáo người cháu của Sàriputta, một Bà-la-môn có tà kiến, người này thấy ngài Đại-ca-diếp, cảm thấy ghê tởm, như thấy được một nữ thần bất hạnh.
 
 An tịnh và thoải mái,\
 Ẩn sĩ trú vùng xa,\
@@ -263,7 +263,7 @@ Ngài không dính các hành.
 
 1181. Vị trong một sát-na,\
 Biết đời, dưới ngàn cách,\
-Chẳng khác Ðại Phạm Thiên,\
+Chẳng khác Đại Phạm Thiên,\
 Tỷ-kheo ấy Thiên tử\
 Ðầy đủ thần thông lực,\
 Thấy được những thời cơ\

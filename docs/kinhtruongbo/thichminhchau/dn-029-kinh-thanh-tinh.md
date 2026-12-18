@@ -54,7 +54,7 @@ vụng về, không có hiệu năng hướng dẫn, không hướng đến an t
 bố. Và Ngươi trong pháp này, không thành tựu và an trú trong pháp và tùy pháp, không sống đúng
 chánh hạnh, không sống đúng tùy pháp, vượt ra ngoài pháp. Này Cunda, như vậy ở đây, vị đạo sư đáng
 quở trách, ở đây pháp đáng quở trách, nhưng ở đây đệ tử đáng tán thán. Này Cunda, với vị đệ tử như
-vậy, nên nói như sau:” Này Ðại đức, dầu Ðại đức thực hành đúng như pháp vị đạo sư đã dạy và trình
+vậy, nên nói như sau:” Này Đại đức, dầu Đại đức thực hành đúng như pháp vị đạo sư đã dạy và trình
 bày, ai có suy tầm, ai có bị suy tầm, ai có suy tầm rồi như thực thi hành, tất cả đều không có phước báo.
 Vì sao vậy? Vì pháp luật đã được trình bày tuyên bố một cách vụng về, không có hiệu năng hướng dẫn,
 không hướng đến an tịnh, không do vị Chánh Ðẳng Giác tuyên thuyết.”
@@ -68,7 +68,7 @@ pháp được trình bày tuyên bố một cách vụng về, không có hiệ
 tịnh, không do vị Chánh Ðẳng Giác tuyên thuyết, những người trong pháp này sống thành tựu pháp và
 tùy pháp, sống theo chánh hạnh, sống đúng tùy pháp, sống thuận theo pháp”. Này Cunda, ở đây vị đạo
 sư đáng quở trách, ở đây pháp đáng quở trách, ở đây vị đệ tử cũng đáng quở trách. Này Cunda, với vị đệ
-tử như vậy, có ai, nên nói như sau: “Thật vậy, Ðại đức thành tựu theo chánh hạnh, tinh tấn trong chánh
+tử như vậy, có ai, nên nói như sau: “Thật vậy, Đại đức thành tựu theo chánh hạnh, tinh tấn trong chánh
 hạnh, người khen, người được khen, người được khen như vậy lại càng tinh tấn hơn nữa, tất cả đều
 không được phước đức.” Vì sao vậy? Này Cunda, vì pháp được trình bày tuyên bố một cách vụng về,
 không có hiệu năng hướng dẫn, không hướng đến an tịnh, không do vị Chánh Ðẳng Giác tuyên thuyết.
@@ -82,8 +82,8 @@ khéo chứng đắc cho Ngươi. Vị đạo sư của Ngươi là vị Chánh 
 bày, có hiệu năng hướng dẫn, hướng đến an tịnh, do vị Chánh Ðẳng Giác tuyên thuyết. Nhưng Ngươi
 trong pháp này sống không thành tựu pháp, sống không theo chánh hạnh, sống không đúng tùy pháp,
 sống không thuận theo pháp.” Này Cunda, ở đây vị đạo sư đáng được tán thán, ở đây pháp đáng được
-tán thán, ở đây vị đệr tử đáng quở trách. Nếu có ai, hãy nói với vị đệ tử ấy như sau: “Ðại đức hãy thực
-hành đúng như pháp do vị đạo sư của Ðại đức trình bày và tuyên thuyết. Ai có điều tra, ai có bị điều tra,
+tán thán, ở đây vị đệr tử đáng quở trách. Nếu có ai, hãy nói với vị đệ tử ấy như sau: “Đại đức hãy thực
+hành đúng như pháp do vị đạo sư của Đại đức trình bày và tuyên thuyết. Ai có điều tra, ai có bị điều tra,
 ai có bị điều tra rồi như thực thi hành, tất cả đều được phước báo”. Vì sao vậy? Này Cunda, pháp luật
 này khéo thuết khéo trình bày là như vậy, có hiệu năng hướng dẫn, hướng đến an tịnh, do vị Chánh
 Ðẳng Giác tuyên thuyết.
@@ -97,7 +97,7 @@ khéo trình bày, có hiệu năng hướng dẫn, hướng đến an tịnh, d
 Ngươi trong pháp này sống thành tựu pháp và tùy pháp, sống thành tựu chánh hạnh, sống đúng tùy pháp,
 sống thuận theo pháp”. Này Cunda, như vậy ở đây vị đạo sư đáng được tán thán, ở đây pháp đáng được
 tán thán, ở đây vị đệ tử cũng đáng được tán thán. Này Cunda, nếu có ai, hãy nói vị đệ tử ấy như sau:
-“Thật vậy, Ðại đức thành tựu như pháp, tinh tấn như pháp, người khen, người được khen, người được
+“Thật vậy, Đại đức thành tựu như pháp, tinh tấn như pháp, người khen, người được khen, người được
 khen như vậy lại càng tinh tấn thực hành, tất cả đều được nhiều công đức”. Vì sao vậy? Này Cunda, vì
 pháp luật được khéo tuyên thuyết, khéo trình bày như vậy, có hiệu năng hướng dẫn, hướng đến an tịnh,
 do vị Chánh Ðẳng Giác tuyên thuyết.
@@ -230,7 +230,7 @@ cho muôn loài, vì lòng thương tưởng cho đời, vì lợi ích, vì an 
 
 <!--pg-->
 18\. Này Cunda, các Ngươi hãy hội họp với nhau trong tinh thần hòa đồng và tương kính, không có tranh
-luận nhau. Có vị đồng phạm hạnh nói pháp giữa Tăng chúng. Nếu các Ngươi nghĩ rằng “Vị Ðại đức này
+luận nhau. Có vị đồng phạm hạnh nói pháp giữa Tăng chúng. Nếu các Ngươi nghĩ rằng “Vị Đại đức này
 nắm nghĩa sai lạc hay hành văn sai lạc”, các Ngươi không nên tán thán, không nên bác bỏ. Không tán
 thán không bác bỏ, các Ngươi nên nói với vị ấy:
 
@@ -242,14 +242,14 @@ Không bác bỏ, không phỉ báng, các Ngươi phải giải thích cho vị
 văn.
 
 19\. Lại nữa này Cunda, có vị đồng phạm hạnh khác nói pháp giữa Tăng chúng. Nếu các Ngươi nghĩ
-rằng: “Vị Ðại đức ấy nắm nghĩa sai lạc nhưng hành văn đúng đắn”, các Ngươi không nên tán thán,
+rằng: “Vị Đại đức ấy nắm nghĩa sai lạc nhưng hành văn đúng đắn”, các Ngươi không nên tán thán,
 không nên bác bỏ. Không thán thán, không bác bỏ, các ngươi nên nói với vị ấy: “Này Hiền giả, giữa
 những cách hành văn này, nghĩa này hay nghĩa kia, nghĩa nào thích hợp hơn?” Nếu vị ấy trả lời: “Này
 Hiền giả, giữa những cách hành văn này, nghĩa này thích hợp hơn nghĩa kia”, các Ngươi không nên bác
 bỏ, không phỉ báng, các Ngươi phải giải thích một cách cẩn thận ý nghĩa đúng đắn cho vị ấy.
 
 20\. Này Cunda, có vị đồng phạm hạnh khác nói pháp giữa Tăng chúng. Nếu các Ngươi nghĩ rằng: “Vị
-Ðại đức này nắm nghĩa đúng đắn, nhưng hành văn sai lạc”, các Ngươi không nên tán thán, không nên
+Đại đức này nắm nghĩa đúng đắn, nhưng hành văn sai lạc”, các Ngươi không nên tán thán, không nên
 bác bỏ. Không tán thán không bác bỏ, các Ngươi nên nói với vị ấy: “Này Hiền giả, giữa những cách
 hành văn này, nghĩa này hay nghĩa kia, nghĩa nào thích hợp hơn?” Nếu vị ấy trả lời: “Giữa những cách
 hành văn này, nghĩa này thích hợp hơn nghĩa kia”, các Ngươi không nên bác bỏ vị ấy, không nên phỉ
@@ -257,7 +257,7 @@ báng vị ấy. Không bác bỏ, không phỉ báng, các ngươi phải giả
 cho vị ấy.
 
 21\. Này Cunda, có vị đồng phạm hạnh khác nói pháp giữa Tăng chúng, nếu các Ngươi nghĩ rằng: “Vị
-Ðại đức này nắm nghĩa đúng đắn và hành văn đúng đắn”, các Ngươi nên tán đồng và tán thán vị ấy với
+Đại đức này nắm nghĩa đúng đắn và hành văn đúng đắn”, các Ngươi nên tán đồng và tán thán vị ấy với
 câu: “Thật là tốt đẹp”, các Ngươi phải nói với vị ấy” “Thật là tốt đẹp”, các Ngươi phải nói với vị ấy:
 “Này Hiền giả thật là lợi ích cho chúng tôi, này Hiền giả thật là lợi ích cho chúng tôi; này Hiền giả, thật
 là may mắn cho chúng tôi; này Hiền giả, thật là may mắn cho chúng tôi, khi chúng tôi thấy một vị đồng

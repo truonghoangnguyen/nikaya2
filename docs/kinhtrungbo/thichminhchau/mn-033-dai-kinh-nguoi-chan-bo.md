@@ -1,4 +1,4 @@
-# MN 33. ÐẠI KINH NGƯỜI CHĂN BÒ
+# MN 33. ĐẠI KINH NGƯỜI CHĂN BÒ
 
 ***(Mahàgopàlaka Sutta)***
 

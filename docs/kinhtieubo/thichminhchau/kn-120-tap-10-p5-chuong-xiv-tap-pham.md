@@ -39,7 +39,7 @@ Nói vậy xong, Ngài kể một chuyện quá khứ.
 
 *\**
 
-Một thuở nọ, vị vua mệnh danh là Ðại vương Magadha (Ma-kiệt-đà) trị vì tại Ràjagaha (Vương Xá). Thời ấy, có một làng Bà-la-môn, tên là Sàlindiya ở phía đông bắc kinh thành này. Trong vùng đông bắc này là địa phận thuộc về nước Ma-kiệt-đà. Có một Bà-la-môn sống ở Salindiya, tên là Kosiyagotta, chiếm giữ điền sản cả ngàn mẫu đất để trồng lúa. Khi vụ mùa đến, ông làm một hàng rào vững chắc, giao đất cho các gia nhân, có người được năm mươi mẫu, người khác sáu mươi mẫu, và cứ vậy, vị địa chủ chia khoảng năm trăm mẫu điền sản cho đám gia nhân.
+Một thuở nọ, vị vua mệnh danh là Đại vương Magadha (Ma-kiệt-đà) trị vì tại Ràjagaha (Vương Xá). Thời ấy, có một làng Bà-la-môn, tên là Sàlindiya ở phía đông bắc kinh thành này. Trong vùng đông bắc này là địa phận thuộc về nước Ma-kiệt-đà. Có một Bà-la-môn sống ở Salindiya, tên là Kosiyagotta, chiếm giữ điền sản cả ngàn mẫu đất để trồng lúa. Khi vụ mùa đến, ông làm một hàng rào vững chắc, giao đất cho các gia nhân, có người được năm mươi mẫu, người khác sáu mươi mẫu, và cứ vậy, vị địa chủ chia khoảng năm trăm mẫu điền sản cho đám gia nhân.
 
 Còn năm trăm mẫu kia, ông chủ giao cho một người làm thuê lấy công, người ấy dựng túp lều và ở đó suốt đêm ngày. Lúc bấy giờ, về phía đông bắc vùng đồng ruộng này là một khu rừng cây bông vải rộng lớn, mọc trên một ngọn đồi bằng phẳng, trong rừng này có một đàn chim Anh vũ (két) rất đông.
 
@@ -57,7 +57,7 @@ Ngài đáp:
 
 – Cứ đi xem.
 
-Rồi ngài bảo hai chim Anh vũ đi tìm hiểu. Ðôi chim Anh vũ bay đi, và hạ cánh xuống đồng bằng Ma-kiệt-đà ở phần đất được người làm mướn canh giữ, chúng ăn lúa rồi mang một cọng lúa về rừng, thả xuống trước đôi chân của bậc Ðại sĩ và nói:
+Rồi ngài bảo hai chim Anh vũ đi tìm hiểu. Ðôi chim Anh vũ bay đi, và hạ cánh xuống đồng bằng Ma-kiệt-đà ở phần đất được người làm mướn canh giữ, chúng ăn lúa rồi mang một cọng lúa về rừng, thả xuống trước đôi chân của bậc Đại sĩ và nói:
 
 – Lúa này mọc tại đó.
 
@@ -111,7 +111,7 @@ Ta đà gây tội lỗi gì đây?*
 
 Người giữ ruộng chợt nghe tiếng kêu của chim chúa và âm thanh của cả đàn chim kia bay qua không gian. “Cái gì đó?” Gã nghĩ thầm. Gã đứng dậy ra khỏi lều và đi về phía cái bẫy, gã thấy chim chúa ở đó.
 
-“Ðúng là con chim mà ta muốn đặt bẫy đã bị bắt”. Gã kêu lên mừng rỡ vô cùng, gã lấy con chim ra khỏi bẫy, buộc đôi chân vào nhau và đi về phía làng Salindiya, gã giao chim cho vị Bà-la-môn. Vị này với tình cảm đậm đà dành cho bậc Ðại sĩ, ôm ngài trong đôi tay, đặt ngài trên đùi mình và nói chuyện với ngài qua hai vần kệ sau:
+“Ðúng là con chim mà ta muốn đặt bẫy đã bị bắt”. Gã kêu lên mừng rỡ vô cùng, gã lấy con chim ra khỏi bẫy, buộc đôi chân vào nhau và đi về phía làng Salindiya, gã giao chim cho vị Bà-la-môn. Vị này với tình cảm đậm đà dành cho bậc Đại sĩ, ôm ngài trong đôi tay, đặt ngài trên đùi mình và nói chuyện với ngài qua hai vần kệ sau:
 
 *5. Bụng chim lớn vượt các chim kia:\
 Trước hết chim ăn bữa thỏa thuê,\
@@ -161,7 +161,7 @@ Ta cho bọn chúng vì từ mẫn:\
 Nơi nọ là kho đang tích trữ,\
 Giờ ta phân giải hết lời này.*
 
-Vị Bà-la-môn rất hoan hỷ khi nghe bài thuyết giáo hợp đạo lý này của bậc Ðại sĩ, liền ngâm hai vần kệ:
+Vị Bà-la-môn rất hoan hỷ khi nghe bài thuyết giáo hợp đạo lý này của bậc Đại sĩ, liền ngâm hai vần kệ:
 
 *13. Ðạo lý cuộc đời tối thượng thay!\
 Làm bao công đức chính chim này!\
@@ -173,7 +173,7 @@ Và mọi chim thân cũng thỏa thuê,\
 Anh vũ, rồi ta còn gặp lại,\
 Ta yêu hình bóng bạn quay về.*
 
-Cùng với những lời này, ông nhìn bậc Ðại sĩ với lòng trìu mến như thể nhìn đứa con yêu quý nhất của mình; rồi thả dây khỏi chân chim, ông xoa lên đôi chân ấy một loại dầu quý đã lọc kỹ cả trăm lần, và đặt chim lên một bảo tọa rất sang trọng, đãi chim ăn món bắp ngọt trên một cái đĩa vàng và uống nước đường.
+Cùng với những lời này, ông nhìn bậc Đại sĩ với lòng trìu mến như thể nhìn đứa con yêu quý nhất của mình; rồi thả dây khỏi chân chim, ông xoa lên đôi chân ấy một loại dầu quý đã lọc kỹ cả trăm lần, và đặt chim lên một bảo tọa rất sang trọng, đãi chim ăn món bắp ngọt trên một cái đĩa vàng và uống nước đường.
 
 Sau đó chúa Anh vũ vừa khuyên nhủ vị Bà-la-môn tinh cần, vừa ngâm kệ này:
 
@@ -193,7 +193,7 @@ Chẳng có bao giờ muốn nghỉ tay,\
 Vì giọng chim thần nay lảnh lót,\
 Ta vừa nghe thật tuyệt vời thay!*
 
-Kế đó, bậc Ðại sĩ không chịu nhận cả ngàn mẫu ruộng mà vị Bà-la-môn tặng ngài, nhưng chỉ nhận tám mẫu thôi. Vị ấy cho xây tường đá làm ranh giới để dành riêng điền sản cho ngài, rồi lạiđưa tay lên đảnh lễ ngài rất cung kính và nói:
+Kế đó, bậc Đại sĩ không chịu nhận cả ngàn mẫu ruộng mà vị Bà-la-môn tặng ngài, nhưng chỉ nhận tám mẫu thôi. Vị ấy cho xây tường đá làm ranh giới để dành riêng điền sản cho ngài, rồi lạiđưa tay lên đảnh lễ ngài rất cung kính và nói:
 
 – Xin Chúa công thượng lộ bình an và mau về khuyên dỗ song thân đang than khóc.
 
@@ -238,7 +238,7 @@ Khi bậc Ðạo sư đã chấm dứt Pháp thoại này, Ngài bảo:
 
 *– Ta muốn tán thán những đức tính cao quý của mẹ Ràhula (La-hầu-la) ngay ở nội thất bà bằng cách kể Tiền thân Canda-Kinnara này.*
 
-Rồi vừa trao bình bát cho vua cha, Ngài cùng hai vị Ðại đệ tử bước qua cung thất của mẫu thân La-hầu-la. Thời ấy, có bốn mươi ngàn cung nữ giỏi ca múa hay đến bầu bạn với bà, trong đó có một ngàn chín mươi nàng là con gái dòng Sát-đế-ly. Khi bà nghe báo tin đức Như Lai đến viếng, bà ra lệnh tất cả đám cung nữ này đắp y vàng và hội chúng tuân lệnh.
+Rồi vừa trao bình bát cho vua cha, Ngài cùng hai vị Đại đệ tử bước qua cung thất của mẫu thân La-hầu-la. Thời ấy, có bốn mươi ngàn cung nữ giỏi ca múa hay đến bầu bạn với bà, trong đó có một ngàn chín mươi nàng là con gái dòng Sát-đế-ly. Khi bà nghe báo tin đức Như Lai đến viếng, bà ra lệnh tất cả đám cung nữ này đắp y vàng và hội chúng tuân lệnh.
 
 *Bậc Ðạo sư bước vào, ngồi xuống chỗ đã được dành sẵn cho Ngài. Lúc ấy, cả hội chúng nữ nhân đều kêu lên một tiếng và than khóc rền rỉ. Sau khi để mặc dòng lệ tuôn tràn, bà mẹ của La-hầu-la cố dẹp nỗi sầu riêng, đứng lên đảnh lễ bậc Ðạo sư và ngồi xuống với vẻ vô cùng tôn kính dành cho một vị vua. Lúc ấy, phụ vương Ngài bắt đầu kể đức hạnh của bà:*
 
@@ -252,7 +252,7 @@ Rồi vừa trao bình bát cho vua cha, Ngài cùng hai vị Ðại đệ tử
 
 \*
 
-Một thời, khi vua Brahmadatta trị vì ở Ba-la-nại, bậc Ðại sĩ được sinh trong vùng Tuyết Sơn làm một vị Tiên Kinnara (Khẩn-na-la: Ca thần) tên là Canda hay Nguyệt Lang, vợ ngài là Candà hay Nguyệt Nga. Cả hai vị sống cùng nhau trên một hòn núi bạc tên là Canda-pabbata hay Nguyệt Quang.
+Một thời, khi vua Brahmadatta trị vì ở Ba-la-nại, bậc Đại sĩ được sinh trong vùng Tuyết Sơn làm một vị Tiên Kinnara (Khẩn-na-la: Ca thần) tên là Canda hay Nguyệt Lang, vợ ngài là Candà hay Nguyệt Nga. Cả hai vị sống cùng nhau trên một hòn núi bạc tên là Canda-pabbata hay Nguyệt Quang.
 
 Thời ấy, vua Ba-la-nại giao phó việc triều chính cho các quan đại thần, một mình vua khoác hai chiếc hoàng bào, trang bị năm thứ vũ khí và tiến về vùng Tuyết Sơn nọ.
 
@@ -282,7 +282,7 @@ Như mưa chân núi chảy vào hồ,\
 Bởi vì lòng dạ đầy thương cảm,\
 Cho nỗi sầu nàng, hỡi Nguyệt Nga!*
 
-Bậc Ðại sĩ than khóc như vậy qua bốn vần kệ trong khi quằn quại trên sàn tọa bằng hoa, rồi bất tỉnh quay mặt đi. Nhà vua vẫn đứng ở nơi đã nấp. Còn tiên nữ không biết bậc Ðại sĩ vừa bị thương, ngay khi ngài than khóc như thế, nàng cũng không hay biết, vì nàng đang say sưa với niềm hoan lạc của mình. Nhưng khi thấy ngài quay đi và nằm bất động, nàng bắt đầu tự hỏi chuyện gì đã xảy ra với vị phu quân. Vội đến gần quan sát chồng, nàng thấy máu đang chảy ra từ miệng vết thương, nên không thể nào chịu đựng nổi cơn đau đớn khủng khiếp trước tình cảnh phu quân yêu quý của mình, nàng kêu gào thất thanh.
+Bậc Đại sĩ than khóc như vậy qua bốn vần kệ trong khi quằn quại trên sàn tọa bằng hoa, rồi bất tỉnh quay mặt đi. Nhà vua vẫn đứng ở nơi đã nấp. Còn tiên nữ không biết bậc Đại sĩ vừa bị thương, ngay khi ngài than khóc như thế, nàng cũng không hay biết, vì nàng đang say sưa với niềm hoan lạc của mình. Nhưng khi thấy ngài quay đi và nằm bất động, nàng bắt đầu tự hỏi chuyện gì đã xảy ra với vị phu quân. Vội đến gần quan sát chồng, nàng thấy máu đang chảy ra từ miệng vết thương, nên không thể nào chịu đựng nổi cơn đau đớn khủng khiếp trước tình cảnh phu quân yêu quý của mình, nàng kêu gào thất thanh.
 
 “Vị tiên nam ắt hẳn đã chết”, vua thầm nghĩ và bước ra lộ diện. Khi tiên nữ Candà thấy vua, nàng nghĩ thầm: “Ðây hẳn là kẻ cướp đã giết chồng yêu quý của ta”, và nàng run rẩy chạy trốn. Khi đãđứng trên đỉnh đồi, nàng kết tội vua quyết liệt qua năm vần kệ:
 
@@ -335,7 +335,7 @@ Thôi hãy quay về đỉnh Tuyết Sơn,\
 Ta biết có nhiều loài thú vật\
 Ăn toàn cỏ hoa, mến rừng hoang.*
 
-Cùng với những lời này, vua bình thản bỏ đi. Ngay khi Candà biết vua đi rồi, nàng bước đến ôm lấy bậc Ðại sĩ đem tận đỉnh đồi và đặt ngài nằm trên một chỗ đất bằng phẳng tại đó; vừa kê đầu ngài lên lòng nàng, nàng vừa than thở qua mười hai vần kệ sau:
+Cùng với những lời này, vua bình thản bỏ đi. Ngay khi Candà biết vua đi rồi, nàng bước đến ôm lấy bậc Đại sĩ đem tận đỉnh đồi và đặt ngài nằm trên một chỗ đất bằng phẳng tại đó; vừa kê đầu ngài lên lòng nàng, nàng vừa than thở qua mười hai vần kệ sau:
 
 *13. Ðây giữa vùng đồi núi, đỉnh cao,\
 Trong nhiều thung lũng, dưới hang sâu,\
@@ -397,11 +397,11 @@ Cây cỏ bao quanh khắp nẻo đường,\
 Thiếp sẽ làm gì, chàng Nguyệt hỡi,\
 Vì đâu còn thấy bóng chàng thương?*
 
-Nàng cứ than thở mãi như vậy, rồi khi cầm tay bậc Ðại Sĩ đặt lên ngực nàng, nàng thấy tay ngài còn ấm. Nàng nghĩ thầm: “Can-da còn sống đây, ta quyết khiêu khích các thần linh cho đến khi chàng được sống lại!” Rồi nàng lớn tiếng quở trách các thần:
+Nàng cứ than thở mãi như vậy, rồi khi cầm tay bậc Đại Sĩ đặt lên ngực nàng, nàng thấy tay ngài còn ấm. Nàng nghĩ thầm: “Can-da còn sống đây, ta quyết khiêu khích các thần linh cho đến khi chàng được sống lại!” Rồi nàng lớn tiếng quở trách các thần:
 
 – Chẳng có vị thần nào cai trị cõi trần hay sao? Các ngài đi ngao du ở đâu cả rồi? Chắc hẳn các ngài chết hết rồi nên chẳng còn ai cứu mạng chồng yêu quý của ta đây!”.
 
-Vì uy lực nỗi khổ đau thống thiết của nàng, chiếc ngai của Sakka (Ðế Thích) Thiên chủ nóng rực lên. Khi xét kỹ, ngài thấy rõ nguyên nhân, liền giả dạng một vị Bà-la-môn đến gần nàng, cầm bình nước thần dược rảy lên mình bậc Ðại Sĩ. Trong chốc lát, thuốc độc mất công hiệu, sắc mặt ngài trở lại tươi tỉnh, ngài cũng không còn biết gì đến chỗ bị thương nữa. Bậc Ðại Sĩ đứng dậy hoàn toàn hồi phục.
+Vì uy lực nỗi khổ đau thống thiết của nàng, chiếc ngai của Sakka (Ðế Thích) Thiên chủ nóng rực lên. Khi xét kỹ, ngài thấy rõ nguyên nhân, liền giả dạng một vị Bà-la-môn đến gần nàng, cầm bình nước thần dược rảy lên mình bậc Đại Sĩ. Trong chốc lát, thuốc độc mất công hiệu, sắc mặt ngài trở lại tươi tỉnh, ngài cũng không còn biết gì đến chỗ bị thương nữa. Bậc Đại Sĩ đứng dậy hoàn toàn hồi phục.
 
 Khi Candà thấy vị phu quân muôn vàn yêu quí của mình đã hoàn toàn bình an, nàng hân hoan quì xuống chân của Ðế Thích Thiên chủ và tán thán ngài qua vần kệ:
 
@@ -459,7 +459,7 @@ Chuyện này bậc Ðạo Sư kể trong lúc trú tại Kỳ Viên, về Mitta
 
 *Người ấy nghe lời khuyên này đi bầu bạn với bốn người giữ cổng thành. Sau đó chàng dần dần kết bạn với những người giữ thành, những nhà thiên văn, nhiều người quí tộc trong triều; ngay cả vị tướng lãnh và phó vương. Nhờ giao thiệp với đám người này, chàng trở thành bạn thân thiết của vua, rồi sau đó là đạo hữu của tám mươi vị Trưởng lão, và nhờ Trưởng lão Ànanda, chàng đến yết kiến chính đức Như Lai. Lúc ấy bậc Ðạo Sư an trú cả gia đình chàng vào Tam quy và Ngũ giới, vua lại phong cho một chức vụ cao và chàng được biệt danh “Mitta-gandhaka” hay “Người kết giao nhiều bằng hữu”.*
 
-*Vua còn ban cho chàng một dinh cơ lớn rồi ra lệnh cử hành hôn lễ cho chàng, nên tất cả mọi người từ vua chúa trở xuống đều mang tặng vật đến nhà. Lúc ấy, vợ chàng nhận được một tặng vật của vua ban, rồi tặng vật của vị Ðại tướng quân, tặng vật của vị Phó vương, cứ thế dân chúng toàn thành đều đến nhà nàng. Vào ngày thứ bảy, đôi tân hôn ấy tổ chức đại lễ để mời đấng Thập Lực, nhiều phẩm vật cúng dường cao sang được đem dâng đức Phật và Tăng chúng lên đến năm trăm vị Tỷ-kheo. Cuối buổi lễ, đôi tân hôn nhận lời tùy hỷ công đức từ đức Phật và được an trú vào Sơ quả Dự Lưu.*
+*Vua còn ban cho chàng một dinh cơ lớn rồi ra lệnh cử hành hôn lễ cho chàng, nên tất cả mọi người từ vua chúa trở xuống đều mang tặng vật đến nhà. Lúc ấy, vợ chàng nhận được một tặng vật của vua ban, rồi tặng vật của vị Đại tướng quân, tặng vật của vị Phó vương, cứ thế dân chúng toàn thành đều đến nhà nàng. Vào ngày thứ bảy, đôi tân hôn ấy tổ chức đại lễ để mời đấng Thập Lực, nhiều phẩm vật cúng dường cao sang được đem dâng đức Phật và Tăng chúng lên đến năm trăm vị Tỷ-kheo. Cuối buổi lễ, đôi tân hôn nhận lời tùy hỷ công đức từ đức Phật và được an trú vào Sơ quả Dự Lưu.*
 
 *Trong Chánh pháp đường, hội chúng nói đến chuyện này:*
 
@@ -473,7 +473,7 @@ Nói vậy xong. Ngài kể một câu chuyện quá khứ.
 
 \*
 
-Một thuở nọ, khi vua Brahmadatta trị vì ở Ba-la-nại, một số người ở vùng biên địa thường cư trú tại nơi nào họ có thể tìm kiếm thực phẩm nhiều nhất, như sống trong rừng và bắn giết những loài thú vật đông đúc tại đó để lấy thịt cho họ và gia đình họ. Không xa làng của họ là một cái hồ rộng, về phía nam bờ hồ đó có một chim Ưng trống, phía tây là một chim Ưng mái; phía bắc là một Sư Tử, chúa của mọi loài dã thú, phía đông là một chim Ưng biển (Ðại bàng), chúa loài chim, và ở giữa là một con Rùa sống trên một hòn đảo nhỏ.
+Một thuở nọ, khi vua Brahmadatta trị vì ở Ba-la-nại, một số người ở vùng biên địa thường cư trú tại nơi nào họ có thể tìm kiếm thực phẩm nhiều nhất, như sống trong rừng và bắn giết những loài thú vật đông đúc tại đó để lấy thịt cho họ và gia đình họ. Không xa làng của họ là một cái hồ rộng, về phía nam bờ hồ đó có một chim Ưng trống, phía tây là một chim Ưng mái; phía bắc là một Sư Tử, chúa của mọi loài dã thú, phía đông là một chim Ưng biển (Đại bàng), chúa loài chim, và ở giữa là một con Rùa sống trên một hòn đảo nhỏ.
 
 Chim Ưng trống đến hỏi chim Ưng mái làm vợ. Chim mái bảo:
 
@@ -485,7 +485,7 @@ Chim Ưng trống đến hỏi chim Ưng mái làm vợ. Chim mái bảo:
 
 – Ta phải làm bạn với ai đây?
 
-– Ô kìa, với Ðại bàng chúa sống trên bờ phía đông chứ còn ai nữa, rồi với Sư Tử ở phía bắc và Rùa ở giữa hồ này.
+– Ô kìa, với Đại bàng chúa sống trên bờ phía đông chứ còn ai nữa, rồi với Sư Tử ở phía bắc và Rùa ở giữa hồ này.
 
 Chàng theo lời khuyên của nàng và làm như vậy. Sau đó đôi chim sống với nhau trong một cái tổ do chúng xây lấy; cũng cần nói thêm rằng trên một đảo nhỏ trong hồ này có một cây Kadampa mọc, bốn phía là nước bao quanh. Sau đó chúng sinh được hai chim trống.
 
@@ -506,7 +506,7 @@ Và nó ngâm vần kệ này:
 Hỡi chàng! Mau bảo cùng bè bạn\
 Nguy hiểm con ta cấp báo ngay.*
 
-Chim trống liền bay hết tốc lực đến chỗ kia và kêu lên để báo hiệu cho nó đến. Khi được phép, nó đến gần Ðại bàng chúa, và kính chào. Chim Ưng chúa bảo:
+Chim trống liền bay hết tốc lực đến chỗ kia và kêu lên để báo hiệu cho nó đến. Khi được phép, nó đến gần Đại bàng chúa, và kính chào. Chim Ưng chúa bảo:
 
 – Tại sao bạn đến?
 
@@ -517,7 +517,7 @@ Nay ta tìm chốn chúa an thân,\
 Dân làng săn muốn bắt bầy trẻ,\
 Xin chúa ban cho bạn nỗi mừng!*
 
-– Ðừng sợ – Chim Ðại bàng bảo chim Ưng trống.
+– Ðừng sợ – Chim Đại bàng bảo chim Ưng trống.
 
 Vừa an ủi, nó vừa ngâm vần kệ thứ ba:
 
@@ -534,18 +534,18 @@ Sau đó, chim Đại bàng chúa hỏi tiếp:
 
 – Vậy bạn nên trở về mau và an ủi hiền thê của bạn rồi nói ta đến ngay.
 
-Chim Ưng làm theo lời. Chim Đại bàng chúa cũng đi, và từ một nơi gần cây Kadamba, nhìn đám người ấy leo lên, và đậu trên một ngọn cây. Ngay khi một người trèo lên đến gần tổ chim, chim Ðại bàng chúa liền nhào xuống hồ, dùng đôi cánh và mỏ rảy nước lên đám lửa đang cháy khiến chúng tắt hết. Ðám người ấy trèo xuống, nhóm ngọn lửa khác để nấu bầy chim, rồi khi chúng trèo lên, chim Ðại bàng chúa lại dập ngọn lửa lần nữa. Cứ thế, khi lửa được nhóm lên là chim dập tắtđi, cho đến nửa đêm. Chim Đại bàng chúa đã kiệt sức: lớp da dưới bụng trầy ra xơ xác dần, đôi mắt rướm máu. Thấy thế, chim mái bảo chim trống:
+Chim Ưng làm theo lời. Chim Đại bàng chúa cũng đi, và từ một nơi gần cây Kadamba, nhìn đám người ấy leo lên, và đậu trên một ngọn cây. Ngay khi một người trèo lên đến gần tổ chim, chim Đại bàng chúa liền nhào xuống hồ, dùng đôi cánh và mỏ rảy nước lên đám lửa đang cháy khiến chúng tắt hết. Ðám người ấy trèo xuống, nhóm ngọn lửa khác để nấu bầy chim, rồi khi chúng trèo lên, chim Đại bàng chúa lại dập ngọn lửa lần nữa. Cứ thế, khi lửa được nhóm lên là chim dập tắtđi, cho đến nửa đêm. Chim Đại bàng chúa đã kiệt sức: lớp da dưới bụng trầy ra xơ xác dần, đôi mắt rướm máu. Thấy thế, chim mái bảo chim trống:
 
-– Này phu quân, Ðại bàng chúa đã mệt lả rồi, hãy đi đến báo cho bạn Rùa, để chim Đại bàng chúađược nghỉ ngơi.
+– Này phu quân, Đại bàng chúa đã mệt lả rồi, hãy đi đến báo cho bạn Rùa, để chim Đại bàng chúađược nghỉ ngơi.
 
-Khi nghe vậy, chim Ưng trống đến gần chim Ðại bàng chúa, ngâm kệ bảo bạn:
+Khi nghe vậy, chim Ưng trống đến gần chim Đại bàng chúa, ngâm kệ bảo bạn:
 
 *4. Bạn thiện giúp nhau: ấy việc cần,\
 Ngài làm vì xót bạn gian nan,\
 Bình an con trẻ, ngài còn sống,\
 Cẩn thận, đừng cho thể lực tàn.*
 
-Khi nghe lời này, chim Ðại bàng chúa cất cao giọng sư tử hống ngâm vần kệ thứ năm:
+Khi nghe lời này, chim Đại bàng chúa cất cao giọng sư tử hống ngâm vần kệ thứ năm:
 
 *5. Khi ta canh giữ ở cây này\
 Ta chẳng lo rằng nếu chẳng may\
@@ -567,13 +567,13 @@ Canh giữ bầy chim nhỏ vạn an.*
 
 Sau đó, chim Ưng trống nói:
 
-– Xin hiền hữu chúa chim Ðại bàng hãy nghỉ ngơi chốc lát.
+– Xin hiền hữu chúa chim Đại bàng hãy nghỉ ngơi chốc lát.
 
 Rồi nó bay đi đến con Rùa, đánh thức Rùa dậy.
 
 – Này bạn, đến có việc gì vậy? Rùa hỏi.
 
-– Có mối hiểm nguy như vậy xảy ra với chúng tôi, và chim Ðại bàng chúa đã chịu khổ nhọc hết sức từ canh một, nay gần kiệt lực, cho nên tôi phải đến gặp bạn.
+– Có mối hiểm nguy như vậy xảy ra với chúng tôi, và chim Đại bàng chúa đã chịu khổ nhọc hết sức từ canh một, nay gần kiệt lực, cho nên tôi phải đến gặp bạn.
 
 Cùng với những lời này, nó ngâm vần kệ thứ bảy:
 
@@ -645,7 +645,7 @@ Nói vậy xong, Sư tử bảo chim Ưng ra về, còn dặn thêm:
 
 Rồi Sư tử tiến lên, đập tung tóe nước hồ trong suốt. Khi bọn dân làng thấy Sư tử đến gần, họ sợ chết khiếp cả, liền kêu lên:
 
-– Chim Ðại bàng chúa thổi tắt củi lửa của ta, con Rùa làm ta mất quần áo đang mặc, song giờ đây ta tàn đời rồi! Con Sư tử này sẽ giết chết chúng ta lập tức.
+– Chim Đại bàng chúa thổi tắt củi lửa của ta, con Rùa làm ta mất quần áo đang mặc, song giờ đây ta tàn đời rồi! Con Sư tử này sẽ giết chết chúng ta lập tức.
 
 Họ liền chạy tứ tán. Khi Sư tử đến gốc cây, chẳng còn thấy gì nữa. Sau đó chim Ưng chúa, chim Ưng trống, con Rùa đều tiến lên vây quanh Sư tử. Sư tử bảo cho chúng biết ích lợi của tình bằng hữu và nói:
 
@@ -721,7 +721,7 @@ Một thưở nọ, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-Tát là
 
 Khi thấy mình thọ thai, nàng liền bảo ngài:
 
-– Thưa Ðại quan, thiếp đã có thai, khi sinh con, thiếp muốn đặt tên cho nó theo danh tánh của tổ phụ nó.
+– Thưa Đại quan, thiếp đã có thai, khi sinh con, thiếp muốn đặt tên cho nó theo danh tánh của tổ phụ nó.
 
 Song ngài suy nghĩ: “Chẳng bao giờ tên họ của một dòng quý tộc lại đặt cho đứa con hoang của một nô tỳ”. Vì thế, ngài bảo:
 
@@ -932,7 +932,7 @@ Chẳng hề hỏi huyết thống nguồn căn.*
 
 Bấy giờ, Uddalaka không còn nói gì được nữa, nên chàng ngồi yên lặng. Lúc ấy, vị Tế sư Bà-la-môn nói với vua:
 
-– Tâu Ðại vương, tất cả bọn này đều là phường dối trá, toàn cõi Diêm-phù sẽ bị suy tàn vì nạn lừađảo kia. Xin Ðại vương hãy khuyến dụ Uddalaka từ bỏ việc hành trì khổ hạnh của nó và làm Tế sư theo gót hạ thần, lại cho phép đám người này khỏi phải tu tập khổ hạnh, rồi cho chúng đủ gươm, giáo, mộc để làm tùy tùng của Ðại vương.
+– Tâu Đại vương, tất cả bọn này đều là phường dối trá, toàn cõi Diêm-phù sẽ bị suy tàn vì nạn lừađảo kia. Xin Đại vương hãy khuyến dụ Uddalaka từ bỏ việc hành trì khổ hạnh của nó và làm Tế sư theo gót hạ thần, lại cho phép đám người này khỏi phải tu tập khổ hạnh, rồi cho chúng đủ gươm, giáo, mộc để làm tùy tùng của Đại vương.
 
 Vua chấp nhận, làm theo lời ngài dạy và tất cả bọn ấy đều đến phụng sự vua.
 
@@ -970,7 +970,7 @@ Chuyện này do bậc Ðạo Sư kể trong lúc trú tại Kỳ Viên về m�
 
 \*
 
-Một thuở nọ, khi vua Brahmadatta trị vì tại Ba-la-nại, Bồ-tát được sinh làm con trai của một đại danh gia Bà-la-môn có tài sản đến tám trăm triệu đồng tiền. Gia đình đặt tên ngài là Mahà-Kancana hay Ðại chúa tể Hoàng kim. Vào lúc ngài mới biết đi chập chững, một bé trai khác lại sinh ra đời trong nhà vị Bà-la-môn ấy và được đặt tên là Upa-kancana hay Tiểu chúa tể Hoàng kim. Cứ như vậy, bảy nam nhi liên tiếp ra đời và cuối cùng là một quý nữ, được đặt tên là Kancana-devi hay Công nương Hoàng kim.
+Một thuở nọ, khi vua Brahmadatta trị vì tại Ba-la-nại, Bồ-tát được sinh làm con trai của một đại danh gia Bà-la-môn có tài sản đến tám trăm triệu đồng tiền. Gia đình đặt tên ngài là Mahà-Kancana hay Đại chúa tể Hoàng kim. Vào lúc ngài mới biết đi chập chững, một bé trai khác lại sinh ra đời trong nhà vị Bà-la-môn ấy và được đặt tên là Upa-kancana hay Tiểu chúa tể Hoàng kim. Cứ như vậy, bảy nam nhi liên tiếp ra đời và cuối cùng là một quý nữ, được đặt tên là Kancana-devi hay Công nương Hoàng kim.
 
 Khi Mahà-Kancana lớn lên, ngài đi học tập tại Takkasilà đầy đủ mọi môn học thuật rồi ngài trở về nhà. Lúc ấy, song thân ngài muốn lập cho ngài một gia thất riêng. Hai vị bảo:
 
@@ -1085,7 +1085,7 @@ Và Bồ-tát cũng nói:
 
 Vị ấy, sau khi thề nguyện xong, liền ngồi xuống.
 
-Người em thứ ba đứng lên đảnh lễ bậc Ðại Sĩ và ngâm vần kệ thứ hai để thanh minh cho mình:
+Người em thứ ba đứng lên đảnh lễ bậc Đại Sĩ và ngâm vần kệ thứ hai để thanh minh cho mình:
 
 *2. Mong nó nhiều con, lắm áo quần,\
 Vòng hoa tay khoác, ngát chiên-đàn,\
@@ -1153,7 +1153,7 @@ Thần cây:
 *11. Mong nó bảo tồn viện Ka-jan,\
 Trùng tu quang cảnh đã tiêu tàn,\
 Hàng ngày làm cửa song nhà mới,\
-Kẻ trộm phần ngài, hỡi Ðại nhân!*
+Kẻ trộm phần ngài, hỡi Đại nhân!*
 
 Con Voi:
 
@@ -1388,7 +1388,7 @@ Hai vị ấy sau khi mạng chung ở cõi này lại ước mong được lê
 
 Song vị Thiên tử bảo:
 
-– Tâu Ðại vương, thế giới loài người đầy hận thù đáng kinh tởm, những người ở đó làm thiện sự và bố thí, cũng đều ước mong được lên thiên giới. Vậy thần xuống đó làm gì chứ?
+– Tâu Đại vương, thế giới loài người đầy hận thù đáng kinh tởm, những người ở đó làm thiện sự và bố thí, cũng đều ước mong được lên thiên giới. Vậy thần xuống đó làm gì chứ?
 
 – Thưa Tôn giả, ngài sẽ được hưởng trọn vẹn mọi lạc thú có thể hưởng được trong nhân giới; ngài sẽ ngự trong một cung điện làm toàn bằng bảo ngọc cao hai mươi lăm dặm. Xin ngài đồng ý cho.
 
@@ -1512,7 +1512,7 @@ Chính nàng ca ngợi đại danh nàng.*
 
 *17. Một hoàng nam chính thống cao sang,\
 Muôn vẻ vinh quang, trí vẹn toàn,\
-Ðại đế Vi-đề-ha chánh trực,\
+Đại đế Vi-đề-ha chánh trực,\
 Sắp ra đời đó chính con nàng.*
 
 Khi bà nghe những lời này, bà vô cùng hoan hỷ ngâm hai vần kệ để hỏi Thiên chủ:
@@ -1595,7 +1595,7 @@ Bấy giờ triều đình cử hành liên tiếp ba đại lễ cho Thái t�
 
 Sau bảy năm ấy, dân chúng bắt đầu càu nhàu than phiền và vua Suruci hỏi tại sao, họ đáp:
 
-– Tâu Ðại vương, trong lúc chúng hạ thần mãi vui chơi hội hè đình đám thì bảy năm đã trôi qua. Thế khi nào thì lễ hội này mới chấm dứt?
+– Tâu Đại vương, trong lúc chúng hạ thần mãi vui chơi hội hè đình đám thì bảy năm đã trôi qua. Thế khi nào thì lễ hội này mới chấm dứt?
 
 Vua đáp:
 
@@ -1617,7 +1617,7 @@ Sau đó Pandu Kanna chất dầu củi đốt lửa lên trước sân chầu 
 
 Khi Mahà-panàda thấy thế thì chàng hơi nhếch mép cười một chút thôi! Còn đám dân chúng đều cười rộ lên từng tràng dài, và không thể nào kềm chế chân tay được nữa, nên họ cứ lăn quay long lóc khắp cả sân rống. Thế là kết thúc hội hè! Phần còn lại:
 
-Ðại đế Pa-nà, chúa đại hùng
+Đại đế Pa-nà, chúa đại hùng
 
 Với cung bằng ngọc quý, vàng ròng…
 
@@ -1843,7 +1843,7 @@ Bằng cách ấy, bậc Ðạo Sư giải thích việc hành trì hạnh nguy�
 
 -ooOoo-
 
-### 491. Chuyện Ðại Khổng Tước (Tiền thân Mahà-Mora) {#491}
+### 491. Chuyện Đại Khổng Tước (Tiền thân Mahà-Mora) {#491}
 
 ***Bắt ta, bạn sẽ được ngàn vàng…,***
 
@@ -1907,7 +1907,7 @@ Nhà vua an ủi bà như vậy rồi đi ra ngoài ngồi xuống hỏi các t
 
 Nhà vua hỏi các Bà-la-môn. Họ đáp như vậy:
 
-– Tâu Ðại vương, theo những vần kệ nói về điềm lành của chúng thần, thì trong loài thủy tộc có cá rùa, cua, trong các loài thú rừng thì có hươu, nai, thiên nga, công, trĩ…các loài đó cùng loài người,đều có thể sinh ra với sắc vàng ánh.
+– Tâu Đại vương, theo những vần kệ nói về điềm lành của chúng thần, thì trong loài thủy tộc có cá rùa, cua, trong các loài thú rừng thì có hươu, nai, thiên nga, công, trĩ…các loài đó cùng loài người,đều có thể sinh ra với sắc vàng ánh.
 
 Sau đó nhà vua triệu tập tất cả thợ săn trong quốc độ lại và hỏi họ có bao giờ từng thấy con Công váng ánh chưa. Bọn họ đều trả lời không, trừ người thanh niên đã được cha mách bảo cề chuyện ông ta đã thấy. Gã đáp:
 
@@ -1944,7 +1944,7 @@ Bắt sống, xin đừng bắn bị thương,\
 Van bạn đem ta về chúa thượng,\
 Chắc ngài sẽ thưởng thật giàu sang.*
 
-Nghe vậy, người thợ săn suy nghĩ: “Ðại khổng tước này tưởng ta sắp bắn nó bằng mũi tên đây. Ta phải trấn an nó mới được”. Vì mục đích ấy, gã ngâm vần kệ thứ hai:
+Nghe vậy, người thợ săn suy nghĩ: “Đại khổng tước này tưởng ta sắp bắn nó bằng mũi tên đây. Ta phải trấn an nó mới được”. Vì mục đích ấy, gã ngâm vần kệ thứ hai:
 
 *2. Trên cung, ta chẳng ráp tên này\
 Ðể bắn chim, Công chúa, ở đây\
@@ -2048,7 +2048,7 @@ Mãi mãi xa lìa nghiệp thợ săn.*
 
 Sau khi thốt lên ý nguyện cao cả của mình, vị ấy suy nghĩ: “Ta vừa được giải thoát khỏi các dây trói buộc của ác dục; song ở nhà ta còn rất nhiều chim đang bị giam cầm, vậy làm thế nào ta giải thoát cho chúng đây?” Vì thế vị ấy hỏi bậc Ðạo Sư:
 
-– Tâu Khổng tước Ðại vương, ta còn giam cầm nhiều chim tại nhà, làm sao ta giải thoát cho chúng được?
+– Tâu Khổng tước Đại vương, ta còn giam cầm nhiều chim tại nhà, làm sao ta giải thoát cho chúng được?
 
 Lúc bấy giờ Bồ-tát là bậc toàn tri, có tri kiến tinh thông mọi đường lối và phương tiện hơn cả một vị Ðộc Giác Phật, nên ngài bảo:
 
@@ -2096,7 +2096,7 @@ Khi vừa bị bắt, giống Ta đây.*
 
 *Các vị ấy đáp:*
 
-*– Tâu Ðại vương, Tăng chúng có đại tài về thần chú. Hãy phái sứ giả đến hỏi ý kiến của Tăng chúng tại tinh xá.*
+*– Tâu Đại vương, Tăng chúng có đại tài về thần chú. Hãy phái sứ giả đến hỏi ý kiến của Tăng chúng tại tinh xá.*
 
 *Vua đồng ý việc này. Vì thế vua truyền quân hầu tới, bảo họ đi đến đó, ẩn mình ở nơi kín, để nghe lóm câu chuyện giữa Tăng chúng.*
 
@@ -2573,7 +2573,7 @@ Trong nỗi vua mừng tột độ, họ chắp tay cung kính vái chào và 
 
 *1. Việc lạ trên trần đã được xem\
 Làm cho dựng đứng tóc người lên:\
-Vì mời Ðại đế Vi-đề quốc,\
+Vì mời Đại đế Vi-đề quốc,\
 Phái xuống thiên xa tự cõi thiên.*
 
 Thiên sứ Màtali lái thiên xa xuống dần, trong lúc dân chúng chiêm bái với vòng hoa và hương liệu, vị thần này lái ba vòng kinh thành hướng về phía hữu. Sau đó vị ấy tiến đến cung môn, dừng xe lại và đứng yên trước cửa sổ phía tây, tỏ ý muốn đi lên. Lúc bấy giờ là ngày vua đích thân quan sát các bố thí đường, và đã ra lệnh cho đám cận thần phân chia ra sao. Khi xong việc, ngài phát nguyện ngày Trai giới, và cả ngày cứ trôi qua như vậy. Ngay lúc ấy, ngài đang ngồi trên một chiếc ngai lộng lẫy, hướng ra cửa sổ phía đông, với đám triều thần vây quanh, ngài thuyết giảng về lẽ chân chánh và công bình. Chính vào thời điểm này, Màtali đến mời đức vua lên ngự thiên xa, và khi đã xong xuôi, thần cùng ra đi với ngài.
@@ -2587,21 +2587,21 @@ Vị thần điều ngự ấy vừa mang\
 Lời truyền đến tận Vi-đề quốc\
 Ngay tại kinh thành triệu quốc vương:*
 
-3. “Xin tấu Ðại vương, bậc Thánh quân,\
+3. “Xin tấu Đại vương, bậc Thánh quân,\
 Ngự trên xa giá để theo thần,\
 In-dra Thiên chủ cùng Thiên chúng\
 Tam thập tam thiên giới lẫy lừng,\
 Chư vị giờ này đang hội họp\
 Và đồng mơ tưởng đến hiền nhân”.
 
-4. Ðại đế Sà-dhì ngước mắt lên,\
+4. Đại đế Sà-dhì ngước mắt lên,\
 Và liền ngự giá chiếc xe tiên,\
 Thần xa được cả ngàn thiên mã\
 Ðồng kéo ngài lên đến cõi thiên.
 
 5. Chư Thiên chiêm ngưỡng đấng anh quân,\
 Thượng khách lên chơi, vội đón mừng:\
-“Ðại đế!” đồng hô lời chúc tụng,\
+“Đại đế!” đồng hô lời chúc tụng,\
 “Thật là hạnh ngộ cuộc tao phùng!\
 Trên ngai vàng cạnh ngai Thiên chủ\
 An tọa xin mời đấng thánh nhân!”
@@ -2613,7 +2613,7 @@ Thỉnh ngài an tọa thật uy nghi:
 
 *7. “Giữa các đế vương ở cõi trần\
 Chào mừng Thánh thượng đến thiên cung,\
-Ðại vương an trú cùng Thiên chúng,\
+Đại vương an trú cùng Thiên chúng,\
 Ðược phỉ ước nguyền đúng lệnh ban,\
 Xin hưởng lạc thiên đường bất tận\
 Trên trời Ðao lợi, cảnh thiên đàng!”*
@@ -2632,11 +2632,11 @@ Làm ta sợ hãi, tấu Thiên hoàng?*
 Lúc ấy Thiên chủ Ðế Thích đáp lời ngài:
 
 *9. Ðời ngài chưa hết, chẳng lâm chung,\
-Ngài chẳng cuồng si, hỡi Ðại nhân,\
+Ngài chẳng cuồng si, hỡi Đại nhân,\
 Song thiện nghiệp ngài nay đã tận,\
 Giờ công đức trước hưởng xong phần.*
 
-*10. Song cứ ở đây, hỡi Ðại vương!\
+*10. Song cứ ở đây, hỡi Đại vương!\
 Bởi quyền tối thượng của ta ban:\
 Hưởng đi thiên lạc cùng Thiên chúng\
 Tam thập tam thiên giới trú an.*

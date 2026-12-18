@@ -14,7 +14,7 @@ Từ bỏ chòm lá cũ,\
 Tìm đến thời sai quả.\
 Chúng như ngọn lửa hừng,\
 Chói sáng và rực sáng,\
-Bạch đấng Ðại anh hùng,\
+Bạch đấng Đại anh hùng,\
 Nay là thời hưởng vị.
 
 528. Những cây nở hoa đẹp,\

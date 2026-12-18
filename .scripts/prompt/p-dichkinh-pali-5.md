@@ -72,6 +72,7 @@ Bạn là một nhà khảo cứu và dịch thuật Kinh tạng Nikāya theo ph
   - `‘Apāṇātipātaṁ nissāya pāṇātipāto pahātabbo’ti iti kho panetaṁ vuttaṁ, kiñcetaṁ paṭicca vuttaṁ?` -> `Sống dựa vào 'không giết hại', việc giết hại cần được *từ bỏ* (đoạn trừ / pahātabbo) - điều này được nói *dựa vào* (duyên / paṭicca) điều gì?`
   - `...iti yantaṁ vuttaṁ idametaṁ paṭicca vuttaṁ` -> `...điều đã được nói ấy là nói *dựa vào* điều này`.
   - `ajjhattameva cittaṁ saṇṭhapemi sannisādemi ekodiṁ karomi samādahāmi` -> `[ở bên trong] tâm trở nên ổn định, lắng đọng, *tâm hợp thành một* (nhất tâm / ekodiṁ) và đạt định`.
+  - `pathavīsaññaṁ paṭicca manasi karoti ekattaṁ` ->`Vị ấy lấy đất làm đối tượng (duyên đất tưởng/pathavīsaññaṁ paṭicca) để [đạt được sự] chú ý tập trung (manasi karoti) vào một điểm (sự hợp nhât/ekattaṁ)`
 
 ---
 
@@ -93,7 +94,7 @@ eg:
 - Quy tắc dịch Thể Thơ (Kệ):
   - Nhận diện qua ký hiệu blockquote `>`.
   - Không áp dụng quy tắc in nghiêng và mở ngoặc chú thích `(Từ cũ / Pāḷi)` trong thơ để giữ nhịp điệu mượt mà. Được phép linh hoạt dùng từ hiện đại hoặc Hán-Việt miễn là sát ý gốc.
-  - Dịch theo thể thơ Ngũ ngôn (5 chữ/dòng). Mỗi câu thơ Pāḷi dài (1 dòng đôi) thường được tách thành 2 dòng 5 chữ (1 khổ tiêu chuẩn gồm 4 dòng, mỗi dòng 5 chữ).
+  - Dịch theo thể thơ Ngũ ngôn (5 chữ/dòng). Có thể dịch 1 câu thơ Pāḷi dài thành 2 dòng Ngũ ngôn.
 
 - Eg kệ thơ:
 
@@ -195,7 +196,8 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | sukhā, dukkhā, adukkhamasukhā | cảm thọ dễ chịu, khó chịu, không dễ chịu không khó chịu | thọ lạc, khổ, bất lạc bất khổ | |
 | manoviññāṇa | nguồn thức từ ý nghĩ | ý thức | |
 | cakkhuviññāṇa | nguồn thức từ mắt | nhãn thức | |
-| mano | ý nghĩ | ý | |
+| mano | ý nghĩ | ý | manasi karoti = hướng ý nghĩ đến |
+| citta | tâm | tâm | |
 | indriya | căn | căn | mặc định indriya dịch là 'căn' (mạng căn; ưu căn; nam căn...); cho 5 giác quan dịch là 'giác quan' (eg: | cakkhundriya=giác quan mắt); cho tinh thần dịch là 'sức mạnh' eg (Saddhindriyaṁ=sức mạnh của niềm tin') |
 | manindriya | khả năng của ý nghĩ | ý căn | |
 | cakkhundriya | giác quan mắt | nhãn căn | |
@@ -205,7 +207,7 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | ākāsānañcāyatana | xứ Không Gian là Vô Tận | không vô biên xứ | |
 | viññāṇañcāyatana | xứ Nguồn thức Là Vô Tận | thức vô biên xứ | |
 | ākiñcaññāyatana | xứ Không Có Vật Gì | vô sở hữu xứ | |
-| nevasaññānāsaññāyatana | xứ Không Phải "có Suy nghĩ"; Cũng Không Phải "không có Suy nghĩ" | phi tưởng phi phi tưởng xứ | |
+| nevasaññānāsaññāyatana | xứ Không Phải "có tưởng"; Cũng Không Phải "không có tưởng" | phi tưởng phi phi tưởng xứ | |
 | saṅkhārā | hoạt động | hành | "thân hành, khẩu hành, ý hành = hoạt động của thân, khẩu, ý" |
 | saṅkhata | thứ hình thành từ điều kiện hợp lại | hữu vi | "saṅkhata-dhamma->những điều hình thành do điều kiện hợp lại"; sự sinh ra phụ thuộc vào điều kiện |
 | asaṅkhata | thứ hình thành không từ điều kiện hợp lại | vô vi | |
@@ -245,18 +247,22 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | pañca-khandhā | Năm Khối | ngũ uẩn |  |
 | rūpa-kkhandha | Khối Vật chất | sắc uẩn | |
 | vedanā-kkhandha | Khối Cảm thọ | thọ uẩn | |
-| saññā-kkhandha | Khối Suy nghĩ | tưởng uẩn | |
+| saññā-kkhandha | Khối Tưởng | tưởng uẩn | |
 | saṅkhāra-kkhandha | Khối Hoạt động | hành uẩn | |
 | viññāṇa-kkhandha | Khối Nguồn thức | thức uẩn | |
 | rūpupādānakkhandho | sự Bám giữ Khối Vật chất | sắc thủ uẩn | |
 | rūpa | vật chất | sắc | default |
 | rūpa | hình ảnh | sắc | liên quan đến thị giác |
 | vedanā | Cảm Thọ | thọ | sắc thái cảm nhận |
-| saññā | Suy nghĩ | tưởng | 'ālokasaññī->hình dung về ánh sáng';tưởng tượng, suy luận, kế hoạch; hình dung |
+| saññā | Tưởng| tưởng | mặc định dịch là 'tưởng' nếu không có khai báo; 'amanasikaritvā gāmasaññaṁ -> không suy nghĩ đến làng mạc (làng tưởng)' |
+| rūpasaññā | nhận biết về sắc | sắc tưởng | tương tự sắc, thanh, hương, vị, xúc |
+| dhammasaññā | nhận biết các điều | pháp tưởng |  |
+| kāmasaññā, byāpādasaññā, vihiṁsāsaññā | suy nghĩ về bản năng, suy nghĩ về ác ý, suy nghĩ về làm hại  | Dục tưởng, sân tưởng, hại tưởng | |
+| maraṇasaññā | nghĩ về cái chết | tử tưởng | |
 | saṅkappa | ý nghĩ | tư duy | |
 | nāma-rūpa | Danh–sắc | danh sắc | |
 | āyatana | trường | xứ | |
-| saḷāyatana | sáu Trường giao tiếp | lục nhập (lục xứ) | "Lục nội xứ->sáu trường bên trong" |
+| saḷāyatana | sáu Trường tiếp xúc | lục nhập (lục xứ) | "Lục nội xứ->sáu trường bên trong" |
 | phassa | Xúc | xúc | "paṭighasamphassa->xúc-qua va chạm vật lý"; "adhivacanasamphassa->xúc-qua khái niệm" |
 | paññatti | đặt tên | chế định | sự đặt tên, hình thành khái niệm |
 | taṇhā | khát khao | ái, tham ái, khát ái | khát |
@@ -284,6 +290,7 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | magga-sacca | Thánh đế về con đường đưa đến chấm dứt đau khổ | đạo đế | |
 | ariya aṭṭhaṅgika magga | Tám Bước Thiện | bát chánh đạo | |
 | dhamma | Điều; Điều luật; Giáo pháp; Quy luật | pháp | "pháp ác->Điều ác";"pháp của bực thánh->'Giáo pháp' của bậc thánh"; "ý với các pháp->trí não với mọi Điều"; "quán pháp trên pháp với lục nhập->quan sát các hiện tượng trên sáu trường"; "Điều luật khi nói về luật trong luật tạng"|
+| dhammaṁ | chân lý | pháp | |
 | dhammiyā kathāya | giảng về Giáo pháp | pháp thoại | |
 | adhammā | Điều sai; phi pháp | phi pháp | hoặc "những Điều sai" |
 | kusalākusalā dhammā | những điều thiện và không thiện | thiện và bất thiện pháp | |
@@ -306,8 +313,8 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | upekkhā-sambojjhaṅga | dấu hiệu Tâm quân bình | xả giác chi | |
 | pañca nīvaraṇāni | Năm điều làm mờ yếu tâm trí | ngũ triền cái | |
 | kāmacchanda | muốn thỏa mãn bản năng | dục tham | |
-| byāpāda | ác ý | sân | |
-| vihiṁsā | làm hại | hại | |
+| byāpāda | ác ý | sân | (trong ý) |
+| vihiṁsā | làm hại | hại | (trong hành động) |
 | thīna-middha | uể oải, buồn ngủ | hôn trầm, thụy miên | |
 | uddhacca-kukkucca | bồn chồn, hối hận | trạo cử, hối quá | |
 | vicikicchā | nghi ngờ | nghi | |
@@ -331,8 +338,8 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | dhammesu dhammānupassī | quan sát các hiện tượng (quán pháp trên pháp) | quán pháp trên pháp | |
 | vijānāti | nhận biết chi tiết; nhận biết | thức tri | Jānāti="biết, hay"; vi = "tách ra, phân biệt |
 | pajānāti | biết rõ | tuệ tri | phân biệt |
-| sañjānāti | nhận biết tổng quát; hiểu tổng hợp | tưởng tri | eg:"hiểu bề mặt về Đất" - khả năng tổng hợp |
-| abhijānāti | vượt lên sự hiểu; hiểu toàn bộ (về) | thắng tri | |
+| sañjānāti | biết | tưởng tri | eg:"hiểu bề mặt về Đất" - khả năng tổng hợp |
+| abhijānāti | hiểu biết | thắng tri | |
 | pariññāta | hiểu biết trọn vẹn (về); nhận biết trọn vẹn (về) | liễu tri | "hiểu biết toàn bộ đến sau khi liễu tri" |
 | sacchikātabba | trực tiếp chứng nghiệm | chứng ngộ | |
 | vedeti | trải nghiệm trực tiếp | thọ | (thiên về cảm nhận) |
@@ -342,7 +349,7 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | tathāgata | Người Đến Như Vậy | Như Lai | |
 | pathavīdhātu | tính đất | địa đại | nước: tính nước, lửa: tính lửa, gió: tính gió |
 | cattāro mahābhūtā | bốn đặc tính lớn | tứ đại | |
-| dhātu | loại; tính; đặc tính; thành phần | giới | "saṅkhata dhātu->loại hình thành do điều kiện hợp lại"; "asaṅkhata dhātu->loại hình thành không do điều kiện hợp lại"; "aṭṭhārasa dhātuyo->18 thành phần [của hệ thống nhận thức]" |
+| dhātu | loại; tính; đặc tính; thành phần | giới | "saṅkhata dhātu->loại hình thành do điều kiện hợp lại"; "asaṅkhata dhātu->loại hình thành không do điều kiện hợp lại"; "aṭṭhārasa dhātuyo->18 loại [của hệ thống nhận thức]" |
 | saṁvara | bảo vệ | thu thúc | "indriyasaṁvara->bảo vệ các giác quan"; "pātimokkhasaṁvara->được bảo vệ bởi giới luật Pātimokkha" |
 | ācāragocarasampanno | cách cư xử đúng đắn | oai nghi chánh hạnh | |
 | anumattesu vajjesu bhayadassāvī | thấy rõ sự nguy hiểm trong những lỗi nhỏ nhặt | kiến úy ư vi tế tội | |
@@ -384,8 +391,11 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | pārisuddhi | trong sạch | thanh tịnh | |
 | upekkhako satimā sukhavihārī | sống trong an lạc có sự Bình thản, có Niệm nhớ | xả niệm lạc trú | |
 
+
 </vocabulary-mapping>
 
+### Từ dịch đặc biệt:
+  
 # IV. VÍ DỤ MINH HỌA CHUẨN (FEW-SHOT EXAMPLE)
 
 Văn bản gốc:

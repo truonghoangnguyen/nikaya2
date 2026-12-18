@@ -192,7 +192,7 @@ Vần kệ này được cảm tác do Trí tuệ Tối thắng của đức Ph
 
 *Bậc Ðạo Sư đáp:*
 
-*– Thưa Ðại vương đừng sợ hãi: không có mối nguy gì xảy ra cho Ðại vương do các tiếng kêu ấy. Những âm thanh kinh hoàng khó phân biệt như thế không chỉ một mình Ðại vương nghe được, mà các đế vương ngày xưa cũng đã từng nghe những âm thanh tương tự và dự định theo lời khuyên của các Bà-la-môn dâng tế lễ bốn loại sinh vật, nhưng sau khi nghe các bậc hiền trí khuyên nhủ, các vua ấy đã thả tự do cho bầy súc vật được thâu góp để tế đàn và truyền đánh trống ra lệnh cấm mọi việc sát sinh.*
+*– Thưa Đại vương đừng sợ hãi: không có mối nguy gì xảy ra cho Đại vương do các tiếng kêu ấy. Những âm thanh kinh hoàng khó phân biệt như thế không chỉ một mình Đại vương nghe được, mà các đế vương ngày xưa cũng đã từng nghe những âm thanh tương tự và dự định theo lời khuyên của các Bà-la-môn dâng tế lễ bốn loại sinh vật, nhưng sau khi nghe các bậc hiền trí khuyên nhủ, các vua ấy đã thả tự do cho bầy súc vật được thâu góp để tế đàn và truyền đánh trống ra lệnh cấm mọi việc sát sinh.*
 
 *Rồi theo lời thỉnh cầu của vua, Ngài kể câu chuyện đời xưa*
 
@@ -206,7 +206,7 @@ Sau một thời gian, ngài trở về chốn cư trú của quần chúng đ�
 
 Vua rất kinh hãi khi nghe tám tiếng kêu trên, hôm sau liền tham vấn các Bà-la-môn. Họ đồng đáp:
 
-– Tâu Ðại vương, tai họa sắp xảy ra với Ðại vương, hãy cho phép chúng thần dâng lễ tế đàng ngoài hoàng cung.
+– Tâu Đại vương, tai họa sắp xảy ra với Đại vương, hãy cho phép chúng thần dâng lễ tế đàng ngoài hoàng cung.
 
 Rồi khi được vua cho phép họ làm điều sở thích, họ hoan hỷ đến và bắt đầu chuẩn bị tế đàn. Bầy giờ, một đệ tử trẻ tuổi của vị tế sư Bà-la-môn trưởng thượng rất thông thái đa văn, chàng thưa với thầy:
 
@@ -238,17 +238,17 @@ Này thanh niên Bà-la-môn, ta không biết vua nước này, vua cũng khôn
 
 Vị Bà-la-môn trẻ tuổi vội vàng đến cung đình, và khi được hỏi có việc gì, chàng bảo:
 
-– Tâu Ðại vương, có một vị khổ hạnh biết nguyên nhân các âm thanh mà Ðại vương đã nghe. Vị ấy đang ngồi trên vương tọa trong ngự viên và bảo vị ấy sẽ trình bày với Ðại vương nếu Ðại vương hỏi. Xin Ðại vương hãy làm như vậy.
+– Tâu Đại vương, có một vị khổ hạnh biết nguyên nhân các âm thanh mà Đại vương đã nghe. Vị ấy đang ngồi trên vương tọa trong ngự viên và bảo vị ấy sẽ trình bày với Đại vương nếu Đại vương hỏi. Xin Đại vương hãy làm như vậy.
 
 Vua vội vàng đến kính lễ vị khổ hạnh và sau khi ân cần chào nhau, vua ngồi xuống và hỏi:
 
 – Có thật Tôn giả biết nguyên nhân tám tiếng kêu mà trẫm đã nghe chăng?
 
-– Tâu Ðại vương, phải.
+– Tâu Đại vương, phải.
 
 – Vậy xin Tôn giả nói cho trẫm.
 
-– Tâu Ðại vương, không có gì nguy hiểm liên hệ đến các âm thanh kia. Trước hết, có một con Hạc trong ngự viên cũ của Ðại vương thiếu thức ăn nên đói lả gần chết và thốt tiếng kêu ấy.
+– Tâu Đại vương, không có gì nguy hiểm liên hệ đến các âm thanh kia. Trước hết, có một con Hạc trong ngự viên cũ của Đại vương thiếu thức ăn nên đói lả gần chết và thốt tiếng kêu ấy.
 
 Như thế, do tri kiến của ngài, ngài vừa nêu rõ ý nghĩa tiếng kêu của con Hạc, vừa ngâm vần kệ đầu:
 
@@ -261,7 +261,7 @@ Tổ tiên ta cũng sống thường trước kia.\
 Dẫu ăn ếch nhái bây giờ,\
 Chúng ta không thể xa bờ ao xưa.*
 
-– Tâu Ðại vương, đó là tiếng kêu của con Hạc trong cơn đói lả, nếu Ðại vương muốn nó khỏi đói, xin hãy ra lệnh dọn vườn sạch sẽ và đổ nước đầy ao.
+– Tâu Đại vương, đó là tiếng kêu của con Hạc trong cơn đói lả, nếu Đại vương muốn nó khỏi đói, xin hãy ra lệnh dọn vườn sạch sẽ và đổ nước đầy ao.
 
 Vua liền bảo một vị triều thần sai người làm việc này.
 
@@ -278,15 +278,15 @@ Rồi ngài hỏi vua về tên của người trưởng đám quản tượng 
 
 – Thưa Tôn giả, tên y là Bandhura.
 
-– Tâu Ðại vương, y chỉ có một mắt ư?
+– Tâu Đại vương, y chỉ có một mắt ư?
 
 – Thưa Tôn giả, phải.
 
-– Tâu Ðại vương, có một con Quạ làm tổ trên cổng chuồng voi, nó đẻ trứng tại đó và đúng kỳ hạn trứng đã nở thành chim non. Mỗi khi người quản tượng ra vào chuồng voi để chăm sóc voi, y hay lấy cái móc đập vào con Quạ và tổ chim non để phá tổ. Con Quạ trong lúc nguy khốn chỉ muốn mổ mắt y nên thốt ra tiếng kêu ấy. Nếu Ðại vương có thiện ý với nó, xin hãy truyền Bandhura vào chầu và cấm y phá tổ quạ.
+– Tâu Đại vương, có một con Quạ làm tổ trên cổng chuồng voi, nó đẻ trứng tại đó và đúng kỳ hạn trứng đã nở thành chim non. Mỗi khi người quản tượng ra vào chuồng voi để chăm sóc voi, y hay lấy cái móc đập vào con Quạ và tổ chim non để phá tổ. Con Quạ trong lúc nguy khốn chỉ muốn mổ mắt y nên thốt ra tiếng kêu ấy. Nếu Đại vương có thiện ý với nó, xin hãy truyền Bandhura vào chầu và cấm y phá tổ quạ.
 
 Vua truyền gọi Bandhura vào, khiển trách y và giao chuồng voi cho kẻ khác.
 
-– Tâu Ðại vương, trên nóc hoàng cung có một con Mọt gỗ, nó đã ăn hết gỗ sung tại đó và không thể ăn thứ gỗ cứng hơn. Vì thiếu thức ăn và không thể bò ra ngoài, nên nó thốt tiếng kêu thứ ba để than vãn. Ðại vương không cần sợ nó.
+– Tâu Đại vương, trên nóc hoàng cung có một con Mọt gỗ, nó đã ăn hết gỗ sung tại đó và không thể ăn thứ gỗ cứng hơn. Vì thiếu thức ăn và không thể bò ra ngoài, nên nó thốt tiếng kêu thứ ba để than vãn. Đại vương không cần sợ nó.
 
 Rồi nhờ tri kiến của ngài, ngài vừa nêu rõ ý nghĩa tiếng Mọt gỗ kêu vừa ngâm vần kệ thứ ba:
 
@@ -299,16 +299,16 @@ Còn thức ăn khác ở xa dưới mình!*
 
 Vua bảo một cung nhân tìm cách giải thoát con mọt.
 
-– Tâu Ðại vương, trong cung thất có con chim Sơn ca thuần dưỡng nào chăng?
+– Tâu Đại vương, trong cung thất có con chim Sơn ca thuần dưỡng nào chăng?
 
 – Thưa Tôn giả, có chứ.
 
-Tâu Ðại vương, con Sơn ca ấy héo mòn vì mong mỏi về rừng mỗi khi nó nhớ lại quãng đời cũ:
+Tâu Đại vương, con Sơn ca ấy héo mòn vì mong mỏi về rừng mỗi khi nó nhớ lại quãng đời cũ:
 
 *“Làm sao rời khỏi lồng này,\
 Làm sao trở lại rừng ấy thân tình?”*
 
-Vì thế nó thốt lên tiếng kêu thứ tư, xin Ðại vương chớ lo sợ việc ấy.
+Vì thế nó thốt lên tiếng kêu thứ tư, xin Đại vương chớ lo sợ việc ấy.
 
 Rồi ngài ngâm vần kệ thứ tư:
 
@@ -321,15 +321,15 @@ Rồi ta xây tổ của ta trên cành.*
 
 Ngâm kệ xong, ngài thêm:
 
-– Tâu Ðại vương, chim Sơn ca ấy đang mòn mỏi đợi chờ, xin Ðại vương thả nó ra.
+– Tâu Đại vương, chim Sơn ca ấy đang mòn mỏi đợi chờ, xin Đại vương thả nó ra.
 
 Vua nghe theo lời ngài.
 
-– Tâu Ðại vương, trong cung thất có con Nai thuần dưỡng nào chăng?
+– Tâu Đại vương, trong cung thất có con Nai thuần dưỡng nào chăng?
 
 – Thưa Tôn giả, có chứ.
 
-– Tâu Ðại vương, con Nai ấy là trưởng đoàn, nó nhớ nai cái và mòn mỏi vì nặng tình thương nai cái nên nó thốt tiếng kêu thứ năm. Ðại vương không nên sợ hãi chuyện ấy.
+– Tâu Đại vương, con Nai ấy là trưởng đoàn, nó nhớ nai cái và mòn mỏi vì nặng tình thương nai cái nên nó thốt tiếng kêu thứ năm. Đại vương không nên sợ hãi chuyện ấy.
 
 Rồi ngài ngâm vần kệ thứ năm:
 
@@ -340,13 +340,13 @@ Tiếng Nai:
 Uống dòng nước suối trong veo,\
 Dẫn đàn nai vẫn bước theo sau mình!*
 
-Bậc Ðại Sĩ làm cho con Nai được giải thoát và nói tiếp:
+Bậc Đại Sĩ làm cho con Nai được giải thoát và nói tiếp:
 
-– Tâu Ðại vương, có con Khỉ thuần dưỡng nào ở trong cung chăng?
+– Tâu Đại vương, có con Khỉ thuần dưỡng nào ở trong cung chăng?
 
 – Thưa Tôn giả, có chứ.
 
-Con Khỉ ấy là chúa đàn khi ở vùng Tuyết Sơn, nó thích thú bầu bạn với đám khỉ cái. Trước kia nó được một thợ săn tên Bharata đem về đây. Nay nó đang mòn mỏi mong ước trở về chốn cư ngụ xưa nên nó thốt tiếng kêu ấy. Xin Ðại vương đừng sợ chuyện này.
+Con Khỉ ấy là chúa đàn khi ở vùng Tuyết Sơn, nó thích thú bầu bạn với đám khỉ cái. Trước kia nó được một thợ săn tên Bharata đem về đây. Nay nó đang mòn mỏi mong ước trở về chốn cư ngụ xưa nên nó thốt tiếng kêu ấy. Xin Đại vương đừng sợ chuyện này.
 
 Rồi ngài ngâm vần kệ thứ sáu:
 
@@ -357,13 +357,13 @@ Với bao ước vọng thân mình nhiễm ô,\
 Bha-ta, lạp hộ bắt ta,\
 Ước mong phước phận lão gia tràn trề!*
 
-Bậc Ðại Sĩ bảo thả con Khỉ ra và tiếp tục nói:
+Bậc Đại Sĩ bảo thả con Khỉ ra và tiếp tục nói:
 
-– Tâu Ðại vương, có vị tiểu Thần nào giữ kho báu ở trong cung chăng?
+– Tâu Đại vương, có vị tiểu Thần nào giữ kho báu ở trong cung chăng?
 
 – Thưa Tôn giả, có chứ.
 
-– Tâu Ðại vương, vị ấy nhớ lại đời sống cũ với một nữ thần, vợ vị ấy, nên trong lúc đau khổ vì dục vọng đã thốt lên tiếng kêu thứ bảy. Một hôm vị ấy cùng vợ trèo lên đỉnh non cao. Hai vị lượm hoa và tô điểm cho nhau nhiều loại hoa đủ màu sắc hương vị đặc biệt, nên không hề lưu ý rằng mặt trời đang lặn và bóng đêm bao trùm trong khi họ leo xuống. Nữ thần bảo: “Này chàng, trời tối rồi, chàng hãy xuống cẩn thận kẻo ngã”. Và vừa nắm tay chồng, nàng vừa đưa chồng xuống. Chính vì nhớ lại các lời nói của vợ mà vị Thần này thốt tiếng kêu, Ðại vương không cần phải sợ chuyện ấy.
+– Tâu Đại vương, vị ấy nhớ lại đời sống cũ với một nữ thần, vợ vị ấy, nên trong lúc đau khổ vì dục vọng đã thốt lên tiếng kêu thứ bảy. Một hôm vị ấy cùng vợ trèo lên đỉnh non cao. Hai vị lượm hoa và tô điểm cho nhau nhiều loại hoa đủ màu sắc hương vị đặc biệt, nên không hề lưu ý rằng mặt trời đang lặn và bóng đêm bao trùm trong khi họ leo xuống. Nữ thần bảo: “Này chàng, trời tối rồi, chàng hãy xuống cẩn thận kẻo ngã”. Và vừa nắm tay chồng, nàng vừa đưa chồng xuống. Chính vì nhớ lại các lời nói của vợ mà vị Thần này thốt tiếng kêu, Đại vương không cần phải sợ chuyện ấy.
 
 Do tri kiến của ngài, ngài vừa giải thích trường hợp này một cách chính xác vừa ngâm vần kệ thứ bảy:
 
@@ -374,9 +374,9 @@ Trên non cao nọ tứ bề cô đơn,\
 “Xin chàng đừng ngã trượt chơn”,\
 Nàng khe khẽ nhắc bên sườn đá xưa.*
 
-Như vậy Bậc Ðại Sĩ giải thích tại sao vị Thần thốt tiếng kêu và ngài bảo thả vị ấy ra, rồi nói tiếp:
+Như vậy Bậc Đại Sĩ giải thích tại sao vị Thần thốt tiếng kêu và ngài bảo thả vị ấy ra, rồi nói tiếp:
 
-– Tâu Ðại vương, còn âm thanh thứ tám là tiếng reo cực lạc. Một vị Ðộc Giác Phật ở động Nandamùla biết rằng các hành (các điều kiện tái sinh) sắp đoạn tận đốc với vị ấy, liền đến nơi cư trú của quần chúng, và suy nghĩ: “Ta muốn chứng đắc Niết-bàn vô dư y trong ngự viên của Ba-la-nại. Quân hầu của vua sẽ chôn cất ta, làm lễ cúng dường và cung kính xá lợi của ta, nhờ vậy sẽ sinh lên cõi thiên”.
+– Tâu Đại vương, còn âm thanh thứ tám là tiếng reo cực lạc. Một vị Ðộc Giác Phật ở động Nandamùla biết rằng các hành (các điều kiện tái sinh) sắp đoạn tận đốc với vị ấy, liền đến nơi cư trú của quần chúng, và suy nghĩ: “Ta muốn chứng đắc Niết-bàn vô dư y trong ngự viên của Ba-la-nại. Quân hầu của vua sẽ chôn cất ta, làm lễ cúng dường và cung kính xá lợi của ta, nhờ vậy sẽ sinh lên cõi thiên”.
 
 Vị ấy dùng thần lực bay đến đây và ngay khi chạm mái hoàng cung, vị ấy liền buông xả gánh nặng sinh tử và ca khúc hoan lạc làm chói sáng lối vào cảnh giới Niết-bàn.
 
@@ -391,7 +391,7 @@ Sắp tàn cùng mọi khổ đau phàm trần.*
 
 Cùng với những lời cực lạc này, vị ấy đến ngự viên và đắc Niết-bàn vô dư y dưới gốc cây Sàla đang nở rộ hoa.
 
-Rồi Bậc Ðại Sĩ đưa vua đến nơi vị Ðộc Giác Phật đắc Niết-bàn và chỉ cho vua phần nhục thân của Ngài. Thấy vậy, vua cùng đoàn quân đông đảo đem hương hoa đến cung kính làm lễ cúng dường.
+Rồi Bậc Đại Sĩ đưa vua đến nơi vị Ðộc Giác Phật đắc Niết-bàn và chỉ cho vua phần nhục thân của Ngài. Thấy vậy, vua cùng đoàn quân đông đảo đem hương hoa đến cung kính làm lễ cúng dường.
 
 Theo lời khuyên của Bồ-tát, vua đình chỉ việc tế đàn, cho mọi sinh vật được sống, truyền rao trống lệnh khắp kinh thành cấm sát sinh, cử hành đại lễ suốt bảy ngày, rồi làm lễ hỏa táng thân vị Ðộc Giác Phật rất trọng thể trên hỏa đài chất đầy hương liệu và xây tháp ở ngã tư đường.
 
@@ -401,7 +401,7 @@ Bồ-tát thuyết giảng Chánh pháp cho vua và khuyên nhủ vua tinh cần
 
 *Sau Pháp thoại, bậc Ðạo Sư bảo:*
 
-*– Thưa Ðại vương, không có gì nguy hiểm cho Ðại vương do các tiếng kêu ấy, vậy hãy đình chỉ tếđàn và ban sự sống cho các sinh vật này.*
+*– Thưa Đại vương, không có gì nguy hiểm cho Đại vương do các tiếng kêu ấy, vậy hãy đình chỉ tếđàn và ban sự sống cho các sinh vật này.*
 
 *Rồi vua bảo truyền trống lệnh đi khắp kinh thành tha mạng các súc vật.*
 
@@ -594,13 +594,13 @@ Một năm sau nữa, y lại đến và năm thứ ba, y đem vợ con đến. 
 
 – Này Sumangala, tại sao ngươi giết vị Ðộc Giác Phật là người mà ta đang cúng dường để tạo công đức?
 
-– Tâu Ðại vương, tiểu thần không cố ý giết Ngài, nhưng chỉ vì duyên cớ này mà tiểu thần phạm tội.
+– Tâu Đại vương, tiểu thần không cố ý giết Ngài, nhưng chỉ vì duyên cớ này mà tiểu thần phạm tội.
 
 Rồi y kể lại chuyện cũ. Vua bảo y đừng sợ, và vừa trấn an y vừa cho y giữ chức ngự viên như cũ.
 
 Sau đó triều thần hỏi:
 
-– Tâu Ðại vương, tại sao Ðại vương không trả lời khi nghe những lời ca ngợi Sumangala hai lần trước và lần thứ ba nghe chuyện, Ðại vương lại truyền y vào chầu và tha thứ cho y?
+– Tâu Đại vương, tại sao Đại vương không trả lời khi nghe những lời ca ngợi Sumangala hai lần trước và lần thứ ba nghe chuyện, Đại vương lại truyền y vào chầu và tha thứ cho y?
 
 Vua phán:
 
@@ -640,11 +640,11 @@ Từ tâm thúc đẩy phạt công bằng.*
 
 Như vậy vua đã nêu rõ mọi đức tính của mình qua sáu vần kệ, tất cả triều thần đều hoan hỷ và tán thán các công hạnh vua qua lời tung hô:
 
-– Các pháp thực hành đức hạnh ưu thắng như vậy thật xứng với Ðại vương!
+– Các pháp thực hành đức hạnh ưu thắng như vậy thật xứng với Đại vương!
 
 Sau khi cả triều đình tán thán xong, Sumangala cung kính đảnh lễ vua và sau đó ngâm ba vần kệ ca ngợi ngài:
 
-*7. Uy lực vinh quang của Ðại vương,\
+*7. Uy lực vinh quang của Đại vương,\
 Ðừng bao giờ bỏ đạo luân thường,\
 Thoát ly sân hận và kinh hãi,\
 Trị nước trăm năm mãi lạc an.*
@@ -782,33 +782,33 @@ Thúc tôi vội vã làm xong mọi phần.*
 
 Vua hỏi y có việc gì. Y đáp:
 
-– Tâu Ðại vương, hạ thần sống gần cổng Nam với một người vợ nghèo. Vợ thần tỏ ý muốn chúng thần cùng vui chơi lễ hội nên hỏi thử thần có gì trong tay không. Thần bảo thần có tiền của chôn dấu trong bức tường cạnh cổng Bắc. Vợ thần bảo thần đi lầy tiền về để vui chơi . Những lời nói của vợ thần không rời tâm hồn thần và trong khi thần suy nghĩ mãi về chúng, tham dục cứ đốt cháy lòng thần. Công việc của thần là thế đấy.
+– Tâu Đại vương, hạ thần sống gần cổng Nam với một người vợ nghèo. Vợ thần tỏ ý muốn chúng thần cùng vui chơi lễ hội nên hỏi thử thần có gì trong tay không. Thần bảo thần có tiền của chôn dấu trong bức tường cạnh cổng Bắc. Vợ thần bảo thần đi lầy tiền về để vui chơi . Những lời nói của vợ thần không rời tâm hồn thần và trong khi thần suy nghĩ mãi về chúng, tham dục cứ đốt cháy lòng thần. Công việc của thần là thế đấy.
 
 – Vậy điều gì khiến ngươi thích thú nhiều đến độ ngươi xem thường nắng gió và vừa đi vừa hát?
 
-– Tâu Ðại vương, thần hát vì nghĩ rằng khi tìm được của chôn dấu, thần sẽ vui chơi thích thú với vợ.
+– Tâu Đại vương, thần hát vì nghĩ rằng khi tìm được của chôn dấu, thần sẽ vui chơi thích thú với vợ.
 
 – Này thiện nam, thế của ngươi chôn dấu bên cổng Bắc được một trăm ngàn đồng tiền chăng?
 
-– Tâu Ðại vương, không phải.
+– Tâu Đại vương, không phải.
 
 Sau đó vua hỏi liên tiếp có phải năm mươi ngàn, bốn mươi, ba mươi, hai mươi, mười, năm, bốn ba, hai, một đồng tiền, nửa đồng tiền, bốn xu, ba xu, hai xu, một xu. Chàng trai đều đáp: “Không” trước các câu hỏi trên và nói:
 
-– Chỉ nửa xu. Quả thực, tâu Ðại vương, đó là tất cả gia sản của thần. Nhưng thần đang hy vọng tìm ra nó rồi đi vui chơi với vợ, và trong niềm ước vọng thích thú kia, nắng gió không làm thần khó chịu.
+– Chỉ nửa xu. Quả thực, tâu Đại vương, đó là tất cả gia sản của thần. Nhưng thần đang hy vọng tìm ra nó rồi đi vui chơi với vợ, và trong niềm ước vọng thích thú kia, nắng gió không làm thần khó chịu.
 
 Vua bảo:
 
 – Này thiện nam, thôi đừng đi đến đó dưới nắng gắt này nữa. Ta sẽ cho ngươi nửa xu.
 
-– Tâu Ðại vương, thần sẽ nhận lời hứa của Ðại vương và lấy tiền, nhưng thần sẽ không bỏ nửa xu kia đâu. Thần không bỏ việc đi đến đó đem nó về đâu.
+– Tâu Đại vương, thần sẽ nhận lời hứa của Đại vương và lấy tiền, nhưng thần sẽ không bỏ nửa xu kia đâu. Thần không bỏ việc đi đến đó đem nó về đâu.
 
 – Này thiện nam, hãy ở lại đây. Trẫm sẽ cho ngươi một xu, hai xu.
 
 Rồi cứ đề nghị thêm nữa, vua tiếp tục nói mười triệu, một ngàn triệu, vô số vàng bạc, nếu chàng trai chịu ở lại. Nhưng y vẫn đáp:
 
-– Tâu Ðại vương, thần sẽ nhận tiền của, nhưng thần vẫn đi kiếm nửa xu kia!
+– Tâu Đại vương, thần sẽ nhận tiền của, nhưng thần vẫn đi kiếm nửa xu kia!
 
-Sau đó y được chiêu dụ bằng những lời vua hứa ban chức thủ kho, và nhiều chức vụ khác nữa, và cả chức vị phó vương. Cuối cùng y được đề nghị chia nửa vương quốc nếu y chịu ở lại. Khi ấy y mới chấp thuận! Vua bảo các Ðại thần:
+Sau đó y được chiêu dụ bằng những lời vua hứa ban chức thủ kho, và nhiều chức vụ khác nữa, và cả chức vị phó vương. Cuối cùng y được đề nghị chia nửa vương quốc nếu y chịu ở lại. Khi ấy y mới chấp thuận! Vua bảo các Đại thần:
 
 – Này các khanh, hãy đưa hiền hữu của trẫm đi cạo râu, tắm rửa và trang điểm rồi đem người trở lại đây.
 
@@ -820,17 +820,17 @@ Vì thế Vua Nửa Xu rút kiếm ra, nhưng khi nghĩ đến việc đâm vua
 
 Lần thứ hai, rồi lần thứ ba, ý tưởng lại khởi lên. Cảm thấy tư tưởng này khởi lên mãi sẽ đưa mìnhđến cái ác nghiệp, vua Nửa Xu vứt kiếm xuống đất và thức vua kia dậy, vừa nói vừa quỳ xuống chân ngài:
 
-– Tâu Ðại vương, xin hãy tha tội cho tôi.
+– Tâu Đại vương, xin hãy tha tội cho tôi.
 
 – Này Hiền hữu, bạn có làm gì sai trái với ta đâu.
 
-– Tâu Ðại vương, tôi đã làm một việc như vậy.
+– Tâu Đại vương, tôi đã làm một việc như vậy.
 
 – Này Hiền hữu, thế thì ta tha thứ cho bạn. Nếu như bạn muốn thì cứ làm vua một mình và ta sẽ làm phó vương phụng sự bạn.
 
 Vua Nửa Xu đáp:
 
-– Tâu Ðại vương, tôi không cần vương quốc, tham vọng ấy sẽ khiến tôi tái sinh vào cõi dữ. Quốc độ này của Ðại vương, xin nhận lấy nó, tôi muốn trở thành người khổ hạnh. Tôi đã lấy gốc rễ của dục tham, nó phát xuất từ ước vọng của con người. Vậy từ nay tôi không còn ước vọng như thế nữa.
+– Tâu Đại vương, tôi không cần vương quốc, tham vọng ấy sẽ khiến tôi tái sinh vào cõi dữ. Quốc độ này của Đại vương, xin nhận lấy nó, tôi muốn trở thành người khổ hạnh. Tôi đã lấy gốc rễ của dục tham, nó phát xuất từ ước vọng của con người. Vậy từ nay tôi không còn ước vọng như thế nữa.
 
 Rồi ông ngâm vần kệ thứ tư trong niềm hoan lạc:
 
@@ -869,11 +869,11 @@ Hôm sau, khi y tỉa râu vua, y cầm cái nhíp trước. Vua hỏi:
 
 – Gangamàla, đây là kiểu mới của ngươi ư?
 
-– Tâu Ðại vương, phải – y đáp – thợ hớt tóc thường có kiểu mới.
+– Tâu Đại vương, phải – y đáp – thợ hớt tóc thường có kiểu mới.
 
 Rồi y kẹp tóc vua với cái nhíp trước và dùng dao cạo sau. Vua liền ban cho y một điều ước.
 
-– Tâu Ðại vương, thần không muốn gì cả. Xin Ðại vương cho thần biết ý nghĩ khúc ca ấy.
+– Tâu Đại vương, thần không muốn gì cả. Xin Đại vương cho thần biết ý nghĩ khúc ca ấy.
 
 Vua hổ thẹn khi phải nói đến nghề nghiệp của mình trong thuở hàn vi đời trước, liền bảo:
 
@@ -958,7 +958,7 @@ Thời ấy vị tế sư hoàng gia tên là Kapila. Em trai của vị Bà-la-
 
 Khi vua cha băng hà, vương tử lên ngôi song không thể đưa Kapila ra khỏi chức vụ tế sư hoàng gia được, và khi tế sư Kapila đến chầu vua, vua vẫn bày tỏ nhiều đặc ân đối với vị ấy. Vị Bà-la-môn ấy quan sát điều này và nhận xét rằng một vị vua thường trị nước hoàn hảo nhất cùng với các quần thần đồng tuổi tác, còn chính ông có thể xin cáo quan về làm ẩn sĩ, nên đã trình:
 
-– Tâu Ðại vương, nay lão thần đã già cả, lão thần có một con trai ở nhà, xin Ðại vương phong cho nó làm tế sư hoàng gia và lão thần sẽ trở thành ẩn sĩ.
+– Tâu Đại vương, nay lão thần đã già cả, lão thần có một con trai ở nhà, xin Đại vương phong cho nó làm tế sư hoàng gia và lão thần sẽ trở thành ẩn sĩ.
 
 Ông được vua chấp thuận phong con trai mình làm tế sư hoàng gia, sau đó ông đến ngự viên sống đời ẩn sĩ, đạt được các Thắng trí và ở gần con trai.
 
@@ -966,7 +966,7 @@ Còn Koralambaka cảm thấy căm hận anh mình vì ông đã không trao ch
 
 – Này Koralambaka, Hiền hữu không làm tế sư hoàng gia ư?
 
-– Tâu Ðại vương không, huynh trưởng của thần xếp đặt việc ấy.
+– Tâu Đại vương không, huynh trưởng của thần xếp đặt việc ấy.
 
 – Thế lệnh huynh chẳng trở thành ẩn sĩ rồi sao?
 
@@ -974,19 +974,19 @@ Còn Koralambaka cảm thấy căm hận anh mình vì ông đã không trao ch
 
 – Thế thì hiền hữu hãy lo sắp xếp việc ấy.
 
-– Tâu Ðại vương, thần không thể đặt gia huynh qua một bên rồi nhận lấy chức vụ do cha truyền con nối ấy.
+– Tâu Đại vương, thần không thể đặt gia huynh qua một bên rồi nhận lấy chức vụ do cha truyền con nối ấy.
 
 – Nếu vậy, ta sẽ làm hiền hữu thành vị trưởng tế sư và vị kia làm phụ tá cho hiền hữu.
 
-– Tâu Ðại vương, bằng cách nào?
+– Tâu Đại vương, bằng cách nào?
 
 – Bằng cách nói dối.
 
-– Tâu Ðại vương, thế Ðại vương không biết gia huynh là pháp thuật sư cao cường có đại thần lực ư? Gia huynh sẽ dùng huyễn thuật đánh lừa Ðại vương, làm cho bốn vị Thiên thần biến mất, rồi làm cho một mùi hôi thối xông ra từ thân thể và miệng Ðại vương, lại làm cho Ðại vương rơi từ trời xuống đất và Ðại vương sẽ bị quả đất nuốt sống, vì thế Ðại vương không thể hành động theo lời nói dối kia được đâu.
+– Tâu Đại vương, thế Đại vương không biết gia huynh là pháp thuật sư cao cường có đại thần lực ư? Gia huynh sẽ dùng huyễn thuật đánh lừa Đại vương, làm cho bốn vị Thiên thần biến mất, rồi làm cho một mùi hôi thối xông ra từ thân thể và miệng Đại vương, lại làm cho Đại vương rơi từ trời xuống đất và Đại vương sẽ bị quả đất nuốt sống, vì thế Đại vương không thể hành động theo lời nói dối kia được đâu.
 
 – Ðừng lo gì, ta sẽ sắp xếp việc này.
 
-– Tâu Ðại vương, khi nào Ðại vương thực hiện điều này?
+– Tâu Đại vương, khi nào Đại vương thực hiện điều này?
 
 – Vào thứ bảy kể từ đây.
 
@@ -1009,24 +1009,24 @@ Vào ngày thứ bảy, một đám đông tụ tập trong sân chầu ngồi 
 
 Vị ẫn sĩ bay qua không gian, trải tọa cụ bằng da trước mặt vua, ngồi trên đó giữa không gian và hỏi:
 
-– Tâu Ðại vương, có thật là Ðại vương muốn nói dối làm người em thứ thành anh trưởng và giao chức vụ cho người ấy?
+– Tâu Đại vương, có thật là Đại vương muốn nói dối làm người em thứ thành anh trưởng và giao chức vụ cho người ấy?
 
 – Thưa Tôn sư, trẫm đã làm như vậy.
 
 Sau đó, vị ẩn sĩ khuyến giáo vua:
 
-– Tâu Ðại vương, lời nói dối là một cách phá hoại tàn khốc các đức tính tốt đẹp, nó tạo tái sinh vào bốn ác đạo, một vị vua nói dối sẽ tiêu diệt công lý, và vì phá hủy công lý, chính vua ấy cũng bị tiêu diệt.
+– Tâu Đại vương, lời nói dối là một cách phá hoại tàn khốc các đức tính tốt đẹp, nó tạo tái sinh vào bốn ác đạo, một vị vua nói dối sẽ tiêu diệt công lý, và vì phá hủy công lý, chính vua ấy cũng bị tiêu diệt.
 
 Rồi ngài ngâm vần kệ đầu:
 
 *1. Công lý tổn thương gây hiểm họa,\
 Sẽ đền bù với giá tai ương,\
 Vậy đừng làm tổn thương công lý,\
-Sợ hiểm nguy ào đến Ðại vương.*
+Sợ hiểm nguy ào đến Đại vương.*
 
 Ngài lại khuyến giáo vua nhiều hơn nữa:
 
-– Tâu Ðại vương, nếu Ðại vương nói dối, bốn pháp thần thông sẽ biến mất.
+– Tâu Đại vương, nếu Đại vương nói dối, bốn pháp thần thông sẽ biến mất.
 
 Rồi Ngài ngâm vần kệ thứ hai:
 
@@ -1037,7 +1037,7 @@ Bất cứ kẻ nào đáp dối gian.*
 
 Nghe vầy, vua lo sợ nhìn Korakalambaka. Vị ấy bảo:
 
-– Tâu Ðại vương đừng sợ, thần đã chẳng tâu Ðại vương như vậy từ đầu sao?
+– Tâu Đại vương đừng sợ, thần đã chẳng tâu Đại vương như vậy từ đầu sao?
 
 Và tiếp theo những lời lẽ tương tự như vây. Mặc dù đã nghe Kapila nói như vậy, vua vẫn tuyên bố câu xác định:
 
@@ -1047,28 +1047,28 @@ Ngay lúc vua vừa thốt ra lời nói dối này, bốn Thiên thần bảo c
 
 Miệng vua bốc mùi thối như trứng hư vỡ tung tóe và thân thể vua như ống cống mở nắp. Rồi từ trên không rớt xuống, vua đứng trên đất, như thế cả bốn thần lực đều biến mất. Vị tế sư bảo:
 
-– Tâu Ðại vương, đừng sợ, nếu Ðại vương nói thật, thần sẽ phục hồi mọi sự cho Ðại vương.
+– Tâu Đại vương, đừng sợ, nếu Đại vương nói thật, thần sẽ phục hồi mọi sự cho Đại vương.
 
 Rồi ngài ngâm vần kệ thứ ba:
 
 *3. Lời thật cùng bao pháp thuật thần,\
-Ðại vương hồi phục được toàn phần,\
+Đại vương hồi phục được toàn phần,\
 Còn lời nói dối giam ngài mãi\
 Tại đất Ce-ti, đến tận cùng.*
 
 Ngài lại nói:
 
-– Tâu Ðại vương, hãy xem: Bốn thần lực của Ðại vương biến mất vì nói dối lần đầu, xin Ðại vương suy xét lại, vì bây giờ vẫn còn có thể phục hồi chúng.
+– Tâu Đại vương, hãy xem: Bốn thần lực của Đại vương biến mất vì nói dối lần đầu, xin Đại vương suy xét lại, vì bây giờ vẫn còn có thể phục hồi chúng.
 
 Nhưng vua đáp:
 
-– Ðại sư muốn đánh lừa trẫm về việc này.
+– Đại sư muốn đánh lừa trẫm về việc này.
 
 Vừa nói dối lần thứ hai như vậy, vua liền bị lún ngay xuống đất đến mắt cá chân.
 
 Vị Bà-la-môn một lần nữa lại nói:
 
-– Xin Ðại vương hãy suy nghĩ kỹ.
+– Xin Đại vương hãy suy nghĩ kỹ.
 
 Rồi Ngài ngâm vần kệ thứ tư:
 
@@ -1079,12 +1079,12 @@ Khi người nào cố tình gian dối,\
 
 Rồi ngài lài nói thêm một lần nữa:
 
-– Do Ðại vương nói dối, Ðại vương bị lún vào mặt đất đến tận mắt cá chân, vậy xin đại vương suy xét kỹ.
+– Do Đại vương nói dối, Đại vương bị lún vào mặt đất đến tận mắt cá chân, vậy xin đại vương suy xét kỹ.
 
 Rồi Ngài ngâm vần kệ thứ năm:
 
 *5. Lời thật cùng bao Pháp thuật thần,\
-Ðại vương hồi phục được toàn phần,\
+Đại vương hồi phục được toàn phần,\
 Còn lời nói dối chôn ngài xuống\
 Tại đất Ce-ti mãi tới cùng.*
 
@@ -1094,17 +1094,17 @@ Nhưng lần thứ ba, vua nói:
 
 Vừa nói lời dối trá này, vua lại bị lún dần vào mặt đất đến tận đầu gối. Một lần nữa, vị Bà-la-môn nói:
 
-– Xin Ðại vương suy xét lại.
+– Xin Đại vương suy xét lại.
 
 Rồi Ngài ngâm vần kệ:
 
-*6. Người lưỡng thiệt này, hỡi Ðại vương,\
+*6. Người lưỡng thiệt này, hỡi Đại vương,\
 Cũng như con rắn lắm mưu gian,\
 Người nào vẫn cố tình lừa dối\
 Ðối đáp những lời chẳng thật chân.*
 
 *7. Lời thật cũng bao pháp thuật thần,\
-Ðại vương hồi phục đươc toàn phần,\
+Đại vương hồi phục đươc toàn phần,\
 Còn lời nói dối chôn ngài xuống\
 Tại đất Ce-ti mãi chẳng ngừng.*
 
@@ -1118,17 +1118,17 @@ Vua chẳng quan tâm đến lời ngài, vẫn lặp lại lời nói dối l�
 
 Vừa thốt lời này, vua bị chìm ngập đến tận hông. Vị Bà-la-môn lại bảo:
 
-– Xin Ðại vương hãy suy nghĩ kỹ.
+– Xin Đại vương hãy suy nghĩ kỹ.
 
 Rồi Ngài ngâm vần kệ:
 
-*8. Kẻ ấy như con cá, Ðại vương,\
+*8. Kẻ ấy như con cá, Đại vương,\
 Sẽ không có lưỡi ở trong mồm,\
 Người nào vẫn cố tình gian dối,\
 Ðối đáp những lời lẽ vọng ngôn.*
 
 *9. Lời thật cùng bao pháp thuật thần,\
-Ðại vương hồi phục được toàn phần,\
+Đại vương hồi phục được toàn phần,\
 Còn lời nói dối chôn ngài xuống\
 Tại đất Ce-ti mãi chẳng ngừng.*
 
@@ -1140,7 +1140,7 @@ Kẻ nào vẫn cố tình gian dối\
 Ðối đáp vọng ngôn ở giữa đời.*
 
 *11. Lời thật cùng bao pháp thuật thần,\
-Ðại vương hồi phục được toàn phần,\
+Đại vương hồi phục được toàn phần,\
 Còn lời nói dối chôn ngài xuống\
 Tại đất Ce-ti mãi chẳng ngừng.*
 
@@ -1152,7 +1152,7 @@ Người vẫn cố tình ưa nói dối,\
 Ðáp lời hỏi với dạ gian tà.*
 
 *13. Lời thật cùng bao pháp thuật thần,\
-Ðại vương hồi phục được toàn phần,\
+Đại vương hồi phục được toàn phần,\
 Còn lời nói dối chôn ngài xuống\
 Tại đất Ce-ti mãi chẳng ngừng.*
 
@@ -1222,7 +1222,7 @@ Cả năm vương tử đều ra đi, theo các dấu hiệu kia dựng kinh đ�
 
 *Bậc Ðạo Sư kể chuyện này trong lúc trú tại Kỳ Viên về sự quyến rủ của người vợ cũ đối với một Tỷ-kheo.*
 
-*Chuyện kể rằng một thiện gia nam tử ở Sàvatthi (Xá-vệ) nghe giáo pháp của bậc Ðạo Sư và nghĩ rằng thật khó cho một người tại gia có thể sống đời Phạm hạnh hoàn toàn đầy đủ và thanh tịnh, nên ông quyết định xuất gia tu hành theo giáo lý cứu độ để diệt tận khổ ưu. Vì thế ông để lại tài sản, nhà cửa cho vợ con, và thỉnh cầu bậc Ðại Sư truyền giới xuất gia cho mình. Bậc Ðạo Sư chấp thuận. Vì ông chỉ là Sa-di trẻ tuổi lúc khất thực cùng các vị giáo thọ, sư trưởng và Tăng chúng lại đông, nên ông không có được ghế ngồi trong nhà cư sĩ hoặc trong trai đường, mà chỉ có một ghế thấp nhỏ hoặc ngồi ở dãy ghế dài cuối chỗ các Sa-di.*
+*Chuyện kể rằng một thiện gia nam tử ở Sàvatthi (Xá-vệ) nghe giáo pháp của bậc Ðạo Sư và nghĩ rằng thật khó cho một người tại gia có thể sống đời Phạm hạnh hoàn toàn đầy đủ và thanh tịnh, nên ông quyết định xuất gia tu hành theo giáo lý cứu độ để diệt tận khổ ưu. Vì thế ông để lại tài sản, nhà cửa cho vợ con, và thỉnh cầu bậc Đại Sư truyền giới xuất gia cho mình. Bậc Ðạo Sư chấp thuận. Vì ông chỉ là Sa-di trẻ tuổi lúc khất thực cùng các vị giáo thọ, sư trưởng và Tăng chúng lại đông, nên ông không có được ghế ngồi trong nhà cư sĩ hoặc trong trai đường, mà chỉ có một ghế thấp nhỏ hoặc ngồi ở dãy ghế dài cuối chỗ các Sa-di.*
 
 *Thức ăn chỉ được múc vội vã cho ông bằng cái muỗng lớn: ông nhận món cháo tấm, các món cứng thì hôi hám hoặc hư nát, hoặc các cọng rau đã khô héo, cháy sém và phần ăn này không đủ nuôi sống ông.*
 
@@ -1288,7 +1288,7 @@ Vị khổ hạnh Nàrada thấy một nàng kỹ nữ, đâm ra si tình, mấ
 
 Nàrada giả dối bảo vị ấy đi về:
 
-– Ðại huynh chỉ nói chuyện không đâu, toàn là hư vọng, hão huyền.
+– Đại huynh chỉ nói chuyện không đâu, toàn là hư vọng, hão huyền.
 
 Nhưng vị kia từ chối ra đi và còn đem theo ba vị Sàlissara, Mendissara và Pabbatissara đến đó nữa. Nàrada lại bảo tất cả ra về theo cách trên.
 
@@ -1320,7 +1320,7 @@ Nàrada đáp:
 
 – Bạch Tôn sư, khổ đau này thật khó chịu đựng. Con không thể kham nhẫn nó được.
 
-Bậc Ðại sĩ bảo:
+Bậc Đại sĩ bảo:
 
 – Này Nàrada, khi khổ đau đến cần phải chịu đựng.
 
@@ -1382,7 +1382,7 @@ Cũng như chàng kia, theo thời gian, vua nước Sìvi, mệnh danh là Sìv
 
 – Ðể ăn thịt nai.
 
-– Tâu Ðại vương, tôi đã trở thành con ma trên đất vì tôi đã đến đây với mục đích ấy.
+– Tâu Đại vương, tôi đã trở thành con ma trên đất vì tôi đã đến đây với mục đích ấy.
 
 Rồi chàng kể đầy đủ chi tiết câu chuyện của chàng và để giải thích nỗi bất hạnh của mình, chàng ngâm các vần kệ cuối cùng:
 
@@ -1405,7 +1405,7 @@ Tôi không cảm thấy trong lòng hân hoan.*
 
 Cùng với các vần kệ ấy, chàng nói thêm:
 
-– Tâu Ðại vương, do ham muốn dục lạc tôi đã tạo khổ đau cho nhiều loài khác và trở thành bóng ma ngay tại đời này. Xin Ðại vương đừng gây ác nghiệp, xin hãy trở về kinh đô của Ðại vương và thực hành thiện sự, bố thí cùng các phước nghiệp khác.
+– Tâu Đại vương, do ham muốn dục lạc tôi đã tạo khổ đau cho nhiều loài khác và trở thành bóng ma ngay tại đời này. Xin Đại vương đừng gây ác nghiệp, xin hãy trở về kinh đô của Đại vương và thực hành thiện sự, bố thí cùng các phước nghiệp khác.
 
 Nhà vua làm theo lời ấy và hoàn thành con đường lên Thiên giới.
 
@@ -1595,7 +1595,7 @@ Do vậy chàng không trở về nhà nữa cũng không yết kiến vua nữa
 
 Vua nhớ bạn vắng mặt lâu ngày và đòi bạn vào chầu. Khắp kinh thành ai cũng biết rõ cách nàng kỹ nữ đối xử với chàng nên họ tâu vua vấn đề ấy và thêm:
 
-– Tâu Ðại vương, người ta bảo thân hữu của Ðại vương vì tủi nhục đã không trở về nhà, mà đã trở thành vị khổ hạnh sống trong rừng.
+– Tâu Đại vương, người ta bảo thân hữu của Đại vương vì tủi nhục đã không trở về nhà, mà đã trở thành vị khổ hạnh sống trong rừng.
 
 Vua truyền đưa nàng kỹ nữ vào, và hỏi nàng xem chuyện nàng đối xử với thân hữu ngài có thật như vậy chăng. Nàng thú nhận.
 
@@ -1684,7 +1684,7 @@ Chiếc thuyền buồm vượt biển xa ngàn trùng\
 Với lòng can đảm anh hùng,\
 Ðiều này chắc hẳn mới mong, hỡi nàng!*
 
-Như thế bậc Ðại Sĩ ngâm mười một vần kệ nêu rõ những sự kiện không thể xảy ra. Nàng kỹ nữ nghe xong, xin được ngài tha thứ và trở về Ba-la-nại. Nàng trình bày mọi việc với vua và xin tha mạng, vua liền ân xá cho nàng.
+Như thế bậc Đại Sĩ ngâm mười một vần kệ nêu rõ những sự kiện không thể xảy ra. Nàng kỹ nữ nghe xong, xin được ngài tha thứ và trở về Ba-la-nại. Nàng trình bày mọi việc với vua và xin tha mạng, vua liền ân xá cho nàng.
 
 \*
 

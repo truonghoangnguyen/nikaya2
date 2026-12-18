@@ -13,7 +13,7 @@ A-la-hán Chánh Ðẳng Giác! Ðảnh lễ đức Thế Tôn ấy, bậc A-la-
 
 Lúc bấy giờ một thanh niên Bà-la-môn tên Sangarava trú ở Candalakappa, tinh thông ba tập Veda, với
 tự vững, lễ nghi, ngữ nguyên và thứ năm là các cổ truyện, thông hiểu từ ngữ và văn phạm, thâm hiểu
-Thuận thế luận và Ðại nhân tướng. Thanh niên Bà-la-môn Sangarava nghe nữ Bà-la-môn Dhananjani
+Thuận thế luận và Đại nhân tướng. Thanh niên Bà-la-môn Sangarava nghe nữ Bà-la-môn Dhananjani
 nói như vậy, sau khi nghe, liền nói với nữ Bà-la-môn Dhanajani:
 
 -- Nữ Bà-la-môn Dhananjani này thật là hạ liệt! Nữ Bà-la-môn Dhananjani này thật là suy đồi, vì rằng

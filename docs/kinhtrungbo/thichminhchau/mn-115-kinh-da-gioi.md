@@ -32,6 +32,7 @@ Khi được nghe nói vậy, Tôn giả Ananda bạch Thế Tôn:
 thiện xảo về xứ phi xứ đến mức độ như vậy, này Ananda, là vừa đủ để nói: "Tỷ-kheo là người hiền trí,
 biết suy tư tìm hiểu".
 
+<!--pg-->
 ***(Giới)***
 
 -- Ðến mức độ nào, bạch Thế Tôn, là vừa đủ để nói: "Tỷ-kheo thiện xảo về giới?"
@@ -71,6 +72,7 @@ kheo thiện xảo về giới".
 khi biết được, thấy được hai giới này, cho đến mức độ như vậy, này Ananda, là vừa đủ để nói: "Tỷ-kheo
 thiện xảo về giới"
 
+<!--pg-->
 ***(Xứ)***
 
 -- Nhưng bạch Thế Tôn, cho đến mức độ nào là vừa đủ để nói: "Tỷ-kheo thiện xảo về xứ?"
@@ -79,6 +81,7 @@ thiện xảo về giới"
 xúc, ý và pháp. Này Ananda, cho đến khi biết được, thấy được sáu nội ngoại xứ này, cho đến mức độ
 như vậy, này Ananda, là vừa đủ để nói: "Tỷ-kheo thiện xảo về xứ".
 
+<!--pg-->
 ***(Duyên khởi)***
 
 -- Nhưng bạch Thế Tôn, cho đến mức độ nào là vừa đủ để nói: "Tỷ-kheo thiện xảo về duyên khởi?"
@@ -95,6 +98,7 @@ diệt; do ái diệt, thủ diệt, do thủ diệt, hữu diệt; do hữu di�
 ưu, não đoạn diệt. Như vậy là sự đoạn diệt hoàn toàn của khổ uẩn này. Cho đến như vậy, này Ananda, là
 vừa đủ để nói: "Tỷ-kheo thiện xảo về duyên khởi".
 
+<!--pg-->
 ***(Xứ, phi xứ)***
 
 -- Nhưng cho đến mức độ nào, bạch Thế Tôn, là vừa đủ để nói: "Tỷ-kheo thiện xảo về xứ phi xứ?"
@@ -188,6 +192,7 @@ thú, thiên giới, cõi đời này. Sự kiện như vậy có xảy ra".
 
 Cho đến mức độ như vậy, là vừa đủ để nói: "Tỷ-kheo thiện xảo về xứ phi xứ".
 
+<!--pg-->
 ***(Kết luận)***
 
 Khi được nghe nói vậy, Tôn giả Ananda bạch Thế Tôn:

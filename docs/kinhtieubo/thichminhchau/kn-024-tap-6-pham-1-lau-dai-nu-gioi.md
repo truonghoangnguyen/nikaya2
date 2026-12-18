@@ -214,7 +214,7 @@ Dung quang tỏa sáng khắp mười phương.
 
 Ðức Thế Tôn lúc ấy đang trú tại Ràjagaha ở chỗ nuôi sóc trong Veluvana (Trúc Lâm). Bất ngờ một hôm có lễ hội được công bố khắp thành Ràjagaha. Mọi người đều phục sức thật đẹp và đi dự lễ hội.
 
-Bấy giờ Ðại vương Bimbisàra thể theo nguyện vọng của thần dân, ngự ra khỏi cung và đi dự lễ quanh kinh thành trong cảnh vô cùng uy nghi rực rỡ. Thời ấy một thiện nữ nhân trú tại Ràjagaha thấy cảnh huy hoàng của nhà vua, lòng đầy kinh ngạc thích thú, bèn hỏi những người có tiếng thông thái:
+Bấy giờ Đại vương Bimbisàra thể theo nguyện vọng của thần dân, ngự ra khỏi cung và đi dự lễ quanh kinh thành trong cảnh vô cùng uy nghi rực rỡ. Thời ấy một thiện nữ nhân trú tại Ràjagaha thấy cảnh huy hoàng của nhà vua, lòng đầy kinh ngạc thích thú, bèn hỏi những người có tiếng thông thái:
 
 – Nhờ phước nghiệp gì ta tạo được cảnh vinh quang như thiên giới này?
 
@@ -926,9 +926,9 @@ Họ tuân lệnh. Mọi thỏi vàng được nhặt lên vẫn giữ nguyên t
 
 Nhà vua phán:
 
-– Hãy cho ngươi ấy làm vị Ðại phú gia.
+– Hãy cho ngươi ấy làm vị Đại phú gia.
 
-Rồi ngài trao cho y chiếc lọng Ðại phú gia và nhiều vàng bạc.
+Rồi ngài trao cho y chiếc lọng Đại phú gia và nhiều vàng bạc.
 
 Lúc ấy Punna trình nhà vua:
 
@@ -938,13 +938,13 @@ Nhà vua bảo:
 
 – Thế thì hãy xem đây. Chốn này giống như rừng hoang. Hãy dọn dẹp sạch sẽ mọi sự và xây nhà mới.
 
-Rồi vua chỉ cho y thấy cảnh nhà vị Ðại phú gia trước kia. Chỉ trong vài ngày, ngài đã truyền xây một nhà mới trên khuôn viên ấy, rồi cử hành lễ tân gia và lễ nhận chức vụ cùng một thể. Y lại làm lễ cúng dường Tăng chúng với đức Phật là vị thượng thủ suốt bảy ngày.
+Rồi vua chỉ cho y thấy cảnh nhà vị Đại phú gia trước kia. Chỉ trong vài ngày, ngài đã truyền xây một nhà mới trên khuôn viên ấy, rồi cử hành lễ tân gia và lễ nhận chức vụ cùng một thể. Y lại làm lễ cúng dường Tăng chúng với đức Phật là vị thượng thủ suốt bảy ngày.
 
-Sau đó, vị Ðại phú gia cũ ở Ràjagaha đi hỏi con gái của Puna về làm vợ cho con trai ông. Y đáp:
+Sau đó, vị Đại phú gia cũ ở Ràjagaha đi hỏi con gái của Puna về làm vợ cho con trai ông. Y đáp:
 
 – Tôi không muốn gả con gái tôi.
 
-Vị Ðại phú gia bảo:
+Vị Đại phú gia bảo:
 
 – Ðừng làm như vậy. Ông đã được may mắn ngay thời gian ông đang ở nhà chúng tôi. Nay hãy gả con gái ông cho con trai tôi.
 
@@ -984,11 +984,11 @@ Về phần Uttarà, nàng gởi lời cung thỉnh Tăng chúng với đức Ph
 
 Khi nhận được sự đồng ý của bậc Ðạo Sư, nàng nói:
 
-– Từ nay cho đến Ðại lễ Tự Tứ (Mahàpavàranà), ta sẽ có thể hầu cận bậc Ðạo Sư và nghe pháp.
+– Từ nay cho đến Đại lễ Tự Tứ (Mahàpavàranà), ta sẽ có thể hầu cận bậc Ðạo Sư và nghe pháp.
 
 Với lòng hân hoan về việc ấy, nàng đi quanh sắp đặt mọi sự cần làm trong nhà bếp, bảo: ‘Hãy nấu cháo cách này, làm bánh cách nọ’.
 
-Bấy giờ chồng nàng suy nghĩ: ‘Ngày mai là Ðại lễ Tự Tứ, vừa đứng ở cửa sổ nhìn ra nhà bếp vừa tự hỏi: ‘Bây giờ không biết con bé ngốc nghếch này đang bận làm gì?’ Chàng thấy nàng đang đi quanh, thân ướt đẫm mồ hôi, dính đầy tro bụi, lấm lem cả than lẫn bồ hóng do mọi việc chuẩn bị, liền nói:
+Bấy giờ chồng nàng suy nghĩ: ‘Ngày mai là Đại lễ Tự Tứ, vừa đứng ở cửa sổ nhìn ra nhà bếp vừa tự hỏi: ‘Bây giờ không biết con bé ngốc nghếch này đang bận làm gì?’ Chàng thấy nàng đang đi quanh, thân ướt đẫm mồ hôi, dính đầy tro bụi, lấm lem cả than lẫn bồ hóng do mọi việc chuẩn bị, liền nói:
 
 – Con bé ngốc nghếch này không thụ hưởng xa hoa lạc thú trong một nơi như thế này. Nó cứ đi quanh quẩn với lòng hân hoan chỉ vì ước muốn hầu hạ đám Tỷ-kheo trọc đầu.
 
@@ -1022,7 +1022,7 @@ Uttarà đáp:
 
 – Ta là cô con gái còn có cha. Nếu cha ta tha thứ, ta sẽ tha thứ nàng.
 
-– Thưa bà, tôi sẽ xin lỗi cả thân phụ bà là Ðại phú gia Punna nữa.
+– Thưa bà, tôi sẽ xin lỗi cả thân phụ bà là Đại phú gia Punna nữa.
 
 – Thân phụ Punna là người cha đã sinh ra ta trong vòng luân hồi sinh tử (samsàra). Song nếu vị thân phụ đã sinh ra ta trong vòng không luân hồi (Nibbàna) tha thứ nàng thì ta sẽ tha thứ.
 
@@ -1197,7 +1197,7 @@ Vị ấy đáp rồi vừa đổ cơm ra, vị ấy vừa rửa bình bát và 
 
 Bậc Ðạo Sư được chúng Tỷ-kheo vây quanh đứng thành một nhóm. Hội chúng Tỷ-kheo-ni, đám triều thần và thiện nam tín nữ đứng riêng thành từng nhóm. Bậc Ðạo Sư hỏi nhà vua:
 
-– Thưa Ðại vương, cô ấy là ai thế?
+– Thưa Đại vương, cô ấy là ai thế?
 
 – Bạch Thế Tôn, đây là em gái của Jìvaka, tên là Sirimà.
 
@@ -1213,7 +1213,7 @@ Chẳng có ai buồn nói ‘có’ hay ‘không’ trước lời đề ngh�
 
 – Bạch Thế Tôn, không ai nhận lời cả.
 
-– Thưa Ðại vương, thế thì hạ giá xuống.
+– Thưa Đại vương, thế thì hạ giá xuống.
 
 Nhà vua lại bảo truyền lệnh bằng trống.
 
@@ -1351,7 +1351,7 @@ Và con đảnh lễ toàn Tăng chúng\
 Thích thú thiện hành, tạo phước ân.
 
 13. Mừng vui, phấn khởi ở trong tâm,\
-Khi thấy Như Lai, Ðại trí nhân,\
+Khi thấy Như Lai, Đại trí nhân,\
 Là bậc vinh quang trên thế giới,\
 Ngài điều ngự những kẻ nhu nhuần\
 Ngài trừ diệt hết lòng tham ái,\

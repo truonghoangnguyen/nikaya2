@@ -129,10 +129,10 @@ Tâm ta được giải thoát.
 Từ yên lặng thiền tịnh,\
 Ngài đứng dậy gọi ta:\
 Này Bhadda hãy đến,\
-Ta thọ Ðại giới vậy.
+Ta thọ Đại giới vậy.
 
 479. Từ sanh, đến bảy năm,\
-Ta được thọ Ðại giới,\
+Ta được thọ Đại giới,\
 Ba minh ta đạt được,\
 Ôi pháp, thiện pháp tánh!
 
@@ -211,11 +211,11 @@ Bậc Ðạo Sư nói vậy,
 Hỡi này Sopaka,\
 Hãy đến yết kiến Ta,\
 Như vậy, Sopaka,\
-Ông thành tựu Ðại giới,\
+Ông thành tựu Đại giới,\
 Ðược an lành tốt đẹp.
 
 486. Bảy năm từ khi sanh,\
-Ta được thọ Ðại giới,\
+Ta được thọ Đại giới,\
 Ta mang thân cuối cùng!\
 Ôi pháp, thiện pháp tánh.
 

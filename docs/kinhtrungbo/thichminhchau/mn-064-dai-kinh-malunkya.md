@@ -3,7 +3,7 @@ tags:
  - 4 thiền-na (tứ thiền)
 ---
 
-# MN 64. ÐẠI KINH MÀLUNKYA
+# MN 64. ĐẠI KINH MÀLUNKYA
 
 ***(Mahà Màlunkyà Sutta)***
 

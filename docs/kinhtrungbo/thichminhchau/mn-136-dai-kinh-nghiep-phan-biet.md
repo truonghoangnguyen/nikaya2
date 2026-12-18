@@ -1,4 +1,4 @@
-# MN 136. ÐẠI KINH NGHIỆP PHÂN BIỆT
+# MN 136. ĐẠI KINH NGHIỆP PHÂN BIỆT
 
 ***(Mahàkammavibhanga)***
 
@@ -154,7 +154,7 @@ như vậy, những vị ấy biết một cách chân chánh. Những ai biết
 
 như vậy, Ta không chấp nhận cho vị ấy. Ðiều vị ấy tự mình biết, tự mình thấy, tự mình hiểu rõ, ở đây vị
 ấy nắm giữ, chấp trước và tuyên bố: "Chỉ như vậy mới chơn thực, ngoài ra đều là hư vọng". Như vậy, Ta
-cũng không chấp nhận cho vị ấy. Vì cớ sao? Khác như vậy, này Ananda, là trí của Như Lai về Ðại phân
+cũng không chấp nhận cho vị ấy. Vì cớ sao? Khác như vậy, này Ananda, là trí của Như Lai về Đại phân
 biệt về nghiệp.
 
 Ở đây, này Ananda, Sa-môn hay Bà-la-môn nào nói như sau: "Chắc chắn không có ác nghiệp, không có
@@ -167,7 +167,7 @@ như sau: "Những ai biết như vậy, những vị ấy biết một cách ch
 của họ thuộc tà kiến"; như vậy, Ta không chấp nhận cho vị ấy. Ðiều vị ấy tự mình biết, tự mình thấy, tự
 mình hiểu rõ, ở đây, vị ấy nắm giữ, chấp trước và tuyên bố: "Chỉ như vậy mới chơn thực, ngoài ra đều là
 hư vọng". Như vậy Ta cũng không chấp nhận cho vị ấy. Vì cớ sao? Khác như vậy, này Ananda, là trí
-của Như Lai về Ðại phân biệt về nghiệp.
+của Như Lai về Đại phân biệt về nghiệp.
 
 Ở đây, này Ananda, Sa-môn hay Bà-la-môn nào nói như sau: "Chắc chắn có thiện nghiệp, có quả báo
 thiện hạnh". Như vậy Ta chấp nhận cho vị ấy. Và vị ấy nói như sau: "Tôi đã thấy ở đây có người từụ bỏ
@@ -179,7 +179,7 @@ nếu vị ấy nói như sau: "Những ai biết như vậy, những vị ấy 
 khác như vậy, trí của họ thuộc tà kiến", như vậy, Ta cũng không chấp nhận cho vị ấy. Ðiều vị ấy tự
 mình biết, tự mình thấy, tự mình hiểu rõ, ở đây, vị ấy nắm giữ, chấp trước và tuyên bố: "Chỉ như vậy
 mới chơn thực, ngoài ra đều là hư vọng". Như vậy, Ta cũng không chấp nhận cho vị ấy. Vì cớ sao?
-Khác như vậy, này Ananda, là trí của Như Lai về Ðại phân biệt về nghiệp.
+Khác như vậy, này Ananda, là trí của Như Lai về Đại phân biệt về nghiệp.
 
 Ở đây, này Ananda, Sa-môn hay Bà-la-môn nào nói như sau: "Chắc chắn không có thiện nghiệp, không
 có quả báo thiện hạnh ". Như vậy, Ta không chấp nhận cho vị ấy. Và vị ấy nói như sau: "Tôi đã thấy ở
@@ -191,7 +191,7 @@ chấp nhận cho vị ấy. Và nếu vị ấy nói như sau: "Những ai bi�
 chánh. Những ai biết khác như vậy, trí của họ thuộc tà kiến"; như vậy, Ta cũng không chấp nhận cho vị
 ấy. Ðiều vị ấy tự mình biết, tự mình thấy, tự mình hiểu rõ, ở đây vị ấy nắm giữ, chấp trước và tuyên bố:
 "Chỉ như vậy mới chơn thực, ngoài ra đều là hư vọng". Như vậy, Ta cũng không chấp nhận cho vị ấy. Vì
-cớ sao? Khác như vậy, này Ananda, là trí của Như Lai về Ðại phân biệt về nghiệp.
+cớ sao? Khác như vậy, này Ananda, là trí của Như Lai về Đại phân biệt về nghiệp.
 
 Ở đây, này Ananda, người nào sát sanh, lấy của không cho... có tà kiến; sau khi thân hoại mạng chung,
 người ấy bị sanh vào cõi dữ, ác thú, đọa xứ, địa ngục... Hoặc là một ác nghiệp đưa đến cảm giác khổ thọ

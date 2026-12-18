@@ -6,7 +6,7 @@ title: Trưởng Lão Tăng Kệ - Chương 16 – Phẩm Hai Mươi Kệ
 
 ### (CCXLVIII) Adhimutta (Thera. 71) {#248}
 
-Trong thời đức Phật hiện tại, ngài sanh là con người chị của Trưởng lão Sankicca. Ngài xuất gia dưới sự hướng dẫn của cậu ngài, và khi còn là Sa-di, đã chứng quả A-la-hán. Sống hưởng an lạc giải thoát, ngài muốn thọ Ðại giới và đi về nhà để xin phép bà mẹ. Khi ngài đi, ngài bị các kẻ cướp bắt ngài và muốn dâng ngài để tế thần. Các tên cướp tấn công ngài nhưng ngài đứng, không khuất phục. Tên tướng cướp lấy làm ngạc nhiên, tán thán ngài và nói:
+Trong thời đức Phật hiện tại, ngài sanh là con người chị của Trưởng lão Sankicca. Ngài xuất gia dưới sự hướng dẫn của cậu ngài, và khi còn là Sa-di, đã chứng quả A-la-hán. Sống hưởng an lạc giải thoát, ngài muốn thọ Đại giới và đi về nhà để xin phép bà mẹ. Khi ngài đi, ngài bị các kẻ cướp bắt ngài và muốn dâng ngài để tế thần. Các tên cướp tấn công ngài nhưng ngài đứng, không khuất phục. Tên tướng cướp lấy làm ngạc nhiên, tán thán ngài và nói:
 
 705. Vì mục đích tế đàn,\
 Hoặc vì đích tài sản,\
@@ -55,7 +55,7 @@ Trong chết không sầu muộn.
 713. Phàm có vật tụ họp,\
 Ðược sanh hữu chỗ nào,\
 Tuyệt đường mọi xuất ly,\
-Ðại ẩn sĩ nói vậy.
+Đại ẩn sĩ nói vậy.
 
 714. Ai hiểu rõ như vậy,\
 Như đức Phật đã thuyết,\
@@ -101,7 +101,7 @@ Adhimutta:
 
 722. Bậc toàn trí, toàn kiến,\
 Thắng giả, giáo sư ta,\
-Ðại từ bi Ðạo Sư,\
+Đại từ bi Ðạo Sư,\
 Y vương toàn thế giới.
 
 723. Pháp này vị ấy giảng,\
@@ -493,14 +493,14 @@ Với sắc và phi sắc,\
 Do thấy sự nguy hiểm,\
 Trong các dục công đức,\
 Do vậy tôi xuất gia,\
-Như vậy thưa Ðại vương,
+Như vậy thưa Đại vương,
 
 788. Như trái cây rụng xuống,\
 Cũng vậy tuổi thanh niên,\
 Lớn lên và già yếu,\
 Rồi thân hoại mạng chung,\
 Thấy vậy tôi xuất gia,\
-Như vậy thưa Ðại vương,\
+Như vậy thưa Đại vương,\
 Ðời sống Sa-môn hạnh,\
 Chơn thật, tốt đẹp hơn.
 
@@ -689,7 +689,7 @@ Rồi vị Trưởng lão đứng dậy, đảnh lễ bậc Ðạo Sư, rồi ra
 
 ### **(CCLIII) Sela (Thera. 78)** {#253}
 
-Ðược sanh trong thời đức Phật hiện tại ở Anguttaràpa, trong một gia đình Bà-la-môn, tại một làng Bà-la-môn ở Apana, ngài được đặt tên là Sela. Khi đến tuổi trưởng thành, ngài sống ở đấy, rất giỏi về ba tập Vệ-đà và về nghệ thuật Bà-la-môn, dạy các Mantrà (thần chú) cho ba trăm thanh niên Bà-la-môn. Trong khi ấy Thế Tôn rời bỏ Sàvatthi, đang du hành ở Anguttaràpa với một ngàn hai trăm năm mươi vị Tỷ-kheo. Biết được tám tánh thuần thục của Sela và các đệ tử của ngài, đức Phật dừng lại tại một khu rừng. Rồi ẩn sĩ Keniya, sau khi mời bậc Ðạo Sư với chúng Tỷ-kheo dùng cơm vào ngày sau, đang sửa soạn rất nhiều món đồ ăn. Rồi Sela với ba trăm đệ tử đến thăm am thất và hỏi có phải Keniya đang sửa soạn để đón mừng vị Ðại thần của vua. Khi Keniya trả lời là sửa soạn thức ăn để mời đức Phật, Sela cảm thấy hết sức xúc cảm với chữ đức Phật, đi đến gặp ngay đức Phật với các thanh niên đệ tử của mình. Sau khi nói lên những lời chào đón hỏi thăm, ngài chiêm ngưỡng các tướng tốt đức Phật và nghĩ rằng: ‘Một vị có những tướng tốt như vậy, một là sẽ thành vị Chuyển luân Thánh vương, hai là sẽ thành Phật’. Một vị Phật khi nghe tán thán về mình sẽ lộ rõ chân tướng Phật của mình. Còn nếu chưa thành Phật, khi nghe tán thán về đức Phật sẽ cảm thấy khó chịu và bất mãn. Ngài quyết định nói lên lời tán thán đức Phật như sau:
+Ðược sanh trong thời đức Phật hiện tại ở Anguttaràpa, trong một gia đình Bà-la-môn, tại một làng Bà-la-môn ở Apana, ngài được đặt tên là Sela. Khi đến tuổi trưởng thành, ngài sống ở đấy, rất giỏi về ba tập Vệ-đà và về nghệ thuật Bà-la-môn, dạy các Mantrà (thần chú) cho ba trăm thanh niên Bà-la-môn. Trong khi ấy Thế Tôn rời bỏ Sàvatthi, đang du hành ở Anguttaràpa với một ngàn hai trăm năm mươi vị Tỷ-kheo. Biết được tám tánh thuần thục của Sela và các đệ tử của ngài, đức Phật dừng lại tại một khu rừng. Rồi ẩn sĩ Keniya, sau khi mời bậc Ðạo Sư với chúng Tỷ-kheo dùng cơm vào ngày sau, đang sửa soạn rất nhiều món đồ ăn. Rồi Sela với ba trăm đệ tử đến thăm am thất và hỏi có phải Keniya đang sửa soạn để đón mừng vị Đại thần của vua. Khi Keniya trả lời là sửa soạn thức ăn để mời đức Phật, Sela cảm thấy hết sức xúc cảm với chữ đức Phật, đi đến gặp ngay đức Phật với các thanh niên đệ tử của mình. Sau khi nói lên những lời chào đón hỏi thăm, ngài chiêm ngưỡng các tướng tốt đức Phật và nghĩ rằng: ‘Một vị có những tướng tốt như vậy, một là sẽ thành vị Chuyển luân Thánh vương, hai là sẽ thành Phật’. Một vị Phật khi nghe tán thán về mình sẽ lộ rõ chân tướng Phật của mình. Còn nếu chưa thành Phật, khi nghe tán thán về đức Phật sẽ cảm thấy khó chịu và bất mãn. Ngài quyết định nói lên lời tán thán đức Phật như sau:
 
 818. Thân trọn đủ, chói sáng,\
 Khéo sanh và đẹp đẽ,\
@@ -699,7 +699,7 @@ Răng trơn láng, tinh cần.
 819. Ðối với người khéo sanh,\
 Những tướng tốt trang trọng,\
 Ðều có trên thân Ngài,\
-Tất cả Ðại nhân tướng.
+Tất cả Đại nhân tướng.
 
 820. Mắt sáng, mặt tràn đầy,\
 Cân đối, thẳng, hoàn mỹ,\
@@ -711,7 +711,7 @@ Da sáng như vàng chói,\
 Với hạnh Sa-môn Ngài,\
 Cần gì sắc tối thượng.
 
-822. Ngài xứng bậc Ðại vương,\
+822. Ngài xứng bậc Đại vương,\
 Chuyển luân, xa luân chủ,\
 Chiến thắng khắp bốn phương,\
 Bậc chúa tể Diêm phù.
@@ -781,7 +781,7 @@ Bà-la-môn Sela hoàn toàn tin tưởng vào Thế Tôn, muốn xuất gia và
 
 832. Chư Tôn giả hãy nghe!\
 Như bậc có mắt giảng,\
-Bậc Y vương Ðại hùng,\
+Bậc Y vương Đại hùng,\
 Sư rử rống trong rừng!
 
 833. Thấy Phạm thiên vô tỷ,\
@@ -1010,7 +1010,7 @@ Trong khi đức Phật đứng như vậy, chói sáng đức hạnh của mìn
 868. Ðã lâu con tôn kính,\
 Bậc vĩ đại Tiên nhân,\
 Nay bậc Sa-môn này,\
-Ðã bước vào Ðại lâm,\
+Ðã bước vào Đại lâm,\
 Con nay sẽ sẵn sàng,\
 Từ bỏ ngàn điều ác,\
 Sau khi nghe kệ Ngài,\
@@ -1163,7 +1163,7 @@ Gốc sanh hữu nhổ sạch.
 
 ### **(CCLVI) Anuruddha (Thera. 83)** {#256}
 
-Trong thời đức Phật hiện tại, ngài được sanh ở Kapilavatthu, trong nhà dòng họ Sakya Amitodana và được đặt tên là Anuruddha.Anh của ngài là Thích-ca Mahànàma, con người cậu của đức Phật. Ngài được nuôi dưỡng rất tế nhị, mỗi mùa ở mỗi nhà khác nhau, có các vũ nữ vũ sư đoanh vây, thọ hưởng sự giàu sang thần tiên. Khi được gọi làm người bảo vệ cho bậc Ðạo Sư, ngài đi đến đức Phật, trong rừng xoài ở Anupiyà, thọ giới xuất gia, và trong mùa an cư mùa mưa, ngài chứng Thiên nhãn. Nhận được đề tài thiền quán từ ngài Xá-lợi-phất. Ngài đi đến rừng trúc ở phương Ðông, hành thiền quán, và chứng được bảy tư duy của một vị Ðại nhân, nhưng chưa chứng được tư duy thứ tám. Bậc Ðạo Sư nhận thấy vậy liền dạy cho ngài quá trình tu chứng của bậc Thánh. Nhớ lại lời dạy này, Anuruddha phát triển thiền quán và chứng quả A-la-hán cùng với thắng trí và vô ngại giải thù thắng. Ngài được Thế Tôn xác nhận là bậc Thiên nhãn đệ nhất. Và ngài sống trong an lạc giải thoát. Một hôm ôn lại quá trình tu chứng của mình, ngài hoan hỷ phấn khởi, và nói lên bài kệ sau đây:
+Trong thời đức Phật hiện tại, ngài được sanh ở Kapilavatthu, trong nhà dòng họ Sakya Amitodana và được đặt tên là Anuruddha.Anh của ngài là Thích-ca Mahànàma, con người cậu của đức Phật. Ngài được nuôi dưỡng rất tế nhị, mỗi mùa ở mỗi nhà khác nhau, có các vũ nữ vũ sư đoanh vây, thọ hưởng sự giàu sang thần tiên. Khi được gọi làm người bảo vệ cho bậc Ðạo Sư, ngài đi đến đức Phật, trong rừng xoài ở Anupiyà, thọ giới xuất gia, và trong mùa an cư mùa mưa, ngài chứng Thiên nhãn. Nhận được đề tài thiền quán từ ngài Xá-lợi-phất. Ngài đi đến rừng trúc ở phương Ðông, hành thiền quán, và chứng được bảy tư duy của một vị Đại nhân, nhưng chưa chứng được tư duy thứ tám. Bậc Ðạo Sư nhận thấy vậy liền dạy cho ngài quá trình tu chứng của bậc Thánh. Nhớ lại lời dạy này, Anuruddha phát triển thiền quán và chứng quả A-la-hán cùng với thắng trí và vô ngại giải thù thắng. Ngài được Thế Tôn xác nhận là bậc Thiên nhãn đệ nhất. Và ngài sống trong an lạc giải thoát. Một hôm ôn lại quá trình tu chứng của mình, ngài hoan hỷ phấn khởi, và nói lên bài kệ sau đây:
 
 892. Bỏ cha mẹ, bà con,\
 Bỏ anh em, chị em,\
@@ -1212,7 +1212,7 @@ Thường tinh cần tinh tấn.
 900. Những pháp này có mặt,\
 Thuần thiện Bồ đề phần,\
 Vị ấy không lậu hoặc,\
-Bậc Ðại tiên nói vậy.
+Bậc Đại tiên nói vậy.
 
 901. Biết tâm tư ta vậy,\
 Thế gian Vô Thượng Sư,\
@@ -1247,7 +1247,7 @@ Tâm Ngài được giải thoát.
 907. Nay chính những pháp này,\
 Là những pháp cuối cùng,\
 Những cảm xúc thứ năm,\
-Của bậc Ðại Mâu-ni,\
+Của bậc Đại Mâu-ni,\
 Sẽ không còn pháp khác,\
 Bậc Chánh giác Niết-bàn.
 
@@ -1341,7 +1341,7 @@ Câu kệ đầu do các vị chép sớ đặt vào:
 
 920. Ðây là những tư tưởng\
 Của một vị Sa-môn,\
-Tại rừng gọi Ðại lâm,\
+Tại rừng gọi Đại lâm,\
 Khi rừng đang trổ hoa,\
 Ngài ngồi chỉ một mình,\
 Viễn ly, tâm thiền định.
@@ -1390,7 +1390,7 @@ Cử chỉ uy nghi họ,\
 Như dòng dầu trơn mướt.
 
 928. Mọi lậu hoặc đoạn tận,\
-Ðại thiền, đại thiện lợi,\
+Đại thiền, đại thiện lợi,\
 Nay những Trưởng lão ấy,\
 Ðã hoàn toàn Niết-bàn,\
 Ngày nay thật ít vị,\

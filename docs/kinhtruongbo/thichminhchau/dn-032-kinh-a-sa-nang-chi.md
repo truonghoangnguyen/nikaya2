@@ -80,7 +80,7 @@ _Hưởng múa hát của họ._\
 _Vua này có nhiều con,_\
 _Ta nghe chỉ một tên,_\
 _Tám mươi và mười một,_\
-_Ðại lực, danh Inda._\
+_Đại lực, danh Inda._\
 _Họ chiêm ngưỡng Thế Tôn,_\
 _Thuộc giòng họ mặt trời._\
 _Từ xa, họ lễ Phật,_\
@@ -114,7 +114,7 @@ _Hưởng múa hát của họ._\
 _Vua này có nhiều con,_\
 _Ta nghe chỉ một tên,_\
 _Tám mươi và mười một,_\
-_Ðại lực, danh Inda._\
+_Đại lực, danh Inda._\
 _Họ chiêm ngưỡng Thế Tôn,_\
 _Thuộc giòng họ mặt trời._\
 _Từ xa, họ lễ Phật,_\
@@ -154,7 +154,7 @@ _Hưởng múa hát của họ._\
 _Vua này có nhiều con,_\
 _Ta nghe chỉ một tên,_\
 _Tám mươi và mười một,_\
-_Ðại lực, danh Inda._\
+_Đại lực, danh Inda._\
 _Họ chiêm ngưỡng Thế Tôn,_\
 _Thuộc giòng họ mặt trời._\
 _Từ xa, họ lễ Phật,_\
@@ -173,7 +173,7 @@ _Ðảnh lễ Gotama,_\
 _Bậc trí đức viên mãn”._
 
 _Bắc Lô Châu (Uttarakurù) an lạc_\
-_Ðại Neru (Tu-di) đẹp đẽ._\
+_Đại Neru (Tu-di) đẹp đẽ._\
 _Tại đấy, mọi người sống_\
 _Không sở hữu, chấp trước._\
 _Họ không gieo hột giống,_\
@@ -257,7 +257,7 @@ _Hưởng múa hát của chúng._\
 _Vua này có nhiều con,_\
 _Ta nghe chỉ một tên,_\
 _Tám mươi và mười một,_\
-_Ðại lực, danh Inda._\
+_Đại lực, danh Inda._\
 _Họ chiêm ngưỡng Thế Tôn,_\
 _Thuộc giòng họ mặt trời._\
 _Từ xa, họ lễ Phật,_\
@@ -332,7 +332,7 @@ này làm hại tôi, Dạ-xoa này không thả tôi ra”.
 
 Thưa Tôn giả, nay chúng tôi cần phải đi, chúng tôi có nhiều việc, có nhiều bổn phận.
 
-− Ðại vương, Ðại vương hãy làm điều gì Ðại vương nghĩ là phải thời.
+− Đại vương, Đại vương hãy làm điều gì Đại vương nghĩ là phải thời.
 
 Rồi bốn vị đại vương, từ chỗ ngồi đứng dậy đảnh lễ Thế Tôn, thân bên hữu hướng về phía Ngài rồi biến
 mất tại đấy.

@@ -1,7 +1,43 @@
-- Nhận ra (sắc tưởng)
-- tưởng tượng, hình dung (tưởng vô thường)
+saññā = biết hóa ví dụ từ hóa nghĩa là trở thành, trở nên như công nghiệp hóa, tự động hóa
 
+Hình dung đầu tiên là 'biết' nhưng không chú ý đến, sau đó với đến làm rõ cái biết ấy ví như: (1) thấy mờ mờ là biết, 2(2) tập trung làm rõ tách cái đó ra khỏi những thứ khác ví như nhìn rõ một cục phân, (3) phân tích, suy nghĩ (4), (5)... thì bước (2) là saññā, nghĩa là làm rõ cái biết.
+
+Chữ tiếng việt không có khái niệm này nên dùng chữ 'tưởng' cho tiện.
+
+saññā đi với cái nào thì biến cái đó thành đối tượng được biết trong trí não, với những điều  xuất phát từ giác quan thì có nghĩa là nhận ra.
+Lý do cơ chế: có một dạng biết nhưng không hình thành ý nghĩ, vẫn biết mà ngó lơ, ví dụ thấy lạnh nhưng chỉ bỏ qua và không nói, hay chú ý hay bàn bạc hay xử lý nó mà là 'trạng thái ngó lơ'. khi ta để ý vào nó hay xử lý nó hay suy nghĩ, hay bàn bạc, hay xyz đến nó thì đó là 'saññā' hán dịch là 'tưởng'.
+
+Với những từ cấp cao ví dụ 'vô thường tưởng' thì hiểu là 'biến khái niệm vô thường thành hiện diện và suy nghĩ về nó'
+
+với những từ không có mặt như 'quang tưởng' thì hiểu là 'tưởng tượng về ánh sáng' nhưng có thể nói kiểu an toàn hơn 'nghĩ về ánh sáng'
+
+- nhận thức/nhận biết (sắc tưởng)
+- tưởng tượng, hình dung (tưởng vô thường)
+- suy nghĩ về (kāmasaññā/ dục tưởng/ suy nghĩ về dục)
 5 Uẩn: sắc, thọ, tưởng, hành, thức -> sắc, cảm thọ, nhận biết, dự tính, thức
+
+'amanasikaritvā gāmasaññaṁ -> không suy nghĩ về 'làng tưởng' = không suy nghĩ đến tưởng làng mạc' = không suy nghĩ đễn 'l' = không suy nghĩ đến làng mạc
+
+# đoạn kinh mô tả rõ nhất từ tưởng
+
+manañcāvuso, paṭicca dhamme ca uppajjati manoviññāṇaṁ, tiṇṇaṁ saṅgati phasso, phassapaccayā vedanā, yaṁ vedeti taṁ sañjānāti, yaṁ sañjānāti taṁ vitakketi, yaṁ vitakketi taṁ papañceti, yaṁ papañceti tatonidānaṁ purisaṁ papañcasaññāsaṅkhā samudācaranti atītānāgatapaccuppannesu manoviññeyyesu dhammesu.
+
+So vatāvuso, cakkhusmiṁ sati rūpe sati cakkhuviññāṇe sati phassapaññattiṁ paññāpessatīti—ṭhānametaṁ vijjati. Phassapaññattiyā sati vedanāpaññattiṁ paññāpessatīti—ṭhānametaṁ vijjati. Vedanāpaññattiyā sati saññāpaññattiṁ paññāpessatīti—ṭhānametaṁ vijjati. Saññāpaññattiyā sati vitakkapaññattiṁ paññāpessatīti—ṭhānametaṁ vijjati. Vitakkapaññattiyā sati papañcasaññāsaṅkhāsamudācaraṇapaññattiṁ paññāpessatīti—ṭhānametaṁ vijjati.
+
+---
+
+SN 14.12
+Vihiṁsādhātuṃ paṭicca uppajjati vihiṁsāsaññā; vihiṁsāsaññaṃ paṭicca uppajjati vihiṁsāsaṅkappo.
+
+- Vihiṁsāsaññā → nhận thức về sự làm hại.
+- Vihiṁsāsaṅkappa → ý định làm hại.
+- Vihiṁsāchanda → mong muốn làm hại.
+- Vihiṁsāpariḷāha → sự thôi thúc, nung nấu muốn làm hại.
+
+Này các Tỷ-kheo, do duyên hại giới, hại tưởng sanh khởi… hại tư duy… hại dục… hại nhiệt tình… hại tầm cầu sanh khởi. Này các Tỷ-kheo, do tầm cầu hại tầm cầu, kẻ vô văn phàm phu thực hành tà hạnh theo ba xứ: thân, ngữ, ý.
+
+Có thể dự đoán vị trí của tưởng ở bước rất thấp trong chuỗi
+---
 
 # Saññā (tưởng) trong kinh: các nghĩa và bằng chứng
 

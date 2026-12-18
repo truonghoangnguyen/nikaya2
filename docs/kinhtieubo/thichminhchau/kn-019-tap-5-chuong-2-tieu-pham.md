@@ -388,7 +388,7 @@ Không sợ hãi, không ác,\
 Hưởng vị ngọt, pháp hỷ.
 
 <!--pg-->
-### **(IV) Kinh Ðiềm Lành Lớn (Kinh Ðại Hạnh Phúc – Mahamangala Sutta) (Sn 46)** {#4_}
+### **(IV) Kinh Ðiềm Lành Lớn (Kinh Đại Hạnh Phúc – Mahamangala Sutta) (Sn 46)** {#4_}
 
 Như vầy tôi nghe:
 

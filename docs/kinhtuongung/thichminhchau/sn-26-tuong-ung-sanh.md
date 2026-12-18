@@ -1,7 +1,7 @@
 # SN 26. TƯƠNG ƯNG SANH
 
 <!--pg-->
-### I. Mắt (Tạp 13, Ðại 2,90c) (S.iii,228)
+### I. Mắt (Tạp 13, Đại 2,90c) (S.iii,228)
 1-2\. Nhân duyên ở Sàvatthi...
 
 3\. − Này các Tỷ-kheo, sự sanh, sự trú, sự thành, sự xuất hiện của mắt là sự sanh của khổ, sự trú của

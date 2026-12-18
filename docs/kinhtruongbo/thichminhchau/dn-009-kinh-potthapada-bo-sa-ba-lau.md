@@ -30,7 +30,7 @@ giới, hiện trạng của đại dương; câu chuyện về sự hiện hữ
 
 4\. Du sĩ ngoại đạo Potthapàda thấy Thế Tôn từ xa đến, liền khuyến cáo chúng của mình: “Các Tôn giả
 hãy nhỏ tiếng, các Tôn giả hãy đừng làm ồn. Nay Sa-môn Gotama đang đến, Ngài ưa mến sự trầm lặng,
-vị Ðại đức này tán thán sự trầm lặng. Nếu biết chúng này yên tịnh, Ngài có thể ghé đến đây”. Nghe nói
+vị Đại đức này tán thán sự trầm lặng. Nếu biết chúng này yên tịnh, Ngài có thể ghé đến đây”. Nghe nói
 vậy, các du sĩ ngoại đạo liền im lặng.
 
 5\. Rồi Thế Tôn đến du sĩ ngoại đạo Potthapàda. Và du sĩ ngoại đạo Potthapàda bạch Thế Tôn: “Thiện tai
@@ -379,17 +379,17 @@ yểm ly, đến ly tham, đến tịch diệt, đến tịch tịnh, đến th�
 pháp ấy được Ta tuyên thuyết trình bày một cách dứt khoát.
 
 34\. Này Potthapàda, có một số Sa-môn, Bà-la-môn có chủ trương như thế này, có chủ kiến như thế này:
-“Sau khi chết, tự ngã hoàn toàn hạnh phúc, vô bệnh”. Ta đến những vị ấy và hỏi: “Có phải quý Ðại đức
+“Sau khi chết, tự ngã hoàn toàn hạnh phúc, vô bệnh”. Ta đến những vị ấy và hỏi: “Có phải quý Đại đức
 có chủ trương như thế này, có chủ kiến như thế này: “Sau khi chết, tự ngã hoàn toàn hạnh phúc, vô
-bệnh”. Khi được Ta hỏi như vậy, những vị ấy công nhận là phải. Ta nói: “Chư Ðại đức có sống và đã
+bệnh”. Khi được Ta hỏi như vậy, những vị ấy công nhận là phải. Ta nói: “Chư Đại đức có sống và đã
 biết đã thấy thế giới này là hoàn toàn hạnh phúc không?”. Khi được hỏi vậy, các vị ấy trả lời là không.
-Ta nói với các vị ấy: “Vậy chư Ðại đức có tự thân cảm biết hoàn toàn hạnh phúc trong một đêm hay
+Ta nói với các vị ấy: “Vậy chư Đại đức có tự thân cảm biết hoàn toàn hạnh phúc trong một đêm hay
 trong một ngày, hay trong nửa đêm hay trong nửa ngày không?”. Khi được hỏi vậy, các vị ấy trả lời là
-không. Ta nói với các vị ấy: “Chư Ðại đức có biết một con đường nào, một phương pháp nào có thể đưa
+không. Ta nói với các vị ấy: “Chư Đại đức có biết một con đường nào, một phương pháp nào có thể đưa
 đến sự chứng ngộ một thế giới hoàn toàn hạnh phúc không?” Khi được hỏi vậy, các vị ấy trả lời là
 không?
 
-Ta nói với các vị ấy: “Chư Ðại đức có nghe tiếng nói của chư thiên, đã được sinh vào một thế giới hoàn
+Ta nói với các vị ấy: “Chư Đại đức có nghe tiếng nói của chư thiên, đã được sinh vào một thế giới hoàn
 toàn hạnh phúc. “Này các vị, hãy cố gắng khéo thực hành. Này các vị hãy thực chứng một thế giới hoàn
 toàn hạnh phúc. Này các vị, chúng tôi đã thực hành, đã sanh vào một thế giới hoàn toàn hạnh phúc”
 không? Khi được hỏi vậy, các vị ấy không trả lời không. Này Potthapàda, ngươi nghĩ thế nào? Sự kiện
@@ -408,14 +408,14 @@ kiện là như vậy, thời có phải lời nói của người kia là khôn
 
 36\. - Như vậy này Potthapàda, những Sa-môn, Bà-la-môn có chủ trương như thế này, có chủ kiến như
 thế này: “Sau khi chết tự ngã hoàn toàn hạnh phúc, vô bệnh”, Ta đến những vị ấy và hỏi: “Có phải quý
-Ðại đức có chủ trương như thế này, có chủ kiến như thế này: “Sau khi chết, tự ngã hoàn toàn hạnh phúc,
-vô bệnh”. Khi được hỏi như vậy, những vị ấy công nhận là phải. Ta nói: “Chư Ðại đức có sống và đã
+Đại đức có chủ trương như thế này, có chủ kiến như thế này: “Sau khi chết, tự ngã hoàn toàn hạnh phúc,
+vô bệnh”. Khi được hỏi như vậy, những vị ấy công nhận là phải. Ta nói: “Chư Đại đức có sống và đã
 biết, đã thấy thế giới này là hoàn toàn hạnh phúc không?” Khi được hỏi vậy, các vị ấy trả lời là không.
-Ta nói với các vị ấy: “Vậy chư Ðại đức có tự nhận cảm biết hoàn toàn hạnh phúc trong một đêm hay
+Ta nói với các vị ấy: “Vậy chư Đại đức có tự nhận cảm biết hoàn toàn hạnh phúc trong một đêm hay
 trong một ngày, hay trong nửa đêm hay trong nửa ngày không?”. Khi được hỏi vậy, các vị ấy trả lời là
-không. Ta nói với các vị ấy: “Chư Ðại đức có biết một con đường nào, một phương pháp nào đưa đến sự
+không. Ta nói với các vị ấy: “Chư Đại đức có biết một con đường nào, một phương pháp nào đưa đến sự
 chứng ngộ một thế giới hoàn toàn hạnh phúc không?” Khi được hỏi vậy, các vị ấy trả lời là không? Ta
-nói với các vị ấy: “Chư Ðại đức có nghe tiếng nói của chư thiên đã được sinh vào một thế giới hoàn toàn
+nói với các vị ấy: “Chư Đại đức có nghe tiếng nói của chư thiên đã được sinh vào một thế giới hoàn toàn
 hạnh phúc: 'Này các vị, hãy cố gắng khéo thực hạnh! Này các vị, hãy trực chứng một thế giới hoàn toàn
 hạnh phúc! Này các vị, chúng tôi đã thực hành, đã sanh vào một thế giới hoàn toàn hạnh phúc' không?”
 Khi được hỏi vậy, các vị ấy trả lời là không. Này Potthapàda, Ngươi nghĩ thế nào? Sự kiện là như vậy,
@@ -436,14 +436,14 @@ xác, hợp lý?
 
 38\. - Như vậy này Potthapàda, những Sa-môn, Bà-la-môn có chủ trương như thế này, có chủ kiến như
 thế này: “Sau khi chết, tự ngã hoàn toàn hạnh phúc, vô bệnh”. Ta đến những vị ấy và hỏi: “Có phải quý
-Ðại đức có chủ trương như thế này, có chủ kiến như thế này: “Sau khi chết, tự ngã hoàn toàn hạnh phúc,
-vô bệnh”. Khi được hỏi vậy, những vị ấy công nhận là phải. Ta nói “Chư Ðại đức có sống và đã biết, đã
+Đại đức có chủ trương như thế này, có chủ kiến như thế này: “Sau khi chết, tự ngã hoàn toàn hạnh phúc,
+vô bệnh”. Khi được hỏi vậy, những vị ấy công nhận là phải. Ta nói “Chư Đại đức có sống và đã biết, đã
 thấy thế giới này là hoàn toàn hạnh phúc không?” Khi được hỏi vậy, các vị ấy trả lời là không. Ta nói
-với các vị ấy: “Chư Ðại đức có biết một con đường nào, một phương pháp nào có thể đưa đến sự chứng
+với các vị ấy: “Chư Đại đức có biết một con đường nào, một phương pháp nào có thể đưa đến sự chứng
 ngộ một thế giới hoàn toàn hạnh phúc không?” Khi được hỏi vậy, các vị ấy trả lời là không. Ta nói với
-các vị ấy: “Vậy chư Ðại đức có tự tâm cảm biết hoàn toàn hạnh phúc trong một đêm hay trong một
+các vị ấy: “Vậy chư Đại đức có tự tâm cảm biết hoàn toàn hạnh phúc trong một đêm hay trong một
 ngày, hay trong nửa đêm hay trong nữa ngày không? Khi được hỏi vậy, các vị ấy trả lời là không”. Ta
-nói với các vị ấy: “Chư Ðại đức có nghe tiếng nói của chư thiên đã được sinh vào một thế giới hoàn toàn
+nói với các vị ấy: “Chư Đại đức có nghe tiếng nói của chư thiên đã được sinh vào một thế giới hoàn toàn
 hạnh phúc: 'Này các vị, hãy cố gắng thực hành! Này các vị, hãy trực chứng một thế giới hoàn toàn hạnh
 phúc. Này các vị, chúng tôi đã thực hành, đã sanh vào một thế giới hoàn toàn hạnh phúc' không?” Khi
 được nói vậy, các vị ấy trả lời là không. Này Potthapàda, ngươi nghĩ như thế nào? Sự kiện là như vậy,
@@ -615,11 +615,11 @@ dùng nhiều phương tiện trình bày giải thích. Con xin quy y Thế Tô
 Mong Thế Tôn cho con được xuất gia với Thế Tôn, mong cho con thọ đại giới.
 
 56\. Citta Hatthisàriputta được xuất gia với Thế Tôn và được thọ đại giới. Thọ đại giới không bao lâu,
-Ðại đức Citta Hatthisàriputta ở một mình, an tịnh, không phóng dật, sống nhiệt tâm, cần mẫn. Và không
+Đại đức Citta Hatthisàriputta ở một mình, an tịnh, không phóng dật, sống nhiệt tâm, cần mẫn. Và không
 bao lâu, vị này chứng được mục đích tối cao mà con cháu các lương gia đã xuất gia, từ bỏ gia đình, sống
 không gia đình hướng đến. Ðó là vô thượng phạm hạnh ngay trong hiện tại, tự mình với thắng trí chứng
 ngộ, chứng đạt và an trú: sanh đã tận, phạm hạnh đã thành, những gì nên làm đã làm sau đời này sẽ
-không có đời sống khác nữa. Ðại đức Citta Hatthisàriputta hiểu biết như vậy.
+không có đời sống khác nữa. Đại đức Citta Hatthisàriputta hiểu biết như vậy.
 
 Và đại đức Citta Hatthisàriputta trở thành một vị A-la-hán nữa.
 

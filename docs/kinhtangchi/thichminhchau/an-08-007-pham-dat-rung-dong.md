@@ -403,7 +403,7 @@ Này các Tỷ-kheo, đây là tám hội chúng.
 <!--pg-->
 ### (X) (70) Ðộng Ðất
 
-1\. Một thời, Thế Tôn trú ở Vesàli, tại Ðại Lâm, ở ngôi nhà có nóc nhọn. Rồi Thế Tôn vào buổi sáng đắp
+1\. Một thời, Thế Tôn trú ở Vesàli, tại Đại Lâm, ở ngôi nhà có nóc nhọn. Rồi Thế Tôn vào buổi sáng đắp
 y, đem theo y và bát, vào Vesàli để khất thực. Sau khi đi khất thực, ăn xong và trên đường khất thực trở
 về, Ngài nói với Tôn giả Ananda:
 

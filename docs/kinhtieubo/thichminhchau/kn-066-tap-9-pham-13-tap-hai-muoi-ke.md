@@ -631,7 +631,7 @@ Không còn các lậu hoặc.
 
 335. Từ thành Ba-la-nại!\
 Con đã bước ra đi!\
-Con đến bậc Ðại hùng.\
+Con đến bậc Đại hùng.\
 Con là Sundarì,\
 Con chính đệ tử Ngài!\
 Con đảnh lễ chân Ngài.

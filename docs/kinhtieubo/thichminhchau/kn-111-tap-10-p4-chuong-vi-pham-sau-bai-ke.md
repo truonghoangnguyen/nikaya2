@@ -104,7 +104,7 @@ Sau khi đã khuyến giáo vị khổ hạnh như thế, Sakka Thiên chủ tr
 
 *Ở đây bậc Ðạo Sư cũng quan sát nhà vua lúc ấy vừa chơi đùa với vương tử, vừa nghe Pháp. Như Ngài đã biết hiểm họa sẽ xảy đến cho vua vì vương tử này, Ngài nói:*
 
-*– Thưa Ðại vương, vua chúa thời xưa đã nghi ngờ những gì đáng nghi ngờ, nên đã giam giữ các vương tử lại một nơi và bảo: “Hãy để cho các hoàng nhi cai trị sau khi thân xác chúng ta đã được hỏa táng”.*
+*– Thưa Đại vương, vua chúa thời xưa đã nghi ngờ những gì đáng nghi ngờ, nên đã giam giữ các vương tử lại một nơi và bảo: “Hãy để cho các hoàng nhi cai trị sau khi thân xác chúng ta đã được hỏa táng”.*
 
 *Cùng với lời trên, Ngài kể một chuyện quá khứ.*
 
@@ -153,7 +153,7 @@ Nó đã chết nằm trong giếng sâu.*
 
 Vương tử nghĩ thầm: “Vua cha đã phát giác những việc ta làm”, và vì quá kinh hãi, chàng chạy trốn về kể mọi việc cho đám hầu cận. Sau khoảng bảy tám ngày, bọn chúng lại thưa với chàng:
 
-– Tâu Ðiện hạ, nếu Ðại vương biết thì ngài đã không giữ yên lặng. Những điều ngài nói chỉ có thể là lời phỏng đoán mà thôi. Xin cứ hành thích ngài đi.
+– Tâu Ðiện hạ, nếu Đại vương biết thì ngài đã không giữ yên lặng. Những điều ngài nói chỉ có thể là lời phỏng đoán mà thôi. Xin cứ hành thích ngài đi.
 
 Vì thế một hôm vương tử lại đứng cầm kiếm trong tay ở cầu thang. Khi vua đến, chàng cố tìm cơ hội đâm ngài. Ngài vưa bước vừa ngâm vần kệ thứ hai:
 
@@ -216,7 +216,7 @@ Về sau, khi vua băng hà, vương tử được đưa lên ngôi báu.
 
 \*
 
-Ngày xưa, khi vua Brahamadatta trị vì ở Ba-la-nại, Bồ-tát được sinh làm Sakka Thiên chủ. Thuở ấy, một thanh niên Bà-la-môn ở Ba-la-nại đã học xong mọi môn học thuật ở Ðại học Takkasilà, và sau khi thiện xảo môn bắn cung, chàng nổi danh là Tiểu xạ thủ thông minh. Lúc ấy vị giáo sư nghĩ thầm: “Thanh niên này đã đạt kỹ năng bằng ta”, rồi đem gả con gái cho chàng. Chàng cưới vợ xong, lại muốn trở về Ba-la-nại, liền khởi hành.
+Ngày xưa, khi vua Brahamadatta trị vì ở Ba-la-nại, Bồ-tát được sinh làm Sakka Thiên chủ. Thuở ấy, một thanh niên Bà-la-môn ở Ba-la-nại đã học xong mọi môn học thuật ở Đại học Takkasilà, và sau khi thiện xảo môn bắn cung, chàng nổi danh là Tiểu xạ thủ thông minh. Lúc ấy vị giáo sư nghĩ thầm: “Thanh niên này đã đạt kỹ năng bằng ta”, rồi đem gả con gái cho chàng. Chàng cưới vợ xong, lại muốn trở về Ba-la-nại, liền khởi hành.
 
 Nửa đường có con voi tàn phá một vùng nọ, nên không ai dám đi lên chỗ ấy. Chàng Tiểu xạ thủ thông minh kia cứ đem vợ cùng trèo lên đường vào rừng, mặc dù mọi người cố cản ngăn. Khi chàng đến giữa rừng, con voi xuất hiện tấn công chàng. Xạ thủ bắn một mũi tên vào trán voi xuyên thủng ra phía sau đầu nó, con voi ngã xuống chết ngay tại chỗ.
 
@@ -250,7 +250,7 @@ Vì thế chàng đá tướng cướp xuống đất ngồi trên ngực y và
 
 Sau khi giết chồng nàng xong, tướng cướp chiếm lấy người vợ và trong khi cả hai cùng lên đường, tướng cướp hỏi nguồn gốc, nàng bảo:
 
-– Em là con gái của một giáo sư danh tiếng lẫy lừng thế gian ở Ðại học Takkasilà.
+– Em là con gái của một giáo sư danh tiếng lẫy lừng thế gian ở Đại học Takkasilà.
 
 – Bằng cách nào hắn lấy nàng làm vợ được? Y hỏi.
 
@@ -479,7 +479,7 @@ Ngày xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-tát được s
 
 Bồ-tát bảo:
 
-– Thưa Ðại vương, một vị vua phải trị nước công bình, tránh xa Bốn ác đạo, đầy nhiệt tâm tinh cần, kham nhẫn, từ ái, lân mẫn toàn dân.
+– Thưa Đại vương, một vị vua phải trị nước công bình, tránh xa Bốn ác đạo, đầy nhiệt tâm tinh cần, kham nhẫn, từ ái, lân mẫn toàn dân.
 
 Với lời khuyến giáo thông thường như thế, ngài ngâm hai vần kệ đầu:
 
@@ -491,7 +491,7 @@ Quân vương như vậy đáng suy tôn.*
 *Dù ở rừng xanh hoặc ở làng,\
 Ở trên bờ biển, giữa trùng dương,\
 Chớ bao giờ giận, ta khuyên nhủ\
-Mãi mãi từ nay, hỡi Ðại vương.*
+Mãi mãi từ nay, hỡi Đại vương.*
 
 Như vậy, Bồ-tát ngâm đôi vần kệ ấy hàng ngày cho vua nghe. Vua hoan hỷ ban tặng ngài một ngôi làng có số lợi tức là một trăm ngàn đồng vàng, song ngài từ chối. Bồ-tát sống theo cách này suốt mười hai năm liền. Sau đó ngài nghĩ: “Ta đã ở đây quá lâu, nay ta muốn du hành qua quốc độ rồi trở về”.
 
@@ -732,7 +732,7 @@ Khi chấm dứt Pháp thoại này, bậc Ðạo Sư nhận diện Tiền thân
 
 ***Dục lạc chỉ là đám bùn dơ bẩn..,***
 
-*Chuyện này bậc Ðạo Sư kể trong lúc trú tại Kỳ Viên về Ðại sự Xuất thế.*
+*Chuyện này bậc Ðạo Sư kể trong lúc trú tại Kỳ Viên về Đại sự Xuất thế.*
 
 *Sự tình dẫn đến chuyện này đã được kể trước kia.*
 
@@ -796,11 +796,11 @@ Người làm vườn liền đi trình vua rằng Tôn giả Darìmukha đã�
 
 Vì vậy ngài ngự lên vương xa cùng đám tùy tùng hộ tống đông đảo đến ngự viên, cung kính đảnh lễ vị Ðộc Giác Phật và ngồi xuống một bên. Vị Ðộc Giác Phật bảo:
 
-– Này Brahmadatta, Ðại vương nên trị nước chân chánh, đừng bao giờ theo ác đạo hay đàn áp dân chúng vì tiền bạc. Hãy làm mọi thiện sự với lòng nhân từ.
+– Này Brahmadatta, Đại vương nên trị nước chân chánh, đừng bao giờ theo ác đạo hay đàn áp dân chúng vì tiền bạc. Hãy làm mọi thiện sự với lòng nhân từ.
 
 Và sau đó khi ân cần đáp lễ, Ngài bảo thêm:
 
-– Này Brahmadatta, nay Ðại vương đã già đã đến lúc Ðại vương nên từ giã dục lạc và xuất gia.
+– Này Brahmadatta, nay Đại vương đã già đã đến lúc Đại vương nên từ giã dục lạc và xuất gia.
 
 Như thế, Ngài thuyết Pháp và ngâm vần kệ đầu:
 
@@ -850,9 +850,9 @@ Hiển bày ra cả trí tuệ tối cao.*
 
 Vị Ðộc Giác Phật bày tỏ mọi khổ đau của tham dục và làm vua hiểu lời Ngài dạy xong, liền nói:
 
-– Thưa Ðại vương, dù Ðại vương có thọ giới xuất gia hay không, ta cũng đã nói hết nỗi khốn cùng của tham dục và hạnh phúc của đời xuất gia, xin Ðại vương hãy tinh cần.
+– Thưa Đại vương, dù Đại vương có thọ giới xuất gia hay không, ta cũng đã nói hết nỗi khốn cùng của tham dục và hạnh phúc của đời xuất gia, xin Đại vương hãy tinh cần.
 
-Rồi giống như một con kim nga vương, Ngài bay bổng lên không, lướt mây về đến động Nandamulaka. Còn bậc Ðại Sĩ đảnh lễ với mười ngón tay chắp vào nhau, và cúi đầu đứng yên cho tới khi Tôn giả Darìmukha khuất bóng. Sau đó vua từ bỏ dục lạc, trong lúc quần chúng đông đảo than khóc kêu gào, ngài đi đến vùng Tuyết Sơn dựng một lều lá và thọ giới làm ẩn sĩ. Chẳng bao lâu ngài thành đạt các Thắng trí và các Thiền chứng, rồi lúc mạng chung, Ngài được sinh lên cõi Phạm thiên.
+Rồi giống như một con kim nga vương, Ngài bay bổng lên không, lướt mây về đến động Nandamulaka. Còn bậc Đại Sĩ đảnh lễ với mười ngón tay chắp vào nhau, và cúi đầu đứng yên cho tới khi Tôn giả Darìmukha khuất bóng. Sau đó vua từ bỏ dục lạc, trong lúc quần chúng đông đảo than khóc kêu gào, ngài đi đến vùng Tuyết Sơn dựng một lều lá và thọ giới làm ẩn sĩ. Chẳng bao lâu ngài thành đạt các Thắng trí và các Thiền chứng, rồi lúc mạng chung, Ngài được sinh lên cõi Phạm thiên.
 
 \*
 
@@ -937,7 +937,7 @@ Khi chấm dứt Pháp thoại, bậc Ðạo Sư tuyên thuyết các Sự Thậ
 
 \*
 
-Ngày xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-tát được sinh vào một gia đình Bà-la-môn tại một làng trong xứ. Khi ngài lớn lên, ngài học các nghệ thuật ở Ðại học Takkasilà, sau đó trở thành một vị khổ hạnh đạt được các Thắng trí và các Thiền chứng, sống bằng củ quả ở rừng Tuyết Sơn. Vào thời ấy có một thiếu nữ đức hạnh vẹn toàn từ cõi trời Ba mươi ba giáng trần, đầu thai làm một thiếu nữ trong đóa hoa sen trên hồ nước. Trong khi các hoa khác già cỗi héo tàn, rơi rụng thì hoa ấy lớn dần và đứng thẳng trên cành.
+Ngày xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-tát được sinh vào một gia đình Bà-la-môn tại một làng trong xứ. Khi ngài lớn lên, ngài học các nghệ thuật ở Đại học Takkasilà, sau đó trở thành một vị khổ hạnh đạt được các Thắng trí và các Thiền chứng, sống bằng củ quả ở rừng Tuyết Sơn. Vào thời ấy có một thiếu nữ đức hạnh vẹn toàn từ cõi trời Ba mươi ba giáng trần, đầu thai làm một thiếu nữ trong đóa hoa sen trên hồ nước. Trong khi các hoa khác già cỗi héo tàn, rơi rụng thì hoa ấy lớn dần và đứng thẳng trên cành.
 
 Vị khổ hạnh đến tắm trong hồ nhận thấy thế, nghĩ thầm: “Các hoa khác rơi rụng, song hoa này cứ lớn dần ra và thẳng đứng, sao lạ thế này?” Ngài liền mặc áo tắm và lội đến đó, mở đóa sen ra, ngài trông thấy cô bé gái. Ngài cảm thấy thương yêu nàng như con mình, liền đem cô bé về thảo am, chăm sóc nuôi nấng. Nàng lớn dần đến năm mười sáu tuổi trở thành rất xinh đẹp, dung sắc nàng vượt hẳn dung sắc loài người, nhưng chưa đạt đến dung sắc chư Thiên.
 
@@ -957,7 +957,7 @@ Một người kiểm lâm thấy nàng liền hỏi ngài:
 
 Người ấy liền đi về Ba-la-nại trình vua:
 
-– Tâu Ðại vương, tiểu thần vừa thấy trong vùng Tuyết Sơn cô con gái của một vị khổ hạnh có dung sắc tuyệt thế.
+– Tâu Đại vương, tiểu thần vừa thấy trong vùng Tuyết Sơn cô con gái của một vị khổ hạnh có dung sắc tuyệt thế.
 
 Vua bị cám dỗ khi nghe chuyện này vội bảo người kiểm lâm làm hướng đạo cùng đi với vua và bốn đạo binh về hướng ấy. Cắm lều trại xong, vua đem người kiểm lâm và đám cận thần đến thảo am. Vua kính chào Bồ-tát và bảo:
 
@@ -965,7 +965,7 @@ Vua bị cám dỗ khi nghe chuyện này vội bảo người kiểm lâm làm 
 
 Bấy giờ Bồ-tát đã đặt cho cô gái tên Àsankà vì nàng được ngài đem về nuôi nhờ ngài lội qua hồ nước do lòng nghi hoặc (Àsankà): “Cái gì ở trong hoa sen này?”. Ngài không nói thẳng với vua: “Hãy đem nàng đi”, mà lại bảo:
 
-– Thưa Ðại vương, nếu ngài biết tên con gái ta thì hãy đem nàng đi.
+– Thưa Đại vương, nếu ngài biết tên con gái ta thì hãy đem nàng đi.
 
 – Thưa Tôn sư, nếu ngài nói ra thì trẫm sẽ biết..
 
@@ -983,9 +983,9 @@ Thiếu nữ Àsankà hiện ra trên cửa sổ pha lê mở rộng. Vua thấy
 
 – Chúng ta không tìm ra tên nàng nên chúng ta sẽ ra đi, nàng cứ ở lại Tuyết Sơn này.
 
-– Tâu Ðại vương, nếu ngài ra đi, ngài sẽ chẳng bao giờ tìm được một vương phi như thiếp nữa. Trên cõi trời Ba mươi ba, tại vườn Cittalatà, có một loài cây leo tên Àsàvatì. Trái của nó chứa một thứ tiên tửu, những ai uống rượu ấy một lần là phải say suốt bốn tháng nằm yên trên thiên tọa. Nó chỉ sinh trái một lần trong một ngàn năm, cho nên các Thiên tử, dù ham mê rượu nồng, vẫn chịu nhịn khát để đón chờ tiên tửu ấy. Họ bảo nhau: “Ta sẽ hái quả cây này”, rồi cứ liên tục đến canh chừng cây ấy suốt cả ngàn năm và bảo nhau: “Cây mọc có tốt chăng?”
+– Tâu Đại vương, nếu ngài ra đi, ngài sẽ chẳng bao giờ tìm được một vương phi như thiếp nữa. Trên cõi trời Ba mươi ba, tại vườn Cittalatà, có một loài cây leo tên Àsàvatì. Trái của nó chứa một thứ tiên tửu, những ai uống rượu ấy một lần là phải say suốt bốn tháng nằm yên trên thiên tọa. Nó chỉ sinh trái một lần trong một ngàn năm, cho nên các Thiên tử, dù ham mê rượu nồng, vẫn chịu nhịn khát để đón chờ tiên tửu ấy. Họ bảo nhau: “Ta sẽ hái quả cây này”, rồi cứ liên tục đến canh chừng cây ấy suốt cả ngàn năm và bảo nhau: “Cây mọc có tốt chăng?”
 
-Còn Ðại vương, chỉ trong vòng một năm đã sinh lòng bất mãn, hễ ai hái được kết quả của niềm hy vọng là đạt hạnh phúc. Thiếp xin ngài khoan bất mãn vội.
+Còn Đại vương, chỉ trong vòng một năm đã sinh lòng bất mãn, hễ ai hái được kết quả của niềm hy vọng là đạt hạnh phúc. Thiếp xin ngài khoan bất mãn vội.
 
 Do vậy, nàng ngâm ba vần kệ đầu:
 
@@ -993,24 +993,24 @@ Do vậy, nàng ngâm ba vần kệ đầu:
 Một ngàn năm chỉ sinh trái một lần,\
 Chư Thiên hằng kham nhẫn mãi chờ trông.*
 
-Quá hy vọng, Ðại vương, đầy ngon ngọt,\
+Quá hy vọng, Đại vương, đầy ngon ngọt,\
 Chim hy vọng không bao giờ tổn thất,\
 Nó đạt tròn mong ước dẫu xa vời.
 
-*Tâu Ðại vương, quá hy vọng ngọt bùi!\
-Cứ hy vọng, Ðại vương, hy vọng mãi.*
+*Tâu Đại vương, quá hy vọng ngọt bùi!\
+Cứ hy vọng, Đại vương, hy vọng mãi.*
 
 Vua lại mê say vì lời nàng, rồi triệu tập quần thần một lần nữa và cố đoán tên nàng, cứ mỗi lầnđoán mười tên mãi đến khi một năm nữa trôi qua. Song tên nàng vẫn không ở trong số mười lời phỏng đoán kia, nên Bồ-tát từ chối lời vua thỉnh cầu. Nàng lại hiện ra trên khung cửa sổ và vua bảo:
 
 – Thôi nàng ở lại đây, trẫm sắp ra đi.
 
-– Tại sao ra đi, tâu Ðại vương?
+– Tại sao ra đi, tâu Đại vương?
 
 – Vì trẫm không thể nào đoán ra tên nàng.
 
-– Tâu Ðại vương, tại sao ngài không thể đoán ra? Niềm hy vọng không phải là không có thành công. Một con hạc đậu trên đỉnh đồi cũng đạt được mong ước, tại sao ngài không thể đạt được chứ? Tâu Ðại vương, hãy kham nhẫn. Một chim hạc đã tìm nơi ăn trong một hồ sen, song nó bay lên tận đỉnh đồi. Nó ở lại đó hôm ấy và hôm sau tự nhủ: “Ta sống thật an lạc tại đỉnh đồi này. Nếu không cần xuống đồi, ta cứ ở đây tìm thức ăn nước uống và đậu tại đây hôm nay thật thích thú biết bao”.
+– Tâu Đại vương, tại sao ngài không thể đoán ra? Niềm hy vọng không phải là không có thành công. Một con hạc đậu trên đỉnh đồi cũng đạt được mong ước, tại sao ngài không thể đạt được chứ? Tâu Đại vương, hãy kham nhẫn. Một chim hạc đã tìm nơi ăn trong một hồ sen, song nó bay lên tận đỉnh đồi. Nó ở lại đó hôm ấy và hôm sau tự nhủ: “Ta sống thật an lạc tại đỉnh đồi này. Nếu không cần xuống đồi, ta cứ ở đây tìm thức ăn nước uống và đậu tại đây hôm nay thật thích thú biết bao”.
 
-Chính ngay hôm ấy, Sakka Thiên chủ đã dẹp tan các thần Asura (A-tu-la) và làm chúa tể cõi trời Ba mươi ba, tự nhủ: “Mọi mong ước của ta đã đạt được đỉnh cao thành tựu. Hôn nay có ai trong rừng chưa đạt niềm mong ước chăng?” Suy xét như vậy ngài thấy con hạc và nghĩ: “Ta sẽ làm cho niềm mong ước của con hạc được thành tựu”. Không xa con hạc đậu có một dòng suối, Thiên chủ đưa con suối đầy thức ăn lên đỉnh đồi, như thế chim hạc không cần đi đâu vẫn có cá ăn nước uống thỏa thích suốt ngày ở nơi ấy. Sau đó dòng suối đổ xuống và trôi đi xa. Tâu Ðại vương, con hạc đã đạt kết quả niềm hy vọng của nó như vậy, tại sao Ðại vương sẽ không đạt được kia chứ? Xin Ðại vương cứ hy vọng nữa, hy vọng mãi.
+Chính ngay hôm ấy, Sakka Thiên chủ đã dẹp tan các thần Asura (A-tu-la) và làm chúa tể cõi trời Ba mươi ba, tự nhủ: “Mọi mong ước của ta đã đạt được đỉnh cao thành tựu. Hôn nay có ai trong rừng chưa đạt niềm mong ước chăng?” Suy xét như vậy ngài thấy con hạc và nghĩ: “Ta sẽ làm cho niềm mong ước của con hạc được thành tựu”. Không xa con hạc đậu có một dòng suối, Thiên chủ đưa con suối đầy thức ăn lên đỉnh đồi, như thế chim hạc không cần đi đâu vẫn có cá ăn nước uống thỏa thích suốt ngày ở nơi ấy. Sau đó dòng suối đổ xuống và trôi đi xa. Tâu Đại vương, con hạc đã đạt kết quả niềm hy vọng của nó như vậy, tại sao Đại vương sẽ không đạt được kia chứ? Xin Đại vương cứ hy vọng nữa, hy vọng mãi.
 
 Nàng nói và ngâm vần kệ còn lại.
 
@@ -1018,7 +1018,7 @@ Vua nghe chuyện nàng kể, lại say mê sắc đẹp nàng, bị lời nàn
 
 – Thưa Tôn giả, tên nàng có nằm trong trăm tên này chăng?
 
-– Thưa Ðại vương, ngài không biết tên ấy đâu.
+– Thưa Đại vương, ngài không biết tên ấy đâu.
 
 Vua vái chào Bồ-tát và bảo:
 
@@ -1030,7 +1030,7 @@ Thiếu nữ Àsankà lại đứng bên cửa sổ pha lê. Vua trông thấy 
 
 – Thôi nàng ở lại, chúng ta sắp lên đường.
 
-– Tại sao thế, tâu Ðại vương?
+– Tại sao thế, tâu Đại vương?
 
 – Nàng làm ta đẹp lòng vì lời nói chứ không phải vì tình yêu của nàng. Ta say mê lời nói dịu ngọt của nàng, nên đã ở đây ba năm ròng, nay ta quyết ra đi.
 
@@ -1056,24 +1056,24 @@ Ta hoài nghi đời sống đã suy tàn,\
 
 Khi nàng Àsankà nghe lời vua liền đáp:
 
-– Tâu Ðại vương, ngài biết tên thiếp rồi, ngài vừa nói ra tên ấy. Xin hãy nói cho phụ thân biết tên thiếp và đem thiếp cùng ra đi.
+– Tâu Đại vương, ngài biết tên thiếp rồi, ngài vừa nói ra tên ấy. Xin hãy nói cho phụ thân biết tên thiếp và đem thiếp cùng ra đi.
 
 Nói vậy xong, nàng liền ngâm vần kệ:
 
-*Tâu Ðại vương, vừa nói ra tên thiếp,\
+*Tâu Đại vương, vừa nói ra tên thiếp,\
 Hãy đến ngay, cha thiếp nhận cầu hôn.*
 
 Vua đến gặp Bồ-tát và nói:
 
 – Thưa Tôn giả, tiểu thư tên là Àsankà.
 
-– Thưa Ðại vương, ngài đã biết tên nàng, vậy hãy đem nàng ra đi.
+– Thưa Đại vương, ngài đã biết tên nàng, vậy hãy đem nàng ra đi.
 
 Vua kính lễ Bồ-tát và đến cung pha lê bảo nàng:
 
 – Này, quý cô nương, phụ thân nàng đã gả nàng cho ta, vậy hãy đến đây ngay.
 
-– Tâu Ðại vương, thiếp sẽ đi xin phép phụ thân. Nàng bảo.
+– Tâu Đại vương, thiếp sẽ đi xin phép phụ thân. Nàng bảo.
 
 Rồi từ cung pha lê, nàng bước xuống đảnh lễ Bồ-tát, được ngài ưng thuận và cho phép ra đi cùng nhà vua. Vua đem nàng về Ba-la-nại, cùng nàng sống hạnh phúc, sinh được thêm nhiều hoàng tử và công chúa. Còn Bồ-tát tiếp tục hành Thiền định và tái sinh lên cõi Phạm thiên.
 
@@ -1230,7 +1230,7 @@ Bằng hữu thảy đều phải chán chê,\
 Kẻ ấy với ta là bạn đó,\
 Ta tìm lạc thú ở người kia.*
 
-Lúc ấy, bậc Ðại Sĩ ngâm vần kệ thứ tám khiển trách nàng:
+Lúc ấy, bậc Đại Sĩ ngâm vần kệ thứ tám khiển trách nàng:
 
 *Kà-li, nàng hãy bước đi ngay,\
 Chẳng có gì vui thú ở đây,\
@@ -1257,7 +1257,7 @@ Siri nghe vậy liền đáp vần kệ thứ hai:
 
 *Ta là Hạnh Phúc, trí am tường,\
 Thế nhân tán tụng, xin an trú\
-Ðại sảnh cùng ngài dạ ước mong.*
+Đại sảnh cùng ngài dạ ước mong.*
 
 Sau đó ngài hỏi:
 
@@ -1583,23 +1583,23 @@ Và vua lắp một mũi tên nhọn vào dây cung. Bồ-tát chẳng bỏ ch�
 
 Do động lực của từ tâm ấy, vua không thể thả mũi tên ra. Bồ-tát bảo:
 
-– Tâu Ðại vương, tại sao Ðại vương không bắn? Xin hãy bắn đi.
+– Tâu Đại vương, tại sao Đại vương không bắn? Xin hãy bắn đi.
 
 – Này Lộc vương, trẫm không thể bắn được.
 
-– Tâu Ðại vương, thế thì xin hãy xem các công đức của người giữ giới hạnh.
+– Tâu Đại vương, thế thì xin hãy xem các công đức của người giữ giới hạnh.
 
 Sau đó vua hoan hỷ với lời của Bồ-tát, liền thả cung xuống và bảo:
 
 – Khúc gỗ vô tri giác này không biết đức độ của Nai chúa, chứ trẫm là người có tri giác lẽ nào không hiểu? Hãy tha thứ cho trẫm, nay trẫm cho Nai chúa được bình an.
 
-– Tâu Ðại vương, ngài cho ta được bình an, song còn cả đàn nai trong ngự viên này thì sao?
+– Tâu Đại vương, ngài cho ta được bình an, song còn cả đàn nai trong ngự viên này thì sao?
 
 – Trẫm cũug sẽ cho chúng bình an nữa.
 
 Như vậy sau khi tạo được bình an cho tất cả bầy nai trong lâm viên, chim muông trên trời và bầy cá dưới nước, theo cách được miêu tả trong Tiền thân Nigrodhamiga (số 12), Bồ-tát làm vua an trú vào Ngũ giới và bảo:
 
-– Tâu Ðại vương, tốt lành thay cho một đức vua cai trị quốc độ bằng cách từ bỏ mọi ác đạo, không xâm phạm Thập vương pháp (Mười đức tính của vị vua) và hành động chân chánh:
+– Tâu Đại vương, tốt lành thay cho một đức vua cai trị quốc độ bằng cách từ bỏ mọi ác đạo, không xâm phạm Thập vương pháp (Mười đức tính của vị vua) và hành động chân chánh:
 
 *Bố thí, nhân từ, đức hạnh, công bình,\
 Thân ái, nhu mì, ôn hòa, nhẫn nhục,\
@@ -1613,7 +1613,7 @@ Cùng với những lời này, ngài nêu rõ mọi đức tính của một v
 
 Sau vài ngày ở lại cùng nhà vua, ngài ra lệnh truyền một chiếc trống bằng vàng đi khắp kinh thành, công bố lời hứa bình an cho mọi loài. Sau đó ngài bảo:
 
-– Xin Ðại vương hãy cẩn trọng hộ phòng.
+– Xin Đại vương hãy cẩn trọng hộ phòng.
 
 Rồi ngài ra về thăm cha mẹ.
 
@@ -1692,7 +1692,7 @@ Vua Nàga không biết sự thật, liền gọi bốn thanh niên Nàga ra l�
 
 – Này ái hậu, nàng có thấy cô gái Nàga đâu không?
 
-– Tâu Ðại vương, thiếp không thấy.
+– Tâu Đại vương, thiếp không thấy.
 
 – Hôm nay lúc chúng ta đang tắm trong hồ, nàng Nàga ấy bỏ lốt người và ân ái với một con rắn nước. Ta bảo đừng làm vậy, rồi đánh cho nó một gậy tre để trừng trị nó, nay ta sợ nó đã có thể trở về cõi rắn Nàga và nói dối trá với thân hữu ta, tiêu hủy luôn thiện chí của vị ấy đối với ta.
 
@@ -1702,7 +1702,7 @@ Các thanh niên Nàga nghe vậy liền quay về cõi rắn Nàga lập tức 
 
 Rồi trao cho vua một thần chú biết được mọi thứ âm thanh:
 
-– Tâu Ðại vương, đây là một thần chú vô giá, nếu ngài cho ai thần chú này, lập tức ngài sẽ nhảy vào lửa mà chết.
+– Tâu Đại vương, đây là một thần chú vô giá, nếu ngài cho ai thần chú này, lập tức ngài sẽ nhảy vào lửa mà chết.
 
 – Quý báu thay. Vua đáp và nhận thần chú.
 
@@ -1726,7 +1726,7 @@ Lần khác, khi vua đang dùng bữa tối, một cục cơm rớt xuống �
 
 Vua nghe vậy lại cười lớn, hoàng hậu cầm chiếc muỗng vàng dâng thức ăn cho vua, suy nghĩ: “Có phải vì thấy ta mà Chúa thượng cười ta chăng?”. Bà về hậu cung với nhà vua và đến giờ ngủ, bà hỏi:
 
-– Tâu Ðại vương, tại sao Ðại vương cười lớn ban nãy?
+– Tâu Đại vương, tại sao Đại vương cười lớn ban nãy?
 
 – Nàng có liên hệ gì đến việc ta cười ư?
 
@@ -1740,7 +1740,7 @@ Song dù bị từ chối nhiều lần, bà vẫn thúc giục vua. Vua đáp:
 
 – Nếu ta cho nàng thần chú này, ta sẽ chết mất.
 
-– Dù Ðại vương có từ trần đi nữa, cũng cứ cho thiếp thần chú ấy đi mà.
+– Dù Đại vương có từ trần đi nữa, cũng cứ cho thiếp thần chú ấy đi mà.
 
 Vua bị mãnh lực nữ nhân thôi thúc, đành chấp nhận bảo:
 
@@ -1797,7 +1797,7 @@ Vua nghe lời ấy, liền bảo:
 
 Dê đáp:
 
-– Tâu Ðại vương, đối với mọi loài hữu tình, không ai thân thiết hơn bản thân mình. Hủy hoại mình và hy sinh danh dự mình đã tạo được vì một vật thân thiết nào đó điều không ích lợi gì cả.
+– Tâu Đại vương, đối với mọi loài hữu tình, không ai thân thiết hơn bản thân mình. Hủy hoại mình và hy sinh danh dự mình đã tạo được vì một vật thân thiết nào đó điều không ích lợi gì cả.
 
 Rồi Dê lại ngâm vần kệ thứ sáu:
 
@@ -1815,7 +1815,7 @@ Bồ-tát khuyến giáo vua như vậy. Vua hoan hỷ, hỏi:
 
 – Này Dê chúa, ngài từ đâu đến đây?
 
-– Thưa Ðại vương, ta là Sakka Thiên chủ, đến cứu ngài khỏi chết vì thương tưởng ngài đó.
+– Thưa Đại vương, ta là Sakka Thiên chủ, đến cứu ngài khỏi chết vì thương tưởng ngài đó.
 
 – Tâu Thiên chủ, trẫm đã hứa cho hoàng hậu thần chú. Vậy nay trẫm phải làm gì?
 
@@ -2119,7 +2119,7 @@ Người còn sinh mạng bời bời lo toan.\
 Con người phải chết, chớ buồn,\
 Hãy vui như hội trăng tròn quanh năm.*
 
-Như vậy bậc Ðại Sĩ thuyết Pháp bằng giọng ngọt ngào với vẻ kỳ diệu của một vị Phật. Ðám đông hàng ngàn người búng ngón tay, vẫy khăn tung hô và bầu không khí vang dậy tiếng reo:
+Như vậy bậc Đại Sĩ thuyết Pháp bằng giọng ngọt ngào với vẻ kỳ diệu của một vị Phật. Ðám đông hàng ngàn người búng ngón tay, vẫy khăn tung hô và bầu không khí vang dậy tiếng reo:
 
 – Tốt lành thay, tốt lành thay!
 
@@ -2281,7 +2281,7 @@ Khi các Sự Thật kết thúc, nhiều vị đắc Sơ quả (Dự Lưu) và
 
 *Ðấy là câu hỏi mà vua nêu lên với bậc Ðạo Sư.*
 
-*– Thưa Ðại vương, lý do tại sao vị ấy tạo được tài sản, tuy thế lại không hưởng thụ nó, chính là đây.*
+*– Thưa Đại vương, lý do tại sao vị ấy tạo được tài sản, tuy thế lại không hưởng thụ nó, chính là đây.*
 
 *Rồi theo lời thỉnh cầu của vua, bậc Ðạo Sư kể một chuyện quá khứ.*
 
@@ -2319,7 +2319,7 @@ Như vậy thương nhân kỳ dị này được nhiều tài sản do đã c
 
 Bậc Ðạo Sư đáp:
 
-– Thưa Ðại vương, đây là duyên cớ vị ấy không có con.
+– Thưa Đại vương, đây là duyên cớ vị ấy không có con.
 
 Và theo lời thỉnh cầu của vua, Ngài kể một câu chuyện quá khứ.
 
@@ -2379,13 +2379,13 @@ Thường đem giúp đỡ các thân bằng,\
 Do vầy danh vọng trên trần thế,\
 Thiên giới đời sau được phước phần.*
 
-Như thế bậc Ðại Sĩ thuyết Pháp khiến cho người em tiếp tục thực hành việc bố thí, rồi ngài trở về Tuyết Sơn tu tập Thiền định không ngừng và đời sau sinh lên cõi Phạm thiên.
+Như thế bậc Đại Sĩ thuyết Pháp khiến cho người em tiếp tục thực hành việc bố thí, rồi ngài trở về Tuyết Sơn tu tập Thiền định không ngừng và đời sau sinh lên cõi Phạm thiên.
 
 \*
 
 Khi Pháp thoại chấm dứt, bậc Ðạo Sư bảo:
 
-– Như vậy, thưa Ðại vương, thương nhân kỳ dị kia không có con trai con gái gì cả vì người ấy đã giết con của anh mình.
+– Như vậy, thưa Đại vương, thương nhân kỳ dị kia không có con trai con gái gì cả vì người ấy đã giết con của anh mình.
 
 Rồi Ngài nhận diện Tiền thân:
 
@@ -2456,7 +2456,7 @@ Xin nói tánh danh, trẫm thỉnh cầu.*
 
 Thiên chủ đáp:
 
-– Tâu Ðại vương, các Sa-môn ở địa vị của bậc Ðạo Sư, vậy nếu ta nêu danh tánh ngài thì thất lễ, nhưng ta sẽ nói cho Ðại vương biết tên ta.
+– Tâu Đại vương, các Sa-môn ở địa vị của bậc Ðạo Sư, vậy nếu ta nêu danh tánh ngài thì thất lễ, nhưng ta sẽ nói cho Đại vương biết tên ta.
 
 Rồi ngài ngâm vần kệ thứ hai:
 
@@ -2506,7 +2506,7 @@ Phụng thờ Thiên chủ, dạ tôn sùng.*
 
 Sau khi nói xong, vua từ thượng lầu bước xuống, đảnh lễ vị Ðộc Giáo Phật và đứng một bên. Vị Ðộc Giáo Phật ngồi bắt chéo chân trên không và nói:
 
-– Thưa Ðại vương, tà thuật sư không phải là đạo sĩ. Từ rày phải nhận thức người đời không phải toàn giả dối, còn có các Sa-môn Bà-la-môn chân thiện, do vậy hãy bố thí, tuân thủ Giới luật và thành trì các ngày trai giới (Bố-tát).
+– Thưa Đại vương, tà thuật sư không phải là đạo sĩ. Từ rày phải nhận thức người đời không phải toàn giả dối, còn có các Sa-môn Bà-la-môn chân thiện, do vậy hãy bố thí, tuân thủ Giới luật và thành trì các ngày trai giới (Bố-tát).
 
 Ngài thuyết Pháp cho vua như vậy, còn Sakka Thiên chủ cũng dùng thần lực đứng trên không thuyết Pháp cho quần chúng:
 
@@ -2546,7 +2546,7 @@ Khi Pháp thoại chấm dứt, bậc Ðạo Sư tuyên thuyết các Sự Thậ
 
 \*
 
-Ngày xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-tát được sinh vào một gia đình Bà-la-môn ở Kàsi. Khi lớn lên, ngài học các nghệ thuật ở Ðại học Takkasilà và sau đó trở thành nhà khổ hạnh sống gần một ao sen. Một hôm ngài bước xuống ao và đứng ngửi một đóa hoa đang nở, một nữ Thần ở trong hốc cây gần đó ngâm vần kệ đầu đe dọa ngài:
+Ngày xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-tát được sinh vào một gia đình Bà-la-môn ở Kàsi. Khi lớn lên, ngài học các nghệ thuật ở Đại học Takkasilà và sau đó trở thành nhà khổ hạnh sống gần một ao sen. Một hôm ngài bước xuống ao và đứng ngửi một đóa hoa đang nở, một nữ Thần ở trong hốc cây gần đó ngâm vần kệ đầu đe dọa ngài:
 
 *Ngài không được phép ngửi hương hoa,\
 Dù chỉ một hoa mới nở ra,\
@@ -2613,7 +2613,7 @@ Pháp thoại chấm dứt, bậc Ðạo Sư tuyên thuyết các Sự Thật. L
 
 *Bậc Ðạo Sư kể chuyện này trong lúc trú tại Ðông Viên liên hệ đến một số Tỷ-kheo thích lạc thú.*
 
-*Trưởng lão Mahamoggallàna (Ðại Mục-kiền-liên) đã làm rung chuyển cả trú xứ của họ và cảnh báo họ. Tăng chúng bắt đầu bàn luận về lỗi lầm này tại Chánh pháp đường. Bậc Ðạo Sư được kể sự việc trên, liền bảo:*
+*Trưởng lão Mahamoggallàna (Đại Mục-kiền-liên) đã làm rung chuyển cả trú xứ của họ và cảnh báo họ. Tăng chúng bắt đầu bàn luận về lỗi lầm này tại Chánh pháp đường. Bậc Ðạo Sư được kể sự việc trên, liền bảo:*
 
 *– Ðây không phải là lần đầu tiên họ thích lạc thú.*
 
@@ -2655,7 +2655,7 @@ Nơi đây ta sống tháng ngày liền,\
 Ăn đồ tàn thực, sao chim trách,\
 Vậy thế ai người thật đáng khen?*
 
-Bậc Ðại Sĩ ngâm vần kệ thứ năm khiển trách để họ phải ăn năn hối cải:
+Bậc Đại Sĩ ngâm vần kệ thứ năm khiển trách để họ phải ăn năn hối cải:
 
 *Món thừa sư, hổ, thú săn mồi,\
 Là thứ cần dùng của các người,\

@@ -1370,7 +1370,7 @@ Thế Tôn nói như vậy.
 
 Người hỏi:
 
-915. Con hỏi bậc Ðại tiên, {#915}\
+915. Con hỏi bậc Đại tiên, {#915}\
 Bậc bà con mặt trời,\
 Con đường đến viễn ly,\
 Con đường đến an tịnh,\

@@ -44,11 +44,11 @@
         "slug": "mnc-011-tieu-kinh-su-tu-hong"
     },
     "12": {
-        "title": "MN 12. ÐẠI KINH SƯ TỬ HỐNG",
+        "title": "MN 12. ĐẠI KINH SƯ TỬ HỐNG",
         "slug": "mnc-012-dai-kinh-su-tu-hong"
     },
     "13": {
-        "title": "MN 13. ÐẠI KINH KHỔ UẨN",
+        "title": "MN 13. ĐẠI KINH KHỔ UẨN",
         "slug": "mnc-013-dai-kinh-kho-uan"
     },
     "14": {
@@ -108,7 +108,7 @@
         "slug": "mnc-027-tieu-kinh-du-dau-chan-voi"
     },
     "28": {
-        "title": "MN 28. ÐẠI KINH DỤ DẤU CHÂN VOI",
+        "title": "MN 28. ĐẠI KINH DỤ DẤU CHÂN VOI",
         "slug": "mnc-028-dai-kinh-du-dau-chan-voi"
     },
     "29": {
@@ -124,11 +124,11 @@
         "slug": "mnc-031-tieu-kinh-rung-sung-bo"
     },
     "32": {
-        "title": "MN 32. ÐẠI KINH RỪNG SỪNG BÒ",
+        "title": "MN 32. ĐẠI KINH RỪNG SỪNG BÒ",
         "slug": "mnc-032-dai-kinh-rung-sung-bo"
     },
     "33": {
-        "title": "MN 33. ÐẠI KINH NGƯỜI CHĂN BÒ",
+        "title": "MN 33. ĐẠI KINH NGƯỜI CHĂN BÒ",
         "slug": "mnc-033-dai-kinh-nguoi-chan-bo"
     },
     "34": {
@@ -140,7 +140,7 @@
         "slug": "mnc-035-tieu-kinh-saccaka"
     },
     "36": {
-        "title": "MN 36. ÐẠI KINH SACCAKA",
+        "title": "MN 36. ĐẠI KINH SACCAKA",
         "slug": "mnc-036-dai-kinh-saccaka"
     },
     "37": {
@@ -148,12 +148,12 @@
         "slug": "mnc-037-tieu-kinh-doan-tan-ai"
     },
     "38": {
-        "title": "MN 38. ÐẠI KINH ÐOẠN TẬN ÁI",
+        "title": "MN 38. ĐẠI KINH ÐOẠN TẬN ÁI",
         "slug": "mnc-038-dai-kinh-doan-tan-ai",
         "children": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41"]
     },
     "39": {
-        "title": "MN 39. ÐẠI KINH XÓM NGỰA",
+        "title": "MN 39. ĐẠI KINH XÓM NGỰA",
         "slug": "mnc-039-dai-kinh-xom-ngua"
     },
     "40": {
@@ -169,7 +169,7 @@
         "slug": "mnc-042-kinh-veranjaka"
     },
     "43": {
-        "title": "MN 43. ÐẠI KINH PHƯƠNG QUẢNG",
+        "title": "MN 43. ĐẠI KINH PHƯƠNG QUẢNG",
         "slug": "mnc-043-dai-kinh-phuong-quang"
     },
     "44": {
@@ -181,7 +181,7 @@
         "slug": "mnc-045-tieu-kinh-phap-hanh"
     },
     "46": {
-        "title": "MN 46. ÐẠI KINH PHÁP HÀNH",
+        "title": "MN 46. ĐẠI KINH PHÁP HÀNH",
         "slug": "mnc-046-dai-kinh-phap-hanh"
     },
     "47": {
@@ -245,7 +245,7 @@
         "slug": "mnc-061-kinh-giao-gioi-la-hau-la-o-rung-ambala"
     },
     "62": {
-        "title": "MN 62. ÐẠI KINH GIÁO GIỚI LA-HẦU-LA",
+        "title": "MN 62. ĐẠI KINH GIÁO GIỚI LA-HẦU-LA",
         "slug": "mnc-062-dai-kinh-giao-gioi-la-hau-la"
     },
     "63": {
@@ -253,7 +253,7 @@
         "slug": "mnc-063-tieu-kinh-malunkya"
     },
     "64": {
-        "title": "MN 64. ÐẠI KINH MÀLUNKYA",
+        "title": "MN 64. ĐẠI KINH MÀLUNKYA",
         "slug": "mnc-064-dai-kinh-malunkya"
     },
     "65": {
@@ -289,7 +289,7 @@
         "slug": "mnc-072-kinh-day-vacchagotta-ve-lua"
     },
     "73": {
-        "title": "MN 73. ÐẠI KINH VACCHAGHOTTA",
+        "title": "MN 73. ĐẠI KINH VACCHAGHOTTA",
         "slug": "mnc-073-dai-kinh-vacchaghotta"
     },
     "74": {
@@ -305,7 +305,7 @@
         "slug": "mnc-076-kinh-sandaka"
     },
     "77": {
-        "title": "MN 77. ÐẠI KINH SAKULUDÀYI",
+        "title": "MN 77. ĐẠI KINH SAKULUDÀYI",
         "slug": "mnc-077-dai-kinh-sakuludayi"
     },
     "78": {
@@ -433,7 +433,7 @@
         "slug": "mnc-108-kinh-gopaka-moggallana"
     },
     "109": {
-        "title": "MN 109. ÐẠI KINH MÃN NGUYỆT",
+        "title": "MN 109. ĐẠI KINH MÃN NGUYỆT",
         "slug": "mnc-109-dai-kinh-man-nguyet"
     },
     "110": {
@@ -465,7 +465,7 @@
         "slug": "mnc-116-kinh-thon-tien"
     },
     "117": {
-        "title": "MN 117. ÐẠI KINH BỐN MƯƠI",
+        "title": "MN 117. ĐẠI KINH BỐN MƯƠI",
         "slug": "mnc-117-dai-kinh-bon-muoi"
     },
     "118": {
@@ -485,7 +485,7 @@
         "slug": "mnc-121-kinh-tieu-khong"
     },
     "122": {
-        "title": "MN 122. KINH ÐẠI THÔNG",
+        "title": "MN 122. KINH ĐẠI THÔNG",
         "slug": "mnc-122-kinh-dai-thong"
     },
     "123": {
@@ -529,7 +529,7 @@
         "slug": "mnc-132-kinh-a-nan-nhat-da-hien-gia"
     },
     "133": {
-        "title": "MN 133. KINH ÐẠI CA-CHIÊN-DIÊN NHẤT DẠ HIỀN GIẢ",
+        "title": "MN 133. KINH ĐẠI CA-CHIÊN-DIÊN NHẤT DẠ HIỀN GIẢ",
         "slug": "mnc-133-kinh-dai-ca-chien-dien-nhat-da-hien-gia"
     },
     "134": {
@@ -541,7 +541,7 @@
         "slug": "mnc-135-tieu-kinh-nghiep-phan-biet"
     },
     "136": {
-        "title": "MN 136. ÐẠI KINH NGHIỆP PHÂN BIỆT",
+        "title": "MN 136. ĐẠI KINH NGHIỆP PHÂN BIỆT",
         "slug": "mnc-136-dai-kinh-nghiep-phan-biet"
     },
     "137": {
@@ -593,7 +593,7 @@
         "slug": "mnc-148-kinh-sau-sau"
     },
     "149": {
-        "title": "MN 149. ÐẠI KINH SÁU XỨ",
+        "title": "MN 149. ĐẠI KINH SÁU XỨ",
         "slug": "mnc-149-dai-kinh-sau-xu"
     },
     "150": {

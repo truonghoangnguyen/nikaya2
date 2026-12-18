@@ -60,7 +60,7 @@ cho gọi hoàng hậu Mallika:
 -- Này Mallika, đây là lời Sa-môn Gotama nói với các người ấy: "Sầu, bi, khổ, ưu, não do ái sanh ra,
 hiện hữu từ nơi ái".
 
--- Tâu Ðại vương, nếu Thế Tôn đã dạy như vậy, thì sự việc là như vậy.
+-- Tâu Đại vương, nếu Thế Tôn đã dạy như vậy, thì sự việc là như vậy.
 
 -- Ðiều gì Sa-môn Gotama nói, Mallika này cũng nói theo. Vì Mallika quá hoan hỷ với Sa-môn Gotama.
 Vì vị Ðạo sư nói gì cho đệ tử, và đệ tử quá hoan hỷ với vị Ðạo sư nên nói: "Sự thật là vậy, thưa Ðạo sư!
@@ -131,67 +131,67 @@ Mallika, sau khi đến, kể lại cho hoàng hậu Mallika toàn thể cuộc 
 
 Rồi hoàng hậu Mallika đi đến vua Pasenadi nước Kosala, và thưa:
 
--- Tâu Ðại vương, Ðại vương nghĩ thế nào? Ðại vương có thương công chúa Vajiri của thiếp không?
+-- Tâu Đại vương, Đại vương nghĩ thế nào? Đại vương có thương công chúa Vajiri của thiếp không?
 
 -- Phải, này Mallika, ta thương công chúa Vajiri.
 
--- Tâu đại vương, Ðại vương nghĩ thế nào? Nếu có một sự biến dịch, đổi khác xảy đến cho công chúa
-Vajiri của Ðại vương. Ðại vương có khởi lên sầu, bi, khổ, ưu, não không?
+-- Tâu đại vương, Đại vương nghĩ thế nào? Nếu có một sự biến dịch, đổi khác xảy đến cho công chúa
+Vajiri của Đại vương. Đại vương có khởi lên sầu, bi, khổ, ưu, não không?
 
 -- Này Mallika, nếu có sự biến dịch, đổi khác xảy đến cho công chúa Vajiri của ta, thì sẽ có một sự thay
 đổi đến đời sống của ta, làm sao không khởi lên nơi ta, sầu, bi, khổ, ưu, não?
 
--- Chính liên hệ đến sự tình này, tâu Ðại vương mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán,
-Chánh Ðẳng Giác đã nói: "Sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái". Tâu Ðại vương, Ðại
-vương nghĩ thế nào? Nữ Sát-đế-lị Vasabha, Ðại vương có thương yêu không?
+-- Chính liên hệ đến sự tình này, tâu Đại vương mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán,
+Chánh Ðẳng Giác đã nói: "Sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái". Tâu Đại vương, Đại
+vương nghĩ thế nào? Nữ Sát-đế-lị Vasabha, Đại vương có thương yêu không?
 
 -- Này Mallika, ta có thương yêu nữ Sát-đế-lị Vasabha.
 
--- Tâu Ðại vương, Ðại vương nghĩ thế nào? Nếu có một sự biến dịch, đổi khác xảy đến cho nữ Sát-đế-lị
-Vasabha, Ðại vương có khởi lên sầu, bi, khổ, ưu, não không?
+-- Tâu Đại vương, Đại vương nghĩ thế nào? Nếu có một sự biến dịch, đổi khác xảy đến cho nữ Sát-đế-lị
+Vasabha, Đại vương có khởi lên sầu, bi, khổ, ưu, não không?
 
 -- Này Mallika, nếu có một sự biến dịch, đổi khác xảy đến cho nữ Sát-đế-lị Vasabha, thì sẽ có một sự
 
 đổi khác xảy đến cho đời sống của ta, làm sao không khởi lên nơi ta sầu, bi, khổ, ưu, não?
 
--- Chính liên hệ đến sự tình này, tâu Ðại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán,
-Chánh Ðẳng Giác đã nói: "Sầu, bi, khổ, ưu, não khởi lên do ái sanh ra, hiện hữu từ nơi ái". Tâu Ðại
-vương, Ðại vương nghĩ thế nào? Tướng quân Vidudabha, Ðại vương có thương quý không?
+-- Chính liên hệ đến sự tình này, tâu Đại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán,
+Chánh Ðẳng Giác đã nói: "Sầu, bi, khổ, ưu, não khởi lên do ái sanh ra, hiện hữu từ nơi ái". Tâu Đại
+vương, Đại vương nghĩ thế nào? Tướng quân Vidudabha, Đại vương có thương quý không?
 
 -- Này Mallika, ta có thương quý tướng quân Vidudabha.
 
--- Tâu Ðại vương, Ðại vương nghĩ thế nào? Nếu có một sự biến dịch, đổi khác xảy đến cho tướng quân
-Vidudabha, Ðại vương có khởi lên sầu, bi, khổ, ưu, não không?
+-- Tâu Đại vương, Đại vương nghĩ thế nào? Nếu có một sự biến dịch, đổi khác xảy đến cho tướng quân
+Vidudabha, Đại vương có khởi lên sầu, bi, khổ, ưu, não không?
 
 -- Này Mallika, nếu có một sự biến dịch, đổi khác xảy đến cho tướng quân Vidudabha thì sẽ có sự đổi
 khác xảy đến cho mạng sống của ta, làm sao không khởi lên nơi ta, sầu, bi, khổ, ưu não?
 
--- Chính liên hệ đến sự tình này, tâu Ðại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán,
-Chánh Ðẳng Giác đã nói: "Sầu, bi, khổ, ưu, não khởi lên do ái sanh ra, hiện hữu từ nơi ái". Tâu Ðại
-vương, Ðại vương nghĩ thế nào? Ðại vương có yêu thương thiếp không?
+-- Chính liên hệ đến sự tình này, tâu Đại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán,
+Chánh Ðẳng Giác đã nói: "Sầu, bi, khổ, ưu, não khởi lên do ái sanh ra, hiện hữu từ nơi ái". Tâu Đại
+vương, Đại vương nghĩ thế nào? Đại vương có yêu thương thiếp không?
 
 -- Phải, này Mallika, ta có thương yêu Hoàng hậu.
 
--- Tâu Ðại vương, Ðại vương nghĩ thế nào? Nếu có một sự biến dịch, đổi khác xảy đến cho thiếp, Ðại
+-- Tâu Đại vương, Đại vương nghĩ thế nào? Nếu có một sự biến dịch, đổi khác xảy đến cho thiếp, Đại
 vương có khởi lên sầu, bi, khổ, ưu, não không?
 
 -- Này Mallika, nếu có một sự biến dịch, đổi khác xảy đến cho Hoàng hậu, thì sẽ có một sự đổi khác xảy
 đến cho mạng sống của ta, làm sao không khởi lên nơi ta sầu, bi, khổ, ưu, não?
 
--- Chính liên hệ đến sự tình này, tâu Ðại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán,
-Chánh Ðẳng Giác đã nói: "Sầu, bi, khổ, ưu, não khởi lên do ái sanh ra, hiện hữu từ nơi ái". Tâu Ðại
-vương, Ðại vương nghĩ thế nào? Ðại vương có yêu thương dân chúng Kasi và Kosala không?
+-- Chính liên hệ đến sự tình này, tâu Đại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán,
+Chánh Ðẳng Giác đã nói: "Sầu, bi, khổ, ưu, não khởi lên do ái sanh ra, hiện hữu từ nơi ái". Tâu Đại
+vương, Đại vương nghĩ thế nào? Đại vương có yêu thương dân chúng Kasi và Kosala không?
 
 -- Phải, này Mallika, ta thương yêu dân chúng Kasi và Kosala. Này Mallika, nhờ sức mạnh của họ,
 chúng ta mới có được gỗ chiên-đàn từ nước Kasi và dùng các vòng hoa, hương liệu, phấn sáp.
 
--- Tâu Ðại vương, Ðại vương nghĩ thế nào? Nếu có một sự biến dịch, đổi khác xảy đến cho dân chúng
-Kasi và Kosala, Ðại vương có khởi lên sầu, bi, khổ, ưu, não không?
+-- Tâu Đại vương, Đại vương nghĩ thế nào? Nếu có một sự biến dịch, đổi khác xảy đến cho dân chúng
+Kasi và Kosala, Đại vương có khởi lên sầu, bi, khổ, ưu, não không?
 
 -- Này Mallika, nếu có một sự biến dịch đổi khác xảy đến cho dân chúng nước Kasi và Kosala, thì sẽ có
 một sự đổi khác xảy đến cho mạng sống của ta, làm sao không khởi lên nơi ta sầu, bi, khổ, ưu, não?
 
--- Chính liên hệ đến sự tình này, tâu Ðại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán,
+-- Chính liên hệ đến sự tình này, tâu Đại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán,
 Chánh Ðẳng Giác đã nói: "Sầu, bi, khổ, ưu, não khởi lên do ái sanh ra, hiện hữu từ nơi ái".
 
 -- Thật vi diệu thay, này Mallika! Thật hy hữu thay, này Mallika! Thế Tôn đã thể nhập nhờ trí tuệ, đã

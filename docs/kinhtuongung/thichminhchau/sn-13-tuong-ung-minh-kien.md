@@ -24,7 +24,7 @@ còn lại, không phải một trăm ngàn lần, có thể sánh bằng khi so
 quán); như vậy lợi ích lớn thay là chứng đắc pháp nhãn.
 
 <!--pg-->
-### II. Hồ Sen (Tạp 5.7, Ðại 2,34a) (S.ii,134)
+### II. Hồ Sen (Tạp 5.7, Đại 2,34a) (S.ii,134)
 
 1\. Trú ở Sàvatthi.
 

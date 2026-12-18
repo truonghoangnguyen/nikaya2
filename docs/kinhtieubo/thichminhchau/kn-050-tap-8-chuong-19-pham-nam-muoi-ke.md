@@ -75,7 +75,7 @@ Khi nào sẽ là vậy?
 Chánh niệm, gã định tĩnh\
 Hiểu được với trí tuệ,\
 Bốn sự thật khéo giảng,\
-Bởi bậc Ðại ẩn sĩ,\
+Bởi bậc Đại ẩn sĩ,\
 Khi nào sẽ là vậy?
 
 1100. Khi nào ta sẽ chuyên\
@@ -140,7 +140,7 @@ Bị kẻ giàu thúc bách,\
 Tìm ra được của chôn,\
 Ta sẽ được thoải mái,\
 Họ được lời giảng dạy,\
-Của vị Ðại ẩn sĩ,\
+Của vị Đại ẩn sĩ,\
 Khi nào sẽ được vậy?
 
 ### **II**
@@ -159,7 +159,7 @@ Yêu cầu ta như sau:\
 Tại Giribbaje\
 Loài chim có lông sáng,\
 Ðón chào với tiếng kêu,\
-Sấm của Ðại In-da.\
+Sấm của Đại In-da.\
 Hãy làm vị ấy vui,\
 Ðang tu thiền trong rừng.
 
@@ -250,7 +250,7 @@ Khi khất thực gia đình,\
 Tay cầm hình đầu lâu,\
 Nay ngươi có chú tâm,\
 Vào lời dạy Bổn Sư,\
-Vào lời Ðại ẩn sĩ,\
+Vào lời Đại ẩn sĩ,\
 Này tâm, hãy khích lệ\
 Hãy khuyên ta như trước.
 
@@ -374,7 +374,7 @@ Khiến ta vượt bộc lưu,\
 Rất khó được vượt qua.
 
 1133. Ta nay đã xuất gia,\
-Trong pháp Ðại ẩn sĩ\
+Trong pháp Đại ẩn sĩ\
 Những người giống như ta,\
 Không chấp nhận tổn thất.
 

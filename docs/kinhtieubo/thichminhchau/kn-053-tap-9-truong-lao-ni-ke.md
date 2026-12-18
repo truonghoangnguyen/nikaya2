@@ -37,4 +37,4 @@ Ngoài ra, các câu chuyện và vần kệ trong quyển Trưởng Lão Ni K�
 - [Phẩm 13 – Tập Hai Mươi Kệ](/kinhtieubo/thichminhchau/kn-066-tap-9-pham-13-tap-hai-muoi-ke.md)
 - [Phẩm 14 – Tập Ba Mươi Kệ](/kinhtieubo/thichminhchau/kn-067-tap-9-pham-14-tap-ba-muoi-ke.md)
 - [Phẩm 15 – Tập Bốn Mươi Kệ](/kinhtieubo/thichminhchau/kn-068-tap-9-pham-15-tap-bon-muoi-ke.md)
-- [Phẩm 16 – Ðại Phẩm](/kinhtieubo/thichminhchau/kn-069-tap-9-pham-16-dai-pham.md)
+- [Phẩm 16 – Đại Phẩm](/kinhtieubo/thichminhchau/kn-069-tap-9-pham-16-dai-pham.md)

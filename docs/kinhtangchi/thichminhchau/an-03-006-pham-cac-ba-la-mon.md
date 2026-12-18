@@ -359,7 +359,7 @@ _Nhứt tâm, khéo định tĩnh,_\
 _Bậc trí đoạn mê ám,_\
 _Ba minh, diệt tử thần,_\
 _Vị ấy được tôn xưng,_\
-_Ðại hạnh cho Trời Người,_\
+_Đại hạnh cho Trời Người,_\
 _Bậc “Ðoạn tận tất cả”,_\
 _Ðầy đủ cả ba minh_\
 _An trú không mê vọng,_\
@@ -398,7 +398,7 @@ Cho đến như thế nào, này Bà-la-môn, các vị Bà-la-môn diễn tả 
 cho đến bảy đời tổ phụ, không bị một vết nhơ nào, không bị môt dèm pha nào về vấn đề huyết thống thọ
 sanh, nhà phúng tụng, nhà trì chú, thông hiểu ba tập Vệ đà với danh nghĩa, lễ nghi, ngữ nguyên, chú
 giải, và các cổ truyện là thứ năm, thông hiểu ngữ pháp và văn phạm, biện tài về thuận thế (tự nhiên học)
-và tướng của vị Ðại nhân. Như vậy, thưa Tôn giả Gotama, các Bà-la-môn diễn tả ba minh của các Bà-lamôn.
+và tướng của vị Đại nhân. Như vậy, thưa Tôn giả Gotama, các Bà-la-môn diễn tả ba minh của các Bà-lamôn.
 
 − Thật là khác, này Bà-la-môn, các Bà-la-môn diễn tả ba minh của các Bà-la-môn. Thật là khác, ba minh
 trong Luật của bậc Thánh.

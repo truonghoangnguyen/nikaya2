@@ -1,6 +1,6 @@
 # 2. Lời Giới Thiệu
 
-***Ðại Học Vạn Hạnh, Sài Gòn, 1973***
+***Đại Học Vạn Hạnh, Sài Gòn, 1973***
 
 ## 2. Lời Giới Thiệu
 **(Trong Bản In Năm 1986)**
@@ -70,7 +70,7 @@ sáng rực rỡ của chân lý quét sạch.
 Có người than kinh Pàli quá dài và có nhiều đoạn trùng điệp. Khi dịch Kinh, bao giờ tôi cũng phải kính
 trọng nguyên bản, và vì vậy chúng tôi không có thể tự ý lược bỏ những đoạn trùng điệp, dầu rằng
 nguyên bản Pàli chúng tôi phiên dịch cũng đã lược bỏ khá nhiều. Ðiều chúng ta nên nhớ là phần lớn
-Kinh điển được kiết tập trong các Ðại hội Kiết tập và đều do chư Tăng tụng đọc lại những đoạn các vị
+Kinh điển được kiết tập trong các Đại hội Kiết tập và đều do chư Tăng tụng đọc lại những đoạn các vị
 ấy đã ghi nhớ, và lẽ dĩ nhiên khi tụng đọc không bao giờ có chuyện lược bỏ. Lại nữa đức Phật trong khi
 đi truyền giáo, mỗi Kinh đều được giảng trọn vẹn trong mỗi hoàn cảnh đặc biệt và chư Tăng ghi nhớ lại
 không bao giờ dám lược bỏ các đoạn đã được nghe. Do đó, có nhiều đoạn trùng điệp, khó lòng lược bỏ

@@ -73,13 +73,13 @@ Khi được nói vậy, một Tỷ-kheo khác bạch Thế Tôn:
 Thế Tôn đáp:
 
 -- Có thể được, này Tỷ-kheo. Ví như, này Tỷ-kheo, có người bắt được một tên trộm cắp, dẫn đến trước
-mặt vua và thưa: "Tâu Ðại vương, đây là một tên trộm cướp phạm tội cho Ngài! Hãy hình phạt nó như
-Ðại vương muốn". Và vị vua ấy nói như sau về tên trộm cướp ấy: "Này các Ông hãy đi và vào buổi sáng
+mặt vua và thưa: "Tâu Đại vương, đây là một tên trộm cướp phạm tội cho Ngài! Hãy hình phạt nó như
+Đại vương muốn". Và vị vua ấy nói như sau về tên trộm cướp ấy: "Này các Ông hãy đi và vào buổi sáng
 hãy đâm người này với một trăm ngọn giáo". Và vào buổi sáng, họ đâm người ấy với một trăm ngọn
-giáo. Rồi đến trưa, vua nói như sau: "Này các Ông, người ấy ra sao?" -- "Tâu Ðại vương, nó vẫn còn
+giáo. Rồi đến trưa, vua nói như sau: "Này các Ông, người ấy ra sao?" -- "Tâu Đại vương, nó vẫn còn
 sống". Rồi vua lại nói như sau về tên trộm cướp ấy: "Này các Ông, hãy đi và vào buổi trưa, hãy đâm
 người này với một trăm ngọn giáo". Và vào buổi trưa, họ đâm người ấy với một trăm ngọn giáo. Rồi đến
-chiều, vua nói như sau: "Này các Ông, người ấy ra sao?" -- "Tâu Ðại vương, nó vẫn còn sống". Rồi vua
+chiều, vua nói như sau: "Này các Ông, người ấy ra sao?" -- "Tâu Đại vương, nó vẫn còn sống". Rồi vua
 lại nói như sau về người kia: "Này các Ông, vào buổi chiều, họ đâm người này với một trăm ngọn giáo".
 Và vào buổi chiều, họ đâm người ấy với một trăm ngọn giáo.
 
@@ -128,8 +128,8 @@ thì chìm xuống đáy, khi thì trôi dạt ngang. Người ấy ở đây th
 khốc liệt. Nhưng người ấy không có thể mệnh chung cho đến khi ác nghiệp của người ấy chưa được tiêu
 trừ.
 
-Rồi này các Tỷ-kheo, những người giữ Ðịa ngục quăng người ấy vào Ðại địa ngục. Này các Tỷ-kheo,
-Ðại địa ngục ấy, có bốn góc, bốn cửa, chia thành phần bằng nhau; xung quanh có tường sắt; mái sắt lợp
+Rồi này các Tỷ-kheo, những người giữ Ðịa ngục quăng người ấy vào Đại địa ngục. Này các Tỷ-kheo,
+Đại địa ngục ấy, có bốn góc, bốn cửa, chia thành phần bằng nhau; xung quanh có tường sắt; mái sắt lợp
 lên trên. Nền Ðịa ngục bằng sắt nung đỏ, cháy đỏ rực; đứng thẳng, luôn có mặt, rộng một trăm do tuần.
 
 Này các Tỷ-kheo, với rất nhiều pháp môn, Ta nói về Ðịa ngục, nhưng thật khó nói cho được đầy đủ, này
@@ -281,8 +281,8 @@ quán đảnh cùng với bốn loại binh chủng đi theo sau. Và này các 
 ấy vua Sát-đế-lỵ đã làm lễ quán đảnh, an trú cùng với bốn loại binh chủng.
 
 Này các Tỷ-kheo, các địch vương ở phương Ðông đến yết kiến vua Sát-đế-lỵ đã làm lễ quán đảnh, và
-nói: "Hãy đến đây, Ðại vương!" Hoan nghênh, đón mừng Ðại vương! Tâu Ðại vương, tất cả đều thuộc
-của Ngài. Ðại vương hãy giáo huấn cho chúng tôi!"
+nói: "Hãy đến đây, Đại vương!" Hoan nghênh, đón mừng Đại vương! Tâu Đại vương, tất cả đều thuộc
+của Ngài. Đại vương hãy giáo huấn cho chúng tôi!"
 
 Vua Sát-đế-lỵ đã làm lễ quán đảnh, nói rằng: "Không được sát sanh. Không được lấy của không cho.
 Không được tà dâm. Không được nói láo. Không được uống rượu. Hãy ăn uống cho thích nghi".
@@ -297,8 +297,8 @@ chủng đi theo sau. Này các Tỷ-kheo, chỗ nào xe báu dừng lại, ch�
 an trú cùng với bốn loại binh chủng.
 
 Này các Tỷ-kheo, các địch vương ở phương Bắc đến yết kiến vua Sát-đế-lỵ đã làm lễ quán đảnh và nói:
-"Hãy đến đây, Ðại vương! Hoan nghênh, đón mừng Ðại vương! Tâu Ðại vương; tất cả đều thuộc của
-Ngài, tất cả đều thuộc của Ngài. Ðại vương hãy giáo huấn cho chúng tôi!"
+"Hãy đến đây, Đại vương! Hoan nghênh, đón mừng Đại vương! Tâu Đại vương; tất cả đều thuộc của
+Ngài, tất cả đều thuộc của Ngài. Đại vương hãy giáo huấn cho chúng tôi!"
 
 Này các Tỷ-kheo, tất cả địch vương ở phương Bắc đều trở thành chư hầu vua Sát-đế-lỵ đã làm lễ quán
 đảnh.
@@ -346,21 +346,21 @@ Lại nữa, này các Tỷ-kheo, cư sĩ báu xuất hiện cho vua Sát-đế-
 nhãn, do nghiệp dị thục sanh và nhờ thiên nhãn này có thể thấy châu báu chôn cất có chủ hay không có
 chủ. Cư sĩ báu này đến vua Sát-đế-lỵ đã làm quán đảnh và nói:
 
--- "Tâu Ðại vương, Ðại vương chớ có lo âu, thần sẽ xử lý thích nghi tài sản Ðại vương".
+-- "Tâu Đại vương, Đại vương chớ có lo âu, thần sẽ xử lý thích nghi tài sản Đại vương".
 
 Này các Tỷ-kheo, thuở xưa vua Sát-đế-lỵ đã làm lễ quán đảnh, muốn thử cư sĩ báu này, liền cỡi thuyền,
 chèo ra giữa sông Hằng và bảo cư sĩ báu:
 
 "- Này cư sĩ, ta cần vàng.
 
-"- Tâu Ðại vương, hãy cho chèo thuyền gần bờ nào cũng được.
+"- Tâu Đại vương, hãy cho chèo thuyền gần bờ nào cũng được.
 
 "- Này cư sĩ, ta cần vàng ngay tại đây.
 
 Này các Tỷ-kheo, khi ấy cư sĩ báu thọc hai tay xuống nước nhắc lên một ghè đầy cả vàng ròng rồi tâu
 với vua Sát-đế-lỵ đã làm lễ quán đảnh:
 
-"- Tâu Ðại vương, như vậy đã đủ chưa? Tâu Ðại vương, làm như vậy đã được chưa?"
+"- Tâu Đại vương, như vậy đã đủ chưa? Tâu Đại vương, làm như vậy đã được chưa?"
 
 Vua Sát-đế-lỵ đã làm lễ quán đảnh trả lời:
 
@@ -375,7 +375,7 @@ khi đáng lùi thì lùi, khi đáng dừng thì dừng:
 
 Vị này đến tâu vua Sát-đế-lỵ đã làm lễ quán đảnh:
 
-"- Tâu Ðại vương, Ðại vương chớ có lo âu, thần sẽ cố vấn Ðại vương".
+"- Tâu Đại vương, Đại vương chớ có lo âu, thần sẽ cố vấn Đại vương".
 
 Này các Tỷ-kheo, như vậy là sự xuất hiện tướng quân báu của vua Sát-đế-lỵ đã làm lễ quán đảnh.
 
@@ -403,7 +403,7 @@ các Bà-la-môn và Gia chủ được vua Sát-đế-lỵ, đã làm lễ quá
 các Tỷ-kheo, vua Sát-đế-lỵ đã làm lễ quán đảnh đi đến hoa viên cùng với bốn loại binh chủng. Này các
 Tỷ-kheo, các Bà-la-môn và Gia chủ đến vua Sát-đế-lỵ đã làm lễ quán đảnh và tâu rằng:
 
-"- Tâu Ðại vương, hãy cho đi chậm chậm để chúng tôi có thể chiêm ngưỡng lâu dài hơn. ".
+"- Tâu Đại vương, hãy cho đi chậm chậm để chúng tôi có thể chiêm ngưỡng lâu dài hơn. ".
 
 Này các Tỷ-kheo nhưng vua Sát-đế-lỵ đã làm lễ quán đảnh lại ra lệnh cho người đánh xe:
 

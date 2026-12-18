@@ -1,11 +1,11 @@
 ---
-title: Thiên Cung Sự - Phẩm V – Ðại Xa
+title: Thiên Cung Sự - Phẩm V – Đại Xa
 ---
-# Phẩm V – Ðại Xa
+# Phẩm V – Đại Xa
 
 ### **1. (51) Chuyện Thứ Nhất – Lâu Ðài Tiên Nhái (Mandukadevaputta-Vimàna)**
 
-Bấy giờ, đức Thế Tôn ở tại Campà (Chiêm-bà) trên bờ ao sen Gaggarà. Từ rạng đông, vừa xuất định Ðại bi, Ngài quán sát: ‘Hôm nay về buổi chiều lúc Ta thuyết pháp, một con nhái nghe giọng Ta và mải mê theo dõi, liền bị một kẻ nào đó sát hại, sẽ phải chết. Nó sẽ được tái sanh lên thiên giới và sẽ trở lại trong khi hội chúng đang chăm chú nghe, do vậy sẽ có sự thông hiểu Giáo pháp rộng rãi’.
+Bấy giờ, đức Thế Tôn ở tại Campà (Chiêm-bà) trên bờ ao sen Gaggarà. Từ rạng đông, vừa xuất định Đại bi, Ngài quán sát: ‘Hôm nay về buổi chiều lúc Ta thuyết pháp, một con nhái nghe giọng Ta và mải mê theo dõi, liền bị một kẻ nào đó sát hại, sẽ phải chết. Nó sẽ được tái sanh lên thiên giới và sẽ trở lại trong khi hội chúng đang chăm chú nghe, do vậy sẽ có sự thông hiểu Giáo pháp rộng rãi’.
 
 Khi mọi việc trong ngày xong xuôi, Ngài bắt đầu thuyết giảng cho tứ chúng đệ tử tại bờ ao. Lúc ấy một con nhái suy nghĩ: ‘Ðây được gọi là pháp’, nó liền ra khỏi ao và ngồi ở cuối đám thính chúng.
 
@@ -234,7 +234,7 @@ Các vị kết tâp Kinh điển kết luận bằng câu này:
 
 Bấy giờ, đức Thế Tôn đang trú tại Sàvatthi trong Kỳ Viên. Thời ấy có một nam tử Bà-la-môn tên Chatta đã học tập xong dưới sự hướng dẫn của một Bà-la-môn ở Setavyà và đã đi về nhà xin được một ngàn đồng tiền kahàpana của cha mẹ để làm học phí, rồi khởi hành trở lại Setavyà đem trả cho thầy. Bọn cướp nghe được tin này bèn lập mưu để giết chàng và cướp của trên đường.
 
-Lúc ấy bậc Ðạo Sư vừa xuất định Ðại bi liền khởi hành từ sáng sớm đến ngồi dưới gốc cây trên con đường chàng sắp đi qua.
+Lúc ấy bậc Ðạo Sư vừa xuất định Đại bi liền khởi hành từ sáng sớm đến ngồi dưới gốc cây trên con đường chàng sắp đi qua.
 
 Khi chàng trai đi qua, Ngài hỏi thăm công việc của chàng và sau đó hỏi chàng đã biết Tam quy y và Ngũ giới chưa. Chàng trả lời chưa, và đức Thế Tôn dạy chàng học Tam quy Ngũ giới.
 
@@ -263,7 +263,7 @@ Khi quần chúng tự hỏi: ‘Ðây là Thiên thần hay Phạm Thiên?’, 
 
 4. Mặt trời không sáng bừng lên như vậy,\
 Sao Phussa, vầng nguyệt cũng không bằng\
-Ðại hào quang này quả thực vô song,\
+Đại hào quang này quả thực vô song,\
 Ai là vị giáng trần từ thiên giới?\
 5. Ánh hào quang tràn lan khắp một cõi\
 Hai chục do-tuần che ánh mặt trời,\
@@ -724,9 +724,9 @@ Lên Thiện pháp đường ở với ta.
 
 ### **13. (63) Chuyện thứ mười ba – Lâu Ðài Có Cỗ Xe Nhỏ (Cùlaratha-Vimàna)**
 
-Sau khi đức Thế Tôn diệt độ, xá-lợi của Ngài được chia đều và theo sự lãnh đạo của Tôn giả Ðại Ca-diếp, chư Tăng được triệu tập để đọc lại Giáo pháp. Chư vị đệ tử đến an trú mùa mưa, mỗi vị cùng đi với hội chúng của mình, sống ở nhiều nơi khác nhau để quan tâm chăm sóc đám quần chúng cần được dẫn dắt vào đạo.
+Sau khi đức Thế Tôn diệt độ, xá-lợi của Ngài được chia đều và theo sự lãnh đạo của Tôn giả Đại Ca-diếp, chư Tăng được triệu tập để đọc lại Giáo pháp. Chư vị đệ tử đến an trú mùa mưa, mỗi vị cùng đi với hội chúng của mình, sống ở nhiều nơi khác nhau để quan tâm chăm sóc đám quần chúng cần được dẫn dắt vào đạo.
 
-Bấy giờ Tôn giả Mahà-Kaccàna (Ðại Ca-chiên-diên) trú tại một khu rừng ở vùng biên địa. Thời ấy vua Assaka đang ngự trị tại thành Pota của xứ Assaka. Vương tử Sujàta, con bà chánh hậu của vua, bị cha đuổi vì nghe theo lời nài nỉ của một tiểu thứ phi, nên chàng phải vào rừng ở.
+Bấy giờ Tôn giả Mahà-Kaccàna (Đại Ca-chiên-diên) trú tại một khu rừng ở vùng biên địa. Thời ấy vua Assaka đang ngự trị tại thành Pota của xứ Assaka. Vương tử Sujàta, con bà chánh hậu của vua, bị cha đuổi vì nghe theo lời nài nỉ của một tiểu thứ phi, nên chàng phải vào rừng ở.
 
 Vào thời đức cổ Phật Kassapa, mặc dù chàng đã làm Tỷ-kheo một dạo, về sau chàng lại từ trần như một người thế tục, và giờ đây tái sanh làm vương tử có tên Sujàta. Khi mẫu hậu chàng qua đời sớm, bà chánh hậu mới của vua cha chàng cũng có một hoàng nam, Nhà vua hài lòng liền ban cho bà một điều ước.
 
@@ -849,7 +849,7 @@ Sau đó Trưởng lão ngâm kệ dạy bảo chàng:
 
 20. Ðừng tìm nương tựa ở nơi ta,\
 Hãy hướng đến ngay đức Phật-đà,\
-Là bậc Ðại Hùng, Ngài Thích tử,\
+Là bậc Đại Hùng, Ngài Thích tử,\
 Ta từng quy ngưỡng những ngày qua.
 
 Chàng trai lại hỏi:
@@ -867,7 +867,7 @@ Ngài là tối thượng trong thiên hạ,\
 
 Khi vương tử đã nghe Trưởng lão thuyết pháp, chàng được an trú vào Tam quy và Ngũ giới, vì thế chàng nói:
 
-23. Giá đức Phật-đà, Ðại Ðạo Sư,\
+23. Giá đức Phật-đà, Đại Ðạo Sư,\
 Vẫn còn trụ thế đến bây giờ,\
 Hẳn con sẽ nguyện đi ngàn dặm\
 Ðể yết kiến Ngài, thỏa ước mơ.
@@ -875,7 +875,7 @@ Hẳn con sẽ nguyện đi ngàn dặm\
 24. Song chính vì nay bậc Ðạo Sư\
 Ðã hoàn toàn tịch diệt vô dư,\
 Con xin Tôn giả cho an trú,\
-Vào bậc Ðại Hùng của chúng ta.
+Vào bậc Đại Hùng của chúng ta.
 
 25. Con đến quy y Phật Thế Tôn,\
 Và con quy ngưỡng Pháp vô song,\
@@ -1096,7 +1096,7 @@ Hay do giữ giới luật thông thường,\
 Hoặc do đảnh lễ đầy cung kính?\
 Ðược hỏi, xin cho biết hỡi chàng!
 
-Vị Thiên tử giải thích vấn đề khi được Ðại Trưởng lão hỏi:
+Vị Thiên tử giải thích vấn đề khi được Đại Trưởng lão hỏi:
 
 26. Chàng Thiên tử ấy kỷ tâm tràn,\
 Ðược Mục-liên Tôn giả hỏi han,\

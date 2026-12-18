@@ -135,7 +135,7 @@ vậy, suy tư như người chơn chánh như vậy, tư lường như người
 người chơn chánh như vậy, hành động như người chơn chánh như vậy, có chánh kiến như người như
 người chơn chánh như vậy, bố thí như người chơn chánh như vậy, sau khi thân hoại mạng chung, sanh
 vào cảnh giới của những người chơn chánh. Và này các Tỷ-kheo, thế nào là cảnh giới của những người
-chơn chánh? Ðại tánh của chư Thiên hay đại tánh của loài Người.
+chơn chánh? Đại tánh của chư Thiên hay đại tánh của loài Người.
 
 Thế Tôn thuyết giảng như vậy. Các Tỷ-kheo hoan hỷ tín thọ lời Thế Tôn dạy.
 

@@ -78,7 +78,7 @@ Bồ-tát đưa bình bát cho vị đại thần và bước lên sân bằng c
 
 Bồ-tát thưa:
 
-– Tôi sống ở Tuyết Sơn, thưa Ðại vương. Từ Tuyết Sơn, tôi đến đây.
+– Tôi sống ở Tuyết Sơn, thưa Đại vương. Từ Tuyết Sơn, tôi đến đây.
 
 Vua lại hỏi:
 
@@ -86,7 +86,7 @@ Vua lại hỏi:
 
 Bồ-tát trả lời:
 
-– Thưa Ðại vương, trong mùa mưa, tôi cần có một chỗ nhất định.
+– Thưa Đại vương, trong mùa mưa, tôi cần có một chỗ nhất định.
 
 Vua nói:
 
@@ -106,7 +106,7 @@ Một hôm, có cuộc nổi loạn xảy ra ở biên địa. Vua muốn đi d�
 
 – Này hiền thê, vì vị khổ hạnh giữ giới ấy.
 
-– Thưa Thiên tử, thần thiếp sẽ không xao lãng việc săn sóc Tôn giả của chúng ta. Ðại vương hãy đi dẹp loạn, chớ lo lắng gì.
+– Thưa Thiên tử, thần thiếp sẽ không xao lãng việc săn sóc Tôn giả của chúng ta. Đại vương hãy đi dẹp loạn, chớ lo lắng gì.
 
 Vì vậy vua ra đi, hoàng hậu hầu hạ Bồ-tát rất chu đáo. Kể từ khi vua ra đi, hàng ngày đến thời đã định, Bồ-tát đi đến cung vua và ăn uống tại đấy.
 
@@ -128,7 +128,7 @@ Sau đó vua quyết định sẽ yết kiến Bồ-tát, liền đi đến khu 
 
 – Thưa Tôn giả, ngài có việc gì không ổn?
 
-– Thưa Ðại vương, tôi đã bị trúng tên.
+– Thưa Đại vương, tôi đã bị trúng tên.
 
 Vua nghĩ: “Chắc kẻ thù của ta không tìm được cơ hội hại ta, nên chúng quyết định làm hại người mà ta yêu mến! Chúng đến và gây ra vết thương này”. Rồi vua lật ngửa thân Bồ-tát, tìm kiếm chỗ bị thương, nhưng không thấy vết thương liền hỏi:
 
@@ -136,7 +136,7 @@ Vua nghĩ: “Chắc kẻ thù của ta không tìm được cơ hội hại ta,
 
 Bồ-tát nói:
 
-– Thưa Ðại vương, không ai bắn tôi. Chỉ có tôi tự bắn quả tim mình.
+– Thưa Đại vương, không ai bắn tôi. Chỉ có tôi tự bắn quả tim mình.
 
 Rồi Bồ-tát đứng dậy, ngồi trên ghế, và đọc những bài kệ này:
 
@@ -164,7 +164,7 @@ Như vậy, Bồ-tát thuyết pháp cho vua qua ba bài kệ này.
 
 Rồi Bồ-tát khuyên vua đi ra khỏi chòi lá. Còn Bồ-tát chuẩn bị đề tài thiền định, làm phát khởi thiền định đã mất và từ giã chòi lá, ngồi trên hư không, giáo giới cho vua rồi nói:
 
-– Thưa Ðại vương, tôi sẽ đi về Tuyết Sơn.
+– Thưa Đại vương, tôi sẽ đi về Tuyết Sơn.
 
 Vua nói:
 
@@ -172,7 +172,7 @@ Vua nói:
 
 Bồ-tát nói:
 
-– Thưa Ðại vương, khi tôi sống ở đây, tôi đã đổi thay nhục nhã như vậy. Nay tôi không thể ở đây được.
+– Thưa Đại vương, khi tôi sống ở đây, tôi đã đổi thay nhục nhã như vậy. Nay tôi không thể ở đây được.
 
 Mặc dù vua yêu cầu tha thiết, Bồ-tát vẫn bay bổng lên hư không, đến Tuyết Sơn và ở đó cho đến khi mạng chung, rồi sanh lên cõi trời Phạm thiên.
 
@@ -308,7 +308,7 @@ Như vậy đúng giáo lý,\
 Tất cả bậc hiền trí\
 Ðều biết rõ như vậy.
 
-– Do vậy, thưa Ðại vương, ngài hãy tự biết điều này. Vấn đề này không xứng đáng để ngài khởi hận thù. Thưa Ðại vương, nếu Ðại vương đã không được tôi dạy bảo, ngài thử nghĩ chắc hẳn ngài sẽ tiếp tục lấy của cải người ta như bánh, kẹo, cây trái và các thứ khác. Rồi ham mê các hành vi trộm cướp, dần dần ngài sẽ bị lôi cuốn vào các việc như phá nhà, cướp đường, ám sát trong làng. Cuối cùng chắc ngài đã trở thành kẻ ăn cướp đối nghịch với mọi người và sẽ bị bắt với tang vật, sẽ bị dẫn đến trước vua, và vua sẽ ra lệnh: Hãy đem nó đi, tùy tội phạm của nó mà xử phạt. Và như vậy, chắc ngài sẽ nhận được các hình phạt của nhà vua. Như vậy do đâu Ðại vương hưởng được tất cả thành công tốt đẹp như hôm nay? Có phải Ðại vương nhờ tôi mà đạt được cảnh huy hoàng này không?
+– Do vậy, thưa Đại vương, ngài hãy tự biết điều này. Vấn đề này không xứng đáng để ngài khởi hận thù. Thưa Đại vương, nếu Đại vương đã không được tôi dạy bảo, ngài thử nghĩ chắc hẳn ngài sẽ tiếp tục lấy của cải người ta như bánh, kẹo, cây trái và các thứ khác. Rồi ham mê các hành vi trộm cướp, dần dần ngài sẽ bị lôi cuốn vào các việc như phá nhà, cướp đường, ám sát trong làng. Cuối cùng chắc ngài đã trở thành kẻ ăn cướp đối nghịch với mọi người và sẽ bị bắt với tang vật, sẽ bị dẫn đến trước vua, và vua sẽ ra lệnh: Hãy đem nó đi, tùy tội phạm của nó mà xử phạt. Và như vậy, chắc ngài sẽ nhận được các hình phạt của nhà vua. Như vậy do đâu Đại vương hưởng được tất cả thành công tốt đẹp như hôm nay? Có phải Đại vương nhờ tôi mà đạt được cảnh huy hoàng này không?
 
 Bằng cách ấy, vị Sư trưởng đã thuyết phục vua. Các đại thần đứng xung quanh nghe ngài nói liền thưa:
 
@@ -320,7 +320,7 @@ Trong khoảnh khắc ấy, vua công nhận các đức tánh của Sư trưở
 
 Sư trưởng từ chối và nói:
 
-– Tâu Ðại vương, thần không cần vương quốc.
+– Tâu Đại vương, thần không cần vương quốc.
 
 Vua liền sai sứ giả đi đến Takkasilà, mời vợ con của Sư trưởng về, ban cho họ quyền lực lớn, và mời Sư trưởng làm vị quốc sư tế tự, đặt Sư trưởng vào hàng cố vấn của vua.
 
@@ -620,7 +620,7 @@ Khi vua đến, nhìn các con ngựa và hỏi Bồ-tát vì sao con ngựa nà
 
 Bồ-tát đáp:
 
-– Thưa Ðại vương, nếu con ngựa Sindth thuần chủng này không được ở riêng biệt, nó sẽ làm sổng mất cả đàn ngựa kia.
+– Thưa Đại vương, nếu con ngựa Sindth thuần chủng này không được ở riêng biệt, nó sẽ làm sổng mất cả đàn ngựa kia.
 
 Vua lại hỏi:
 
@@ -628,25 +628,25 @@ Vua lại hỏi:
 
 Bồ-tát đáp:
 
-– Thưa phải, tâu Ðại vương.
+– Thưa phải, tâu Đại vương.
 
 – Như vậy, trẫm muốn xem tốc lực của nó ra sao.
 
 Bồ-tát nai nịt yên cương vào con ngựa, leo lên lưng nó và thưa:
 
-– Thưa Ðại vương, hãy xem sức ngựa chạy.
+– Thưa Đại vương, hãy xem sức ngựa chạy.
 
 Rồi Bồ-tát đuổi mọi người ra khỏi sân chầu và leo lên cưỡi ngựa chạy quanh sân. Tất cả sân trở thành như thể được bao quanh bởi những con đường tròn ngựa chạy không gián đoạn. Rồi Bồ-tát nói:
 
-– Thưa Ðại vương, hãy xem con ngựa thuần chủng phi.
+– Thưa Đại vương, hãy xem con ngựa thuần chủng phi.
 
 Rồi vị ấy cho con ngựa bắt đầu phi. Không ai thấy vị ấy ở đâu cả! Rồi vị ấy buộc một lá đỏ bên sườn ngựa. Khi ấy, người ta chỉ thấy một vòng tròn lá đỏ. Rồi Bồ-tát cho con ngựa phi trên mặt nước hồ trong một khu vườn của kinh thành. Tại đấy con ngựa phi trên mặt nước và các lá hoa sen và không một lá nào bị nhận chìm xuống nước.
 
 Như vậy, Bồ-tát biểu diễn tốc lực tuyệt diệu của con ngựa, xong liền leo từ lưng ngựa xuống, vỗ tay, rồi đưa bàn tay ra, với lòng bàn tay ngửa lên trên. Con ngựa leo lên bàn tay, chụm bốn chân làm một và đứng trên lòng bàn tay. Rồi Bồ-tát thưa với vua:
 
-– Thưa Ðại vương, tất cả bờ biển cũng không đủ để biểu diễn mọi kiểu phi tài giỏi của con ngựa thuần chủng này.
+– Thưa Đại vương, tất cả bờ biển cũng không đủ để biểu diễn mọi kiểu phi tài giỏi của con ngựa thuần chủng này.
 
-Vua rất hài lòng, ban cho bậc Ðại Sĩ nửa quốc độ, rảy nước lễ cho con ngựa con, và đặt nó vào địa vị vương mã. Con ngựa ấy được vua ái mộ, thân thiết và được tôn trọng đặc biệt. Chỗ con ngựa ở được trang hoàng như vương phòng, nơi nào cũng đẹp, sàn được rảy bốn loại hương, quanh tường được treo các vòng hoa; phía trên mái lợp một cái tán bằng vải có đính các sao vàng, giống như một cái đình đủ mọi vẻ đẹp chung quanh, luôn luôn có ngọn đèn dầu thơm soi sáng và tại chỗ đi đại tiểu tiện có đặt một cái chậu bằng vàng. Con ngựa ấy ăn các thực phẩm quý dành cho vua.
+Vua rất hài lòng, ban cho bậc Đại Sĩ nửa quốc độ, rảy nước lễ cho con ngựa con, và đặt nó vào địa vị vương mã. Con ngựa ấy được vua ái mộ, thân thiết và được tôn trọng đặc biệt. Chỗ con ngựa ở được trang hoàng như vương phòng, nơi nào cũng đẹp, sàn được rảy bốn loại hương, quanh tường được treo các vòng hoa; phía trên mái lợp một cái tán bằng vải có đính các sao vàng, giống như một cái đình đủ mọi vẻ đẹp chung quanh, luôn luôn có ngọn đèn dầu thơm soi sáng và tại chỗ đi đại tiểu tiện có đặt một cái chậu bằng vàng. Con ngựa ấy ăn các thực phẩm quý dành cho vua.
 
 Từ khi con ngựa ấy đến, quyền cai trị của vua lan rộng khắp cõi Diêm-phù-đề. Rồi vua vâng theo lời giáo giới của Bồ-tát, làm các công đức như bố thí v.v… và cuối cùng khi mệnh chung được sanh lên cõi trời.
 
@@ -1088,7 +1088,7 @@ Người thứ hai nói:
 
 – Có thật vậy chăng, này Canda?
 
-– Thưa Ðại Vương, xin hãy nghe thần.
+– Thưa Đại Vương, xin hãy nghe thần.
 
 Rồi ông ta thuật toàn bộ câu chuyện với các chi tiết. Vua hỏi:
 
@@ -1118,7 +1118,7 @@ Người thứ ba đến và nói:
 
 – Có thực chăng, này Canda?
 
-– Thưa Ðại vương, xin hãy nghe thần.
+– Thưa Đại vương, xin hãy nghe thần.
 
 Rồi Canda tường thuật rõ ràng câu chuyện. Nghe xong, vua hỏi người chủ con ngựa:
 
@@ -1224,7 +1224,7 @@ Rồi Canda đi về làng của mình với danh vọng lớn, và sống tại
 
 -ooOoo-
 
-### 258. CHUYỆN ÐẠI VƯƠNG MANDAHÀTÀ (Tiền thân Mandahàtà) {#258}
+### 258. CHUYỆN ĐẠI VƯƠNG MANDAHÀTÀ (Tiền thân Mandahàtà) {#258}
 
 ***Dầu có được bao nhiêu…,***
 
@@ -1244,7 +1244,7 @@ Rồi Canda đi về làng của mình với danh vọng lớn, và sống tại
 
 *Bậc Ðạo Sư nói:*
 
-*– Này Tỷ-kheo, ngay trong khi ông còn đang ở trong gia đình, ông có bao giờ thỏa mãn được ái dục này chăng? Ái dục giống như biển cả, rất khó làm đầy. Thuở trước có những vị Chuyển luân vương ngự trị trên bốn đại châu với hai ngàn dải vây quanh, bao trùm cả loài người, ngay cả khi ngự trị chư Thiên của bốn Ðại Thiên Vương, hay ngự trị chư Thiên ở cõi trời Ba mươi ba, hoặc trên thiên giới của Ba mươi vị Thiên chủ Ðế Thích, các vị ấy cũng không thể nào thỏa mãn được ái dục của mình, rồi mệnh chung trước khi có thể thực hiện được việc ấy. Vậy làm sao ông có thể thỏa mãn ái dục này được?*
+*– Này Tỷ-kheo, ngay trong khi ông còn đang ở trong gia đình, ông có bao giờ thỏa mãn được ái dục này chăng? Ái dục giống như biển cả, rất khó làm đầy. Thuở trước có những vị Chuyển luân vương ngự trị trên bốn đại châu với hai ngàn dải vây quanh, bao trùm cả loài người, ngay cả khi ngự trị chư Thiên của bốn Đại Thiên Vương, hay ngự trị chư Thiên ở cõi trời Ba mươi ba, hoặc trên thiên giới của Ba mươi vị Thiên chủ Ðế Thích, các vị ấy cũng không thể nào thỏa mãn được ái dục của mình, rồi mệnh chung trước khi có thể thực hiện được việc ấy. Vậy làm sao ông có thể thỏa mãn ái dục này được?*
 
 *Nói xong, bậc Ðạo Sư kể câu chuyện quá khứ.*
 
@@ -1260,7 +1260,7 @@ Một hôm, vì không thỏa mãn được ái dục, vua tỏ lộ vẻ bất 
 
 – Khi xét đến sức mạnh công đức của ta, thì vương quốc này để làm cái gì? Có trú xứ nào tốt đẹp khả ái hơn chăng?
 
-– Tâu Ðại vương, có Thiên giới.
+– Tâu Đại vương, có Thiên giới.
 
 Vì thế vua chuyển vận hành xe báu, cùng với hội chúng đi lên Thiên giới Bốn Thiên vương. Bốn vị đại vương, với vòng hoa, và hương thiên giới cầm tay; với thiên chúng vây quanh đi đến nghênh đón vua, cùng lên thiên giới của chư vị và giao thiên giới ấy cho vua trị vì.
 
@@ -1268,7 +1268,7 @@ Vua cùng với hội chúng của mình trị vì thiên giới ấy trong mộ
 
 Bốn Thiên vương hỏi:
 
-– Tâu Ðại vương, sao Ðại vương lại bất mãn?
+– Tâu Đại vương, sao Đại vương lại bất mãn?
 
 – Có trú xứ nào đẹp hơn cõi trời này chăng?
 
@@ -1276,7 +1276,7 @@ Bốn Thiên vương hỏi:
 
 Mandhàtà chuyển bánh xe báu, với hội chúng của mình vây quanh đi tới, hướng mặt về cõi trời Ba mươi ba. Thiên chủ Ðế Thích, với vòng hoa và hương trời cầm tay, với Thiên chúng vây quanh, đi đến nghênh đón, hướng dẫn vua và nói:
 
-– Tâu Ðại Vương, hãy đi tới.
+– Tâu Đại Vương, hãy đi tới.
 
 Vào thời Vua cha đang du hành ở thiên giới giữa hội chúng chư thiên, thì thái tử của ngài vận chuyển bánh xe báu đi xuống cõi người và ngự vào kinh thành của mình.
 
@@ -1286,7 +1286,7 @@ Từ Thiên quốc, vua rơi xuống và đi vào một công viên. Người gi
 
 – Tâu Thiên tử, khi Thiên tử mệnh chung. Thiên tử sẽ nói lên lời dặn dò gì?
 
-– Sau khi ta mệnh chung, hãy nói cho quần chúng lời dặn này của ta: Ðại vương Mandhàta lên ngôi làm vị chuyển luân vương, trị vì bốn đại châu lục được vây quanh với hai ngàn hòn đảo, đã trị vì cõi trời Bốn Thiên vương trong một thời gian dài bằng tuổi thọ của ba mươi sáu vị Ðế thích, nay đang mệnh chung.
+– Sau khi ta mệnh chung, hãy nói cho quần chúng lời dặn này của ta: Đại vương Mandhàta lên ngôi làm vị chuyển luân vương, trị vì bốn đại châu lục được vây quanh với hai ngàn hòn đảo, đã trị vì cõi trời Bốn Thiên vương trong một thời gian dài bằng tuổi thọ của ba mươi sáu vị Ðế thích, nay đang mệnh chung.
 
 Nói vậy xong, vua mệnh chung và đi theo nghiệp của mình.
 
@@ -1302,7 +1302,7 @@ Tất cả là nô lệ.*
 *Của vua Man-dhà-nà,\
 Cùng tất cả chúng sanh\
 Sống nương tựa cõi đất,\
-Ðều thuộc quyền Ðại vương.*
+Ðều thuộc quyền Đại vương.*
 
 *Dầu có mưa tiền vàng,\
 Vẫn không thỏa ái dục,\
@@ -1318,7 +1318,7 @@ Chỉ thích ái diệt tận.*
 
 *Và Ngài nhận diện Tiền thân:*
 
-*– Thời ấy, Ðại vương Mandhànà là Ta vậy.*
+*– Thời ấy, Đại vương Mandhànà là Ta vậy.*
 
 -ooOoo-
 
@@ -1340,7 +1340,7 @@ Vau leo xuống giếng nhờ dây nịt, nhưng dây nịt không đủ dài n�
 
 Con voi được khéo huấn luyện, không đi chỗ khác, nó nhìn xuống vua và cũng đứng đợi vua.
 
-Vào buổi chiều, Bồ-tát đem các trái cây về, và thấy con voi liền nghĩ: “Nhà vua đã đến đây. Nhưng sao chỉ thấy con voi được nai nịt ở đây? Có việc gì vậy?” Vì thế, Bồ-tát đi đến con voi. Con voi biết Bồ-tát đi đến gần, liền đứng qua một bên. Bồ-tát an ủi vua và nói: “Thưa Ðại vương, chớ sợ hãi”. Bồ-tát cột một cái thang kéo vua lên, xoa bóp thân vua, bôi dầu, cho vua tắm, mời vua ăn các trái cây v.v… và cởi áo giáp cho con voi.
+Vào buổi chiều, Bồ-tát đem các trái cây về, và thấy con voi liền nghĩ: “Nhà vua đã đến đây. Nhưng sao chỉ thấy con voi được nai nịt ở đây? Có việc gì vậy?” Vì thế, Bồ-tát đi đến con voi. Con voi biết Bồ-tát đi đến gần, liền đứng qua một bên. Bồ-tát an ủi vua và nói: “Thưa Đại vương, chớ sợ hãi”. Bồ-tát cột một cái thang kéo vua lên, xoa bóp thân vua, bôi dầu, cho vua tắm, mời vua ăn các trái cây v.v… và cởi áo giáp cho con voi.
 
 Vua nghỉ tại đấy hai, ba ngày, rồi mời Bồ-tát nhận lời đến thăm vua và ra đi. Quân đội của vua đóng trại không xa thành phố, thấy vua đi đến liền vây quanh vua.
 
@@ -1354,7 +1354,7 @@ Nhưng các đình thần không chịu nổi việc như vậy, họ nói:
 
 Rồi họ đi đến gặp vị phó vương và nói:
 
-– Thưa Thiên tử, Ðại vương của chúng thần quá ái mộ một vị tu khổ hạnh, không biết Ðại vương thấy được gì ở vị ấy. Xin ngài bàn luận với Ðại vương về vấn đề này.
+– Thưa Thiên tử, Đại vương của chúng thần quá ái mộ một vị tu khổ hạnh, không biết Đại vương thấy được gì ở vị ấy. Xin ngài bàn luận với Đại vương về vấn đề này.
 
 Vì phó vương bằng lòng cùng với đình thần đến gặp vua, đảnh lễ và đọc bài kệ đầu:
 
@@ -1438,7 +1438,7 @@ Người ta nói vua dùng các món ăn một cách hoang phí đến độ ch�
 
 Bấy giờ có một người tham ăn nhìn sự hoang phí trong cách ăn uống của vua và thèm muốn đồ ăn ấy. Không thể đè nén cơn thèm, anh ta tìm ra một phương tiện, liền mặc áo nai nịt quanh bụng thật chặt chẽ, giơ hai tay lên cao và la lớn tiếng:
 
-– Tâu Ðại Vương, tôi là sứ giả! Sứ giả!
+– Tâu Đại Vương, tôi là sứ giả! Sứ giả!
 
 Rồi anh ta chạy đi đến gần vua. Lúc bấy giờ, trong quốc lộ ấy, nếu người nào nói: Tôi là sứ giả, thì không ai ngăn cản người ấy. Do vậy dân chúng chia ra làm hai, nhường chỗ cho anh ta đi qua. Anh ta chạy thật mau đến trước vua chụp lấy một miếng cơm từ dĩa của vua và bỏ vào miệng. Một vệ sĩ tuốt gươm ra định chém đầu anh ta. Nhưng vua ngăn cản vị ấy và nói:
 
@@ -1452,7 +1452,7 @@ Sau khi rửa tay, anh ta ngồi xuống. Cuối bữa ăn, vua cho anh ta uốn
 
 – Này người kia, vậy ngươi là sứ giả của ai?
 
-– Thưa Ðại vương, tôi là sứ giả của lòng tham. Tôi là sứ giả của Ðại vương. Chính lòng tham sai tôi đến đây.
+– Thưa Đại vương, tôi là sứ giả của lòng tham. Tôi là sứ giả của Đại vương. Chính lòng tham sai tôi đến đây.
 
 Nói vậy xong, anh ta đọc hai bài kệ:
 

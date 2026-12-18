@@ -28,7 +28,7 @@ title: Chuyện Tiền Thân Phần III
 
 Ngày xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-tát nhập mẫu thai bà vợ một Bà-la-môn giáo sĩ của hoàng gia và ra đời cùng một ngày với thái tử con vua. Khi vua hỏi các quan rằng có đứa trẻ nào sinh cùng ngày với thái tử không thì họ bảo:
 
-– Tâu Ðại vương có, đó là một đứa con của giáo sĩ hoàng gia.
+– Tâu Đại vương có, đó là một đứa con của giáo sĩ hoàng gia.
 
 Thế là vua truyền mang Bồ-tát đến giao cho các nhũ mẫu săn sóc cẩn thận cùng với thái tử ấu thơ kia. Cả hai cùng có đồ trang sức, cùng ăn, cùng uống các thứ như nhau. Khi lớn lên, họ cùng đến học ở Takkasilã và chẳng bao lâu đều thành đạt mọi khoa học rồi trở về.
 
@@ -260,7 +260,7 @@ Bồ-tát giảng đạo lý cho họ. Trong khi ấy, nàng vương phi sủng
 
 Nàng ái phi đáp:
 
-– Tâu Ðại vương, họ bỏ đi và đang ngồi quanh một nhà tu khổ hạnh.
+– Tâu Đại vương, họ bỏ đi và đang ngồi quanh một nhà tu khổ hạnh.
 
 Nhà vua cầm kiếm vội vã ra đi và nói:
 
@@ -286,7 +286,7 @@ Vua bảo:
 
 Rồi vua cho gọi quan hành hình lại. Ông này đang đi hành sự, cầm một cái rìu và một cái roi gai, mặc áo vàng, mang một tràng hoa đỏ. Ông đến chào vua và thưa:
 
-– Tâu Ðại vương, tôi phải làm gì để vừa lòng ngài?
+– Tâu Đại vương, tôi phải làm gì để vừa lòng ngài?
 
 Vua phán:
 
@@ -296,13 +296,13 @@ Lệnh ấy được thi hành. Da trong, da ngoài của Bồ-tát bị xé r�
 
 – Này thầy tu kia, ông dạy đạo lý gì?
 
-– Tâu Ðại vương, đức kham nhẫn – Bồ-tát đáp.
+– Tâu Đại vương, đức kham nhẫn – Bồ-tát đáp.
 
 – Ngài tưởng rằng đức kham nhẫn của tôi chỉ nằm dưới da; không phải thế đâu, nó nằm bên trong tim tôi, ngài không thể trông thấy được đâu.
 
 Viên quan hành hình lại hỏi vua:
 
-– Tâu Ðại vương, tôi phải làm gì để vừa lòng ngài?
+– Tâu Đại vương, tôi phải làm gì để vừa lòng ngài?
 
 Vua nói:
 
@@ -314,7 +314,7 @@ Thế là người kia xách rìu, đặt tội nhân vào bên trong vành t�
 
 Thế là hai bàn chân của ngài cũng bị chặt đứt. Máu vọt từ đầu các bàn tay chân như nước tuôn từ một cái bình thủng. Vua lại hỏi ngài thuyết giảng đạo lý gì. Ngài đáp:
 
-– Tâu Chúa thượng, đức kham nhẫn. Tâu Ðại vương, ngài tưởng rằng đức kham nhẫn của tôi nằm tại các đầu bàn tay, bàn chân, thực không phải ở đó đâu, nó nằm ở nơi khác nữa kìa.
+– Tâu Chúa thượng, đức kham nhẫn. Tâu Đại vương, ngài tưởng rằng đức kham nhẫn của tôi nằm tại các đầu bàn tay, bàn chân, thực không phải ở đó đâu, nó nằm ở nơi khác nữa kìa.
 
 Vua nói:
 
@@ -392,13 +392,13 @@ Khi bậc Ðạo Sư thuyết giảng xong, Ngài tuyên thuyết Tứ Ðế. �
 
 *Họ đáp:*
 
-*– Tâu Ðại vương, ngài có thể bảo rằng không! Nhưng chúng tôi đã lắm từng trải về các sự việc như thế.*
+*– Tâu Đại vương, ngài có thể bảo rằng không! Nhưng chúng tôi đã lắm từng trải về các sự việc như thế.*
 
 *Vua nói:*
 
 *– Bằng cách nào các thầy có thể xua tan được các điều xấu ấy chứ?*
 
-*– Tâu Ðại vương – họ đáp – chúng tôi vốn có quyền năng chữa trị hiệu nghiệm và nhờ cuộc tế lễ tứ phần gồm đủ các loại sinh linh chúng tôi sẽ xua tan hết mọi điều xấu.*
+*– Tâu Đại vương – họ đáp – chúng tôi vốn có quyền năng chữa trị hiệu nghiệm và nhờ cuộc tế lễ tứ phần gồm đủ các loại sinh linh chúng tôi sẽ xua tan hết mọi điều xấu.*
 
 *Vua phán:*
 
@@ -412,7 +412,7 @@ Khi bậc Ðạo Sư thuyết giảng xong, Ngài tuyên thuyết Tứ Ðế. �
 
 *Này hoàng hậu, bà có liên hệ gì tới chuyện này chứ? Bà đang say đắm trong vinh quang của riêng bà và chẳng biết rằng ta đã đau khổ như thế nào.*
 
-*– Sao thế, thưa Ðại vương.*
+*– Sao thế, thưa Đại vương.*
 
 *– Ta đã nghe những tiếng kêu khủng khiếp và khi ta hỏi các Bà-la-môn rằng kết quả việc nghe những tiếng kêu ấy là thế nào, thì họ bảo vương quốc của ta, tài sản của ta đang bị đe dọa, nhưng nhờ tế lễ tứ sinh, họ sẽ làm cho tâm ta an bình. Giờ đây họ đang theo lệnh ta, đào một hố tế lễ vàđang tìm kiếm các vật hy sinh mà họ cần.*
 
@@ -424,7 +424,7 @@ Khi bậc Ðạo Sư thuyết giảng xong, Ngài tuyên thuyết Tứ Ðế. �
 
 *– Hoàng hậu, ai là Bà-la-môn trưởng ở thiên giới?*
 
-*– Tâu ngài, đó là đức Ðại Cồ đàm – hoàng hậu trả lời – là đức Phật tối cao.*
+*– Tâu ngài, đó là đức Đại Cồ đàm – hoàng hậu trả lời – là đức Phật tối cao.*
 
 *– Ta đã không hỏi ý kiến đức Phật.*
 
@@ -476,13 +476,13 @@ Chàng trai đáp:
 
 Bồ-tát chấp thuận. Chàng trai đến trình với vua mọi sự và dẫn vua đến gặp Bồ-tát. Vua đảnh lễ ngài, ngồi xuống một bên và hỏi có thật ngài biết nguồn gốc của các tiếng kêu ấy không. Bồ-tátđáp:
 
-– Tâu Ðại vương, thật thế.
+– Tâu Đại vương, thật thế.
 
 Vua nói:
 
 – Vậy thì thưa Tôn giả, xin ngài hãy nói cho ta nghe.
 
-– Tâu Ðại vương – ngài nói – những người kia, trong một đời trước đã phạm tội gian dâm với những người phụ nữ ở gần Ba-la-nại, vốn là vợ của những người láng giềng, được canh giữ rất kỹ lưỡng. Và do đó về sau họ bị tái sinh vào địa ngục Nồi sắt. Nơi đây, sau khi phải chịu thống khổ suốt ba mươi ngàn năm trong một chất lỏng ăn mòn dầy đặc được nấu sôi, có lúc họ bị chìm đụng đến đáy nồi, có lúc họ trồi lên đỉnh như một cái bọt nước. Sau những năm như thế, họ thấy được miệng nồi và khi nhìn qua mép nồi, cả bốn người đều muốn đọc lên bốn bài kệ trọn vẹn nhưng họ không thể nào làm được như thế. Và khi mỗi người chỉ mới phát ra được một âm thì bị chìm trở lại trong nồi sắt. Bấy giờ một người trong bọn bị chìm xuống sau khi phát ra âm “du” vốn muốn nói như sau:
+– Tâu Đại vương – ngài nói – những người kia, trong một đời trước đã phạm tội gian dâm với những người phụ nữ ở gần Ba-la-nại, vốn là vợ của những người láng giềng, được canh giữ rất kỹ lưỡng. Và do đó về sau họ bị tái sinh vào địa ngục Nồi sắt. Nơi đây, sau khi phải chịu thống khổ suốt ba mươi ngàn năm trong một chất lỏng ăn mòn dầy đặc được nấu sôi, có lúc họ bị chìm đụng đến đáy nồi, có lúc họ trồi lên đỉnh như một cái bọt nước. Sau những năm như thế, họ thấy được miệng nồi và khi nhìn qua mép nồi, cả bốn người đều muốn đọc lên bốn bài kệ trọn vẹn nhưng họ không thể nào làm được như thế. Và khi mỗi người chỉ mới phát ra được một âm thì bị chìm trở lại trong nồi sắt. Bấy giờ một người trong bọn bị chìm xuống sau khi phát ra âm “du” vốn muốn nói như sau:
 
 *Ðúng phần của, ta nào ban bố,\
 Lại sống đời nhiễm ố, tà gian,\
@@ -512,7 +512,7 @@ Bằng công đức tự trang nghiêm lấy mình.*
 
 Sau khi đọc trọn từng bài kệ Bồ-tát bảo:
 
-– Tâu Ðại vương, kẻ ở trong địa ngục muốn đọc cả bài kệ trọn vẹn nhưng vì tội của họ nặng quá nên họ không thể làm như thế được. Và khi lãnh nhận hậu quả ác nghiệp của họ như vậy, họ la lớn lên. Nhưng ngài chớ sợ; sẽ không một nguy hại nào đến gần ngài vì ngài đã nghe tiếng kêu ấy đâu.
+– Tâu Đại vương, kẻ ở trong địa ngục muốn đọc cả bài kệ trọn vẹn nhưng vì tội của họ nặng quá nên họ không thể làm như thế được. Và khi lãnh nhận hậu quả ác nghiệp của họ như vậy, họ la lớn lên. Nhưng ngài chớ sợ; sẽ không một nguy hại nào đến gần ngài vì ngài đã nghe tiếng kêu ấy đâu.
 
 Ðược Bồ-tát làm cho an tâm, vua truyền đánh trống vàng của ngài và tuyên bố rằng đám đông các vật hy sinh kia phải được thả ra và hố tế lễ bị phá bỏ.
 

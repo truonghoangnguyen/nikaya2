@@ -66,7 +66,7 @@ _Ðây gọi sân tùy miên,_\
 _Không thấy rõ xuất ly._
 
 _3) Với bất khổ bất lạc,_\
-_Bậc Ðại trí thuyết giảng,_\
+_Bậc Đại trí thuyết giảng,_\
 _Nếu hoan hỷ thọ ấy,_\
 _Không thoát được khổ đau._
 
@@ -78,7 +78,7 @@ _Bậc Hiền trí liễu tri._
 _5) Vị ấy liễu tri thọ,_\
 _Hiện tại không lậu hoặc,_\
 _Thân hoại, bậc Pháp trú_\
-_Ðại trí vượt ước lường._
+_Đại trí vượt ước lường._
 
 <!--pg-->
 ### 4. IV. Vực Thẳm (Pàtàla) (S.iv,206)
@@ -138,7 +138,7 @@ _Liễu tri các cảm thọ._
 _2) Vị ấy liễu tri thọ,_\
 _Hiện tại không lậu hoặc,_\
 _Mạng chung, bậc Pháp trú,_\
-_Ðại trí vượt ước lường._
+_Đại trí vượt ước lường._
 
 <!--pg-->
 ### 6. VI. Với Mũi Tên (S.iv,207)
@@ -219,7 +219,7 @@ _Ðến được bờ giác ngộ._
 <!--pg-->
 ### 7. VII. Tật Bệnh (S.iv,210)
 
-1\. Một thời Thế Tôn trú ở Vesali, Ðại Lâm, tại giảng đường của Ngôi nhà có Nóc nhọn.
+1\. Một thời Thế Tôn trú ở Vesali, Đại Lâm, tại giảng đường của Ngôi nhà có Nóc nhọn.
 
 2\. Rồi Thế Tôn, vào buổi chiều, từ chỗ tịnh cư đứng dậy, đi đến gian phòng chữa bệnh; sau khi đến,
 ngồi xuống trên chỗ đã soạn sẵn. Sau khi ngồi, Thế Tôn gọi các Tỷ-kheo:
@@ -299,7 +299,7 @@ có gì đáng hoan hỷ, sẽ đi đến lắng dịu".
 <!--pg-->
 ### 8. VIII. Tật Bệnh (2) (S.iv,213)
 
-1\. Một thời Thế Tôn trú ở Vesali, tại rừng Ðại Lâm, tại giảng đường của Ngôi nhà có Nóc nhọn.
+1\. Một thời Thế Tôn trú ở Vesali, tại rừng Đại Lâm, tại giảng đường của Ngôi nhà có Nóc nhọn.
 
 2\. Rồi Thế Tôn vào buổi chiều...
 
@@ -441,7 +441,7 @@ _Liễu tri tất cả thọ._
 _5) Vị ấy liễu tri thọ,_\
 _Ngay hiện tại, vô lậu,_\
 _Thân hoại, bậc Pháp trú,_\
-_Ðại trí, vượt ước lường._
+_Đại trí, vượt ước lường._
 
 <!--pg-->
 ### 13. III. Hư Không (2) (S.iv,219)

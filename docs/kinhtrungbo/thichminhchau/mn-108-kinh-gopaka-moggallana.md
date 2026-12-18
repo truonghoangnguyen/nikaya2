@@ -148,7 +148,7 @@ xa.
 Sau khi đi sâu vào tâm chúng sanh, tâm loài Người với tâm của mình, vị ấy được biết như sau: Tâm có
 tham, biết tâm có tham. Tâm không tham, biết tâm không tham. Tâm có sân, biết tâm có sân. Tâm
 không sân, biết tâm không sân. Tâm có si, biết tâm có si. Tâm không si, biết tâm không si. Tâm chuyên
-chú, biết tâm chuyên chú. Tâm tán loạn, biết tâm tán loạn. Ðại hành tâm, biết là đại hành tâm; không
+chú, biết tâm chuyên chú. Tâm tán loạn, biết tâm tán loạn. Đại hành tâm, biết là đại hành tâm; không
 phải đại hành tâm, biết không phải đại hành tâm. Tâm chưa vô thượng, biết tâm chưa vô thượng. Tâm
 vô thượng, biết tâm vô thượng. Tâm Thiền định, biết tâm Thiền định. Tâm không Thiền định, biết tâm
 không Thiền định. Tâm giải thoát, biết tâm giải thoát. Tâm không giải thoát, biết tâm không giải thoát.
@@ -192,8 +192,8 @@ gió, xa cách dân cư đông đúc, thích hợp Thiền tịnh, xứng đáng
 -- Thật vậy, thưa Tôn giả Ananda, Veluvana là một chỗ khả ái, ít tiếng động, ít tiếng ồn, được che khỏi
 gió, xa lánh dân cư đông đúc, thích hợp Thiền tịnh, xứng đáng với những người tu Thiền và tánh thiên
 về Thiền định như quý vị Tôn giả. Và chư vị Tôn giả là những vị tu Thiền và tánh thiên về Thiền định.
-Thưa Tôn giả Ananda, một thời Tôn giả Gotama ở tại Vesali, Ðại Lâm, ở Kutagarasala (Trùng Các
-giảng đường). Rồi, thưa Tôn giả Ananda, tôi đi đến Mahavana (Ðại Lâm), Kutagarasala, đến Tôn giả
+Thưa Tôn giả Ananda, một thời Tôn giả Gotama ở tại Vesali, Đại Lâm, ở Kutagarasala (Trùng Các
+giảng đường). Rồi, thưa Tôn giả Ananda, tôi đi đến Mahavana (Đại Lâm), Kutagarasala, đến Tôn giả
 Gotama. Ở đấy, Tôn giả Gotama dùng nhiều phương tiện nói về Thiền định luận. Tôn giả Gotama thật là
 vị tu Thiền và tánh thiên về Thiền định. Và Tôn giả Gotama tán thán tất cả Thiền định.
 

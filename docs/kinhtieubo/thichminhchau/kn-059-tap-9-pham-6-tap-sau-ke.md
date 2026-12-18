@@ -157,7 +157,7 @@ Tại xứ Sàketa.
 Thương ta, bậc Pháp nhãn,\
 Ngài thuyết pháp cho ta.
 
-149. Nghe xong bậc Ðại tiên,\
+149. Nghe xong bậc Đại tiên,\
 Ta thể nhập chân lý,\
 Tại đấy ta chứng pháp,\
 Ly trần tạo bất tử.

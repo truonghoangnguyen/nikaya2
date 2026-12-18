@@ -276,7 +276,7 @@ Tỷ-kheo ấy bỏ chạy rồi hoàn tục. Các Tỷ-kheo ngồi tại Pháp 
 
 – Bạch Thế Tôn, chúng con đang nói về thái độ bất nhã của Tỷ-kheo ấy, trước mặt Thế Tôn và giữa bốn chúng, từ bỏ tàm quý đã đứng trần truồng như một đứa trẻ ở làng, bị quần chúng ghét bỏ, vị ấy đã hoàn tục, từ bỏ Giáo pháp!
 
-Bậc Ðại Sư nói:
+Bậc Đại Sư nói:
 
 – Này các Tỷ-kheo, không phải nay Tỷ-kheo ấy mới không có tàm quý, từ bỏ Pháp bảo. Trong đời quá khứ, kẻ ấy đã từ bỏ vợ báu của mình.
 
@@ -337,7 +337,7 @@ Câu chuyện này, khi ở tại Vườn Cây bàng gần Ca-tỳ-la-vệ, bậ
 
 Lúc bấy giờ, bậc Ðạo Sư bảo các bà con:
 
-– Này các Ðại vương, các bà con không nên tranh cãi nhau. Trong thời quá khứ, các loài thú khi sống hòa hợp. đã chiến thắng được kẻ thù; còn khi sống bất hòa, đã bị nạn diệt vong lớn.
+– Này các Đại vương, các bà con không nên tranh cãi nhau. Trong thời quá khứ, các loài thú khi sống hòa hợp. đã chiến thắng được kẻ thù; còn khi sống bất hòa, đã bị nạn diệt vong lớn.
 
 Theo yêu cầu của các hoàng tộc, bà con, bậc Ðạo Sư kể câu chuyện quá khứ.
 
@@ -392,7 +392,7 @@ Như vậy, khi đàn chim cun cút đang tranh cãi nhau, người thợ săn c
 
 Bậc Ðạo Sư nói:
 
-– Như vậy, thưa Ðại vương, các bà con không nên tranh cãi nhau. Tranh cãi là nguồn gốc diệt vong.
+– Như vậy, thưa Đại vương, các bà con không nên tranh cãi nhau. Tranh cãi là nguồn gốc diệt vong.
 
 Thuyết pháp thoại này xong, bậc Ðạo Sư kết hợp hai mẫu chuyện và nhận diện Tiền thân như sau:
 
@@ -617,7 +617,7 @@ Sáng sớm, bậc Ðạo Sư đi ra, đằng hắng thành tiếng. Trưởng l
 
 Trưởng lão kể lại sự việc ấy. Bậc Ðạo Sư nghe câu chuyện, suy nghĩ: “Nay Ta còn sống, các Tỷ-kheo còn thiếu tôn trọng, kính nể lẫn nhau. Khi Ta diệt độ rồi, họ sẽ làm như thế nào nữa?”. Nghĩ vậy, bậc Ðạo Sư khởi lên sự lo âu vì Chánh pháp.
 
-Khi trời vừa sáng, Ngài bảo tập hợp Ðại chúng, và hỏi các Tỷ-kheo:
+Khi trời vừa sáng, Ngài bảo tập hợp Đại chúng, và hỏi các Tỷ-kheo:
 
 – Có thật chăng, này các Tỷ-kheo, các đệ tử nhóm Sáu Tỷ-kheo đi trước giành hết trú xứ của các Tỷ-kheo Trưởng lão?
 
@@ -914,7 +914,7 @@ Câu chuyện này, khi ở tại Kỳ Viên, bậc Ðạo Sư đã kể về ô
 
 Ông Cấp Cô Ðộc không bao giờ đi tay không, ngại các Sa-di hay Tỷ-kheo trẻ xem mình có đem gì trong tay không. Buổi sáng ông đem theo cháo, sau buổi ăn sáng đem theo bơ chín, bơ tươi, mật ong, đường mật. Buổi chiều ông đem theo hương liệu, vòng hoa, vải may y. Ngày này qua ngày khác, vị ấy tiêu dùng như vậy, không hạn chế.
 
-Ngoài ra, nhiều người sống bằng nghề buôn bán tự tay trao phiếu nợ, mượn ông tài sản ước lượng một trăm triệu đồng và vị Ðại triệu phú không đòi họ trả. Còn những tài sản khác trị giá một trăm tám mươi triệu đồng được chôn cất trên bờ sông. Khi bị gió bão, nước phá vỡ bờ sông, gia sản ấy đã trôi ra biển lớn. Chìm xuống lòng biển là các ghè chậu bằng đồng còn khoá chặt và đóng dấu nguyên xi.
+Ngoài ra, nhiều người sống bằng nghề buôn bán tự tay trao phiếu nợ, mượn ông tài sản ước lượng một trăm triệu đồng và vị Đại triệu phú không đòi họ trả. Còn những tài sản khác trị giá một trăm tám mươi triệu đồng được chôn cất trên bờ sông. Khi bị gió bão, nước phá vỡ bờ sông, gia sản ấy đã trôi ra biển lớn. Chìm xuống lòng biển là các ghè chậu bằng đồng còn khoá chặt và đóng dấu nguyên xi.
 
 Trong nhà vị triệu phú luôn luôn có phần cơm cho năm trăm Tỷ-kheo, nhà vị đại triệu phú giống như cái giếng trong xanh ở ngã tư đường cho chúng Tỷ-kheo, như ngôi nhà cha mẹ đối với tất cả đại chúng. Vì vậy, bậc Chánh Ðẳng Giác thường đi đến nhà vị triệu phú. Tám mươi đại Trưởng lão cũng đi đến. Các Tỷ-kheo khác cũng đến và đi không thể kể xiết. Nhà vị đại triệu phú có đến bảy tầng lầu, được trang hoàng với bảy cửa gác. Tại cửa gác thứ tư của ngôi nhà ấy, một thần nữ có tà kiến thường trú. Khi bậc Chánh Ðẳng Giác vào nhà, thần nữ ấy không ở được trong lầu của mình, đã đem theo mấy đứa con nhỏ xuống ở tại tầng cuối cùng. Khi tám mươi đại Trưởng lão và các Trưởng lão khác đến và đi, thần nữ ấy cũng phải làm như vậy. Nàng suy nghĩ: “Khi Sa-môn Gotama và các đệ tử vào nhà này, ta không được an lạc; ta không thể luôn luôn xuống tầng trệt được. Ta phải làm thế nào để những người ấy không đến nhà này nữa”.
 
@@ -1001,7 +1001,7 @@ Nàng trả lời:
 
 – Lời nàng nói không chính đáng, là một đòn đánh vào Giáo pháp. Ta không thể đưa nàng đến gặp vị triệu phú được.
 
-Không nhận được sự ủng hộ từ vị này, thần nữ đi đến bốn Ðại thiên vương, cũng bị bốn vị ấy bác bỏ. Thần nữ đi đến Thiên chủ Ðế Thích thuật câu chuyện ấy và yêu cầu giúp đỡ khẩn thiết hơn:
+Không nhận được sự ủng hộ từ vị này, thần nữ đi đến bốn Đại thiên vương, cũng bị bốn vị ấy bác bỏ. Thần nữ đi đến Thiên chủ Ðế Thích thuật câu chuyện ấy và yêu cầu giúp đỡ khẩn thiết hơn:
 
 – Thưa Thiên chủ, con không được chỗ ở, phải bồng con trên tay, con lang thang không nơi trú ẩn. Với uy lực của ngài, hãy cho con một chỗ ở!
 
@@ -1120,7 +1120,7 @@ Chân trên, đầu phía dưới,\
 Ta sẽ làm việc Thánh,\
 Hãy nhận lấy món ăn.
 
-Rồi với quyết tâm vững chắc, Bồ-tát cầm bát cơm bước lên mặt hố than hừng! Khi Bồ-tát làm như vậy, từ mặt hố than hừng sâu đến tám mươi khuỷu tay, mọc lên một hoa sen tuyệt đẹp đỡ lấy chân Bồ-tát. Từ hoa sen ấy, nhụy sen khoảng chừng một đấu lớn phun lên, rơi trên đầu bậc Ðại Sĩ, phủ khắp toàn thân như rắc hột vàng. Bồ-tát đứng trên đóa hoa sen, đặt vào trong bát vị Ðộc Giác Phật những món ăn thượng vị khác nhau. Vị Ðộc Giác Phật nhận đồ ăn, nói lên lời tùy hỷ, rồi quăng bình bát lên trên hư không, và ngay trước mắt của đại chúng, tự mình bay lên hư không về phía Hy-mã-lạp Sơn, để lại một đường mây gồm nhiều hình thù kỳ diệu đặc biệt. Còn Ác ma bị thất bại và sầu muộn đi về trú xứ của mình. Bồ-tát vẫn đứng trên tòa sen, thuyết pháp cho đại chúng, tán thán bố thí, giới đức, và cùng với đại chúng vây quanh, bước vào trú xứ của mình. Bồ-tát trọn đời làm công đức, rồi khi mạng chung đi theo nghiệp của mình.
+Rồi với quyết tâm vững chắc, Bồ-tát cầm bát cơm bước lên mặt hố than hừng! Khi Bồ-tát làm như vậy, từ mặt hố than hừng sâu đến tám mươi khuỷu tay, mọc lên một hoa sen tuyệt đẹp đỡ lấy chân Bồ-tát. Từ hoa sen ấy, nhụy sen khoảng chừng một đấu lớn phun lên, rơi trên đầu bậc Đại Sĩ, phủ khắp toàn thân như rắc hột vàng. Bồ-tát đứng trên đóa hoa sen, đặt vào trong bát vị Ðộc Giác Phật những món ăn thượng vị khác nhau. Vị Ðộc Giác Phật nhận đồ ăn, nói lên lời tùy hỷ, rồi quăng bình bát lên trên hư không, và ngay trước mắt của đại chúng, tự mình bay lên hư không về phía Hy-mã-lạp Sơn, để lại một đường mây gồm nhiều hình thù kỳ diệu đặc biệt. Còn Ác ma bị thất bại và sầu muộn đi về trú xứ của mình. Bồ-tát vẫn đứng trên tòa sen, thuyết pháp cho đại chúng, tán thán bố thí, giới đức, và cùng với đại chúng vây quanh, bước vào trú xứ của mình. Bồ-tát trọn đời làm công đức, rồi khi mạng chung đi theo nghiệp của mình.
 
 \*
 

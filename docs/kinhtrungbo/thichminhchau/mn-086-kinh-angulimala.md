@@ -65,8 +65,8 @@ nhận sự thật. Và Sa-môn này dẫu cho đang đi lại nói: "Ta đã đ
 > *Còn ngươi hữu tình, không tự kiềm chế,*\
 > *Do vậy, Ta đứng, còn Ngươi chưa đứng.*
 > 
-> *-- Ðã lâu tôi kính, bậc Ðại Tiên Nhân,*\
-> *Nay Sa-môn này bước vào Ðại Lâm.*\
+> *-- Ðã lâu tôi kính, bậc Đại Tiên Nhân,*\
+> *Nay Sa-môn này bước vào Đại Lâm.*\
 > *Không lâu, tôi sẽ đoạn trừ ác pháp,*\
 > *Sau khi được nghe pháp kệ của Ngài.*
 > 
@@ -75,7 +75,7 @@ nhận sự thật. Và Sa-môn này dẫu cho đang đi lại nói: "Ta đã đ
 > *Tên cướp đảnh lễ dưới chân Thiện Thệ,*\
 > *Ngay tại chỗ ấy, xin được xuất gia.*
 > 
-> *Ðức Phật từ bi, bậc Ðại Tiên Nhân,*\
+> *Ðức Phật từ bi, bậc Đại Tiên Nhân,*\
 > *Ðạo Sư Nhân giới, cùng với Thiên giới,*\
 > *Ngài đã trả lời: "Thiện lai Tỷ-kheo".*\
 > *Uy đức Tỷ-kheo được Ngài xác chứng.*
@@ -84,16 +84,16 @@ Rồi Thế Tôn cùng Tôn giả Angulimala là Sa-môn tùy tùng, bắt đầ
 du hành, Thế Tôn đến Savatthi. Ở đây, Thế Tôn trú tại Savatthi, Jetavana, tại tinh xá ông Anthapindika.
 
 Lúc bấy giờ, tại cửa nội cung vua Pasenadi nước Kosala, một số đông quần chúng tụ họp lại, cao tiếng,
-lớn tiếng nói lên: "Tâu Ðại vương, trong lãnh thổ Ðại vương, có tên cướp tên Angulimala, là tên thợ săn,
+lớn tiếng nói lên: "Tâu Đại vương, trong lãnh thổ Đại vương, có tên cướp tên Angulimala, là tên thợ săn,
 bàn tay vấy máu, sát hại, bạo tàn, không có lòng từ mẫn đối với chúng sanh. Do vì nó, các làng trở thành
 không làng, thị trấn trở thành không thị trấn, quốc độ trở thành không quốc độ. Do nó luôn luôn giết
-người, nó mang một vòng hoa làm bằng ngón tay người. Ðại vương hãy tẩn xuất nó".
+người, nó mang một vòng hoa làm bằng ngón tay người. Đại vương hãy tẩn xuất nó".
 
 Rồi vua Pasenadi nước Kosala, với khoảng năm trăm con ngựa, sáng sớm đi ra khỏi Savatthi, đi đến tinh
 xá, đi xe đến chỗ nào còn đi xe được, rồi vua xuống xe, đi bộ đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn
 rồi ngồi xuống một bên. Thế Tôn nói với vua Pasenadi xứ Kosala đang ngồi một bên:
 
--- Thưa Ðại vương, có phải vua Seniya Bimbisara nước Magadha tức giận với Ðại vương, hay các người
+-- Thưa Đại vương, có phải vua Seniya Bimbisara nước Magadha tức giận với Đại vương, hay các người
 Licchavi ở Vesali, hay một địch vương nào khác?
 
 -- Bạch Thế Tôn, vua Seniya Bimbisara xứ Magadha không có tức giận với con, không phải các người
@@ -102,9 +102,9 @@ tên cướp tên là Angulimala, một tên thợ săn, bàn tay vấy máu, s�
 với chúng sanh. Vì nó, các làng trở thành không làng, các thị trấn trở thành không thị trấn, các quốc độ
 trở thành không quốc độ. Bạch Thế Tôn, nhưng con không có thể tẩn xuất nó được (napatisedhissami).
 
--- Thưa Ðại vương, nếu Ðại vương được thấy Angulimala cạo bỏ râu tóc, đắp áo cà-sa, xuất gia, từ bỏ
+-- Thưa Đại vương, nếu Đại vương được thấy Angulimala cạo bỏ râu tóc, đắp áo cà-sa, xuất gia, từ bỏ
 gia đình, sống không gia đình, từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ nói láo, ăn một ngày một
-bữa, sống Phạm hạnh, giữ giới, hành trì thiện pháp. Ðại vương sẽ làm gì với Angulimala?
+bữa, sống Phạm hạnh, giữ giới, hành trì thiện pháp. Đại vương sẽ làm gì với Angulimala?
 
 -- Bạch Thế Tôn, con sẽ đảnh lễ, hay đứng dậy, hay đưa ghế mời ngồi, hay lo liệu bốn sự cúng dường
 Angulimala, tức là y phục, ẩm thực, sàng tọa và dược phẩm trị bệnh, hay chúng con bảo vệ, hộ trì đúng
@@ -114,24 +114,24 @@ biết chế ngự như vậy?
 Lúc bấy giờ tôn giả Angulimala ngồi không xa Thế Tôn bao nhiêu. Rồi Thế Tôn duỗi cánh tay mặt và
 nói với vua Pasenadi:
 
--- Thưa Ðại vương, đây là Angulimala.
+-- Thưa Đại vương, đây là Angulimala.
 
 Vua Pasenadi nước Kosala liền hoảng sợ, run sợ, lông tóc dựng ngược. Thế Tôn biết được vua Pasenadi
 nước Kosala, hoảng sợ, khiếp sợ, lông tóc dựng ngược, bèn nói với vua Pasenadi, nước Kosala:
 
--- Chớ có sợ hãi, thưa Ðại vương! Chớ có sợ hãi, thưa Ðại vương. Ở đây, không có gì đáng sợ hãi cho
-Ðại vương.
+-- Chớ có sợ hãi, thưa Đại vương! Chớ có sợ hãi, thưa Đại vương. Ở đây, không có gì đáng sợ hãi cho
+Đại vương.
 
 Rồi sự hoảng sợ, khiếp sợ, lông tóc dựng ngược của vua Pasenadi, nước Kosala được tan biến. Rồi vua
 Pasenadi nước Kosala đến Gần Tôn giả Angulimala, sau khi đến, thưa với Tôn giả Angulimala:
 
 -- Thưa Tôn giả, có phải Tôn giả là Angulimala?
 
--- Thưa phải, Ðại vương.
+-- Thưa phải, Đại vương.
 
 -- Thưa Tôn giả, phụ thân Tôn giả thuộc dòng họ gì? Mẫu thân thuộc dòng họ gì?
 
--- Thưa Ðại vương, phụ thân tôi thuộc dòng họ Gagga, mẫu thân thuộc dòng họ Mantani.
+-- Thưa Đại vương, phụ thân tôi thuộc dòng họ Gagga, mẫu thân thuộc dòng họ Mantani.
 
 -- Thưa Tôn giả, mong Tôn giả Gagga Mantaniputta được hoan hỷ. Tôi sẽ cố gắng lo bốn sự cúng dường
 là y phục, ẩm thực, sàng tọa, y dược trị bệnh cho tôn giả.
@@ -139,7 +139,7 @@ là y phục, ẩm thực, sàng tọa, y dược trị bệnh cho tôn giả.
 Lúc bấy giờ, Tôn giả Angulimala theo hạnh ở rừng núi, đi khất thực mà ăn, sống chỉ với ba y. Rồi Tôn
 giả Angulimala nói với vua Pasenadi nước Kosala:
 
--- Thôi vừa rồi, thưa Ðại vương, tôi đã đủ ba y.
+-- Thôi vừa rồi, thưa Đại vương, tôi đã đủ ba y.
 
 Rồi vua Pasenadi nước Kosala đi đến gần Thế Tôn, sau khi đến, đảnh lễ Thế Tôn và ngồi xuống một
 bên. Ngồi xuống một bên, vua Pasenadi nước Kosala bạch Thế Tôn:
@@ -150,7 +150,7 @@ người không có thể tịch diệt. Bạch Thế Tôn, đối với ngườ
 Thế Tôn đã có thể nhiếp phục được, với không gậy, không kiếm. Bạch Thế Tôn, nay chúng con phải đi.
 Chúng con có nhiều công việc, có nhiều trách nhiệm phải làm.
 
--- Thưa Ðại vương, nay Ðại vương hãy làm những gì Ðại vương nghĩ là hợp thời.
+-- Thưa Đại vương, nay Đại vương hãy làm những gì Đại vương nghĩ là hợp thời.
 
 Rồi vua Pasenadi, nước Kosala, từ chỗ ngồi đứng dậy, đảnh lễ Thế Tôn, thân bên hữu hướng về Ngài và
 ra đi.

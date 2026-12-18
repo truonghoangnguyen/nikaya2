@@ -591,9 +591,9 @@ Sáng sớm hôm sau lên đến cung vua, chàng đứng trước cửa vươ
 
 Thế là chàng trở về nhà, gọi một tên gia nô bạo gan đến và bảo:
 
-– Này hiền hữu, ở chốn kia có một gốc cây thân rỗng, trong ấy là đền thờ thần. Hiền hữu đừng cho ai biết cả, đợi lúc sẩm tối hãy đến ngồi trong bộng cây ấy. Ta sẽ đến đó cúng lễ dâng thần thánh và sẽ cầu nguyện như vầy: “Tâu Thiên vương, đức vua của chúng thần, trong lúc đám rước đang diễn hành, ngài đã không dự vào lại về cung thất nằm nói lảm nhảm không đâu; chúng thần chẳng hiểu cớ gì. Ðức vua đã từng làm đại ân nhân của chư thần, hằng năm đã chi tiêu vào việc cúng tế cả ngàn đồng tiền vàng. Xin Thiên vương cho biết tại sao đức vua lại nói nhảm như vậy và xin ban cho chúng thần một điều ước để cứu mạng ngài”, ta sẽ khấn như vậy và hiền hữu hãy nhớ lập lại những lời này: “Này Ðại tướng, đức vua chẳng bệnh tật gì cả, song ngài đang si tình phu nhân Ummadanti đấy. Nếu ngài chiếm được nàng, ngài sẽ sống, bằng không, e ngài phải chết. Nếu Ðại tướng muốn cho ngài sống, thì hãy dâng nàng Ummadanti cho ngài”. Hiền hữu nhớ nói như vậy.
+– Này hiền hữu, ở chốn kia có một gốc cây thân rỗng, trong ấy là đền thờ thần. Hiền hữu đừng cho ai biết cả, đợi lúc sẩm tối hãy đến ngồi trong bộng cây ấy. Ta sẽ đến đó cúng lễ dâng thần thánh và sẽ cầu nguyện như vầy: “Tâu Thiên vương, đức vua của chúng thần, trong lúc đám rước đang diễn hành, ngài đã không dự vào lại về cung thất nằm nói lảm nhảm không đâu; chúng thần chẳng hiểu cớ gì. Ðức vua đã từng làm đại ân nhân của chư thần, hằng năm đã chi tiêu vào việc cúng tế cả ngàn đồng tiền vàng. Xin Thiên vương cho biết tại sao đức vua lại nói nhảm như vậy và xin ban cho chúng thần một điều ước để cứu mạng ngài”, ta sẽ khấn như vậy và hiền hữu hãy nhớ lập lại những lời này: “Này Đại tướng, đức vua chẳng bệnh tật gì cả, song ngài đang si tình phu nhân Ummadanti đấy. Nếu ngài chiếm được nàng, ngài sẽ sống, bằng không, e ngài phải chết. Nếu Đại tướng muốn cho ngài sống, thì hãy dâng nàng Ummadanti cho ngài”. Hiền hữu nhớ nói như vậy.
 
-Sau khi dặn dò gã ấy xong, chàng bảo gã ra đi. Thế là hôm sau, người gia nô đến ngồi trong bộng cây kia và khi vị đại tướng đến nơi cầu khấn, gã ấy đọc lại đủ điều đã đã học trên. Ðại tướng bảo:
+Sau khi dặn dò gã ấy xong, chàng bảo gã ra đi. Thế là hôm sau, người gia nô đến ngồi trong bộng cây kia và khi vị đại tướng đến nơi cầu khấn, gã ấy đọc lại đủ điều đã đã học trên. Đại tướng bảo:
 
 – Tốt lắm.
 
@@ -605,7 +605,7 @@ Vua đã hồi tỉnh và hỏi ai đó.
 
 Rồi chàng mở cửa cung thất, bước vào làm lễ triều kiến vua và ngâm vần kệ:
 
-*15. Quỳ trước đền thiêng, tấu Ðại vương,\
+*15. Quỳ trước đền thiêng, tấu Đại vương,\
 Thần nghe quỷ nói chuyện phi thường:\
 – “Um-ma mê hoặc lòng kim thượng”-\
 Mong chúa thỏa tâm nguyện tuyển nàng!*
@@ -625,9 +625,9 @@ Nếu khanh chẳng gặp lại Um-ma*.
 
 Các vần kệ sau đây là do hai vị đối đáp xen kẽ:
 
-Ðại tướng:
+Đại tướng:
 
-*17. Trừ Ðại vương cùng với hạ thần,\
+*17. Trừ Đại vương cùng với hạ thần,\
 Việc kia, ai biết giữa trần gian?\
 Um-ma, tặng vật xin dâng chúa,\
 Phỉ nguyện, rồi đem trả lại nàng.*
@@ -644,7 +644,7 @@ Bởi các Thánh nhân lẫn quỷ thần.*
 Phải biết, lòng khanh đầy khổ não,\
 Nếu khanh chăng gặp lại phu nhâ*n.
 
-Ðại tướng:
+Đại tướng:
 
 *20. Nàng quý yêu như mạng sống mình\
 Thực là vợ thắm thiết bao tình,\
@@ -658,9 +658,9 @@ Cũng không bỏ việc tạo bình an,\
 Kẻ ngu dù đắm chìm hoan lạc\
 Tội lỗi thế kia, chẳng dám làm!*
 
-Ðại tướng:
+Đại tướng:
 
-*22. Tâu Ðại vương là dưỡng phụ thân,\
+*22. Tâu Đại vương là dưỡng phụ thân,\
 Là Thiên đế, chúa tể thần dân,\
 Thê nhi, xin hiến làm nô lệ,\
 Thánh thượng Si-vi hãy đẹp lòng!*
@@ -672,7 +672,7 @@ Bảo: “Chính đây là chúa vạn năng?,\
 Chỉ nửa đời thôi, e khó sống,\
 Thánh thần thấy vậy, chẳng bằng lòng.*
 
-Ðại tướng:
+Đại tướng:
 
 *24. Nếu chánh nhân thâu nhận lễ dâng\
 Do người tình nguyện, tấu Minh quân,\
@@ -686,7 +686,7 @@ Quân vương:
 Phải biết, lòng khanh đầy khổ não,\
 Ví khanh chẳng gặp lại phu nhân.*
 
-Ðại tướng:
+Đại tướng:
 
 *26. Nàng thiết thân như mạng sống thần,\
 Thật nàng là vợ quý vô ngần,\
@@ -700,9 +700,9 @@ Kẻ khác mất vui, dạ vẫn tươi,\
 Chẳng cảm niềm đau người khác khổ\
 Như mình, chẳng biết chánh chân rồi!*
 
-Ðại tướng:
+Đại tướng:
 
-*28. Nàng quý như đời sống, Ðại vương,\
+*28. Nàng quý như đời sống, Đại vương,\
 Thật nàng được ái luyến khôn lường,\
 Thần dâng bảo vật, không hoài của,\
 Như vậy, người cho đã hưởng phần*.
@@ -714,7 +714,7 @@ Vì thèm dục lạc của phàm nhân,\
 Song ta quyết chăng bao giờ dám\
 Làm hại điêu tàn bậc chánh chân.*
 
-Ðại tướng:
+Đại tướng:
 
 *30. Ví thử Minh quân phải khước từ\
 Chỉ vì nàng, vợ hạ thần ư?\
@@ -728,7 +728,7 @@ Lìa bỏ phu nhân chẳng tội tình,\
 E phải chịu bao lời khiển trách,\
 Chẳng hề ai nói đúng công bình.*
 
-Ðại tướng:
+Đại tướng:
 
 *32. Mặc lời khiển trách, mặc than phiền,\
 Ðể mặc lời bình phẩm, ngợi khen,\
@@ -742,7 +742,7 @@ Chỉ trích, tuyên dương, chẳng sá gì,\
 Tài sản, vinh quang đều biến mất,\
 Như cơn lũ rút, đất khô đi.*
 
-Ðại tướng:
+Đại tướng:
 
 *34. Bất cứ lạc hay khổ nảy sinh,\
 Vượt qua ngay, hoặc não lòng mình,\
@@ -756,10 +756,10 @@ Làm càn, cho bạn phải ưu sầu,\
 Gánh sầu mang nặng, mình riêng chịu,\
 Chân chánh, không làm vướng bận nhau.*
 
-Ðại tướng:
+Đại tướng:
 
 *36. Thiện hành dẫn dắt tới thiên đường,\
-Xin chớ cản chân, tấu Ðại vương,\
+Xin chớ cản chân, tấu Đại vương,\
 Tặng vật Um-ma, thần cống hiến\
 Như vua ban thưởng bậc Sa-môn.*
 
@@ -770,7 +770,7 @@ Khanh và hiền nội, bạn chân tình;\
 Ðạo nhân, thần thánh đều chê trách\
 Nguyền rủa, ta mang mãi nặng mình.*
 
-Ðại tướng:
+Đại tướng:
 
 *38. Thần chắc dân quê đến thị dân\
 Chẳng hề than chúa thiếu công bằng,\
@@ -784,7 +784,7 @@ Khanh với phu nhân chính bạn vàng,\
 Chánh nghiệp thiện nhân vang vọng khắp,\
 Chánh hành khó vượt, tựa triều dâng.*
 
-Ðại tướng:
+Đại tướng:
 
 *40. Tâu Chúa công, ban thưởng hạ thần\
 Những gì thần ước, đại ân nhân,\
@@ -798,7 +798,7 @@ Theo đường chân chánh tự xuân xanh,\
 Ðâu còn ai nữa trong nhân thế\
 Nỗ lực cho ta được tốt lành?*
 
-Ðại tướng:
+Đại tướng:
 
 *42. Tấu Minh quân, hiển hách vô song,\
 Thông hiểu chánh hành, đại trí nhân,\
@@ -807,7 +807,7 @@ Tránh đường tà, dạy bảo cho thần.*
 
 Quân vương:
 
-*43. Ðến đây, Ðại tướng A-hi-pà,\
+*43. Ðến đây, Đại tướng A-hi-pà,\
 Hãy lắng nghe lời nói của ta,\
 Ta sẽ dạy thanh toàn chánh đạo\
 Thực hành bởi các thiện nhân xưa:*
@@ -860,62 +860,62 @@ Trẫm bảo tồn quyền lợi nước non,\
 Trẫm quyết trị dân theo Chánh đạo,\
 Chẳng còn ai lệ thuộc riêng phần.*
 
-Ðại tướng:
+Đại tướng:
 
-*52. Luật pháp Ðại vương thật tốt lành!\
+*52. Luật pháp Đại vương thật tốt lành!\
 Mong ngài ngự trị hưởng trường sinh!\
 Dẫn đường đưa nước nhà an lạc,\
 Cường thịnh nhờ ngài đại trí minh!*
 
 53. Hân hoan tràn ngập chúng thần dân,\
-Vì Ðại vuơng chân chánh nhiệt tâm,\
+Vì Đại vuơng chân chánh nhiệt tâm,\
 Các bạo chúa nào quên Chánh đạo\
 Từ nay ắt phải mất ngai vàng.
 
 54. Với xuân huyên là đấng song thân,\
-Xin thực hành chân chánh, Ðại vương,\
+Xin thực hành chân chánh, Đại vương,\
 Nhờ tiến bước lên theo Chánh đạo,\
-Ðại vương sẽ đạt đến thiên đường.
+Đại vương sẽ đạt đến thiên đường.
 
 55. Với hoàng nam, chánh hậu, cung tần,\
-Xin thực hành chân chánh Ðại vương,\
+Xin thực hành chân chánh Đại vương,\
 Nhờ tiến bước lên theo Chánh đạo,\
-Ðại vương sẽ đạt đến thiên đường.
+Đại vương sẽ đạt đến thiên đường.
 
 56. Với bao bằng hữu, đám triều thần,\
-Xin thực hành chân chánh, Ðại vương,\
+Xin thực hành chân chánh, Đại vương,\
 Nhờ tiến bước lên theo Chánh đạo,\
-Ðại vương sẽ đạt đến thiên đường.
+Đại vương sẽ đạt đến thiên đường.
 
 57. Trong chinh chiến hoặc bước hành trình,\
-Xin Ðại vương chân chính thực hành,\
+Xin Đại vương chân chính thực hành,\
 Nhờ tiến bước lên theo Chánh đạo\
-Ðại vương sẽ đạt đến thiên đình.
+Đại vương sẽ đạt đến thiên đình.
 
 58. Nơi thôn dã hoặc chốn kinh thành,\
-Xin Ðại vương chân chánh thực hành,\
+Xin Đại vương chân chánh thực hành,\
 Nhờ tiến bước lên theo Chánh đạo\
-Ðại vương sẽ đạt đến thiên đình.
+Đại vương sẽ đạt đến thiên đình.
 
 59. Mọi miền quốc độ, khắp giang sơn,\
-Xin thực hành chân chánh, Ðại vương,\
+Xin thực hành chân chánh, Đại vương,\
 Nhờ tiến bước lên theo Chánh đạo\
-Ðại vương sẽ đạt đến thiên đường.
+Đại vương sẽ đạt đến thiên đường.
 
 60. Với La-môn, các bậc Sa-môn,\
-Xin thực hành chân chánh, Ðại vương,\
+Xin thực hành chân chánh, Đại vương,\
 Nhờ tiến bước lên theo Chánh đạo\
-Ðại vương sẽ đạt đến thiên đường.
+Đại vương sẽ đạt đến thiên đường.
 
 61. Với loài súc vật, các chim muông,\
-Xin thực hành chân chánh, Ðại vương,\
+Xin thực hành chân chánh, Đại vương,\
 Nhờ tiến bước lên theo Chánh đạo,\
-Ðại vương sẽ đạt đến thiên dường.
+Đại vương sẽ đạt đến thiên dường.
 
 62. Thực hành chân chánh, tấu quân vương,\
 Do đấy, nguồn ân phước tưới tràn,\
 Nhờ tiến bước theo đời Chánh hạnh,\
-Ðại vương sẽ đạt đến thiên đàng.
+Đại vương sẽ đạt đến thiên đàng.
 
 *63. Chính nhờ tỉnh giác, tấu Quân vương,\
 Thiện đạo tiến lên vững bước luôn,\
@@ -946,31 +946,31 @@ Khi vua đã nghe đại tướng Ahipàraka của ngài thuyết giảng Chá
 
 *\**
 
-Ngày xưa trong triều vua Brahmadatta, Bồ-tát được sinh tại Ba-la-nại trong vương quốc Kàsi vào một gia đình Bà-la-môn miền Bắc có thế lực, của cải lên đến tám trăm triệu, cha mẹ đặt tên ngài Nam tử Bodhi (Ðại trí). Khi ngài lớn khôn, ngài được dạy đủ các môn học thuật tại Takkasilà, rồi trở về nhà ngài sống trong sự săn sóc nuông chiều của gia đình.
+Ngày xưa trong triều vua Brahmadatta, Bồ-tát được sinh tại Ba-la-nại trong vương quốc Kàsi vào một gia đình Bà-la-môn miền Bắc có thế lực, của cải lên đến tám trăm triệu, cha mẹ đặt tên ngài Nam tử Bodhi (Đại trí). Khi ngài lớn khôn, ngài được dạy đủ các môn học thuật tại Takkasilà, rồi trở về nhà ngài sống trong sự săn sóc nuông chiều của gia đình.
 
 Dần dần ngài đoạn trừ mọi ác dục thế gian và lui về sống ở vùng Tuyết Sơn, bắt đầu cuộc đời tu hành của một du sĩ khất thực. Ngài ở đó một thời gian thật lâu, ăn toàn củ và trái rừng. Vào mùa mưa ngài hạ sơn đi khất thực dần dần đến gần thành Ba-la-nại.
 
 Tại đấy ngài trú ngụ trong vườn ngự uyển, hôm sau ngài đi vào kinh thành khất thực, vời tư cách của một vị khất sĩ, ngài đến gần hoàng môn. Vua đứng bên cửa sổ trông thấy ngài, và rất hoan hỷ trước dáng điệu thanh thản của ngài, liền mời ngài vào cung và ngồi trên vương tọa.
 
-Sau một hồi đàm đạo thân hữu, vua được nghe ngài thuyết Pháp rồi tiếp đãi cúng dường ngàiđủ thứ cao lương mỹ vị. Bậc Ðại Sĩ nhận vật thực và suy nghĩ: “Thật ra vương triều này đầy hận thù và cừu địch. Ta không biết ai sẽ giải thoát cho ta khỏi nỗi lo sợ đang khởi lên trong lòng ta”.
+Sau một hồi đàm đạo thân hữu, vua được nghe ngài thuyết Pháp rồi tiếp đãi cúng dường ngàiđủ thứ cao lương mỹ vị. Bậc Đại Sĩ nhận vật thực và suy nghĩ: “Thật ra vương triều này đầy hận thù và cừu địch. Ta không biết ai sẽ giải thoát cho ta khỏi nỗi lo sợ đang khởi lên trong lòng ta”.
 
-Vừa nhìn thấy con chó săn màu hung được vua cưng quý đang đứng gần đó, ngài lấy một miếng thịt tỏ vẻ muốn cho con chó. Vua thấy thế liền truyền đem dĩa của con chó lại và bảo ngài lấy thức ăn cho con chó. Bậc Ðại Sĩ tuân lệnh và cũng vừa chấm dứt buổi ăn.
+Vừa nhìn thấy con chó săn màu hung được vua cưng quý đang đứng gần đó, ngài lấy một miếng thịt tỏ vẻ muốn cho con chó. Vua thấy thế liền truyền đem dĩa của con chó lại và bảo ngài lấy thức ăn cho con chó. Bậc Đại Sĩ tuân lệnh và cũng vừa chấm dứt buổi ăn.
 
-Vua xin ngài chấp nhận việc xây một túp lều tranh cho ngài trong ngự viên của hoàng thành, truyền ban tặng ngài đủ vật dụng của một ẩn sĩ, và mời ngài an trú tại đó. Mỗi ngày hai ba lần, vua đến thăm, tỏ lòng cung kính đối với ngài. Ðến giờ cơm, bậc Ðại Sĩ liên tục được ngồi vào vương tọa thọ dụng các thức ngự thiện cùng với vua. Cứ thế mười hai năm liền trôi qua.
+Vua xin ngài chấp nhận việc xây một túp lều tranh cho ngài trong ngự viên của hoàng thành, truyền ban tặng ngài đủ vật dụng của một ẩn sĩ, và mời ngài an trú tại đó. Mỗi ngày hai ba lần, vua đến thăm, tỏ lòng cung kính đối với ngài. Ðến giờ cơm, bậc Đại Sĩ liên tục được ngồi vào vương tọa thọ dụng các thức ngự thiện cùng với vua. Cứ thế mười hai năm liền trôi qua.
 
 Lúc bấy giờ, vua có năm vị cố vấn đã dạy ngài các thế pháp cũng như thánh sự. Một vị trong số đó không chấp nhận thuyết Nghiệp nhân. Một vị khác tin rằng mọi việc đều do một Ðấng tối cao sắp đặt. Một vị thứ ba chủ trương thuyết Tiền nghiệp. Vị thứ tư tin vào sự Ðoạn diệt sau khi chết. Vị thứ năm chủ trương thuyết Giai cấp Sát-đế-lỵ. Vị không chấp nhận Nghiệp nhân dạy dân chúng rằng con người trong thế gian này sẽ được thanh tịnh hóa nhờ luân hồi. Vị tin vào hành động của Ðấng tối cao dạy rằng thế giới này do vị tối cao ấy sáng tạo. Vị tin vào kết quả của Tiền nghiệp dạy rằng mọi ưu lạc ở đời này là kết quả của một nghiệp quá khứ. Vị tin vào thuyết Ðoạn diệt dạy rằng không ai ở đời này tái sinh vào một thế giới khác, vì thế giới này sẽ bị đoạn diệt. Vị chủ trương thuyết Sát-đế-lỵ dạy rằng quyền lợi của cá nhân mình phảiđược thỏa mãn cho dù phải giết cả cha mẹ mình.
 
-Năm vị này được vua chỉ định ngồi xử án trong triều và vì tham muốn của hối lộ, họ đã tướcđoạt tài sản của những người chủ nhân chính đáng. Một ngày kia, có một kẻ bị sạp nghiệp vì một vụ xử án sai lầm, thấy bậc Ðại Sĩ đi vào cung khất thực liền đảnh lễ và than thở vào tai ngài:
+Năm vị này được vua chỉ định ngồi xử án trong triều và vì tham muốn của hối lộ, họ đã tướcđoạt tài sản của những người chủ nhân chính đáng. Một ngày kia, có một kẻ bị sạp nghiệp vì một vụ xử án sai lầm, thấy bậc Đại Sĩ đi vào cung khất thực liền đảnh lễ và than thở vào tai ngài:
 
 Thưa Tôn giả, tại sao ngài thọ thực trong cung điện, mà lại thờ ơ trước những việc do những vị phán quan cầm cân nẩy mực của Thánh thượng đang làm tan gia bại sản mọi người vì muốn ăn hối lộ? Ngay bây giờ đây năm vị kia nhận của hối lộ từ tay một người vu cáo nên đã tước đoạt hết tài sản của tôi một cách vô lý.
 
-Nghe vậy, bậc Ðại Sĩ động lòng thương hại, đi vào triều xử bản án lại cho đúng và trả quyền tài sản cho người kia. Dân chúng đồng tình hoan nghênh ngài nhiệt liệt.
+Nghe vậy, bậc Đại Sĩ động lòng thương hại, đi vào triều xử bản án lại cho đúng và trả quyền tài sản cho người kia. Dân chúng đồng tình hoan nghênh ngài nhiệt liệt.
 
-Vua nghe tiếng ồn ào liền hỏi có việc gì, khi nghe nói vậy, vừa lúc bậc Ðại Sĩ dùng cơm xong, đến ngồi cạnh ngài và hỏi:
+Vua nghe tiếng ồn ào liền hỏi có việc gì, khi nghe nói vậy, vừa lúc bậc Đại Sĩ dùng cơm xong, đến ngồi cạnh ngài và hỏi:
 
 – Này Tôn giả, có thực là ngài vừa xử án như dân chúng đồn chăng?
 
-– Tâu Ðại vương, quả vậy.
+– Tâu Đại vương, quả vậy.
 
 Vua bảo:
 
@@ -990,7 +990,7 @@ Những kẻ lừa đảo không còn cơ hội làm ăn nữa, các vị cố
 
 Họ liền đến yết kiến vua và tâu:
 
-– Tâu Ðại vương, gã khất thực Bodhi muốn làm hại Ðại vương.
+– Tâu Đại vương, gã khất thực Bodhi muốn làm hại Đại vương.
 
 Vua không tin họ và phán:
 
@@ -998,7 +998,7 @@ Vua không tin họ và phán:
 
 Họ lại bảo:
 
-– Tâu Ðại vương, dân chúng đều là người của gã cả, chỉ có năm chúng thần là không ở trong tay gã thôi. Nếu Ðại vương không tin chúng thần, thì lần sau khi gã đến đây, xin Ðại vương để ý đến đám tùy tùng của gã.
+– Tâu Đại vương, dân chúng đều là người của gã cả, chỉ có năm chúng thần là không ở trong tay gã thôi. Nếu Đại vương không tin chúng thần, thì lần sau khi gã đến đây, xin Đại vương để ý đến đám tùy tùng của gã.
 
 Vua ưng thuận, khi đứng bên cửa sổ nhìn ngài đi đến, vua thấy đám người thưa kiện theo sau ẩn sĩ Bodhi mà ngài không biết, vua tưởng đó là tùy tùng của ngài, liền có thành kiến với ngài ngay, nên triệu tập đám quốc sư vào hỏi:
 
@@ -1006,7 +1006,7 @@ Vua ưng thuận, khi đứng bên cửa sổ nhìn ngài đi đến, vua th�
 
 Chúng đáp:
 
-– Xin Ðại vương ra lệnh bắt gã lại.
+– Xin Đại vương ra lệnh bắt gã lại.
 
 Vua đáp:
 
@@ -1024,11 +1024,11 @@ Ngày thứ tư họ đặt ngài trên hiên nhà phía dưới và đem cho 
 
 – Mặc dù mọi vinh quang dành cho gã đã giảm sút, khất sĩ đại trí vẫn không bỏ đi. Vậy ta phải làm sao đây?
 
-– Tâu Ðại vương – Họ bảo – không phải gã đến đây để khất thực mà vì gã muốn tranh quyền bá chủ. Nếu gã đến đây để khất thực thì gã đã bỏ đi ngay hôm đầu tiên gã bị coi khinh.
+– Tâu Đại vương – Họ bảo – không phải gã đến đây để khất thực mà vì gã muốn tranh quyền bá chủ. Nếu gã đến đây để khất thực thì gã đã bỏ đi ngay hôm đầu tiên gã bị coi khinh.
 
 – Vậy ta phải làm gì đây?
 
-– Xin Ðại vương truyền lệnh giết gã ngày mai.
+– Xin Đại vương truyền lệnh giết gã ngày mai.
 
 Vua đáp:
 
@@ -1042,7 +1042,7 @@ Bọn họ sẵn sàng tuân lệnh ngay và tâu:
 
 – Ngày mai chúng thần xin đến làm như thế.
 
-Sau khi sắp đặt công việc với nhau, họ trở về tư thất. Còn vua sau buổi ăn tối nằm trên vương tọa nhớ lại mọi công đức của bậc Ðại Sĩ, nỗi ưu phiền đột nhiên kéo đến trong tâm, mồ hôi đổ ra khắp thân thể và không thể nào nằm yên trên giường, vua cứ trằn trọc mãi.
+Sau khi sắp đặt công việc với nhau, họ trở về tư thất. Còn vua sau buổi ăn tối nằm trên vương tọa nhớ lại mọi công đức của bậc Đại Sĩ, nỗi ưu phiền đột nhiên kéo đến trong tâm, mồ hôi đổ ra khắp thân thể và không thể nào nằm yên trên giường, vua cứ trằn trọc mãi.
 
 Lúc bấy giờ chánh hậu nằm bên cạnh vua, song vua chẳng thốt ra một lời nào với bà. Vì vậy bà hỏi vua:
 
@@ -1056,7 +1056,7 @@ Lúc ấy bà vội an ủi vua:
 
 Lời bà khiến vua an tâm và ngủ thiếp đi. Vào lúc ấy con chó săn màu hung được cưng quý kia nghe được câu chuyện nghĩ thầm: “Ngày mai ta phải dùng sức mạnh của ta để cứu người này”.
 
-Thế là sáng sớm hôm sau, con chó từ hiên nhà đi xuống cửa lớn đặt đầu trên bực thềm, canh chừng con đường từ đó bậc Ðại Sĩ đi đến. Nhưng năm vị quốc sư cầm kiếm trong tay đã đến từ tảng sáng và đứng bên trong cửa lớn.
+Thế là sáng sớm hôm sau, con chó từ hiên nhà đi xuống cửa lớn đặt đầu trên bực thềm, canh chừng con đường từ đó bậc Đại Sĩ đi đến. Nhưng năm vị quốc sư cầm kiếm trong tay đã đến từ tảng sáng và đứng bên trong cửa lớn.
 
 Ẩn sĩ Bodhi thấy đúng giờ, từ ngự viên đi đến cửa cung. Lúc ấy, con chó thấy ngài liền há miệng nhe bốn răng thật lớn ra và suy nghĩ: “Thưa Tôn giả, tại sao Tôn giả không đi khất thực nơi khác ở cõi Diêm-phù-đề? Ðức vua đã sắp đặt cho năm quốc sư cầm kiếm đứng bên trong cửa chực giết ngài. Xin đừng đến cam phận chịu chết, mà phải nhanh chân tẩu thoát”. Rồi nó sủa lớn tiếng.
 
@@ -1064,7 +1064,7 @@ Nhờ biết rõ ý nghĩa mọi thứ âm thanh nên ẩn sĩ Bodhi hiểu có 
 
 Nhưng vua đứng bên cửa sổ, thấy ngài không đến, liền nghĩ: “Nếu người này là kẻ thù của ta thì gã sẽ trở về ngự viên thu thập mọi lực lượng để sẵn sàng hành động. Còn nếu không, chắc chắn gã sẽ lấy mọi thứ cần dùng và chuẩn bị ra đi. Ta muốn đi xem gã sắp làm gì”.
 
-Khi đến ngự viên, vua thấy bậc Ðại Sĩ bước ra khỏi am tranh cùng mọi vật dụng cần thiết đặt ở cuối lối đi trong am thất, sắp sửa lên đường, vua đảnh lễ ngài rồi đứng qua một bên và ngâm vần kệ đầu tiên:
+Khi đến ngự viên, vua thấy bậc Đại Sĩ bước ra khỏi am tranh cùng mọi vật dụng cần thiết đặt ở cuối lối đi trong am thất, sắp sửa lên đường, vua đảnh lễ ngài rồi đứng qua một bên và ngâm vần kệ đầu tiên:
 
 *1. Có nghĩa gì chăng các vật này,\
 Lọng, giầy, y, gậy lại cầm tay?\
@@ -1073,9 +1073,9 @@ Ta muốn hiểu ra cớ sự vầy,\
 Ðến xứ sở nào xa cách lắm,\
 Sao ngài nóng vội bỏ đi ngay?*
 
-Nghe vậy, bậc Ðại Sĩ suy nghĩ: “Ta chắc vua không hiểu mình đã làm gì. Ta muốn cho vua biết”. Ngài liền ngâm hai vần kệ này:
+Nghe vậy, bậc Đại Sĩ suy nghĩ: “Ta chắc vua không hiểu mình đã làm gì. Ta muốn cho vua biết”. Ngài liền ngâm hai vần kệ này:
 
-*2. Tâu Ðại vương, hơn một thập niên,\
+*2. Tâu Đại vương, hơn một thập niên,\
 Hạ thần an trú chốn hoa viên,\
 Từ nay về trước, chưa hề thấy\
 Con chó này cất tiếng sủa lên.*
@@ -1092,9 +1092,9 @@ Lúc ấy vua đành nhận tội, và ngâm vần kệ thứ tư xin ngài tha
 Song nay ân huệ ban lần nữa,\
 Mong ước Tôn nhân hãy nán chân.*
 
-Nghe lời trên, bậc Ðại Sĩ đáp:
+Nghe lời trên, bậc Đại Sĩ đáp:
 
-– Tâu Ðại vương, các bậc trí không ở cùng với một người chẳng nhìn thấy sự việc chính mắt mình, mà lại nghe theo lời chỉ dẫn của kẻ khác.
+– Tâu Đại vương, các bậc trí không ở cùng với một người chẳng nhìn thấy sự việc chính mắt mình, mà lại nghe theo lời chỉ dẫn của kẻ khác.
 
 Nói xong, ngài vạch rõ cách xử thế sai lầm của vua như sau:
 
@@ -1155,27 +1155,27 @@ Xin về đây viếng trẫm nay mai.*
 Bồ-tát đáp:
 
 *15. Nếu không gì gián đoạn dòng đời,\
-Ví thử ngài, ta, Ðại đế ôi!\
+Ví thử ngài, ta, Đại đế ôi!\
 Còn sống, hỡi người-nuôi-quốc-độ,\
 Ta bay về lại chốn này thôi,\
 Rồi ta còn dịp lành tương kiến\
 Trong lúc ngày đêm lờ lững trôi.*
 
-Bậc Ðại Sĩ nói thế xong còn thuyết giáo cho vua, ngài bảo:
+Bậc Đại Sĩ nói thế xong còn thuyết giáo cho vua, ngài bảo:
 
-– Xin Ðại vương hãy luôn tỉnh giác.
+– Xin Đại vương hãy luôn tỉnh giác.
 
 Sau khi rời ngự viên và đi một vòng khất thực trong khu phố của ngài, ngài rời thành Ba-la-nại và dần dần đi đến một chỗ trong vùng Tuyết Sơn, trú tại đó một thời gian rồi ngài hạ sơn, đến trú trong một khu rừng gần một thôn làng vùng biên địa.
 
-Khi ngài vừa ra đi, các cố vấn lại ngồi xử án, bóc lột dân chúng và suy nghĩ: “Nếu gã Ðại Bồ-đề khất sĩ trở lại đây, ta sẽ mất kế sinh sống, vậy ta phải làm gì để ngăn cản gã ấy trở lại?”. Rồi họ nghĩ đến điều này: “Những người như vậy không thể rời vật mà họ lưu luyến; vậy vật gì làm gã lưu luyến đây?”. Khi thấy chắc chắn đó phải là bà chánh hậu của vua, họ suy nghĩ: “Ðây là lý do khiến gã ấy trở về đây. Ta phải nhanh tay với bọn họ và khiến bà ta phải chết”.
+Khi ngài vừa ra đi, các cố vấn lại ngồi xử án, bóc lột dân chúng và suy nghĩ: “Nếu gã Đại Bồ-đề khất sĩ trở lại đây, ta sẽ mất kế sinh sống, vậy ta phải làm gì để ngăn cản gã ấy trở lại?”. Rồi họ nghĩ đến điều này: “Những người như vậy không thể rời vật mà họ lưu luyến; vậy vật gì làm gã lưu luyến đây?”. Khi thấy chắc chắn đó phải là bà chánh hậu của vua, họ suy nghĩ: “Ðây là lý do khiến gã ấy trở về đây. Ta phải nhanh tay với bọn họ và khiến bà ta phải chết”.
 
 Họ liền nói lại điều này với vua:
 
-– Tâu Ðại vương, hôm nay có một lời đồn đại lan khắp kinh thành.
+– Tâu Đại vương, hôm nay có một lời đồn đại lan khắp kinh thành.
 
 – Ðồn đại việc gì?
 
-– Khất sĩ Ðại Bồ-đề và chánh hậu vẫn gửi tin tức cho nhau.
+– Khất sĩ Đại Bồ-đề và chánh hậu vẫn gửi tin tức cho nhau.
 
 – Với mục đích gì?
 
@@ -1199,7 +1199,7 @@ Lúc ấy bốn vương tử bảo nhau:
 
 – Mẫu hậu ta dù vô tội, đã bị hành hình do lệnh người này.
 
-Và bọn họ trở thành cừu địch của vua. Và vua vô cùng kinh hãi. Bậc Ðại Sĩ lúc ấy đã hay tin sự việc xảy ra liền suy nghĩ: “Lúc này không có ai ngoài ta có thể làm dịu lòng các vương tử này và khuyên họ tha tội phụ vương, ta sẽ về cứu mạng vua và giải thoát các vương tử khỏi mục đích tội lỗi của họ”.
+Và bọn họ trở thành cừu địch của vua. Và vua vô cùng kinh hãi. Bậc Đại Sĩ lúc ấy đã hay tin sự việc xảy ra liền suy nghĩ: “Lúc này không có ai ngoài ta có thể làm dịu lòng các vương tử này và khuyên họ tha tội phụ vương, ta sẽ về cứu mạng vua và giải thoát các vương tử khỏi mục đích tội lỗi của họ”.
 
 Vì thế ngày hôm sau, ngài đi vào ngôi làng ở biên địa, sau khi ăn thịt khỉ do dân làng cúng dường, ngài xin miếng da khỉ đem về phơi khô trong am tranh cho đến khi hết mùi hôi rồi làm thành y trong, y ngoài và khoác lên vai. Tại sao ngài làm thế, ngài có thể bảo:
 
@@ -1211,13 +1211,13 @@ Khoác tấm da lên, ngài đi dần vào thành Ba-la-nại, tiến lại g�
 
 Sau khi khích lệ các vương tử xong, ngài đi vào ngự viên trong kinh thành, ngồi trên phiến đá trải miếng da khỉ lên trên.
 
-Khi người giữ vườn thấy thế, liền vội phi báo cho vua. Vua nghe xong lòng đầy hoan hỷ, bảo năm vị cố vấn cùng đi với vua đến đảnh lễ bậc Ðại Sĩ, rồi ngồi xuống để chuyện trò vui vẻ cùng ngài.
+Khi người giữ vườn thấy thế, liền vội phi báo cho vua. Vua nghe xong lòng đầy hoan hỷ, bảo năm vị cố vấn cùng đi với vua đến đảnh lễ bậc Đại Sĩ, rồi ngồi xuống để chuyện trò vui vẻ cùng ngài.
 
-Bậc Ðại Sĩ chẳng hề đáp lễ thân mật gì cả, cứ tiếp tục vuốt tấm da khỉ. Vua hỏi:
+Bậc Đại Sĩ chẳng hề đáp lễ thân mật gì cả, cứ tiếp tục vuốt tấm da khỉ. Vua hỏi:
 
 – Này Tôn giả, tại sao không nói một lời nào với trẫm lại cứ vuốt tấm da, vậy nó ích lợi cho ngài hơn trẫm chăng?
 
-– Tâu Ðại vương, chính thế, con khỉ này thật hữu dụng bậc nhất cho bần đạo, khi bần đạo đi đây đó, thường ngồi trên lưng nói. Nó mang bình nước cho bần đạo, nó quét sạch chỗ ở của bần đạo. Nó làm đủ mọi việc lặt vặt cho bần đạo, vì tính khờ khạo của nó, bần đạo đã ăn thịt nó, lấy da phơi khô rồi trải ra, nằm lên trên; thật nó rất ích lợi cho bần đạo.
+– Tâu Đại vương, chính thế, con khỉ này thật hữu dụng bậc nhất cho bần đạo, khi bần đạo đi đây đó, thường ngồi trên lưng nói. Nó mang bình nước cho bần đạo, nó quét sạch chỗ ở của bần đạo. Nó làm đủ mọi việc lặt vặt cho bần đạo, vì tính khờ khạo của nó, bần đạo đã ăn thịt nó, lấy da phơi khô rồi trải ra, nằm lên trên; thật nó rất ích lợi cho bần đạo.
 
 Ngài nói vậy để đánh tan luận điệu của đám tà đạo kia, gán mọi việc làm của một con khỉ vào tấm da khỉ và với mục đích này, ngài đã nói như trên.
 
@@ -1243,13 +1243,13 @@ Khi ngài đói lòng, ngài đã ăn thịt nó, nay ngài bảo:
 
 Nghe vậy, các quốc sư suy nghĩ: “Người này mang tội sát sinh. Hãy xem hành vi của ẩn sĩ này; gã bảo gã giết con khỉ, ăn thịt nó rồi đi khắp nơi mang theo da khỉ”, họ vỗ tay cười chê ngài.
 
-Bậc Ðại Sĩ thấy họ làm như vậy tự bảo: “Bọn này không biết ta đến đây với tấm da này để đánh bại các tà thuyết của chúng. Ta không bảo cho chúng biết đâu”. Khi nói chuyện với kẻ không chấp nhận nghiệp nhân, ngài hỏi:
+Bậc Đại Sĩ thấy họ làm như vậy tự bảo: “Bọn này không biết ta đến đây với tấm da này để đánh bại các tà thuyết của chúng. Ta không bảo cho chúng biết đâu”. Khi nói chuyện với kẻ không chấp nhận nghiệp nhân, ngài hỏi:
 
 – Tại sao Tôn giả khiển trách ta?
 
 – Vì ngài đã phạm tội phản bạn và sát sinh.
 
-Lúc ấy bậc Ðại Sĩ bảo:
+Lúc ấy bậc Đại Sĩ bảo:
 
 – Nếu người ta tin vào Tôn giả và giáo lý của, rồi hành động theo đó, thì còn gây tội lỗi nào nữa?
 
@@ -1270,7 +1270,7 @@ Khi giết khỉ kia để hưởng phần.
 Thì ngài sẽ chẳng bao giờ nữa\
 Khiển trách việc ta với luận đàm*.
 
-Bậc Ðại Sĩ đã chỉ trích lão như vậy khiến lão phải im lặng. Vua cảm thấy buồn bực ngồi xuống; còn bậc Ðại Sĩ, sau khi đánh bại tà thuyết của lão ấy, lại nói với kẻ tin rằng mọi việc đều do một Ðấng tối cao tạo ra, ngài bảo:
+Bậc Đại Sĩ đã chỉ trích lão như vậy khiến lão phải im lặng. Vua cảm thấy buồn bực ngồi xuống; còn bậc Đại Sĩ, sau khi đánh bại tà thuyết của lão ấy, lại nói với kẻ tin rằng mọi việc đều do một Ðấng tối cao tạo ra, ngài bảo:
 
 – Này Tôn giả, tại sao ngài khiển trách ta khi ngài thực sự tin vào lý thuyết cho rằng mọi vật đều do một Ðấng tối cao tạo nên?
 
@@ -1372,7 +1372,7 @@ Khiển trách việc ta với luận đàm.*
 
 Như vậy ngài đã bác bỏ luận thuyết của người này nữa; lúc bấy giờ cả năm vị tà sư ngoại đạo kia đều câm lặng, bối rối. Ngài lại bảo vua:
 
-– Tâu Ðại vương, những kẻ mà Ðại vương đang thân cận đó là những tên đại đạo tặc đang cướp bóc toàn quốc độ của Đại vương. Ôi! Đại vương thật ngu si quá, một người thân cận với những kẻ ác như thế kia sẽ phải gặp đại khổ não trong đời này lẫn đời sau.
+– Tâu Đại vương, những kẻ mà Đại vương đang thân cận đó là những tên đại đạo tặc đang cướp bóc toàn quốc độ của Đại vương. Ôi! Đại vương thật ngu si quá, một người thân cận với những kẻ ác như thế kia sẽ phải gặp đại khổ não trong đời này lẫn đời sau.
 
 Nói vậy xong, ngài dạy vua Chánh pháp :
 
@@ -1499,19 +1499,19 @@ Giải thoát được bao nỗi hận sân,\
 Chẳng khác In-dra, Thiên chủ ấy,\
 Tạo nên khiếp phục giữa quần thần.*
 
-Bậc Ðại Sĩ, sau khi giảng Chánh pháp cho vua xong, liền triệu bốn vương tử lại và dạy bảo họ, giải thích cho họ hiểu hành động của vua, rồi ngài nói:
+Bậc Đại Sĩ, sau khi giảng Chánh pháp cho vua xong, liền triệu bốn vương tử lại và dạy bảo họ, giải thích cho họ hiểu hành động của vua, rồi ngài nói:
 
 – Hãy xin vua cha tha tội.
 
 Sau khi thuyết phục vua tha thứ cho họ, ngài bảo:
 
-– Tâu Ðại vương, từ nay xin Ðại vương đừng nghe lời các kẻ vu cáo mà không cân nhắc thực hư, cũng đừng phạm các tội bạo hành tương tự như thế nữa; còn các vương tử, xin đừng phản bội vua cha.
+– Tâu Đại vương, từ nay xin Đại vương đừng nghe lời các kẻ vu cáo mà không cân nhắc thực hư, cũng đừng phạm các tội bạo hành tương tự như thế nữa; còn các vương tử, xin đừng phản bội vua cha.
 
 Như vậy, ngài đã thuyết giáo cho tất cả hoàng tộc. Lúc ấy, vua bảo:
 
 – Thưa Tôn giả, chính vì những kẻ này mà trẫm phạm tội với ngài cùng hoàng hậu, chính vì nghe lời chúng mà trẫm gây tội ác, trẫm muốn xử tử chúng luôn cả năm tên.
 
-– Xin Ðại vương đừng làm vậy.
+– Xin Đại vương đừng làm vậy.
 
 – Thế thì trẫm sẽ ra lệnh chặt tay chân chúng đi.
 
@@ -1533,6 +1533,6 @@ Còn Bồ-tát sau khi ở lại vài ngày nữa để thuyết giáo vua, khu
 
 *Rồi ngài nhân diện Tiền thân:*
 
-*– Thời bấy giờ, năm vị tà sư đó là: Puràna Kassapa, Makkhali Gosala, Pakudha Kaccàna, Ajita Kesa-kambali, Nigantha Nàthaputta, con chó màu hung là Ànanda, và khất sĩ Ðại Bồ-đề chính là Ta.*
+*– Thời bấy giờ, năm vị tà sư đó là: Puràna Kassapa, Makkhali Gosala, Pakudha Kaccàna, Ajita Kesa-kambali, Nigantha Nàthaputta, con chó màu hung là Ànanda, và khất sĩ Đại Bồ-đề chính là Ta.*
 
 -ooOoo-

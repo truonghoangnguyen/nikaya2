@@ -150,7 +150,7 @@ Khi kể xong Pháp thoại này, bậc Ðạo Sư tuyên thuyết Tứ Ðế. �
 
 *Bậc Ðạo Sư dạy:*
 
-*– Này Tỷ-kheo sao ông lại có thể làm như thế khi ông đã hành trì Ðại Giáo pháp giải thoát như vậy? Các bậc trí giả ngày xưa trước khi đức Phật ra đời, mặc dù phải sống đời trần tục bất tịnh, họ cũng đã sám hối về những điều rất nhỏ nhặt, thế mà ông, kẻ tu hành theo Ðại Ðạo pháp này lại chẳng biết thận trọng! Một Tỷ-kheo phải biết chế ngự mình trong việc làm, lời nói và ý nghĩ.*
+*– Này Tỷ-kheo sao ông lại có thể làm như thế khi ông đã hành trì Đại Giáo pháp giải thoát như vậy? Các bậc trí giả ngày xưa trước khi đức Phật ra đời, mặc dù phải sống đời trần tục bất tịnh, họ cũng đã sám hối về những điều rất nhỏ nhặt, thế mà ông, kẻ tu hành theo Đại Ðạo pháp này lại chẳng biết thận trọng! Một Tỷ-kheo phải biết chế ngự mình trong việc làm, lời nói và ý nghĩ.*
 
 *Rồi Ngài kể một câu chuyện.*
 
@@ -173,13 +173,13 @@ Vào thời kỳ ấy, có một vị vua tên là Kàlinga ở thành Dantapura
 
 Nhà vua đang đứng bên cửa sổ, nghe tiếng ồn ào mới hỏi vì sao dân chúng lại náo động như thế. Ngài được trả lời:
 
-– Ôi, tâu Ðại vương, ba điều đáng sợ đã trùm lên vương quốc của ngài. Trời không mưa xuống, mùa màng hư hại, nạn đói phát sinh. Dân chúng đói khát, mệt mỏi bần cùng, tay dắt con thơ, lang thang khắp chốn! Tâu Ðại vương, xin ngài hãy làm sao cho có mưa!
+– Ôi, tâu Đại vương, ba điều đáng sợ đã trùm lên vương quốc của ngài. Trời không mưa xuống, mùa màng hư hại, nạn đói phát sinh. Dân chúng đói khát, mệt mỏi bần cùng, tay dắt con thơ, lang thang khắp chốn! Tâu Đại vương, xin ngài hãy làm sao cho có mưa!
 
 Nhà vua hỏi:
 
 – Các tiên vương thường phải làm gì khi không có mưa?
 
-– Tâu Ðại vương, nếu trời không mưa thì các tiên vương thường bố thí, giữ ngày trai giới, phát nguyện làm lành, nằm suốt bảy ngày trong phòng, trên đệm cỏ: như thế thì trời sẽ mưa.
+– Tâu Đại vương, nếu trời không mưa thì các tiên vương thường bố thí, giữ ngày trai giới, phát nguyện làm lành, nằm suốt bảy ngày trong phòng, trên đệm cỏ: như thế thì trời sẽ mưa.
 
 – Ðược lắm.
 
@@ -189,15 +189,15 @@ Dẫu vậy, trời vẫn không mưa. Bấy giờ ngài phán bảo các triề
 
 – Các khanh bảo ta thế nào, ta đều làm thế ấy, vậy mà sao trời vẫn không mưa! Ta còn phải làm sao nữa đây?
 
-– Tâu Ðại vương, trong thành Indapatta có một con voi chúa tên là Anjana-Vasabho-Hắc tượng công. Ðó là con voi của Dhananjaya, vua xứ Kuru. Ta hãy tìm nó đem về thì trời sẽ mưa ngay!
+– Tâu Đại vương, trong thành Indapatta có một con voi chúa tên là Anjana-Vasabho-Hắc tượng công. Ðó là con voi của Dhananjaya, vua xứ Kuru. Ta hãy tìm nó đem về thì trời sẽ mưa ngay!
 
 – Nhưng sao ta có thể làm thế được? Dễ gì đánh bại được nhà vua và quân đội của ông ta?
 
-– Tâu Ðại vương, chẳng cần phải đánh nhau với ông ta. Vua ấy rất thích bố thí. Hễ ai xin cái gì, vua đều cho ngay. Ông còn có thể cắt cả cái đầu tôn nghiêm, móc cả đôi mắt từ ái, ngay cả đến ngai vàng của ông để bố thí nữa; huống chi một con voi, ta chẳng cần phải năn nỉ nhiều, ông ta cũng cho nó ngay.
+– Tâu Đại vương, chẳng cần phải đánh nhau với ông ta. Vua ấy rất thích bố thí. Hễ ai xin cái gì, vua đều cho ngay. Ông còn có thể cắt cả cái đầu tôn nghiêm, móc cả đôi mắt từ ái, ngay cả đến ngai vàng của ông để bố thí nữa; huống chi một con voi, ta chẳng cần phải năn nỉ nhiều, ông ta cũng cho nó ngay.
 
 – Nhưng ai có thể đến xin vua ấy? Nhà vua hỏi.
 
-– Tâu Ðại vương, các Bà-la-môn.
+– Tâu Đại vương, các Bà-la-môn.
 
 Nhà vua chỉ định tám Bà-la-môn từ một ngôi làng Bà-la-môn với mọi nghi lễ trịnh trọng gởi họ đi xin voi. Họ mang theo lệ phí, mặc quần áo lữ hành, không nghỉ đêm tại một nơi nào cả mà cứ đi mãi cho đến vài ngày sau, họ đã dùng bữa tại nhà phát chẩn trước cổng thành. Sau khi đã ăn uống đầy đủ, họ hỏi:
 
@@ -240,7 +240,7 @@ Ta luôn chào đón, thiết tha mọc mời!*
 Voi đây, trang phục, xích vàng,\
 Và nài, mọi thứ, hãy mang trở về.*
 
-Bậc Ðại Sĩ bảo thế, vừa bước lên lưng voi rồi lại bước xuống và bảo các Bà-la-môn:
+Bậc Đại Sĩ bảo thế, vừa bước lên lưng voi rồi lại bước xuống và bảo các Bà-la-môn:
 
 – Nếu trên mình voi có chỗ nào chưa được trang sức, ta sẽ trang sức chỗ ấy rồi mới trao voi cho quý vị.
 
@@ -276,7 +276,7 @@ Kể xong chuyện, vua nói thêm:
 
 – Này các bạn, ta đang nghi ngờ về chính ta, không biết ta có giữ chánh pháp Kuru hay không. Nhưng mẹ ta chấp trì rất tinh chuyên, các bạn có thể đến hỏi bà.
 
-– Nhưng, tâu Ðại vương – họ nói – Ngài không hề có ý định sát sinh. Ðã không có ý định trong lòng thì không thể gọi là sát sinh được. Xin ngài hãy đọc cho chúng tôi nghe chánh pháp Kuru mà ngài đã chấp trì.
+– Nhưng, tâu Đại vương – họ nói – Ngài không hề có ý định sát sinh. Ðã không có ý định trong lòng thì không thể gọi là sát sinh được. Xin ngài hãy đọc cho chúng tôi nghe chánh pháp Kuru mà ngài đã chấp trì.
 
 – Thế thì chép đi!
 
@@ -492,7 +492,7 @@ Thế rồi vua Dantapura thực hành theo các giới luật Kuru và tuân th
 
 Khi kể xong pháp thoại này, bậc Ðạo sư tuyên thuyết Tứ Ðế và giải thích Tiền thân. Ở phần kết thúc Tứ Ðế, nhiều người đắc quả Dự Lưu, nhiều người đắc quả Nhất Lai, nhiều người đắc quả Bất Lai và nhiều người đắc quả A-la-hán. Và Tiền thân được bậc Ðạo Sư nhận diện như sau:
 
-– Uppalavannà (Liên Hoa Sắc) là nàng kỹ nữ, Punna là người gác cổng thành, người quản tượng là Kuccàna, Kolita là người coi vựa thóc, vị trưởng giả là Sàriputta, người lái xe là Anuruddha (A-na-luật), vị tế sư là trưởng lão Kassapa (Ðại Ca-diếp); Phó vương là Nandapandita; mẹ của Ràhula (La-hầu-la) là chánh hậu, thái hậu là bà Mayà, còn vị vua Bồ-tát là Ta. Tiền thân rõ ràng là như thế.
+– Uppalavannà (Liên Hoa Sắc) là nàng kỹ nữ, Punna là người gác cổng thành, người quản tượng là Kuccàna, Kolita là người coi vựa thóc, vị trưởng giả là Sàriputta, người lái xe là Anuruddha (A-na-luật), vị tế sư là trưởng lão Kassapa (Đại Ca-diếp); Phó vương là Nandapandita; mẹ của Ràhula (La-hầu-la) là chánh hậu, thái hậu là bà Mayà, còn vị vua Bồ-tát là Ta. Tiền thân rõ ràng là như thế.
 
 -ooOoo-
 
@@ -670,7 +670,7 @@ Anh bạn trẻ kia lại không biết Hạc đang làm gì nên lại nghĩ: �
 
 Bồ-tát vốn hiểu hết mọi thứ tiếng, quan sát các sự việc và nghĩ: “Con Chó rừng kia phải là mẹ của người ấy nên mới cố ngăn anh ta và bảo rằng anh ta sắp bị giết và bị cướp; còn con Hạc phải là kẻ đối nghịch nên mới bảo: “Giết nó đi mà lấy tiền!”; và người kia chẳng biết gì cả, đã đuổi mẹ mình là kẻ cầu mong cho mình được tốt lành; trong khi con Hạc là kẻ chỉ mong anh ta gặp điều hung dữ thì anh ta lại tôn kính, tin rằng đó là kẻ mang cho mình may mắn! Cái anh chàng này thật là rồ dại.
 
-(Các vị Bồ-tát, dù là những bậc Ðại Sĩ, đôi khi do sinh ra làm ác nhân, cũng lấy của cải người khác. Người ta bảo đó là một sự sai lầm trong vận mệnh).
+(Các vị Bồ-tát, dù là những bậc Đại Sĩ, đôi khi do sinh ra làm ác nhân, cũng lấy của cải người khác. Người ta bảo đó là một sự sai lầm trong vận mệnh).
 
 Thế là chàng thanh niên kia tiếp tục đi và chẳng bao lâu rơi vào tay bọn cướp, Bồ-tát bắt anh ta và hỏi:
 
@@ -784,7 +784,7 @@ Khi kể xong Pháp thoại này, bậc Ðạo Sư nhận diện Tiền thân:
 
 *Chuyện này do bậc Ðạo Sư kể tại Kỳ Viên về sự việc Trưởng lão Xá-lợi-phất biếu nước xoài cho Tỷ-kheo-ni Bimbàdevi.*
 
-*Khi đức Phật khai mở Giáo hội trên thế giới, vị chánh thất của đức Cồ-đàm đang sống tại Vesàli (Tỳ-xá-ly), đã cùng với năm trăm phụ nữ Thích ca xin gia nhập Giáo hội và được thọ Ðại giới. Về sau năm trăm Tỷ-kheo-ni này đắc Thánh quả khi nghe Tôn giả Nandaka thuyết pháp.*
+*Khi đức Phật khai mở Giáo hội trên thế giới, vị chánh thất của đức Cồ-đàm đang sống tại Vesàli (Tỳ-xá-ly), đã cùng với năm trăm phụ nữ Thích ca xin gia nhập Giáo hội và được thọ Đại giới. Về sau năm trăm Tỷ-kheo-ni này đắc Thánh quả khi nghe Tôn giả Nandaka thuyết pháp.*
 
 *Bấy giờ trong lúc bậc Ðạo Sư trú gần Xá-vệ, mẹ của Tôn giả La-hầu-la tự nghĩ: “Trượng phu ta sống đời Phạm hạnh, đã trở thành bậc Toàn trí, con ta cũng đã là một vị xuất gia và đang sống cùng Ngài. Ta còn phải làm gì trong gia đình nữa? Ta sẽ sống đời sống Phạm hạnh kia, sẽ đi đến Xá-vệ và sẽ sống mãi theo gương đức Phật và con ta”.*
 
@@ -802,7 +802,7 @@ Khi kể xong Pháp thoại này, bậc Ðạo Sư nhận diện Tiền thân:
 
 *– Con sẽ kiếm thứ ấy cho mẹ.*
 
-*Và ông ra đi. Bấy giờ sư trưởng của Tôn giả La-hầu-la là Tướng quân Chánh pháp Xá-lợi-phất và giáo thọ của ông là Ðại Mục-kiền-liên, chú ông là Trưởng lão Ànanda và thân phụ ông là đức Phật, như vậy ông thật có phước lớn. Tuy thế ông chỉ đến xin cầu cứu Trưởng lão Xá-lợi-phất, sư trưởng của ông. Sau khi thi lễ, ông đứng trước mặt thầy với vẻ buồn rầu. Trưởng lão hỏi:*
+*Và ông ra đi. Bấy giờ sư trưởng của Tôn giả La-hầu-la là Tướng quân Chánh pháp Xá-lợi-phất và giáo thọ của ông là Đại Mục-kiền-liên, chú ông là Trưởng lão Ànanda và thân phụ ông là đức Phật, như vậy ông thật có phước lớn. Tuy thế ông chỉ đến xin cầu cứu Trưởng lão Xá-lợi-phất, sư trưởng của ông. Sau khi thi lễ, ông đứng trước mặt thầy với vẻ buồn rầu. Trưởng lão hỏi:*
 
 *– Sao con có vẻ buồn rầu thế La-hầu-la?*
 
@@ -868,7 +868,7 @@ Nhà vua đến thăm, ngồi bên cạnh và vỗ lưng bà. Ngài hỏi:
 
 – Hoàng hậu muốn gì? Vua lại hỏi.
 
-– Một trái xoài chính trung, thưa Ðại vương.
+– Một trái xoài chính trung, thưa Đại vương.
 
 – Ở đâu có các trái xoài chính trung ấy?
 
@@ -890,7 +890,7 @@ Nhưng Ðế Thích dùng quyền lực của mình làm cho tất cả trái c�
 
 – Ai đã ăn xoài hết thế? Vua hỏi.
 
-– Tâu Ðại vương, các nhà tu khổ hạnh đấy!
+– Tâu Đại vương, các nhà tu khổ hạnh đấy!
 
 – Hãy lấy gậy đánh chúng rồi tống cổ chúng ra khỏi vườn cây!
 
@@ -902,7 +902,7 @@ Nhà vua không biết phải làm gì. Ngài họp các triều thần và các
 
 Các Bà-la-môn thưa:
 
-– Tâu Ðại vương, cây xoài Chính trung là vật sở hữu của các vị thần. Nó mọc trong dãy Hy-mã-lạp Sơn, trên Núi Vàng, Chúng thần nghe truyền thuyết như vậy.
+– Tâu Đại vương, cây xoài Chính trung là vật sở hữu của các vị thần. Nó mọc trong dãy Hy-mã-lạp Sơn, trên Núi Vàng, Chúng thần nghe truyền thuyết như vậy.
 
 – Ðược rồi, ai có thể đi kiếm nó?
 
@@ -912,11 +912,11 @@ Bấy giờ trong cung có một con Vẹt trẻ và đẹp, to bằng cái đù
 
 – Này vẹt yêu quí, ta đã ban cho con nhiều thứ: con được ở trong một cái lồng bằng vàng, ăn các hạt ngon ngọt trong một cái đĩa bằng vàng, uống nước đường. Giờ đây, ta muốn con làm cho ta một việc.
 
-– Tâu Ðại vương, xin ngài cứ dạy. Con Vẹt nói.
+– Tâu Đại vương, xin ngài cứ dạy. Con Vẹt nói.
 
 – Này con, hoàng hậu rất thèm một trái xoài Chính trung, cây xoài này mọc trong dãy Hy-mã-lạp Sơn, trên Núi Vàng, đó là nơi của các vị thần, không ai có thể đến đó được. Con phải đến đó và mang trái ấy về đây.
 
-– Tốt lắm, thưa Ðại vương, con sẽ làm như thế. Con vẹt đáp.
+– Tốt lắm, thưa Đại vương, con sẽ làm như thế. Con vẹt đáp.
 
 Nhà vua lấy một cái đĩa bằng vàng, bỏ vào đó thứ hạt ngon ngọt cho nó ăn, rồi cho nó uống nước đường. Ngài xức dầu thơm ở dưới đôi cánh nó bằng một thứ dầu trăm lần tinh luyện, rồi ngài cầm nó bằng cả hai tay, ra đứng trước cửa sổ và thả cho nó bay đi.
 
@@ -979,11 +979,11 @@ Con Vẹt thuyết giảng như vậy và đọc bài kệ xong, bọn quỷ l�
 
 – Xin chớ để cho tôi tay không trở về – Vẹt nói – hãy cho tôi một trái xoài!
 
-– Này Vẹt, bọn quỷ nói – chúng ta không thể lấy ra khỏi cây một trái mà cho bạn được đâu! Tất cả trái trên cây này đều đã được đánh dấu. Nếu thiếu trái nào là chúng ta mất mạng ngay. Hễ Ðại vương Vessavana nổi giận lên và chỉ nhìn một cái là một ngàn quỷ sẽ vỡ vụn, vung vãi ra như đậu rang vung tóe trên chảo nóng. Vì thế, chúng ta không thể cho bạn trái nào được. Tuy nhiên, chúng ta chỉ cho bạn một chỗ bạn có thể lấy vài trái.
+– Này Vẹt, bọn quỷ nói – chúng ta không thể lấy ra khỏi cây một trái mà cho bạn được đâu! Tất cả trái trên cây này đều đã được đánh dấu. Nếu thiếu trái nào là chúng ta mất mạng ngay. Hễ Đại vương Vessavana nổi giận lên và chỉ nhìn một cái là một ngàn quỷ sẽ vỡ vụn, vung vãi ra như đậu rang vung tóe trên chảo nóng. Vì thế, chúng ta không thể cho bạn trái nào được. Tuy nhiên, chúng ta chỉ cho bạn một chỗ bạn có thể lấy vài trái.
 
 – Tôi chẳng cần biết ai cho – con Vẹt nói – Nhưng tôi phải có trái ấy. Hãy cho tôi biết tôi có thể kiếm nó ở đâu.
 
-– Tại một trong những con đường mòn khúc khuỷu của Núi Vàng có một nhà tu khổ hạnh tên là Jotirasa, ở trong một chòi lá, canh chừng ngọn lửa thiêng được gọi là Kancanapatti hay Kim Diệp, ông ấy được Ðại vương Vessavana ưu ái. Ðại vương Vessavana vẫn thường gửi cho ông ta bốn trái cây kia, hãy đi đến đó!
+– Tại một trong những con đường mòn khúc khuỷu của Núi Vàng có một nhà tu khổ hạnh tên là Jotirasa, ở trong một chòi lá, canh chừng ngọn lửa thiêng được gọi là Kancanapatti hay Kim Diệp, ông ấy được Đại vương Vessavana ưu ái. Đại vương Vessavana vẫn thường gửi cho ông ta bốn trái cây kia, hãy đi đến đó!
 
 Con Vẹt từ giã rồi đến nhà tu khổ hạnh. Sau khi chào hỏi, nó ngồi xuống một bên. Nhà ẩn dật hỏi:
 
@@ -997,7 +997,7 @@ Con Vẹt từ giã rồi đến nhà tu khổ hạnh. Sau khi chào hỏi, nó 
 
 – Ngồi xuống đi nào, ngươi sẽ có một trái.
 
-Vị ẩn sĩ đi lấy bốn trái mà Ðại vương Vessavana vẫn thường gởi cho, ăn hết hai trái, cho con Vẹt ăn một trái, sau đó ông treo trái thứ tư vào một sợi dây rồi cột chắc vào cổ con Vẹt và để nó ra đi. Ông nói:
+Vị ẩn sĩ đi lấy bốn trái mà Đại vương Vessavana vẫn thường gởi cho, ăn hết hai trái, cho con Vẹt ăn một trái, sau đó ông treo trái thứ tư vào một sợi dây rồi cột chắc vào cổ con Vẹt và để nó ra đi. Ông nói:
 
 – Nào đi đi!
 
@@ -1047,7 +1047,7 @@ Vua bảo thế rồi đuổi ông ta đi. Ông quan bỏ đi đến triều đ�
 
 Ông vua cướp nước kia bao vây thành phố. Các đại thần lại đến gần vua và nói:
 
-– Tâu Ðại vương, xin hãy lưu tâm. Hãy cho phép chúng thần bắt ông ta!
+– Tâu Đại vương, xin hãy lưu tâm. Hãy cho phép chúng thần bắt ông ta!
 
 – Không được làm gì cả – vua phán – Hãy mở các cổng thành.
 
@@ -1077,11 +1077,11 @@ Vẻ khoan dung đức độ, hiền hòa,\
 Cõi trời, vào hết chẳng riêng\
 Dân Kà-si hỡi, hãy liền nghe ta.*
 
-Như vậy, bậc Ðại Sĩ ca ngợi đức hạnh về lòng từ bi đối với đại chúng. Sau đó, ngài rời ngai vàng trong kinh thành đồ sộ Ba-la-nại; rộng tới mười hai dặm để đi vào dãy Hy-mã-lạp Sơn và sống đời tu hành.
+Như vậy, bậc Đại Sĩ ca ngợi đức hạnh về lòng từ bi đối với đại chúng. Sau đó, ngài rời ngai vàng trong kinh thành đồ sộ Ba-la-nại; rộng tới mười hai dặm để đi vào dãy Hy-mã-lạp Sơn và sống đời tu hành.
 
 Bậc Ðạo Sư với Trí tuệ Toàn hảo, đọc vần kệ thứ ba:
 
-*Ta là Ðại đế Ba-la-nại\
+*Ta là Đại đế Ba-la-nại\
 Vua Kam-sa, có bấy nhiêu lời:\
 Cung tên ta đã bỏ rời,\
 Thành người tự thắng, ta thời nên công.*
@@ -1503,7 +1503,7 @@ Như người ác hạnh vẫn thường tái sanh.*
 
 *– Ai sai chúng bây?*
 
-*– Tâu Ðại vương, các người ngoại đạo.*
+*– Tâu Đại vương, các người ngoại đạo.*
 
 *Vua gọi các người ngoại đạo đến và phán:*
 

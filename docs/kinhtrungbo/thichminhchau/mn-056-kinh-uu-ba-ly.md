@@ -650,7 +650,7 @@ hướng Thế Tôn và nói với Nigantha Nataputta:
 *Dạ xoa thanh tịnh.*\
 *Vô thượng Thánh nhân,*\
 *Không thể cân lường*\
-*Ðại nhân Ðại giác*\
+*Đại nhân Đại giác*\
 *Ðạt đến danh xưng.*\
 *Tôi thật chính là,*\
 *Ðệ tử Thế Tôn.*

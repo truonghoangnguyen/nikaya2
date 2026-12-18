@@ -1,4 +1,4 @@
-# MN 133. KINH ÐẠI CA-CHIÊN-DIÊN NHẤT DẠ HIỀN GIẢ
+# MN 133. KINH ĐẠI CA-CHIÊN-DIÊN NHẤT DẠ HIỀN GIẢ
 
 ***(Mahàkaccànabhaddekaratta Sutta)***
 
@@ -88,7 +88,7 @@ ngồi đứng dậy và đi vào tịnh xá :
 Nay không biết ai có thể giải nghĩa một cách rộng rãi tổng thuyết này, phần này chỉ được Thế Tôn nói
 lên một cách vắn tắt, không được giải nghĩa một cách rộng rãi".
 
-Rồi các Tỷ-kheo ấy suy nghĩ như sau: "Tôn giả Mahakaccana (Ðại Ca-chiên-diên) này đã được Thế Tôn
+Rồi các Tỷ-kheo ấy suy nghĩ như sau: "Tôn giả Mahakaccana (Đại Ca-chiên-diên) này đã được Thế Tôn
 tán thán và được các đồng Phạm hạnh có trí kính trọng; Tôn giả Mahakaccana có thể giải nghĩa một
 cách rộng rãi tổng thuyết này, phần này chỉ được Thế Tôn nói lên một cách vắn tắt, không giải nghĩa
 một cách rộng rãi. Vậy chúng ta hãy đến Tôn giả Mahakaccana, sau khi đến chúng ta hãy hỏi Tôn giả
@@ -302,13 +302,13 @@ xá :
 Nay không biết ai có thể giải nghĩa một cách rộng rãi tổng thuyết này, phần này chỉ được Thế Tôn đọc
 lên một cách vắn tắt, không được giải nghĩa một cách rộng rãi".
 
-Rồi bạch Thế Tôn, chúng con suy nghĩ như sau : "Tôn giả Mahakaccana (Ðại Ca chiên diên) này...
+Rồi bạch Thế Tôn, chúng con suy nghĩ như sau : "Tôn giả Mahakaccana (Đại Ca chiên diên) này...
 chúng ta hãy hỏi Tôn giả Mahakaccana về ý nghĩa này. "Rồi bạch Thế Tôn, chúng con đi đến Tôn giả
 Mahakaccana, sau khi đến chúng con hỏi Tôn giả Mahakaccana về ý nghĩa này. Ý nghĩa của những
 (chữ) ấy đã được Tôn giả Mahakaccana giải thích cho chúng con với những phương pháp này, các
 những câu này, với những chữ này.
 
--- Này các Tỷ-kheo, Mahakaccana là bậc Hiền trí. Này các Tỷ-kheo, Mahakaccana là bậc Ðại trí tuệ.
+-- Này các Tỷ-kheo, Mahakaccana là bậc Hiền trí. Này các Tỷ-kheo, Mahakaccana là bậc Đại trí tuệ.
 Này các Tỷ-kheo nếu các Ông hỏi Ta về ý nghĩa này, Ta cũng giải thích cho các Ông như vậy, như
 Mahakaccana đã giải thích. Thật sự ý nghĩa ấy là vậy, và các Ông hãy thọ trì như vậy.
 

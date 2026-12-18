@@ -6,7 +6,7 @@ tags:
 # 8. KINH CA-DIẾP SƯ TỬ HỐNG
 **_(Kassapa-Sìhanàda Sutta)_**
 
-_(Kinh nầy còn có tên là Kinh “Ðại sư tử hống” - Mahàsìhanàda Sutta)_
+_(Kinh nầy còn có tên là Kinh “Đại sư tử hống” - Mahàsìhanàda Sutta)_
 
 1\. Như vầy tôi nghe. Một thời đức Thế Tôn ở tại Ujunnà (Uy-nhã-quốc), tại vườn nai Kannakatthala.
 Lúc bấy giờ, lõa thể Kassapa (Ca-diếp) đến chỗ đức Phật, nói những lời chào đón hỏi thăm xã giao với
@@ -366,28 +366,28 @@ người ta đem ra thực hành”. Này Kassapa, nên nói với chúng như v
 khổ hạnh tên là Nigrodha đến hỏi về tối thắng khổ hạnh yểm ly. Khi được hỏi về tối thắng khổ hạnh yểm
 ly, Ta đã trả lời. Và khi được Ta trả lời, vị ấy phát tâm hoan hỷ như với một hoan lạc tối thượng.
 
-− Bạch Ðại đức, ai có thể sau khi nghe Thế Tôn thuyết pháp, lại không hoan hỷ như với một hoan lạc tối
-thượng? Thật vi diệu thay, bạch Ðại đức! Thật vi diệu thay, bạch Ðại đức! Bạch Ðại đức, như người
+− Bạch Đại đức, ai có thể sau khi nghe Thế Tôn thuyết pháp, lại không hoan hỷ như với một hoan lạc tối
+thượng? Thật vi diệu thay, bạch Đại đức! Thật vi diệu thay, bạch Đại đức! Bạch Đại đức, như người
 dựng đứng lại những gì bị quăng ngã xuống, phơi bày ra những gì bị che kín, chỉ đường cho kẻ lạc
 hướng, đem đèn sáng vào trong bóng tối để những ai có mắt có thể thấy sắc. Cũng vậy, chánh pháp đã
 được Thế Tôn dùng nhiều phương tiện trình bày giải thích. Và nay con xin quy y Thế Tôn, quy y Pháp,
-quy y Tỷ-kheo Tăng. Bạch Ðại đức, con xin xuất gia với Thế Tôn, con xin thọ đại giới.
+quy y Tỷ-kheo Tăng. Bạch Đại đức, con xin xuất gia với Thế Tôn, con xin thọ đại giới.
 
 24\. - Này Kassapa, ai trước kia là ngoại đạo, nay muốn xuất gia, muốn thọ đại giới trong pháp và luật
 này phải sống bốn tháng biệt trú. Sau khi sống bốn tháng biệt trú, chúng Tăng nếu đồng ý sẽ cho xuất
 gia, cho thọ đại giới để thành vị Tỷ-kheo. Nhưng ta nhận thấy cá tánh con người sai biệt nhau.
 
-− Bạch Ðại đức, nếu những người xưa kia là ngoại đạo, nay muốn xuất gia, muốn thọ đại giới trong pháp
+− Bạch Đại đức, nếu những người xưa kia là ngoại đạo, nay muốn xuất gia, muốn thọ đại giới trong pháp
 và luật này phải sống bốn tháng biệt trú, sau khi sống bốn tháng biệt trú chúng Tăng nếu đồng ý sẽ cho
 xuất gia, cho thọ đại giới, thời con sẽ xin sống biệt trú bốn năm, sau khi sống biệt trú bốn năm, nếu
 chúng Tăng đồng ý, mong chúng Tăng xuất gia cho con, thọ đại giới cho con để thành vị Tỷ-kheo.
 
-Và lõa thể Kassapa được xuất gia với Thế Tôn và được thọ đại giới. Thọ đại giới không bao lâu, Ðại đức
+Và lõa thể Kassapa được xuất gia với Thế Tôn và được thọ đại giới. Thọ đại giới không bao lâu, Đại đức
 Kassapa ở một mình an tịnh, không phóng dật, sống nhiệt tâm, cần mẫn. Và không bao lâu, vị này chứng
 được mục đích tối cao mà con cháu các lương gia đã xuất gia từ bỏ gia đình, sống không gia đình,
 hướng đến. Ðó là vô thượng cứu cánh phạm hạnh ngay trong hiện tại, tự mình với thắng trí chứng, ngộ
 và an trú: “Sanh đã tận, phạm hạnh đã thành, những gì nên làm đã làm, sau đời này sẽ không có đời sống
-khác nữa”. Ðại đức Kassapa liễu tri như vậy.
+khác nữa”. Đại đức Kassapa liễu tri như vậy.
 
 Và đại đức Kassapa trở thành một vị A-la-hán nữa.
 

@@ -147,7 +147,7 @@ Câu chuyện này, khi ở Kỳ Viên, bậc Ðạo Sư đã kể về một ng
 
 Một hôm, các bạn thân của vị triệu phú đi đến thăm nhà vị ấy và nói như sau:
 
-– Này vị Ðại triệu phú, chớ để người này sống gần ông. Nghe những lời xui xẻo như: Hãy đứng lại này Kàlakanni; hãy ngồi xuống Kàlakanni; Hãy ăn, này Kàlakanni, thì quỷ Dạ-xoa cũng chạy trốn. Nó đâu có được ngang bằng với ông. Nó nghèo đói, một kẻ bần cùng. Sao ông có liên hệ với nó?
+– Này vị Đại triệu phú, chớ để người này sống gần ông. Nghe những lời xui xẻo như: Hãy đứng lại này Kàlakanni; hãy ngồi xuống Kàlakanni; Hãy ăn, này Kàlakanni, thì quỷ Dạ-xoa cũng chạy trốn. Nó đâu có được ngang bằng với ông. Nó nghèo đói, một kẻ bần cùng. Sao ông có liên hệ với nó?
 
 Ông Cấp Cô Ðộc nói:
 
@@ -157,7 +157,7 @@ Vị triệu phú không chấp nhận lời khuyên của họ. Một hôm, v�
 
 Nhưng Kàlakanni đã nghi thế nào bọn cướp cũng đến, nên không ngủ, ngồi chờ chúng. Khi biết bọn cướp đã đến, kẻ ấy đánh thức mọi người dậy, bảo mọi người thổi tù và, người kia đánh trống, khiến cho toàn gian nhà đầy cả tiếng động như là một hội chợ lớn. Những tên cướp nói:
 
-– Chúng ta nghe lầm là nhà không có người, sao vị Ðại triệu phú có mặt ở đây?
+– Chúng ta nghe lầm là nhà không có người, sao vị Đại triệu phú có mặt ở đây?
 
 Chúng bỏ chạy và quăng tại chỗ các hòn đá, và vô số dụng cụ khác. Ngày hôm sau, người trong nhà thấy những cục đá quăng bỏ chỗ này chỗ kia, họ hoảng hốt lo sợ và tán thán người bạn ấy:
 
@@ -312,11 +312,11 @@ Họ đánh người ấy hai ba đấm, trói lại và dắt đến trước v
 
 Vị Bà-la-môn nói:
 
-– Thưa Ðại vương, tôi không phải là người ăn trộm.
+– Thưa Đại vương, tôi không phải là người ăn trộm.
 
 – Vậy sao ông lấy đồng tiền vàng ở quầy của người giữ gia sản của ta?
 
-– Vì ngài đối xử với tôi rất mực cung kính, nên tôi làm như vậy để thử xem ngài hết sức kính trọng tôi vì thiện sanh… của tôi hay là vì giới đức. Nay tôi được biết một cách chắc chắn rằng, vì giới đức mà ngài đối xử với tôi rất kính trọng, chớ không phải do thiện sanh… Do đó tôi kết luận: Trong đời này, giới là tối thượng, giới là đệ nhất. Tôi cũng biết rằng tôi không thể nào thành tựu giới này một cách tốt đẹp, khi tôi còn sống trong nhà, thọ hưởng các dục lạc uế nhiễm. Hôm nay, tôi sẽ đi đến Kỳ Viên và sẽ xin xuất gia với bậc Ðạo Sư. Xin Ðại Vương cho phép tôi xuất gia.
+– Vì ngài đối xử với tôi rất mực cung kính, nên tôi làm như vậy để thử xem ngài hết sức kính trọng tôi vì thiện sanh… của tôi hay là vì giới đức. Nay tôi được biết một cách chắc chắn rằng, vì giới đức mà ngài đối xử với tôi rất kính trọng, chớ không phải do thiện sanh… Do đó tôi kết luận: Trong đời này, giới là tối thượng, giới là đệ nhất. Tôi cũng biết rằng tôi không thể nào thành tựu giới này một cách tốt đẹp, khi tôi còn sống trong nhà, thọ hưởng các dục lạc uế nhiễm. Hôm nay, tôi sẽ đi đến Kỳ Viên và sẽ xin xuất gia với bậc Ðạo Sư. Xin Đại Vương cho phép tôi xuất gia.
 
 Sau khi được vua chấp thuận, vị ấy đi đến Kỳ Viên. Các bạn bè thân quyến hội họp lại, không thể ngăn chặn lại vị ấy được, nên đi trở về. Vị ấy đi đến bậc Ðạo Sư, xin phép xuất gia. Sau khi được xuất gia và thọ đại giới, với sự tu hành không ngừng nghỉ, tăng trưởng Thiền quán, vị ấy chứng quả A-la-hán, rồi đi đến bậc Ðạo Sư và nói lên chánh trí của mình:
 
@@ -352,7 +352,7 @@ Bồ-tát suy nghĩ: “Ngay các con rắn, khi chúng không cắn, không là
 
 Bồ-tát thưa:
 
-– Thưa Ðại Vương, tôi không phải là người ăn trộm.
+– Thưa Đại Vương, tôi không phải là người ăn trộm.
 
 – Vậy sao ngươi lại lấy những đồng tiền vàng? Tất cả được báo cáo giống cách thức ở trên. Bồ-tát nói:
 
@@ -584,7 +584,7 @@ Nói xong, họ đưa các cỗ xe của những người ấy ra khỏi thành,
 
 Nói xong họ đi, họp các người làm công lại, lúc nửa đêm vào canh giữa, họ đến cướp năm trăm cỗ xe, cướp sạch áo mặc, áo đắp, đánh đổi các con bò, tháo bánh xe ra khỏi các cỗ xe, đặt các cỗ xe xuống đất, lấy các bánh xe, rồi bỏ đi. Những người trú ở biên địa chỉ còn làm chủ một cái áo mặc, không còn gì cả, sợ hãi chạy mau đi trốn và trở về biên địa.
 
-Những người nhà triệu phú báo cáo sự việc ấy lên vị triệu phú Cấp Cô Ðộc. Ðại triệu phú nghĩ: “Ðây là một câu chuyện quan trọng có thể trình bậc Ðạo Sư”.
+Những người nhà triệu phú báo cáo sự việc ấy lên vị triệu phú Cấp Cô Ðộc. Đại triệu phú nghĩ: “Ðây là một câu chuyện quan trọng có thể trình bậc Ðạo Sư”.
 
 Ông Cấp Cô Ðộc đi đến bậc Ðạo Sư, tường thuật tỉ mỉ đầu đuôi câu chuyện. Bậc Ðạo Sư nói:
 

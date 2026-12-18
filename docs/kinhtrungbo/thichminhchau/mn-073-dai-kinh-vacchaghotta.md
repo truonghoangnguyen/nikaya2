@@ -1,4 +1,4 @@
-# MN 73. ÐẠI KINH VACCHAGHOTTA
+# MN 73. ĐẠI KINH VACCHAGHOTTA
 
 ***(Mahàvacchagotta Sutta)***
 

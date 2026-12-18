@@ -109,7 +109,7 @@ Và anh ta bảo họ đến thăm. Một vài ngày sau, anh ta họp toàn th�
 
 – Có đúng sự thật chăng, này đại triệu phú, khanh đã cho triệu phú Piliya bốn trăm triệu đồng tiền vàng?
 
-– Thưa Ðại vương, khi bạn tôi đi đến Vương Xá, và đặt lòng tin vào tôi, tôi không cho toàn thể tài sản của tôi, nhưng tôi chia tất cả động sản và bất động sản của tôi thành hai phần đồng đều và cho bạn tôi một nửa.
+– Thưa Đại vương, khi bạn tôi đi đến Vương Xá, và đặt lòng tin vào tôi, tôi không cho toàn thể tài sản của tôi, nhưng tôi chia tất cả động sản và bất động sản của tôi thành hai phần đồng đều và cho bạn tôi một nửa.
 
 Vua hỏi triệu phú Piliya:
 
@@ -117,7 +117,7 @@ Vua hỏi triệu phú Piliya:
 
 Piliya trả lời:
 
-– Thưa Ðại vương, đúng sự thật.
+– Thưa Đại vương, đúng sự thật.
 
 – Còn khi bạn của ngươi đến đặt lòng tin vào ngươi, ngươi có lòng cung kính tôn trọng bạn ngươi không?
 
@@ -131,7 +131,7 @@ Nghe nói vậy Piliya vẫn giữ im lặng. Sau đó, nhà vua hỏi ý kiến
 
 Bồ-tát thưa:
 
-– Tâu Ðại vương, tôi không muốn gia sản của người khác, tôi chỉ xin nhận tài sản trước đây tôi đã cho.
+– Tâu Đại vương, tôi không muốn gia sản của người khác, tôi chỉ xin nhận tài sản trước đây tôi đã cho.
 
 Nhà vua giao gia sản theo yêu cầu của Bồ-tát. Sau khi nhận lại gia sản mình đã cho, Bồ-tát cùng với đoàn nô lệ vây quanh đi về Vương Xá, gầy dựng cơ nghiệp, và trọn đời làm các công đức như bố thí v.v…, rồi đi theo nghiệp của mình.
 
@@ -190,7 +190,7 @@ Chỗ cám dỗ Dạ-xoa,\
 Nên ta được an toàn,\
 Khỏi sự sợ hãi lớn.
 
-Như vậy, bậc Ðại Sĩ thuyết pháp với bài kệ này, rồi ngài trị vì quốc độ đúng pháp, và trọn đời làm các công đức như bố thí v.v… cho đến khi mạng chung, ngài đi theo nghiệp của mình.
+Như vậy, bậc Đại Sĩ thuyết pháp với bài kệ này, rồi ngài trị vì quốc độ đúng pháp, và trọn đời làm các công đức như bố thí v.v… cho đến khi mạng chung, ngài đi theo nghiệp của mình.
 
 \*
 
@@ -253,7 +253,7 @@ Sau khi kể pháp thoại này, bậc Ðạo Sư giảng Bốn sự thật. Cu�
 
 Những ai còn có tưởng …,
 
-Câu chuyện này, khi ở tại Kỳ Viên, bậc Ðạo Sư kể về lời giải thích rộng rãi của vị Tướng quân Chánh pháp Xá-lợi-phất (Sariputta), tại cửa thành Sankassa liên hệ đến một vấn đề do bậc Ðại Sư thuyết giảng vắn tắt. Câu chuyện quá khứ được kể như sau:
+Câu chuyện này, khi ở tại Kỳ Viên, bậc Ðạo Sư kể về lời giải thích rộng rãi của vị Tướng quân Chánh pháp Xá-lợi-phất (Sariputta), tại cửa thành Sankassa liên hệ đến một vấn đề do bậc Đại Sư thuyết giảng vắn tắt. Câu chuyện quá khứ được kể như sau:
 
 \*
 
@@ -603,21 +603,21 @@ Lúc bấy giờ, một nữ tỳ được thuê để đập và phơi lúa gi�
 
 – Này Sư trưởng, các thầy thuốc không thể chữa trị các con voi lành bệnh. Khanh có biết thứ thuốc nào không?
 
-– Thưa Ðại Vương, thần biết.
+– Thưa Đại Vương, thần biết.
 
 – Cần lấy thuốc gì?
 
-– Thưa Ðại Vương, cần lấy mỡ quạ.
+– Thưa Đại Vương, cần lấy mỡ quạ.
 
 Vua nói:
 
 – Vậy hãy giết quạ và đem mỡ quạ lại.
 
-Từ đấy trở đi họ giết các con quạ nhưng không tìm được mỡ. Tại chỗ này chỗ khác, họ chất thây quạ thành đống. Một nỗi sợ hãi lớn khởi lên trong loài quạ. Lúc bấy giờ Bồ-tát sống với tám mươi ngàn con quạ vây quanh tại một khu rừng lớn dùng làm bãi tha ma. Một con quạ đến, báo cho Bồ-tát biết về sự sợ hãi khởi lên cho loài quạ. Bồ-tát suy nghĩ: “Ngoài ta ra, không có một ai có thể giải tỏa sự sợ hãi khởi lên cho bà con ta. Ta sẽ giải tỏa sự sợ hãi khủng khiếp ấy”. Rồi Bồ-tát hướng niệm mười Ba-la-mật, đề cao lòng từ Bà-la-mật, bay một mạch đến cung vua, vào cửa sổ mở lớn, và đến núp dưới chiếc ngai của vua. Lúc bấy giờ một người muốn bắt con quạ, nhưng vua vừa đi vào cung ngăn anh ta lại. Bậc Ðại Sĩ nghỉ mệt một lát, rồi niệm lòng từ Ba-la-mật, và từ dưới chiếc ngai đi ra, thưa với vua:
+Từ đấy trở đi họ giết các con quạ nhưng không tìm được mỡ. Tại chỗ này chỗ khác, họ chất thây quạ thành đống. Một nỗi sợ hãi lớn khởi lên trong loài quạ. Lúc bấy giờ Bồ-tát sống với tám mươi ngàn con quạ vây quanh tại một khu rừng lớn dùng làm bãi tha ma. Một con quạ đến, báo cho Bồ-tát biết về sự sợ hãi khởi lên cho loài quạ. Bồ-tát suy nghĩ: “Ngoài ta ra, không có một ai có thể giải tỏa sự sợ hãi khởi lên cho bà con ta. Ta sẽ giải tỏa sự sợ hãi khủng khiếp ấy”. Rồi Bồ-tát hướng niệm mười Ba-la-mật, đề cao lòng từ Bà-la-mật, bay một mạch đến cung vua, vào cửa sổ mở lớn, và đến núp dưới chiếc ngai của vua. Lúc bấy giờ một người muốn bắt con quạ, nhưng vua vừa đi vào cung ngăn anh ta lại. Bậc Đại Sĩ nghỉ mệt một lát, rồi niệm lòng từ Ba-la-mật, và từ dưới chiếc ngai đi ra, thưa với vua:
 
-– Tâu Ðại Vương, một vị vua trị vì quốc độ không nên đi theo các dục v.v… Khi cần làm việc gì, phải quan sát, và rõ biết toàn bộ vấn đề, rồi mới làm. Nếu vị vua làm một việc không có kết quả thì không nên làm, vì công việc ấy đưa đến sợ hãi hoặc chết chóc cho mọi loài. Vị cố vấn tế tự bị hận thù xúi giục đã nói láo: Vì các con quạ không có mỡ.
+– Tâu Đại Vương, một vị vua trị vì quốc độ không nên đi theo các dục v.v… Khi cần làm việc gì, phải quan sát, và rõ biết toàn bộ vấn đề, rồi mới làm. Nếu vị vua làm một việc không có kết quả thì không nên làm, vì công việc ấy đưa đến sợ hãi hoặc chết chóc cho mọi loài. Vị cố vấn tế tự bị hận thù xúi giục đã nói láo: Vì các con quạ không có mỡ.
 
-Khi nghe nói vậy, vua rất bằng lòng với Bồ-tát, cho Bồ-tát ngồi trên ghế bằng vàng, tại đấy Bồ-tát được xoa đôi cánh với những loại dầu được nấu trăm lần ngàn lần, rồi cho Bồ-tát ăn các món thịt ngon dành cho vua, được đựng trong các bát đĩa bằng vàng. Sau khi cho Bồ-tát uống nước để được an lạc, vua nói với bậc Ðại Sĩ:
+Khi nghe nói vậy, vua rất bằng lòng với Bồ-tát, cho Bồ-tát ngồi trên ghế bằng vàng, tại đấy Bồ-tát được xoa đôi cánh với những loại dầu được nấu trăm lần ngàn lần, rồi cho Bồ-tát ăn các món thịt ngon dành cho vua, được đựng trong các bát đĩa bằng vàng. Sau khi cho Bồ-tát uống nước để được an lạc, vua nói với bậc Đại Sĩ:
 
 – Thưa bậc Hiền trí, ngài nói các loài quạ không có mỡ? Vì lý do gì chúng không có mỡ?
 
@@ -632,13 +632,13 @@ Bị thế giới làm hại,\
 Do vậy không có mỡ,\
 Bà con quạ chúng tôi.
 
-Như vậy, sau khi nói lên lý do này, bậc Ðại Sĩ dạy vua như sau:
+Như vậy, sau khi nói lên lý do này, bậc Đại Sĩ dạy vua như sau:
 
-– Thưa Ðại Vương, các vị vua chớ làm những việc gì mà không quan sát, không biết rõ toàn bộ vấn đề.
+– Thưa Đại Vương, các vị vua chớ làm những việc gì mà không quan sát, không biết rõ toàn bộ vấn đề.
 
 Nhà vua với tâm tư thỏa mãn, cúng dường Bồ-tát cả vương quốc. Nhưng Bồ-tát không nhận vương quốc của vua, dạy vua giữ Năm giới, và xin vua chớ làm cho mọi loài chúng sanh sợ hãi.
 
-Vua xúc động trước những lời này nên ban lệnh tha chết cho mọi loài, và đặc biệt vua thường xuyên bố thí cho các loài quạ. Mỗi ngày vua bảo nấu sáu đấu gạo rồi nêm gia vị thơm ngon và bố thí cho bầy quạ. Riêng bậc Ðại Sĩ được ban các thứ đồ ăn chỉ mình vua dùng.
+Vua xúc động trước những lời này nên ban lệnh tha chết cho mọi loài, và đặc biệt vua thường xuyên bố thí cho các loài quạ. Mỗi ngày vua bảo nấu sáu đấu gạo rồi nêm gia vị thơm ngon và bố thí cho bầy quạ. Riêng bậc Đại Sĩ được ban các thứ đồ ăn chỉ mình vua dùng.
 
 \*
 

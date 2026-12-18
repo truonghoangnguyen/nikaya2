@@ -1,4 +1,4 @@
-# MN 46. ÐẠI KINH PHÁP HÀNH
+# MN 46. ĐẠI KINH PHÁP HÀNH
 
 ***(Mahàdhammasamàdàna Sutta)***
 

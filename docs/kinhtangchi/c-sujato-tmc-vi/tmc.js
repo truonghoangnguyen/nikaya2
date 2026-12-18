@@ -1628,7 +1628,7 @@ const sujato_tmc_vi = [
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-04-018-pham-tu-tam-so"
         },
         "nextlink": {
-          "text": "ANC XX. Ðại Phẩm",
+          "text": "ANC XX. Đại Phẩm",
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-04-020-dai-pham"
         }
       }
@@ -1638,7 +1638,7 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "anc-04-020-dai-pham",
       "data": {
-        "title": "ANC XX. Ðại Phẩm",
+        "title": "ANC XX. Đại Phẩm",
         "left": "/kinhtangchi/sujato-vi/an-04-020-the-great-chapter.md",
         "right": "/kinhtangchi/thichminhchau/an-04-020-dai-pham.md",
         "leftTitle": "Bhikkhu Sujato",
@@ -1666,7 +1666,7 @@ const sujato_tmc_vi = [
         "rightTitle": "Tỳ Kheo Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "ANC XX. Ðại Phẩm",
+          "text": "ANC XX. Đại Phẩm",
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-04-020-dai-pham"
         },
         "nextlink": {
@@ -2510,7 +2510,7 @@ const sujato_tmc_vi = [
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-06-004-pham-chu-thien"
         },
         "nextlink": {
-          "text": "ANC VI. Ðại Phẩm",
+          "text": "ANC VI. Đại Phẩm",
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-06-006-dai-pham"
         }
       }
@@ -2520,7 +2520,7 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "anc-06-006-dai-pham",
       "data": {
-        "title": "ANC VI. Ðại Phẩm",
+        "title": "ANC VI. Đại Phẩm",
         "left": "/kinhtangchi/sujato-vi/an-06-006-the-great-chapter.md",
         "right": "/kinhtangchi/thichminhchau/an-06-006-dai-pham.md",
         "leftTitle": "Bhikkhu Sujato",
@@ -2548,7 +2548,7 @@ const sujato_tmc_vi = [
         "rightTitle": "Tỳ Kheo Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "ANC VI. Ðại Phẩm",
+          "text": "ANC VI. Đại Phẩm",
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-06-006-dai-pham"
         },
         "nextlink": {
@@ -2762,7 +2762,7 @@ const sujato_tmc_vi = [
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-07-003-pham-vajji-bat-ky"
         },
         "nextlink": {
-          "text": "ANC V. Phẩm Ðại Tế Ðàn",
+          "text": "ANC V. Phẩm Đại Tế Ðàn",
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-07-005-pham-dai-te-dan"
         }
       }
@@ -2772,7 +2772,7 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "anc-07-005-pham-dai-te-dan",
       "data": {
-        "title": "ANC V. Phẩm Ðại Tế Ðàn",
+        "title": "ANC V. Phẩm Đại Tế Ðàn",
         "left": "/kinhtangchi/sujato-vi/an-07-005-the-chapter-on-a-great-sacrifice.md",
         "right": "/kinhtangchi/thichminhchau/an-07-005-pham-dai-te-dan.md",
         "leftTitle": "Bhikkhu Sujato",
@@ -2800,11 +2800,11 @@ const sujato_tmc_vi = [
         "rightTitle": "Tỳ Kheo Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "ANC V. Phẩm Ðại Tế Ðàn",
+          "text": "ANC V. Phẩm Đại Tế Ðàn",
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-07-005-pham-dai-te-dan"
         },
         "nextlink": {
-          "text": "ANC VII. Ðại Phẩm",
+          "text": "ANC VII. Đại Phẩm",
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-07-007-dai-pham"
         }
       }
@@ -2814,7 +2814,7 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "anc-07-007-dai-pham",
       "data": {
-        "title": "ANC VII. Ðại Phẩm",
+        "title": "ANC VII. Đại Phẩm",
         "left": "/kinhtangchi/sujato-vi/an-07-007-the-great-chapter.md",
         "right": "/kinhtangchi/thichminhchau/an-07-007-dai-pham.md",
         "leftTitle": "Bhikkhu Sujato",
@@ -2842,7 +2842,7 @@ const sujato_tmc_vi = [
         "rightTitle": "Tỳ Kheo Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "ANC VII. Ðại Phẩm",
+          "text": "ANC VII. Đại Phẩm",
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-07-007-dai-pham"
         },
         "nextlink": {
@@ -3182,7 +3182,7 @@ const sujato_tmc_vi = [
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-09-002-pham-tieng-rong-con-su-tu"
         },
         "nextlink": {
-          "text": "ANC IV. Ðại Phẩm",
+          "text": "ANC IV. Đại Phẩm",
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-09-004-dai-pham"
         }
       }
@@ -3192,7 +3192,7 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "anc-09-004-dai-pham",
       "data": {
-        "title": "ANC IV. Ðại Phẩm",
+        "title": "ANC IV. Đại Phẩm",
         "left": "/kinhtangchi/sujato-vi/an-09-004-the-great-chapter.md",
         "right": "/kinhtangchi/thichminhchau/an-09-004-dai-pham.md",
         "leftTitle": "Bhikkhu Sujato",
@@ -3220,7 +3220,7 @@ const sujato_tmc_vi = [
         "rightTitle": "Tỳ Kheo Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "ANC IV. Ðại Phẩm",
+          "text": "ANC IV. Đại Phẩm",
           "link": "/kinhtangchi/c-sujato-tmc-vi/anc-09-004-dai-pham"
         },
         "nextlink": {

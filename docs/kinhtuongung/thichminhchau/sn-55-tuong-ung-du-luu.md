@@ -1107,7 +1107,7 @@ nói với Tôn giả Aananda đang ngồi một bên:
 − Bạch Thế Tôn, gia chủ Anàthapindika đã được Tôn giả Sàriputta giáo giới với lời giáo giới như thế
 này, thế này...
 
-− Hiền minh, này Ananda, là Sàriputta ! Ðại tuệ, này Ananda, là Sàriputta ! Vị ấy có thể chia chẻ bốn
+− Hiền minh, này Ananda, là Sàriputta ! Đại tuệ, này Ananda, là Sàriputta ! Vị ấy có thể chia chẻ bốn
 Dự lưu phần thành mười tướng.
 
 <!--pg-->
@@ -1222,7 +1222,7 @@ vị ấy) ...
 <!--pg-->
 ### 30.X. Lichavi, hay Nandaka (S.v,389)
 
-1\. Một thời, Thế Tôn trú ở Vesàli, tại Ðại Lâm, chỗ ngôi nhà có nóc nhọn.
+1\. Một thời, Thế Tôn trú ở Vesàli, tại Đại Lâm, chỗ ngôi nhà có nóc nhọn.
 
 2\. Rồi đại thần người Licchavi tên là Nandaka đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi
 xuống một bên. Thế Tôn nói với Nandaka, vị đại thần người Licchavi đang ngồi một bên:
@@ -1244,7 +1244,7 @@ tuyên bố. Chính do tự Ta biết, tự Ta thấy, tự Ta ý thức rồi T
 
 6\. Khi được nghe nói vậy, một người thưa với Nandaka, vị đại thần người Licchavi:
 
-− Thưa Ðại quan, nay đã đến giờ tắm.
+− Thưa Đại quan, nay đã đến giờ tắm.
 
 − Thôi, nay đã vừa rồi, này Bạn, đó chỉ là sự tắm rửa bề ngoài. Tắm rửa bên trong này là vừa đủ cho ta,
 tức là lòng tịnh tín đối với Thế Tôn.
@@ -1868,19 +1868,19 @@ lưu.
 2\. ... đưa đến tăng trưởng trí tuệ...
 
 <!--pg-->
-### 61. XI. Quảng Ðại (S.v,411)
+### 61. XI. Quảng Đại (S.v,411)
 
 2\. ... đưa đến quảng đại trí tuệ...
 
 <!--pg-->
-## VII. Phẩm Ðại Trí Tuệ
+## VII. Phẩm Đại Trí Tuệ
 
-### 62. I. Ðại (S.v,412)
+### 62. I. Đại (S.v,412)
 
 4\. ... đưa đến đại trí tuệ...
 
 <!--pg-->
-### 63. II. Quảng Ðại (Puthu)(S.v,412)
+### 63. II. Quảng Đại (Puthu)(S.v,412)
 
 4\. ... đưa đến quảng đại trí tuệ...
 

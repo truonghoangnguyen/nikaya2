@@ -72,7 +72,7 @@ niệm làm tăng thượng. Tất cả pháp lấy tuệ làm tối thượng. 
 hỏi như vậy, này các Tỷ-kheo, các Thầy hãy trả lời cho các du sĩ ngoại đạo ấy như vậy.
 
 <!--pg-->
-### (IV) (84) Ðại Ăn Trộm
+### (IV) (84) Đại Ăn Trộm
 
 1\. - Thành tựu tám chi phần, này các Tỷ-kheo, người ăn trộm lớn mau chóng đi đến đường cùng, không
 tồn tại lâu dài. Thế nào là tám?

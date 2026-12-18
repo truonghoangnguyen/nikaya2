@@ -161,7 +161,7 @@ Nói vậy xong, Bồ-tát đi sâu vào trong núi Tuyết, sống đời xuấ
 
 Thuở xưa, có một thời vua Susìma trị vì ở Ba-la-nại. Lúc bấy giờ Bồ-tát nhập mẫu thai một nữ Bà-la-môn là vợ của vị cố vấn tế tự cho vua. Khi Bồ-tát lên mười sáu tuổi, người cha mệnh chung. Khi còn sống, người cha là vị chủ trì hội lễ voi. Tất cả những đồ trang bị, trang sức cho các con voi đi dự hội đều thuộc sở hữu người cha. Nhờ vậy, sau ngày hội lễ voi, người cha thâu hoạch được mười triệu đồng tiền vàng. Lúc bấy giờ, hội lễ voi đã đến. Các Bà-la-môn đi yết kiến vua và thưa:
 
-– Tâu Ðại Vương, lễ voi năm nay đã đến. Chúng ta cần phải chuẩn bị tổ chức lễ cho thật tốt. Nay con trai của vị Bà-la-môn cố vấn tế lễ còn quá trẻ, lại không biết ba tập Vệ-đà và không biết tượng kinh (những vấn đề kiến thức liên hệ đến voi). Hãy để cho chúng thần tổ chức hội lễ voi.
+– Tâu Đại Vương, lễ voi năm nay đã đến. Chúng ta cần phải chuẩn bị tổ chức lễ cho thật tốt. Nay con trai của vị Bà-la-môn cố vấn tế lễ còn quá trẻ, lại không biết ba tập Vệ-đà và không biết tượng kinh (những vấn đề kiến thức liên hệ đến voi). Hãy để cho chúng thần tổ chức hội lễ voi.
 
 Vua chấp thuận việc này. Các Bà-la-môn nghĩ:”Chúng ta không cho người con của vị cố vấn tế tự tổ chức hội lễ voi, chính chúng ta đứng ra tổ chức. Chúng ta sẽ thâu nhiều tiền”. Họ hoan hỷ đi ra.
 
@@ -227,14 +227,14 @@ Bồ-tát thưa:
 
 Và Bồ-tát làm cho bà mẹ vui lòng. Ngày hôm sau, ngày hội lễ voi được sửa soạn. Khoảng 100 con voi được đem ra sắp hàng, mọi thứ trang sức bằng vàng, cờ xí cũng bằng vàng, tất cả được bao phủ với một lưới bằng vàng mịn. Cả sân chầu ở cung điện vua cũng được trang hoàng tuyệt đẹp. Các Bà-la-môn nghĩ: “Chúng ta sẽ cử hành lễ voi, tất cả đều được trang sức tốt đẹp”. Vua Susìma trang sức rất lộng lẫy rực rỡ ngự đến và truyền cho đem theo các vật dụng làm lễ. Còn Bồ-tát trang sức như một hoàng tử với hội chúng của mình vây quanh, đi đến vua và thưa:
 
-– Tâu Ðại Vương, có đúng sự thật chăng Ngài chấm dứt truyền thống của gia đình chúng thần và cho các Bà-la-môn khác tổ chức hội lễ voi, và cho họ các thứ trang sức trang bị của voi?
+– Tâu Đại Vương, có đúng sự thật chăng Ngài chấm dứt truyền thống của gia đình chúng thần và cho các Bà-la-môn khác tổ chức hội lễ voi, và cho họ các thứ trang sức trang bị của voi?
 
 Rồi Bồ-tát đọc bài kệ đầu:
 
 Hơn 100 voi toàn đen\
 Với những ngà trắng bạch,\
 Bao phủ với lưới vàng,\
-Thần đều cúng Ðại vương!
+Thần đều cúng Đại vương!
 
 Hỡi vua Su-si-ma,\
 Có phải Ngài đã nói,\
@@ -254,11 +254,11 @@ Quyền lợi tổ tiên khanh.
 
 Rồi Bồ-tát thưa với vua:
 
-– Thưa Ðại vương, nếu Ðại vương nhớ đến truyền thống của chúng thần, vì sao Ngài bỏ thần một bên và giao cho người khác tổ chức hội lễ voi?
+– Thưa Đại vương, nếu Đại vương nhớ đến truyền thống của chúng thần, vì sao Ngài bỏ thần một bên và giao cho người khác tổ chức hội lễ voi?
 
 – Này khanh thân, ta được báo cáo khanh không biết ba tập Vệ-đà và tượng kinh, nên ta cho các Bà-la-môn khác tổ chức lễ hội voi.
 
-– Vậy tâu Ðại vương, nếu một vị nào giữa các Bà-la-môn ấy có thể đọc lên một phần của ba tập Vệ-đà và tượng kinh với thần, xin hãy đứng lên. Trong toàn cõi Diêm-phù-đề không một ai khác trừ thần ra có thể biết ba tập Vệ-đà và tượng kinh để tổ chức hội lễ voi.
+– Vậy tâu Đại vương, nếu một vị nào giữa các Bà-la-môn ấy có thể đọc lên một phần của ba tập Vệ-đà và tượng kinh với thần, xin hãy đứng lên. Trong toàn cõi Diêm-phù-đề không một ai khác trừ thần ra có thể biết ba tập Vệ-đà và tượng kinh để tổ chức hội lễ voi.
 
 Như vậy Bồ-tát rống lên tiếng rống con sư tử đáp lời vua! Không một Bà-la-môn nào có thể đứng dậy để địch lại Bồ-tát. Sau khi đòi lại truyền thống gia đình của mình, Bồ-tát liền tổ chức hội lễ voi, rồi mang theo nhiều tài sản và đi về trú xứ của mình.
 
@@ -318,7 +318,7 @@ Vua hỏi con diều hâu:
 
 – Có phải các ngươi ăn cắp, mang đi vải và đồ vật khác trong thành phố?
 
-– Thưa vâng, tâu Ðại vương.
+– Thưa vâng, tâu Đại vương.
 
 – Các ngươi cho ai những vật ấy?
 
@@ -350,11 +350,11 @@ Nghe con diều hâu đáp lại, vua hỏi vị triệu phú:
 
 Có thật chăng, này nhà đại triệu phú, các con diều hâu mang thả vào nhà ông các thứ vải và đồ vật?
 
-– Thưa Ðại vương, sự thật là vậy.
+– Thưa Đại vương, sự thật là vậy.
 
 – Những đồ vật ấy nay ở đâu?
 
-– Thưa Ðại vương, tất cả đã được tôi góp lại một chỗ. Những ai là chủ của chúng, tôi sẽ trả lại, nhưng xin ngài hãy thả con diều hâu này.
+– Thưa Đại vương, tất cả đã được tôi góp lại một chỗ. Những ai là chủ của chúng, tôi sẽ trả lại, nhưng xin ngài hãy thả con diều hâu này.
 
 Sau khi can thiệp để thả con diều hâu, nhà đại triệu phú trả lại tất cả đồ vật cho chủ của chúng.
 
@@ -569,7 +569,7 @@ Thần nữ nghe lời Bồ-tát nói liền biến mất tại chỗ.
 
 *– Này các Tỷ-kheo, khi các ông đi khất thực, mỗi người hãy giữ đúng địa hạt của mình.*
 
-*Rồi Ngài đọc bài kinh ấy từ Ðại phẩm phù hợp với trừng hợp này và nói thêm:*
+*Rồi Ngài đọc bài kinh ấy từ Đại phẩm phù hợp với trừng hợp này và nói thêm:*
 
 *– Thuở xưa, các loài bàng sanh từ bỏ địa hạt nhà của mình, đi tìm ăn không phải chỗ, và rơi vào tay kẻ thù. Rồi nhờ trí tuệ và phương tiện thiện xảo của mình, chúng thoát khỏi tay của kẻ thù.*
 

@@ -9,7 +9,7 @@
 giờ, Thế Tôn gọi các Tỷ-kheo: “Này các Tỷ-kheo”. - “Bạch Thế Tôn”, các vị Tỷ-kheo đáp lời Thế Tôn.
 Thế Tôn giảng như sau:
 
-− Này các Tỷ-kheo, những ai có đầy đủ ba mươi hai tướng Ðại Trượng phu này, những vị ấy sẽ chọn hai
+− Này các Tỷ-kheo, những ai có đầy đủ ba mươi hai tướng Đại Trượng phu này, những vị ấy sẽ chọn hai
 con đường này thôi, không có con đường nào khác. Nếu sống tại gia sẽ làm vị Chuyển luân Thánh
 vương, dùng Chánh pháp trị nước, bình định bốn phương, đem lại an toàn cho quốc độ, đầy đủ bảy món
 báu. Bảy món báu trở thành vật sở hữu của vị này, tức là xe báu, voi báu, ngựa báu, ngọc báu, nữ báu,
@@ -18,12 +18,12 @@ chiến thắng, thân thể dõng kiện, nhiếp phục địch quân. Vị n�
 và trị nước với Chánh pháp, không dùng trượng, không dùng đao. Nếu vị này, từ bỏ gia đình, xuất gia
 sống không gia đình, vị này sẽ thành bậc A-la-hán, Chánh Ðẳng Giác, vén lui màn vô minh che đời.
 
-2\. Này các Tỷ-kheo, ba mươi hai tướng Ðại Trượng phu này là gì mà những ai đầy đủ những tướng Ðại
+2\. Này các Tỷ-kheo, ba mươi hai tướng Đại Trượng phu này là gì mà những ai đầy đủ những tướng Đại
 Trượng phu này sẽ chọn đi hai con đường, không còn con đường nào khác? Nếu sống tại gia, sẽ làm vị
 Chuyển luân Thánh vương... Nếu vị ấy xuất gia, từ bỏ gia đình sống không gia đình, vị ấy sẽ thành bậc
 A-la-hán, Chánh Ðẳng Giác, vén lui màn vô minh che đời?
 
-Này các Tỷ-kheo, vị này có lòng bàn chân bằng phẳng. Tướng này được xem là tướng tốt của bậc Ðại
+Này các Tỷ-kheo, vị này có lòng bàn chân bằng phẳng. Tướng này được xem là tướng tốt của bậc Đại
 nhân.
 
 Này các Tỷ-kheo, dưới hai bàn chân của vị này có hiện ra hình bánh xe, với ngàn tăm xem với trục xe
@@ -90,7 +90,7 @@ Vị này có hai lông mày, có sợi lông trắng mọc lên, mịn màng nh
 
 Vị này có nhục kế trên đầu...
 
-3\. Này các Tỷ-kheo, những ai có đầy đủ ba mươi hai tướng Ðại Trượng phu này, những vị ấy sẽ chọn
+3\. Này các Tỷ-kheo, những ai có đầy đủ ba mươi hai tướng Đại Trượng phu này, những vị ấy sẽ chọn
 hai con đường này thôi, không có con đường nào khác. Nếu sống tại gia, sẽ làm vị Chuyển luân Thánh
 vương, dùng Chánh pháp trị nước, là vị Pháp vương, bình định bốn phương, đem lại an toàn cho quốc
 độ, đầy đủ bảy món báu. Bảy món báu trở thành vật sở hữu của vị này, tức là xe báu, voi báu, ngựa báu,
@@ -98,7 +98,7 @@ ngọc báu, nữ báu, gia chủ báu và thứ bảy là tướng quân báu. 
 anh hùng, chiến thắng, thân thể dõng kiện, nhiếp phục địch quân. Vị này chinh phục quả đất này cho đến
 hải biên và trị nước với Chánh pháp, không dùng trượng, không dùng đao. Nếu vị này từ bỏ gia đình
 xuất gia, sống không gia đình, vị này sẽ thành bậc A-la-hán, Chánh Ðẳng Giác, vén lui màn vô minh che
-đời. Này các Tỷ-kheo, những vị ẩn sĩ ngoại đạo thọ trì ba mươi hai tướng Ðại Trượng phu này nhưng
+đời. Này các Tỷ-kheo, những vị ẩn sĩ ngoại đạo thọ trì ba mươi hai tướng Đại Trượng phu này nhưng
 không biết là do tạo nghiệp nào mà được những tướng này.
 
 4\. Này các Tỷ-kheo, trong bất kỳ đời trước nào, hiện hữu nào, trú xứ nào, Như Lai đời trước làm Người
@@ -109,7 +109,7 @@ thắng khác. Với tác động, chất chứa, tích tụ và tăng thịnh c
 được sanh cõi thiện thú, cõi Trời hay đời này. Ở đây, Ngài có mười điểm thắng hơn chư Thiên khác,
 thiên giới thọ mạng, thiên sắc, thiên lạc, thiên giới danh xưng, thiên giới uy lực, thiên giới sắc tướng,
 thiên giới âm thanh, thiên hương, thiên vị, thiên xúc. Ngài từ trần từ chỗ kia sanh đến chỗ này được
-tướng Ðại Trượng phu này, nghĩa là lòng bàn chân bằng phẳng, đặt chân trên đất một cách bằng phẳng,
+tướng Đại Trượng phu này, nghĩa là lòng bàn chân bằng phẳng, đặt chân trên đất một cách bằng phẳng,
 bàn chân chạm đất với toàn thể bàn chân một lần.
 
 5\. Ngài đầy đủ tướng này, nếu ở tại gia sẽ làm vị Chuyển Luân Thánh vương, dùng Chánh pháp trị nước,
@@ -156,7 +156,7 @@ _Nghĩa tướng thật rõ ràng,_\
 _Nếu sống tại gia đình,_\
 _Không bị trở ngại gì,_\
 _chiến thắng mọi quân thù._\
-_Ðại phá cả quân địch,_\
+_Đại phá cả quân địch,_\
 _Không ai ngăn chặn được,_\
 _Vị nghiệp báo như vậy._\
 _Nếu xuất gia lỵ dục,_\
@@ -170,7 +170,7 @@ _Pháp nhĩ là như vậy._
 sống vì hạnh phúc cho chúng sanh, trừ diệt mọi sợ hãi kinh hoàng, sắp đặt sự che chở, hộ trì, bảo vệ
 đúng Pháp, bố thí cho các người tùy tùng. Với tác động, chất chứa, tích tụ và tăng thịnh của sự nghiệp
 ấy, sau khi thân hoại mạng chung, được sanh cõi thiện thú, thiên giới hay đời này... Ngài từ trần từ chỗ
-kia sanh đến chỗ này được tướng Ðại Trượng phu này: Dưới bàn chân, có hình bánh xe hiện ra, với một
+kia sanh đến chỗ này được tướng Đại Trượng phu này: Dưới bàn chân, có hình bánh xe hiện ra, với một
 ngàn tăm xe, với bánh xe, trục xe, các bộ phận hoàn toàn đầy đủ.
 
 8\. Ngài đầy đủ tướng này, nếu ở tại gia thành vị chuyển Luân Thánh vương... Làm vua được những gì?
@@ -213,7 +213,7 @@ _Trị vì khắp cõi đất._\
 _Ở đây Sát đế lỵ,_\
 _Ðều chịu thần phục Ngài,_\
 _Hầu hạ chung quanh Ngài,_\
-_Là bậc Ðại danh xưng._\
+_Là bậc Đại danh xưng._\
 _Nếu xuất gia ly dục,_\
 _Sống thoát dục, sáng suốt,_\
 _chư Thiên và loài Người,_\
@@ -221,7 +221,7 @@ _Ðế thích và Dạ xoa,_\
 _Càn thát bà, Long xà,_\
 _Phi điểu, loài bốn chân,_\
 _Tất cả đoanh vây Ngài,_\
-_Là bậc Ðại danh xưng,_\
+_Là bậc Đại danh xưng,_\
 _Bậc Vô Thượng, Chánh Giác,_\
 _Ðược Thiên, Nhơn cung kính._
 
@@ -229,7 +229,7 @@ _Ðược Thiên, Nhơn cung kính._
 Người, từ bỏ sát sanh, chế ngự sát sanh, bỏ trượng, bỏ kiếm, biết tàm quý, có lòng từ, sống thương sót
 đến hạnh phúc của tất cả chúng sanh và loài hữu tình. Với tác động, chất chứa, tích tụ và tăng thịnh của
 nghiệp ấy, sau khi thân hoại mạng chung được sanh cõi thiện thú, Thiên giới hay đời này... Ngài từ trần
-từ chỗ kia, sanh đến chỗ này, được ba tướng Ðại Trượng phu này: gót chân thon dài, ngón tay, ngón
+từ chỗ kia, sanh đến chỗ này, được ba tướng Đại Trượng phu này: gót chân thon dài, ngón tay, ngón
 chân dài và tay chân mềm mại.
 
 11\. Ngài đầy đủ ba tướng này, nếu sống tại gia sẽ thành vị Chuyển luân thánh vương... Làm vua được
@@ -254,7 +254,7 @@ _Do thiện báo đem lại._\
 _Từ chỗ kia mạng chung,_\
 _Tái sanh lại chỗ này,_\
 _Ðược hưởng tại nơi đây,_\
-_Ba Ðại trượng phu tướng:_\
+_Ba Đại trượng phu tướng:_\
 _Gót chân đầy và dài,_\
 _Thân thẳng như Phạm thiên._\
 _Khả ái, hình vóc đẹp,_\
@@ -273,7 +273,7 @@ _Là tướng tuổi trường thọ._
 13\. Này các Tỷ-kheo, trong bất kỳ đời trước nào, hiện hữu nào, trú xứ nào, Như Lai đời trước làm
 Người, là vị bố thí các món ăn loại cứng loại mềm, các loại liếm, loại uống, cao lương mỹ vị. Với tác
 động, chất chứa, tích tụ và tăng thịnh của nghiệp ấy, sau khi thân hoại mạng chung được sanh cõi thiện
-thú, Thiên giới hay đời này... Ngài từ trần từ chỗ kia, sanh đến chỗ này, được tướng Ðại Trượng phu này
+thú, Thiên giới hay đời này... Ngài từ trần từ chỗ kia, sanh đến chỗ này, được tướng Đại Trượng phu này
 là bảy chỗ tròn đầy. Bảy chỗ tròn đầy là hai tay tròn đầy, hai chân tròn đầy, hai vai tròn đầy và thân hình
 tròn đầy.
 
@@ -312,7 +312,7 @@ _Tất cả hàng cư sĩ._\
 16\. Này các Tỷ-kheo, trong bất kỳ đời trước nào, hiện hữu nào, trú xứ nào, Như Lai đời trước làm
 Người, được đầy đủ Bốn Nhiếp pháp: Bố thí, ái ngữ, lợi hành, đồng sự. Với tác động, chất chứa, tích tụ
 và tăng thịnh của nghiệp ấy, sau khi thân hoại mạng chung được sanh cõi thiện thú, Thiên giới, hay đời
-này. Ngài từ trần từ chỗ kia, sanh đến chỗ này với hai tướng Ðại Trượng phu: Tay chân mềm mại, và có
+này. Ngài từ trần từ chỗ kia, sanh đến chỗ này với hai tướng Đại Trượng phu: Tay chân mềm mại, và có
 lưới da giữa ngón tay, ngón chân.
 
 17\. Ngài đầy đủ hai tướng này, nếu sống tại gia, làm vị Chuyển luân Thánh vương... Làm vua được
@@ -358,7 +358,7 @@ _Theo Chánh pháp, Tùy pháp._
 19\. Này các Tỷ-kheo, trong bất cứ đời trước nào, hiện hữu nào, trú xứ nào, Như Lai đời trước làm
 Người, Như Lai là một vị nói lời liên hệ lợi ích cho chúng sanh, liên hệ đến pháp, giải thích cho đại
 chúng, đem lại hạnh phúc an lạc cho chúng sanh, tán dương chánh hạnh. Với tác động, chất chứa, tích tụ
-và tăng thịnh của nghiệp... Ngài từ trần từ chỗ kia và tái sanh ở đây với hai tướng Ðại Trượng phu: mắt
+và tăng thịnh của nghiệp... Ngài từ trần từ chỗ kia và tái sanh ở đây với hai tướng Đại Trượng phu: mắt
 cá tròn như con sò và lông mọc xoay tròn thẳng lên.
 
 20\. Ngài đầy đủ với những tướng như vậy, nếu sống tại gia, thành vị Chuyển luân Thánh vương... Làm
@@ -371,7 +371,7 @@ Thế Tôn thuyết giảng như vậy.
 21\. Ở đây, lời nói này được nói lên:
 
 _Thuở xưa lời Ngài nói,_\
-_Thuyết giảng cho Ðại chúng,_\
+_Thuyết giảng cho Đại chúng,_\
 _Liên hệ đến mục đích,_\
 _Liên hệ đến Chánh pháp._\
 _Ngài là người đem lại,_\
@@ -404,7 +404,7 @@ _Cùng khắp mọi thế giới._
 ngài siêng năng học hỏi, nghề nghiệp, mọi kỹ thuật, học thuật, oai nghi hay hành động: “Làm thế nào để
 tôi mau học hay hành động: “Làm thế nào để tôi mau học được, làm thế nào để tôi mau biết, làm thế nào
 để tôi mau thâu hoạch được, khỏi phải mệt nhọc lâu ngày?”. Với tác động, chất chứa, tích tụ và tăng
-thịnh của nghiệp ấy... Ngài từ trần từ chỗ kia và tái sanh ở đây, với tướng Ðại Trượng phu, có ống chân
+thịnh của nghiệp ấy... Ngài từ trần từ chỗ kia và tái sanh ở đây, với tướng Đại Trượng phu, có ống chân
 giống như con dê rừng.
 
 23\. Ngài đầy đủ với tướng này, nếu sống tại gia thành vị Chuyển luân Thánh vương... Làm vua được
@@ -445,11 +445,11 @@ Người, đi đến các vị Sa-môn hay Bà-la-môn, sau khi đến liền h�
 nào là bất thiện? Thế nào là có tội? Thế nào là không có tội? Ðiều nào nên làm? Ðiều nào không nên
 làm? Ðiều nào làm sẽ đưa đến cho ta bất hạnh và đau khổ lâu dài? Ðiều nào nếu làm sẽ đưa đến cho ta
 hạnh phúc và an lạc lâu dài? Với tác động, chất chứa, tích tụ, tăng thịnh của nghiệp này...” Ngài sau khi
-từ trần từ chỗ kia được tái sanh lại đây với tướng Ðại Trượng phu này: Da của Ngài trơn mịn khiến bụi
+từ trần từ chỗ kia được tái sanh lại đây với tướng Đại Trượng phu này: Da của Ngài trơn mịn khiến bụi
 bặm không thể bám dính vào thân.
 
 26\. Ngài đầy đủ với các tướng này, nếu sống tại gia làm vị Chuyển luân Thánh vương... Làm vua, được
-những gì? Ðại trị tuệ, không có ai bằng Ngài về trí tuệ. Hay không ai hơn Ngài về tài sản thế tục. Làm
+những gì? Đại trị tuệ, không có ai bằng Ngài về trí tuệ. Hay không ai hơn Ngài về tài sản thế tục. Làm
 vua được như vậy. Làm Phật được những gì? Ðược đại trí tuệ, quảng trí tuệ, hỷ tâm trí tuệ, mẫn tiệp trí
 tuệ, thông nhuệ trí tuệ, yểm ly trí tuệ, không có ai bằng Ngài về trí tuệ hay không có chúng sanh nào hơn
 Ngài. Làm Phật, Ngài được như vậy.
@@ -487,7 +487,7 @@ Người, không sân hận, hoàn toàn không ảo não, dầu có bị nói n
 không hiềm khích, không mất bình tĩnh, không hiểu lộ phẫn nộ, khôog sân hận phiền muộn. Trái lại,
 Ngài bố thí các đồ che đắp, mang mặc mềm mại, nhẹ nhàng; vải quyên mềm mại, vải bông mềm mại,
 vải lụa mềm mại, vải len mềm mại. Với tác động... Ngài từ trần từ chỗ kia, thác sanh tại chỗ này, được
-tướng Ðại Trượng phu này: sắc hoàng kim, da màu đồng, sáng bóng.
+tướng Đại Trượng phu này: sắc hoàng kim, da màu đồng, sáng bóng.
 
 29\. Ngài đầy đủ với tướng này, nếu sống tại gia, thành vị Chuyển luân Thánh vương. Làm vua được
 những gì? Ðược các đồ che đắp, mang mặc mềm mại, nhẹ nhàng; vải quyên mềm mại, vải bông mềm
@@ -535,7 +535,7 @@ Người, Ngài làm cho sum họp lại những bà con bạn bè thân tín kh
 ngày, làm cho sum họp lại mẹ với con, con với mẹ, làm cho sum họp lại cha với con, con với cha, làm
 cho sum họp lại giữa anh em với nhau, làm cho sum họp lại giữa anh và chị, giữa chị và em, làm cho
 hòa hợp lại, sống vui vẻ với nhau. Với tác động... Ngài từ trần tại chỗ kia, thác sanh tại chỗ này với
-tướng Ðại Trượng phu này là tướng mã âm tàng.
+tướng Đại Trượng phu này là tướng mã âm tàng.
 
 32\. Ngài đầy đủ tướng này, nếu sống tại gia, làm vị Chuyển luân Thánh vương. Làm vua được những
 gì? Ðược nhiều con, hơn một ngàn người con đều là bậc anh hùng, bậc chiến thắng, dõng kiện, nhiếp
@@ -575,9 +575,9 @@ _Hảo tướng thật rõ ràng._
 **Tụng Phẩm II**
 
 1\. Này các Tỷ-kheo, trong bất cứ đời trước nào, hiện hữu nào, trú xứ nào, Như Lai đời trước làm Người
-quán sát và hiểu biết rõ ràng toàn thể Ðại chúng, biết mình, biết người, biết sự sai biệt giữa mọi người:
+quán sát và hiểu biết rõ ràng toàn thể Đại chúng, biết mình, biết người, biết sự sai biệt giữa mọi người:
 “Người này xứng đáng như thế này, người này xứng đáng như thế này”, và Ngài hành động tùy theo sự
-sai biệt giữa mọi người ấy. Do tác động... Ngài từ trần từ chỗ kia tái sanh tại đây với hai tướng Ðại
+sai biệt giữa mọi người ấy. Do tác động... Ngài từ trần từ chỗ kia tái sanh tại đây với hai tướng Đại
 Trượng phu: thân hình tròn như cây Nigrodha (cây bàng) và đứng thẳng không cong lưng, Ngài có thể
 sờ và thoa đầu gối với hai lòng bàn tay.
 
@@ -591,7 +591,7 @@ Thế Tôn thuyết giảng như vậy.
 3\. Ở đây, lời nói này được nói lên:
 
 _Cân nhắc, tìm, suy tư,_\
-_Ngài quán sát Ðại chúng,_\
+_Ngài quán sát Đại chúng,_\
 _Ở chỗ này chỗ kia,_\
 _Người này xứng thế này._\
 _Hành động Ngài tương xứng,_\
@@ -614,13 +614,13 @@ _Ngài sẽ được tài vật,_\
 _Vô thượng và tối thiện._
 
 4\. Này các Tỷ-kheo, trong bất cứ đời trước nào, hiện hữu nào, trú xứ nào, Như Lai đời trước làm Người,
-tha thiết với sự lợi ích của Ðại chúng, tha thiết với hạnh phúc, tha thiết với sự thoải mái, tha thiết với sự
-an ủi của Ðại chúng: “Làm thế nào cho họ tăng trưởng lòng tin, tăng trưởng giới, tăng trưởng đa văn,
+tha thiết với sự lợi ích của Đại chúng, tha thiết với hạnh phúc, tha thiết với sự thoải mái, tha thiết với sự
+an ủi của Đại chúng: “Làm thế nào cho họ tăng trưởng lòng tin, tăng trưởng giới, tăng trưởng đa văn,
 tăng trưởng bố thí, tăng trưởng pháp, tăng trưởng trí tuệ, tăng trưởng tài vật và lúa gạo, tăng trưởng đất
 ruộng, tăng trưởng các loài hai chân và bốn chân, tăng trưởng vợ con, tăng trưởng đầy tớ và lao công,
 tăng trưởng bà con, tăng trưởng bạn bè, tăng trưởng quyến thuộc”. Với tác động, chất chứa, tích tụ, và
 tăng thịnh của nghiệp ấy, sau khi thân hoại mạng chung, được sanh cõi thiện thú, Thiên giới hay đời
-này. Ngài tạ thế từ chỗ kia, sanh tại chỗ này, được ba tướng Ðại Trượng phu: nửa thân trên như thân con
+này. Ngài tạ thế từ chỗ kia, sanh tại chỗ này, được ba tướng Đại Trượng phu: nửa thân trên như thân con
 sư tử, hai vai không có lõm khuyết xuống, và thân hình tròn đều.
 
 5\. Ngài với những tướng như thế này, nếu sống tại gia sẽ thành vị Chuyển luân Thánh vương. Làm vua
@@ -655,7 +655,7 @@ _Pháp nhĩ là như vậy._
 7\. Này các Tỷ-kheo, trong bất cứ đời trước nào, hiện hữu nào, trú xứ nào, Như Lai đời trước làm Người,
 không làm điều gì hại đến các loài hữu tình, hoặc bằng tay, bằng đá, bằng gậy, hay bằng đao. Với tác
 động chất chứa, tích tụ và tăng thịnh của nghiệp ấy, sau khi thân hoại mạng chung, được sanh lên cõi
-thiện thú, Thiên giới, cõi đời này... Ngài tạ thế từ chỗ kia, sanh tại chỗ này được tướng Ðại Trượng phu
+thiện thú, Thiên giới, cõi đời này... Ngài tạ thế từ chỗ kia, sanh tại chỗ này được tướng Đại Trượng phu
 này: cảm vị hết sức nhạy bén, khi vật gì chạm đầu ngón lưỡi, những cảm giác được khởi lên tại cổ họng
 và truyền đi khắp nơi.
 
@@ -687,15 +687,15 @@ _Dầu tại gia xuất gia,_\
 _Hảo tướng thật rõ ràng._
 
 10\. Này các Tỷ-kheo, Như Lai... lúc xưa làm Người, có thói quen không ngó liếc, không ngó xiên,
-không ngó trộm, nhưng với tâm chánh trực mở rộng, cao thượng, Ngài nhìn Ðại chúng với tâm từ bi.
+không ngó trộm, nhưng với tâm chánh trực mở rộng, cao thượng, Ngài nhìn Đại chúng với tâm từ bi.
 Với tác động, chất chứa, tích tụ, tăng thịnh của nghiệp ấy, sau khi thân hoại mạng chung, được sanh lên
 cõi thiện thú, Thiên giới, cõi đời này... Sau khi tạ thế từ chỗ kia, Ngài sanh lại tại chỗ này với hai tướng
-Ðại Trượng phu: cặp mắt hết sức xanh và lông mi như con bò cái.
+Đại Trượng phu: cặp mắt hết sức xanh và lông mi như con bò cái.
 
 11\. Ngài đầy đủ với những tướng này, nếu sống tại gia làm vị Chuyển luân Thánh vương. Làm vua được
-những gì? Ðại chúng ưa nhìn Ngài. Các cư sĩ, Bà-la-môn, thị dân, thôn dân, tài chánh quan, tư pháp
+những gì? Đại chúng ưa nhìn Ngài. Các cư sĩ, Bà-la-môn, thị dân, thôn dân, tài chánh quan, tư pháp
 quan, vệ sĩ, các thủ môn quan, các đại thần, chư hầu, phú gia, vương tử đều hoan nghênh, tương kính
-Ngài. Làm vua được như vậy. Làm Phật được những gì? Ðại chúng ưa Ngài. Các Tỷ-kheo, Tỷ-kheo-ni,
+Ngài. Làm vua được như vậy. Làm Phật được những gì? Đại chúng ưa Ngài. Các Tỷ-kheo, Tỷ-kheo-ni,
 Nam cư sĩ, Nữ cư sĩ, chư Thiên, loài Người, A-tu-la, Long xà, Càn-thát-bà hoan nghênh và thương kính
 Ngài. Làm Phật được như vậy.
 
@@ -707,7 +707,7 @@ _Không ngó liếc, ngó xiên,_\
 _Và cũng không ngó trộm,_\
 _Nhưng với tâm chánh trực,_\
 _Rộng mở và cao thượng,_\
-_Ngài nhìn khắp Ðại chúng,_\
+_Ngài nhìn khắp Đại chúng,_\
 _Với từ tâm của Ngài._\
 _Ở đây Ngài tận hưởng,_\
 _Quả an lạc chư Thiên,_\
@@ -726,20 +726,20 @@ _Ðược mọi người kính yêu._\
 _Tại gia hay Sa-môn,_\
 _Ngài được người kính mến,_\
 _Như người đã cứu chữa,_\
-_Khổ sầu cho Ðại chúng._
+_Khổ sầu cho Đại chúng._
 
-13\. Này các Tỷ-kheo, Như Lai... lúc xưa làm người là vị lãnh đạo Ðại chúng về các thiện pháp, là vị tiền
-phong Ðại chúng về thiện hành thuộc thân, khẩu, ý, phân phát bố thí, thủ hộ giới luật, tham dự các lễ
+13\. Này các Tỷ-kheo, Như Lai... lúc xưa làm người là vị lãnh đạo Đại chúng về các thiện pháp, là vị tiền
+phong Đại chúng về thiện hành thuộc thân, khẩu, ý, phân phát bố thí, thủ hộ giới luật, tham dự các lễ
 Bố-tát, hiếu kính cha mẹ, lễ kính Sa-môn, cung kính bậc trưởng thượng trong gia đình và về các thiện
 pháp đặc biệt khác. Với sự tác động, chất chứa, tích tụ, tăng thịnh của nghiệp ấy, sau khi thân hoại mạng
 chung, được sanh lên cõi thiện thú, Thiên giới, cõi đời này... Ngài sau khi tạ thế từ chỗ kia, sanh tại chỗ
-này với tướng Ðại Trượng phu là có nhục kế trên đầu.
+này với tướng Đại Trượng phu là có nhục kế trên đầu.
 
 14\. Ngài đầy đủ với tướng này, nếu sống tại gia, sẽ thành vị Chuyển luân Thánh vương. Làm vua, Ngài
-được những gì? Ngài được sự trung thành của Ðại chúng, các Cư sĩ, Bà-la-môn, thị dân, thôn dân, các
+được những gì? Ngài được sự trung thành của Đại chúng, các Cư sĩ, Bà-la-môn, thị dân, thôn dân, các
 tài chính quan, tư chánh quan, vệ sĩ, thủ môn quan, đại thần, phó vương, phú gia, các vương tử đều trung
 thành với Ngài. Làm vua, ngài được như vậy. Làm Phật Ngài được những gì? Ngài được sự trung thành
-của Ðại chúng. Các vị Tỷ-kheo, Tỷ-kheo-ni, Nam cư sĩ, Nữ cư sĩ, chư Thiên, loài Người, các hàng A-tula, các loài Long xà, Càn-thát-bà đều trung thành với Ngài. Làm Phật, Ngài được như vậy.
+của Đại chúng. Các vị Tỷ-kheo, Tỷ-kheo-ni, Nam cư sĩ, Nữ cư sĩ, chư Thiên, loài Người, các hàng A-tula, các loài Long xà, Càn-thát-bà đều trung thành với Ngài. Làm Phật, Ngài được như vậy.
 
 Thế Tôn thuyết giảng như vậy.
 
@@ -747,13 +747,13 @@ Thế Tôn thuyết giảng như vậy.
 
 _Lãnh đạo các chánh hạnh,_\
 _Hoan hỷ trong pháp lành,_\
-_Ðược Ðại chúng trung thành,_\
+_Ðược Đại chúng trung thành,_\
 _Hưởng công đức chư Thiên._\
 _Hưởng xong các thiện quả,_\
 _Sanh đây được nhục kế._\
 _Chiêm tướng gia thiện xảo,_\
 _Ðồng tuyên bố về Ngài:_\
-_Ngài lãnh đạo Ðại chúng,_\
+_Ngài lãnh đạo Đại chúng,_\
 _Ðược tiền của hiến dâng,_\
 _Quá khứ, nay cũng vậy,_\
 _Mọi người phục vụ Ngài._\
@@ -772,14 +772,14 @@ _Công đức dạy của Ngài._
 
 16\. Này các Tỷ-kheo, Như Lai... lúc xưa làm Người từ bỏ nói láo, tránh xa nói láo, nói lời chân thật, y
 chỉ chơn thật, chắc chắn đáng tin cậy, không thất hứa một ai. Với tác động, chất chứa, tích tụ, tăng thịnh
-của nghiệp ấy... Ngài sau khi tạ thế từ chỗ kia, sanh tại chỗ này với hai tướng Ðại Trượng phu: mỗi lỗ
+của nghiệp ấy... Ngài sau khi tạ thế từ chỗ kia, sanh tại chỗ này với hai tướng Đại Trượng phu: mỗi lỗ
 chân lông là mỗi một sợi lông mọc lên và giữa hai lông mày có tướng bạch hào sanh, màu trắng, mềm
 mại giống như bông.
 
 17\. Ngài đầy đủ những tướng này, nếu sống tại gia sẽ thành vị Chuyển luân Thánh vương. Làm vua
-được những gì? Ðại chúng tuân theo ý muốn của Ngài. Các cư sĩ, Bà-la-môn, thị dân, thôn dân, các tài
+được những gì? Đại chúng tuân theo ý muốn của Ngài. Các cư sĩ, Bà-la-môn, thị dân, thôn dân, các tài
 chánh quan, tư chánh quan, các vệ sĩ, thủ môn quan, đại thần, phó vương, phú gia, vương tử đều tuân
-theo ý muón của Ngài. Làm vua, Ngài được như vậy. Làm Phật, Ngài được những gì? Ðại chúng đều
+theo ý muón của Ngài. Làm vua, Ngài được như vậy. Làm Phật, Ngài được những gì? Đại chúng đều
 tuân theo ý muốn của Ngài. Các vị Tỷ-kheo, Tỷ-kheo-ni, Nam cư sĩ, Nữ cư sĩ, Thiên, Nhân, Tu-la, Long
 xà, Càn-thát-bà tuân theo ý muốn của Ngài. Làm Phật Ngài được như vậy.
 
@@ -809,12 +809,12 @@ _Mười bạch hào hảo tướng,_\
 _Và lông mày khéo mọc,_\
 _Nên Ngài được mọi người,_\
 _Vâng theo ý muốn Ngài._\
-_Là Cư sĩ, Ðại chúng,_\
+_Là Cư sĩ, Đại chúng,_\
 _Tuân theo ý muốn Ngài,_\
 _Vì hành động quá khứ,_\
 _Quá rõ ràng cao thượng._\
 _Bỏ tất cả, xuất gia,_\
-_Ngài được cả Ðại chúng,_\
+_Ngài được cả Đại chúng,_\
 _Tuân theo bậc Giác Ngộ,_\
 _Tối vô thượng, tịch tịnh._
 
@@ -824,7 +824,7 @@ tránh xa nói hai lưỡi, nghe điều gì chỗ này không đi nói chỗ ki
 hợp những kẻ ly gián, tăng trưởng những kẻ đã hòa hợp, hoan hỷ trong hòa hợp, nói lời đưa đến hòa
 hợp. Do tác động, chất chứa, tích tụ, tăng thịnh của nghiệp ấy, sau khi thân hoại mạng chung, được sanh
 lên cõi thiện thú, Thiên giới, cõi đời này... Ngài sau khi tạ thế từ chỗ kia sanh lại tại chỗ này với hai
-tướng Ðại Trượng phu: có bốn mươi răng, và giữa răng không có kẻ hở.
+tướng Đại Trượng phu: có bốn mươi răng, và giữa răng không có kẻ hở.
 
 20\. Ngài đầy đủ các tướng này, nếu sống tại gia sẽ là vị Chuyển luân Thánh vương. Làm vua, được
 những gì? Chúng tùy tùng của Ngài không có chia rẽ. Các vị cư sĩ, Bà-la-môn, thị dân, thôn dân, tài
@@ -874,7 +874,7 @@ _Kỷ cương, không dao động._
 ác, nói những lời không lỗi lầm, đẹp tai, dễ thương, thông cảm đến tâm, tao nhã, đẹp lòng nhiều người,
 vui lòng nhiều người. Ngài nói những lời như vậy. Với tác động, chất chứa, tích tụ, tăng thịnh của
 nghiệp ấy, sau khi thân hoại mạng chung, được sanh lên cõi thiện thú, Thiên giới, cõi đời này... sau khi
-tạ thế từ chỗ kia, sanh lại tại chỗ này, Ngài được hai tướng Ðại Trượng phu: lưỡi dài và giọng nói dịu
+tạ thế từ chỗ kia, sanh lại tại chỗ này, Ngài được hai tướng Đại Trượng phu: lưỡi dài và giọng nói dịu
 ngọt như tiếng chim Karavika (Ca-lăng-tần-già).
 
 23\. Ngài đầu đủ các tướng ấy, nếu sống tại gia làm vị Chuyển luân Thánh vương. Làm vua được những
@@ -890,7 +890,7 @@ Thế Tôn thuyết giảng như vậy.
 _Không nói lời độc ác,_\
 _Gây tranh luận có hại,_\
 _Lời thô bạo cộc cằn,_\
-_Não hại, hiếp Ðại chúng._\
+_Não hại, hiếp Đại chúng._\
 _Ngài nói lời ngọt ngào,_\
 _Hòa dịu cùng thân ái,_\
 _Lời nói đẹp ý lòng,_\
@@ -921,7 +921,7 @@ Người, từ bỏ lời nói ỷ ngữ, tránh xa lời nói ỷ ngữ, nói �
 có ý nghĩa, nói những lời về Chánh pháp, nói những lời về Luật, nói những lời đáng được gìn giữ,
 những lời hợp thời, thuận lý, có mạch lạc, hệ thống, có ích lợi. Với tác động, chất chứa, tích tụ, tăng
 thịnh của nghiệp ấy, sau khi thân hoại mạng chung được sanh lên cõi thiện thú, Thiên giới, cõi đời này...
-Ngài sau khi tạ thế từ chỗ kia, sanh lại tại chỗ này được tướng Ðại Trượng phu này là hàm như hàm con
+Ngài sau khi tạ thế từ chỗ kia, sanh lại tại chỗ này được tướng Đại Trượng phu này là hàm như hàm con
 sư tử.
 
 26\. Ngài đầy đủ với tướng này, nếu sống tại gia thì làm vị Chuyển luân Thánh vương. Làm vua được
@@ -939,7 +939,7 @@ _Ngu độn và dao động,_\
 _Từ bỏ lời có hại,_\
 _Chỉ nói lời có lợi._\
 _Những lời đem an lạc,_\
-_Cho tất cả Ðại chúng._\
+_Cho tất cả Đại chúng._\
 _Làm vậy Ngài tạ thế,_\
 _Ðược sanh lên Thiên giới,_\
 _Và hưởng thọ quả báo,_\
@@ -969,7 +969,7 @@ _Bốn duy và thượng hạ._
 Người, từ bỏ tà mạng, nuôi sống theo chánh mạng, tránh xa các sự gian lận bằng cân tiền bạc đo lường,
 hối lộ, gian trá, lừa đảo, không làm tổn thương, sát hại, câu thúc, bức đoạt, trộm cắp, cướp phá. Với tác
 động, chất chứa, tích tụ, tăng thịnh của nghiệp ấy... Sau khi tạ thế từ chỗ kia, sanh lại tại chỗ này, được
-hai tướng Ðại Trượng phu này là các răng đều đặn và sáng chói.
+hai tướng Đại Trượng phu này là các răng đều đặn và sáng chói.
 
 29\. Ngài đầy đủ những tướng này, nếu sống tại gia thành vị Chuyển luân Thánh vương, dùng Chánh
 pháp trị nước, là vị pháp vương bình định bốn phương, đem lại an toàn cho quốc độ, đầy đủ bảy món

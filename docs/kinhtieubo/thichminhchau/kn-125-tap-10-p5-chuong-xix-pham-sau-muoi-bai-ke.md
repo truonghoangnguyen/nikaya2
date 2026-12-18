@@ -19,11 +19,11 @@ title: Chuyện Tiền Thân Phần V
 
 ***Một ngàn đồng trẫm tặng cho người …,***
 
-*Câu chuyện này bậc Ðạo Sư kể lại trong lúc Ngài ngụ tại Kỳ Viên, về Ðại Sự Xuất thế viên mãn của Ngài.*
+*Câu chuyện này bậc Ðạo Sư kể lại trong lúc Ngài ngụ tại Kỳ Viên, về Đại Sự Xuất thế viên mãn của Ngài.*
 
 *Vào dịp này, bậc Chánh Giác ngồi ở Chánh pháp đường giữa các Tỷ-kheo trong lúc Tăng chúng đang tán thán công hạnh viên mãn của việc Ngài xuất thế, Ngài bảo:*
 
-*– Này các Tỷ-kheo, không phải chỉ bây giờ mà cả ngày xưa nữa, Như Lai đã thật sự thoát tục và làm Ðại sự Xuất thế.*
+*– Này các Tỷ-kheo, không phải chỉ bây giờ mà cả ngày xưa nữa, Như Lai đã thật sự thoát tục và làm Đại sự Xuất thế.*
 
 *Nói xong Ngài kể câu chuyện quá khứ.*
 
@@ -43,13 +43,13 @@ Họ bắt đầu đánh xe hoa ra đi.
 
 Khi rời thành, xe đi dần đến ngự viên và dừng tại cổng ngự viên, sẵn sàng đợi một người bước lên xe. Bồ-tát đang nằm nghỉ với y ngoài đắp quanh đầu, trên phiến đá dành cho vua, trong khi nam tử Sonaka ngồi bên cạnh. Khi nghe tiếng nhạc cụ, Sonaka nghĩ thầm: “Ðây là xe hoa đến đón Arindama, hôm nay ngài sẽ lên ngôi vua và phong ta chức đại tướng. Song thật ra ta không muốn trị dân; khi ngài đi rồi, ta sẽ rời thế tục và làm ẩn sĩ khổ hạnh.
 
-Thế rồi ngài đứng ẩn mình sang một bên. Vị quốc sư đi vào ngự viên thấy bậc Ðại Sĩ nằm đó, liền ra lệnh thổi kèn lên. Bậc Ðại Sĩ thức dậy quay mình nằm thêm một lát rồi ngồi xếp chân trên phiến đá. Lúc ấy vị quốc sư giơ tay ra cầu khẩn ngài:
+Thế rồi ngài đứng ẩn mình sang một bên. Vị quốc sư đi vào ngự viên thấy bậc Đại Sĩ nằm đó, liền ra lệnh thổi kèn lên. Bậc Đại Sĩ thức dậy quay mình nằm thêm một lát rồi ngồi xếp chân trên phiến đá. Lúc ấy vị quốc sư giơ tay ra cầu khẩn ngài:
 
-– Tâu Ðại vương, quốc độ này thuộc quyền ngài.
+– Tâu Đại vương, quốc độ này thuộc quyền ngài.
 
 – Sao thế, không có kẻ thừa kế ngai vàng ư?
 
-– Quả vậy, tâu Ðại vương.
+– Quả vậy, tâu Đại vương.
 
 – Thế thì được. Ngài bảo.
 
@@ -65,7 +65,7 @@ Và khi chứng đạt được Thắng trí nhờ Ngài quán sát tính vô t
 
 Trong khi thốt lên ý nguyện này, Ngài khởi hành tiến về hang Nandamùla.
 
-Còn bậc Ðại Sĩ, sau bốn mươi năm trôi qua, chợt nhớ đến Sonaka và nói:
+Còn bậc Đại Sĩ, sau bốn mươi năm trôi qua, chợt nhớ đến Sonaka và nói:
 
 – Sonaka nay ở đâu trên đời này?
 
@@ -118,17 +118,17 @@ Nói xong, cậu vội vàng chạy thật nhanh về gặp mẹ và bảo:
 
 Sau khi cậu đã tắm rửa, ăn mặc lịch sự xong, cậu đến cửa cung bảo:
 
-– Này ông lão canh cổng, xin hãy đi trình Ðại vương biết: “Có một cậu bé đến đây, đang đứng ở cửa, chuẩn bị ca một bài dâng lên Thánh thượng”.
+– Này ông lão canh cổng, xin hãy đi trình Đại vương biết: “Có một cậu bé đến đây, đang đứng ở cửa, chuẩn bị ca một bài dâng lên Thánh thượng”.
 
 Người giữ cổng vội phi báo với vua. Vua triệu cậu bé vào yết kiến và bảo:
 
 – Này hiền hữu muốn hát đối cùng trẫm chăng?
 
-– Tâu Ðại vương, đúng thế.
+– Tâu Đại vương, đúng thế.
 
 – Vậy thì hát đi.
 
-– Tâu Ðại vương, con không muốn hát ở đây, mà con muốn xin cho tiếng trống đánh lên khắp kinh thành báo hiệu dân chúng tụ tập tại đây, con mong muốn hát trước mặt dân chúng.
+– Tâu Đại vương, con không muốn hát ở đây, mà con muốn xin cho tiếng trống đánh lên khắp kinh thành báo hiệu dân chúng tụ tập tại đây, con mong muốn hát trước mặt dân chúng.
 
 Vua ra lệnh làm như vậy, rồi ngự giữa bảo tọa dưới một ngôi đình thật lộng lẫy và dành một chỗ ngồi xứng đáng cho cậu bé, ngài bảo:
 
@@ -136,7 +136,7 @@ Vua ra lệnh làm như vậy, rồi ngự giữa bảo tọa dưới một ngô
 
 Cậu bé đáp:
 
-– Tâu Ðại vương, xin Ðại vương hát trước rồi con sẽ xin hát điệp khúc của bài đó.
+– Tâu Đại vương, xin Đại vương hát trước rồi con sẽ xin hát điệp khúc của bài đó.
 
 Vua liền hát trước tiên vần kệ này:
 
@@ -273,7 +273,7 @@ Suốt đời vô úy tiến lên mau,\
 Tham thiền đạt đến tâm thanh tịnh\
 Chẳng phải luân hồi cõi khổ đau.
 
-24. Ta nói Ðại vương ví dụ này,\
+24. Ta nói Đại vương ví dụ này,\
 A-rin-da hãy lắng nghe đây:\
 Những người hiền trí nhờ lời dụ,\
 Ý nghĩa cao siêu sẽ hiểu ngay.
@@ -313,15 +313,15 @@ Cả đàn sấu, thủy quái đang bơi\
 Chung quanh, vội đến và xâu xé,\
 Tan xác run run của quạ mồi.
 
-32. Cũng vậy, Ðại vương với những người\
+32. Cũng vậy, Đại vương với những người\
 Tham lam tìm lạc thú kia hoài,\
 Tưởng mình có trí như chim quạ,\
 Cho đến khi lìa bỏ cuộc đời.
 
 *33. Ví dụ ta bày tỏ thật chân,\
-Ðại vương hãy thận trọng quan tâm,\
+Đại vương hãy thận trọng quan tâm,\
 Danh thơm có được hay danh xấu,\
-Tùy thuộc hành vi của Ðại quân.*
+Tùy thuộc hành vi của Đại quân.*
 
 \*
 
@@ -332,7 +332,7 @@ Nhắc nhở đôi lời để hộ thân,\
 Song chớ nhắc đi nhắc lại mãi,\
 Giống gia nô trước chủ nhân ông!*
 
-*35. Với trí vô biên, bậc Ðại nhân,\
+*35. Với trí vô biên, bậc Đại nhân,\
 So-na Giác giả dạy vương quân\
 Vừa xong, Ngài thẳng đàng bay biến\
 Trong khoảng không gian rộng mịt mùng.*
@@ -355,10 +355,10 @@ Sợ rằng như quạ kia ngu dại,\
 
 Nghe vua muốn thoái vị như vậy, các quốc sư tâu:
 
-*38. Ðại vương có Thái tử Dì-ghà\
+*38. Đại vương có Thái tử Dì-ghà\
 Vương tử đẹp tươi quả thật là,\
 Quán đảnh suy tôn lên bảo tọa\
-Sẽ làm Ðại đế của triều ta.*
+Sẽ làm Đại đế của triều ta.*
 
 Tiếp theo đây, khởi đầu bằng vần kệ do vua ngâm, các câu sau tuần tự được hiểu theo diễn tiến câu chuyện:
 
@@ -534,7 +534,7 @@ Nhưng sau đó chàng cai trị đúng Chánh pháp, rồi đi theo nghiệp 
 
 *Bậc Ðạo Sư chấm dứt Pháp thoại và bảo:*
 
-*– Này các Tỷ-kheo, không phải chỉ bây giờ mà ngay cả ngày xưa nữa, Như Lai cũng đã làm Ðại sự Xuất thế.*
+*– Này các Tỷ-kheo, không phải chỉ bây giờ mà ngay cả ngày xưa nữa, Như Lai cũng đã làm Đại sự Xuất thế.*
 
 *Rồi Ngài nhận diện Tiền thân:*
 

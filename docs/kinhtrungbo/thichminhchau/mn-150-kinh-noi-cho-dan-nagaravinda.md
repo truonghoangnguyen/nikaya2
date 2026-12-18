@@ -4,11 +4,11 @@
 
 Như vầy tôi nghe.
 
-Môt thời Thế Tôn du hành giữa dân chúng Kosala, cùng với Ðại chúng Tỷ-kheo và đi đến một làng Bà-
+Môt thời Thế Tôn du hành giữa dân chúng Kosala, cùng với Đại chúng Tỷ-kheo và đi đến một làng Bà-
 la-môn của dân chúng Kosala tên là Nagaravinda.
 
 Các Bà-la-môn gia chủ ở Nagaravinda được nghe như sau: "Sa-môn Gotama là Thích tử, xuất gia từ gia
-tộc Sakka (Thích-ca), đang du hành giữa dân chúng Kosala, cùng với Ðại chúng Tỷ-kheo và đã đến một
+tộc Sakka (Thích-ca), đang du hành giữa dân chúng Kosala, cùng với Đại chúng Tỷ-kheo và đã đến một
 làng Bà-la-môn của dân chúng Kosala tên là Nagaravinda. Tiếng đồn tốt đẹp sau đây được truyền đi về
 Tôn giả Gotama: "Ngài là Thế Tôn, bậc A-la-hán, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế
 Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Với thắng trí, Ngài tự

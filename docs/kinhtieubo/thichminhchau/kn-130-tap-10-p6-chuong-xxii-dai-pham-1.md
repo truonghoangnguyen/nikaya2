@@ -19,7 +19,7 @@ title: Chuyện Tiền Thân Phần VI
 
 ***Con ơi đừng lộ trí thông minh…,***
 
-*Chuyện này bậc Ðạo Sư kể tại Jetavana (Kỳ Viên) về Ðại sự Xuất thế của Ngài.*
+*Chuyện này bậc Ðạo Sư kể tại Jetavana (Kỳ Viên) về Đại sự Xuất thế của Ngài.*
 
 *Một ngày nọ, các Tỷ-kheo ngồi tại Chánh pháp đường tán thán công hạnh xuất gia cao cả của đức Thế Tôn. Khi đức Thế Tôn đến hỏi các Tỷ-kheo đang ngồi bàn luận đề tài gì, và khi được biết đề tài ấy, Ngài bảo:*
 
@@ -53,7 +53,7 @@ Sau khi kỳ hạn ở đó đã mãn, ngài mạng chung và ước mong lên 
 
 Ngài bằng lòng và được năm trăm vị Thiên tử hộ tống, ngài nhập mẫu thai của chánh hậu, còn năm trăm vị Thiên tử được cưu mang trong lòng các phu nhân của các quan đại thần. Tử cung của chánh hậu như chúa đầy kim cương. Khi nhận thấy thế, bà liền tâu chuyện với vua. Ngài ra lệnh chăm sóc thật chu đáo cho hài nhi sắp chào đời được mọi sự bình an, và cuối cùng bà hạ sinh một hoàng nam đầy đủ mọi tướng tốt lành. Cùng ngày ấy, năm trăm hài nhi quý tộc ra đời trong dinh các quan. Vào lúc đó, nhà vua ngự trên bệ rồng, quần thần vây quanh thì có kẻ trình lên:
 
-– Tâu Ðại vương, một vương tử vừa ra đời.
+– Tâu Đại vương, một vương tử vừa ra đời.
 
 Vua nghe vậy, tình phụ tử khởi lên, xuyên suốt da thịt ngài đến tận xương tủy, lòng ngài rộn rã niềm vui, ngài thấy như trẻ lại. Ngài hỏi quần thần:
 
@@ -61,7 +61,7 @@ Vua nghe vậy, tình phụ tử khởi lên, xuyên suốt da thịt ngài đ�
 
 Quần thần đều đáp:
 
-– Sao Ðại vương lại bảo thế? Trước đây chúng thần thật bơ vơ, nay đã có nơi nương tựa, chúng thần đã có một vị chúa tể.
+– Sao Đại vương lại bảo thế? Trước đây chúng thần thật bơ vơ, nay đã có nơi nương tựa, chúng thần đã có một vị chúa tể.
 
 Vua ra lệnh cho vị tể tướng:
 
@@ -107,7 +107,7 @@ Mẹ chỉ mong con hưởng phước ân.*
 
 Vì thế ngài thực hiện ngay ba ác tật trên. Vua muốn con trai khỏi buồn, liền bảo đem năm trăm công tử đến bên ngài. Những hài nhi này bắt đầu khóc đòi bú, nhưng Bồ-tát vì sợ đọa địa ngục, nghĩ rằng thà chết khát còn hơn làm vua, nên không khóc. Các nhũ mẫu tâu chuyện đó với vương hậu, và lại tâu lên vua, vua liền cho mời các Bà-la-môn giỏi tướng số đến hỏi ý. Họ đáp:
 
-– Tâu Ðại vương, xin ngài hãy cho vương tử bú sau thời hạn qui định, vương tử sẽ khóc rồi ngậm chặt vú để bú tùy thích.
+– Tâu Đại vương, xin ngài hãy cho vương tử bú sau thời hạn qui định, vương tử sẽ khóc rồi ngậm chặt vú để bú tùy thích.
 
 Thế rồi họ cho vương tử bú sau một thời hạn qui định, có khi họ để thời hạn qui định quá một lần, có khi cả ngày họ không cho ngài bú sữa. Nhưng ngài sợ đọa địa ngục nên dù khát cũng không khóc đòi bú. Thế rồi mẹ ngài cùng các nhũ mẫu cứ cho ngài bú, dù ngài không khóc, họ bảo:
 
@@ -217,11 +217,11 @@ Như vậy, cha mẹ ngài, dù trong mười sáu năm liền thử thách ngà
 
 Họ đồng đáp:
 
-– Tâu Ðại vương, không có gì các đạo sư của ngài không thấy cả, nhưng chúng thần biết ngài sẽ buồn khổ ghê gớm ra sao nếu chúng thần nói rằng hoàng nam do cả triều cầu tự này lại bạc phước, vì thế chúng thần không nói ra điều đó.
+– Tâu Đại vương, không có gì các đạo sư của ngài không thấy cả, nhưng chúng thần biết ngài sẽ buồn khổ ghê gớm ra sao nếu chúng thần nói rằng hoàng nam do cả triều cầu tự này lại bạc phước, vì thế chúng thần không nói ra điều đó.
 
 – Vậy phải làm thế nào đây?
 
-– Tâu Ðại vương, nếu vương tử ở lại trong cung sẽ có ba mối hiểm họa đe dọa tính mệnh của Ðại vương hoặc ngôi báu của ngài hoặc cho Chánh hậu. Vậy thì thượng sách là xin cho vài con ngựa yếu hèn buộc vào một cỗ xe thật xui xẻo rồi đặt vương tử lên đó, đưa qua cửa Tây vàđem chôn vương tử trong nghĩa địa.
+– Tâu Đại vương, nếu vương tử ở lại trong cung sẽ có ba mối hiểm họa đe dọa tính mệnh của Đại vương hoặc ngôi báu của ngài hoặc cho Chánh hậu. Vậy thì thượng sách là xin cho vài con ngựa yếu hèn buộc vào một cỗ xe thật xui xẻo rồi đặt vương tử lên đó, đưa qua cửa Tây vàđem chôn vương tử trong nghĩa địa.
 
 Vua đồng ý, vì sợ các hiểm họa sẽ xảy ra. Khi vương hậu hay tin, và vội đến gặp vua:
 
@@ -263,7 +263,7 @@ Cứ thế bà van xin ngài hết ngày này qua ngày khác trong năm hôm li
 
 Khi Bồ-tát nghe nói vậy, ngài nghĩ thầm rằng: “Này Temiya, hoạn nạn của ngươi trong mười sáu năm đã mãn”, và ngài vui mừng lắm nhưng lòng mẹ ngài dường như tan nát thành hai mảnh. Tuy thế ngài không muốn gì với bà, sợ rằng ước nguyện của ngài không thành tựu. Hết đêm đó, mới sáng tinh sương người quản xa Sunanda đã lái cỗ xe đến trước cổng thành, vào hoàng cung tâu:
 
-– Xin Vương hậu chớ giận dữ, đây là lệnh của Ðại vương.
+– Xin Vương hậu chớ giận dữ, đây là lệnh của Đại vương.
 
 Nói xong trong khi vương hậu đang ôm con trong lòng, gã lấy tay đẩy bà ra, nhấc hoàng tử lên nhẹ như một đóa hoa và ra khỏi cung. Hoàng hậu còn lại trong phòng đấm ngực than khóc thảm thiết.
 
@@ -402,7 +402,7 @@ Tôi sẽ xin đưa trở lại nhà,\
 Ngài ngự ngai vàng và trị nước,\
 Sao còn thơ thẩn chốn rừng già?*
 
-Bậc Ðại Sĩ đáp:
+Bậc Đại Sĩ đáp:
 
 *23. Ta không màng của cải, ngai vàng,\
 Chẳng thiết bạn thân hoặc họ hàng,\
@@ -431,7 +431,7 @@ Tụ tập mừng vui, mở hội hè,\
 Sẽ tặng cho tôi nhiều lễ vật,\
 Khi nhìn Thái tử đã quay về.*
 
-Bậc Ðại Sĩ đáp:
+Bậc Đại Sĩ đáp:
 
 *28. Ta bị bỏ rơi bởi mẹ cha,\
 Kinh thành, thị trấn ờ gần xa,\
@@ -462,7 +462,7 @@ Chân thật, sáng trong, lý lẽ ngài,\
 Tại sao thuở trước đành câm lặng\
 Khi thấy song thân ở cạnh hoài?*
 
-Bậc Ðại Sĩ bảo:
+Bậc Đại Sĩ bảo:
 
 *33. Ta chẳng què vì thiếu khớp xương,\
 Cũng không điếc bởi thiếu tai thường,\
@@ -513,7 +513,7 @@ Của người khổ hạnh ở cùng ngài,\
 Xin ngài hãy gọi tôi, Vương tử,\
 Ẩn sĩ, như ngài muốn vậy thôi.*
 
-Khi nghe gã thỉnh cầu, bậc Ðại Sĩ suy nghĩ: “Nếu ta nhận ngay gã này làm ẩn sĩ, thì cha mẹ ta không đến đây được và như thế sĩ chịu thiệt thòi, rồi ngựa xe và các vật trang sức này sẽ bị huỷ hoại. Ta sẽ bị buộc tội vì người đời sẽ bảo: “Hắn là quỷ dữ đã nuốt sống người lái xe”. Vì thế muốn tránh tiếng xấu cho mình và đem lại an lạc cho cha mẹ, ngài giao ngựa xe và các thứ trang sức lại cho gã rồi ngâm kệ:
+Khi nghe gã thỉnh cầu, bậc Đại Sĩ suy nghĩ: “Nếu ta nhận ngay gã này làm ẩn sĩ, thì cha mẹ ta không đến đây được và như thế sĩ chịu thiệt thòi, rồi ngựa xe và các vật trang sức này sẽ bị huỷ hoại. Ta sẽ bị buộc tội vì người đời sẽ bảo: “Hắn là quỷ dữ đã nuốt sống người lái xe”. Vì thế muốn tránh tiếng xấu cho mình và đem lại an lạc cho cha mẹ, ngài giao ngựa xe và các thứ trang sức lại cho gã rồi ngâm kệ:
 
 *42. Trước tiên đem trả lại vương xa,\
 Ngươi chẳng phải người được tự do,\
@@ -534,7 +534,7 @@ Làm những việc tôi sẽ mở lời:*
 Phụ vương sẽ ngập tràn hoan hỷ\
 Nhìn thấy dung nhan Vương tử mà.*
 
-Bậc Ðại Sĩ đáp:
+Bậc Đại Sĩ đáp:
 
 *45. Mong được như ngươi nói, quản xa,\
 Ta đây hoan hỷ gặp vua cha,\
@@ -751,7 +751,7 @@ Hạnh ngộ giờ đây với phụ thân,\
 Hãy đặt vương sàng ra tại chỗ\
 Ðể ngài an tọa, hỡi ba quân!”*
 
-Nhà vua vì tỏ lòng cung kính đối với bậc Ðại Sĩ nên không muốn ngự trên long sàng. Bậc Ðại Sĩ liền nói:
+Nhà vua vì tỏ lòng cung kính đối với bậc Đại Sĩ nên không muốn ngự trên long sàng. Bậc Đại Sĩ liền nói:
 
 – Nếu phụ vương không muốn ngự long sàng, hãy đem tọa sàng kết bằng lá trải cho ngài.
 
@@ -906,7 +906,7 @@ Những cây bật gốc ở đôi bờ,\
 Con người cũng chịu lao đầu tới\
 Hủy hoại do thần chết, tuổi già.*
 
-Khi nghe lời thuyết giảng của bậc Ðại Sĩ, vua sinh nhàm chán cuộc sống thế tục, chỉ muốn xuất gia, liền bảo:
+Khi nghe lời thuyết giảng của bậc Đại Sĩ, vua sinh nhàm chán cuộc sống thế tục, chỉ muốn xuất gia, liền bảo:
 
 – Ta không muốn trở về kinh thành nữa, ta sẽ sống đời tu hành tại đây, nếu con ta chịu về thành ta sẽ truyền trao cho cây lọng trắng này.
 
@@ -942,7 +942,7 @@ Vương phi, mỹ hậu để yêu thương,\
 Ngai vàng tận hưởng, đầy khang kiện,\
 Sao ở mãi đây chốn thảo đường?*
 
-Nhưng bậc Ðại Sĩ tỏ ra không chút gì ham thích ngai vàng:
+Nhưng bậc Đại Sĩ tỏ ra không chút gì ham thích ngai vàng:
 
 *110. Sao kiếm giàu sang chẳng vững bền,\
 Sao mong cầu vợ cũng quy tiên,\
@@ -971,11 +971,11 @@ Con đã thoát bao mối buộc ràng,\
 Cha hãy trở về vương vị cũ,\
 Con màng gì nữa với giang san?*
 
-Khi Bậc Ðại Sĩ chấm dứt bài giảng đầy thực tiễn của ngài, không những chỉ nhà vua và vương hậu nghe theo ngài, mà cả mười sáu ngàn cung phi cũng muốn sống đời tu hành. Rồi vua ban lệnh đi khắp kinh thành, cùng với tiếng trống vang dậy rằng ai muốn làm ẩn sĩ đều được đi tu với vương tử ngài.
+Khi Bậc Đại Sĩ chấm dứt bài giảng đầy thực tiễn của ngài, không những chỉ nhà vua và vương hậu nghe theo ngài, mà cả mười sáu ngàn cung phi cũng muốn sống đời tu hành. Rồi vua ban lệnh đi khắp kinh thành, cùng với tiếng trống vang dậy rằng ai muốn làm ẩn sĩ đều được đi tu với vương tử ngài.
 
 Vua bảo mở cửa kho báu ra, truyền viết chiếu chỉ trên một chiếc dĩa vàng, dựng trên một cột tre, ban lệnh rằng các bình châu báu của vua sẽ được đem chưng bày ra nhiều nơi và kẻ nào muốn lấy cũng được.
 
-Dân chúng bỏ nhà mở hết mọi cửa ngõ, như mở hội chợ, và ra đường vây quanh nhà vua. Vua cùng đám dân chúng ấy đều thề nguyền sống khổ hạnh trước Bậc Ðại Sĩ. Am ẩn sĩ được Thiên chủ Sakka cho dựng lên suốt ba dặm đường. Bậc Ðại Sĩ bước qua các túp lều làm bằng lá cành cây này, chỉ định các lều ở giữa dành cho đám phụ nữ vì họ bản tánh rụt rè. Còn những lều bên ngoài dành cho phái nam. Vào ngày Trai giới, họ đều đứng ở vùng đất ấy, tụ tập lại, ăn trái cây do Vissakamma trồng trước đây, và họ giữ giới luật tu hành. Bậc Ðại Sĩ biết rõ tâm mỗi người nào đang chìm đắm vào dục tưởng, sân tưởng hay hại tưởng, liền ngồi trên không mà thuyết Pháp cho từng người, và trong khi nghe Pháp, họ chóng tăng trưởng các Thắng trí và các Thiền chứng.
+Dân chúng bỏ nhà mở hết mọi cửa ngõ, như mở hội chợ, và ra đường vây quanh nhà vua. Vua cùng đám dân chúng ấy đều thề nguyền sống khổ hạnh trước Bậc Đại Sĩ. Am ẩn sĩ được Thiên chủ Sakka cho dựng lên suốt ba dặm đường. Bậc Đại Sĩ bước qua các túp lều làm bằng lá cành cây này, chỉ định các lều ở giữa dành cho đám phụ nữ vì họ bản tánh rụt rè. Còn những lều bên ngoài dành cho phái nam. Vào ngày Trai giới, họ đều đứng ở vùng đất ấy, tụ tập lại, ăn trái cây do Vissakamma trồng trước đây, và họ giữ giới luật tu hành. Bậc Đại Sĩ biết rõ tâm mỗi người nào đang chìm đắm vào dục tưởng, sân tưởng hay hại tưởng, liền ngồi trên không mà thuyết Pháp cho từng người, và trong khi nghe Pháp, họ chóng tăng trưởng các Thắng trí và các Thiền chứng.
 
 Một vị vua láng giềng hay tin vua Kàsi đã trở thành vị khổ hạnh, liền quyết định lập vương quốc của mình tại Bàlani. Vì thế vua ấy vào kinh thành, thấy khắp nơi trang hoàng rực rỡ. Vua bước vào cung chiêm ngưỡng đồ thất bảo và nghĩ thầm chắc phải có chuyện nguy hiểm gì đó quanh ngôi báu này. Vua bảo đi triệu vào vài kẻ đang say rượu và hỏi họ vị vua trước đây rời cung điện bằng cung môn nào.
 
@@ -983,7 +983,7 @@ Họ tâu lên:
 
 – Bằng đông môn.
 
-Vì thế vua thân hành ra cổng thành ấy và đi thẳng tới dọc theo bờ sông. Bậc Ðại Sĩ biết vua ấyđến, bước ra đón vua và ngồi trên không thuyết Pháp. Rồi lúc đó vị vua định chiếm nước này lại nguyện xuất gia cùng với hội chúng của mình. Và việc này lại xảy ra một lần nữa cho một vị vua khác.
+Vì thế vua thân hành ra cổng thành ấy và đi thẳng tới dọc theo bờ sông. Bậc Đại Sĩ biết vua ấyđến, bước ra đón vua và ngồi trên không thuyết Pháp. Rồi lúc đó vị vua định chiếm nước này lại nguyện xuất gia cùng với hội chúng của mình. Và việc này lại xảy ra một lần nữa cho một vị vua khác.
 
 Như vậy có cả ba quốc độ không người cai trị, voi ngựa được thả đi lang thang khắp các khu rừng. Xe ngựa gãy tan tành vứt trong rừng, tiền bạc trong các kho báu nhiều như cát bụi, tung vãi quanh vùng am ẩn sĩ. Các cư dân tại đó chứng đắc tám Thiền chứng và lúc mạng chungđều được sinh lên Phạm thiên giới. Ngoài ra, ngay cả ngựa voi có tâm được an tịnh nhờ chiêm ngưỡng các bậc Hiền trì, cuối cùng được tái sinh vào sáu cõi thiên ở dục giới.
 
@@ -1003,17 +1003,17 @@ Như vậy có cả ba quốc độ không người cai trị, voi ngựa đư�
 
 ***Chàng là ai chiến đấu anh hùng…,***
 
-*Bậc Ðạo Sư kể chuyện này trong khi đang ở tại Jetavana (Kỳ Viên) về Ðại sự xuất thế cao cả của Ngài.*
+*Bậc Ðạo Sư kể chuyện này trong khi đang ở tại Jetavana (Kỳ Viên) về Đại sự xuất thế cao cả của Ngài.*
 
 *Một ngày kia, các Tỷ-kheo ngồi tại Chánh pháp đường bàn luận về việc xuất thế của đức Như Lai. Bậc Ðạo Sư đến và thấy vấn đề này, Ngài bảo:*
 
-*– Ðây không phải là lần đầu tiên Như Lai thực hành Ðại sự Xuất thế, trước kia Như Lai cũngđã làm như vậy.*
+*– Ðây không phải là lần đầu tiên Như Lai thực hành Đại sự Xuất thế, trước kia Như Lai cũngđã làm như vậy.*
 
 *Rồi Ngài kể một chuyện quá khứ.*
 
 \*
 
-Ngày xưa có một vị vua tên là Mahàjanaka trị vì ở Mithilà trong quốc độ Videha. Ngài có hai con trai là Aritthajanaka và Polajanaka. Ngài phong thái tử làm vua kế nghiệp và vương tử thứ hai làm Ðại tướng quân. Sau đó, khi vua Mahàjanaka qua đời, Aritthajanaka lên ngôi vua và lại phong vương đệ làm vị kế nghiệp.
+Ngày xưa có một vị vua tên là Mahàjanaka trị vì ở Mithilà trong quốc độ Videha. Ngài có hai con trai là Aritthajanaka và Polajanaka. Ngài phong thái tử làm vua kế nghiệp và vương tử thứ hai làm Đại tướng quân. Sau đó, khi vua Mahàjanaka qua đời, Aritthajanaka lên ngôi vua và lại phong vương đệ làm vị kế nghiệp.
 
 Một ngày kia có một nô lệ vào tâu vua rằng vương đệ muốn giết ngài. Nhà vua nghe tâu chuyện đó nhiều lần, đâm ra nghi ngờ, ra lệnh cầm tù Polajanaka trong gông cùm và canh giữ chàng kỹ ở một nơi không xa hoàng cung. Vương tử phát nguyện:
 
@@ -1033,7 +1033,7 @@ Rồi ngài ra đi và binh lính của vương tử Polajallaka đã sớm k�
 
 Bà đi ra cửa bắc nhưng bà không biết đường, vì bà chưa hề đi đâu cả, lại không biết nhắm hướng địa bàn. Trước kia bà có nghe nói đến kinh thành Kàlacampà, nên bà ngồi chờ hỏi thăm xem có ai đi đến đến Kàlacampà không.
 
-Lúc bấy giờ hài nhi trong bụng bà không phải đứa trẻ tầm thường, mà đó là Bậc Ðại Sĩ tái thế, sau khi đã thành tựu các công hạnh Viên mãn (Ba-la-mật), nên Thiên giới Sakka rúng động vì uy lực của vị ấy. Thiên chủ Sakka xem xét duyên cớ và nghĩ rằng có lẽ một Bậc Ðại Sĩ tài đức đang được cưu mang trong bụng chánh hậu, nên ngài phải đi xem sao. Thế là ngài làm phép hiện ra một chiếc xe có phủ trần và đặt một chiếc giường lên, rồi đứng đợi trước cửa ngôi nhà vương hậu đang ngồi, giả dạng làm một lão già lái xe ngựa và hỏi có ai muốn đi đến Kàlacampà không.
+Lúc bấy giờ hài nhi trong bụng bà không phải đứa trẻ tầm thường, mà đó là Bậc Đại Sĩ tái thế, sau khi đã thành tựu các công hạnh Viên mãn (Ba-la-mật), nên Thiên giới Sakka rúng động vì uy lực của vị ấy. Thiên chủ Sakka xem xét duyên cớ và nghĩ rằng có lẽ một Bậc Đại Sĩ tài đức đang được cưu mang trong bụng chánh hậu, nên ngài phải đi xem sao. Thế là ngài làm phép hiện ra một chiếc xe có phủ trần và đặt một chiếc giường lên, rồi đứng đợi trước cửa ngôi nhà vương hậu đang ngồi, giả dạng làm một lão già lái xe ngựa và hỏi có ai muốn đi đến Kàlacampà không.
 
 – Cha ơi, con muốn đi đến đó.
 
@@ -1061,7 +1061,7 @@ Thế rồi ngài để bà xuống xe ở cổng nam.
 
 Nói xong Thiên chủ Sakka biến đi, trở lại cõi trời.
 
-Vương hậu ngồi xuống một thềm nhà bên đường. Lúc bấy giờ có một Bà-la-môn dạy kinh Vệ-đà, ở tại thành Campà, đang cùng năm trăm đệ tử đi tắm, chợt thấy vương hậu ngồi đó, dáng điệu xinh đẹp và thanh lịch. Và nhờ thần lực của Bậc Ðại Sĩ trong bụng bà, nên người này thấy mến yêu bà ngay như đối với một cô em gái, liền bảo các đồ đệ đợi bên ngoài, một mình đi vào thềm nhà, hỏi bà:
+Vương hậu ngồi xuống một thềm nhà bên đường. Lúc bấy giờ có một Bà-la-môn dạy kinh Vệ-đà, ở tại thành Campà, đang cùng năm trăm đệ tử đi tắm, chợt thấy vương hậu ngồi đó, dáng điệu xinh đẹp và thanh lịch. Và nhờ thần lực của Bậc Đại Sĩ trong bụng bà, nên người này thấy mến yêu bà ngay như đối với một cô em gái, liền bảo các đồ đệ đợi bên ngoài, một mình đi vào thềm nhà, hỏi bà:
 
 – Này cô em, cô ở xóm làng nào?
 
@@ -1127,15 +1127,15 @@ Cậu xin bà một nửa số châu báu và cùng với số vốn liếng đ
 
 Nhưng cậu nói với mẹ rằng cậu muốn đi, nên cậu từ giã bà và lên tàu ra khơi. Cùng ngày ấy, vua Polajanaka phát trọng bệnh không ngồi dậy được. Còn chiếc tàu buôn chở cả bảy đoàn lữ hành cùng đám gia súc của họ, trong bảy ngày đi được bảy trăm dặm đường. Nhưng vì quá nặng nề không thể chịu đựng được nữa, ván tàu nứt ra, nước ùa vào mỗi lúc một cao thêm. Tàu bắt đầu chìm giữa biển cả trong lúc các thủy thủ la khóc thảm thiết và cầu cứu các thần linh.
 
-Riêng bậc Ðại Sĩ không hề kêu khóc cầu cứu gì cả. Biết rằng con tàu đã tận số, ngài trộnđường với bơ tươi ăn thật no nê, rồi bôi dầu vào áo quần sạch, thắt chặt đồ đạc quanh mình cậu và đứng dựa cột buồm. Khi con tàu chìm, chiếc cột buồm vẫn đứng thẳng. Người vật trên tàu đều làm mồi cho cá và rùa trạnh. Nước biển nhuộm màu máu cả một vùng.
+Riêng bậc Đại Sĩ không hề kêu khóc cầu cứu gì cả. Biết rằng con tàu đã tận số, ngài trộnđường với bơ tươi ăn thật no nê, rồi bôi dầu vào áo quần sạch, thắt chặt đồ đạc quanh mình cậu và đứng dựa cột buồm. Khi con tàu chìm, chiếc cột buồm vẫn đứng thẳng. Người vật trên tàu đều làm mồi cho cá và rùa trạnh. Nước biển nhuộm màu máu cả một vùng.
 
-Nhưng bậc Ðại Sĩ đứng trên cột buồm, định hướng thành Mithilà, rồi bay bổng lên từ đỉnh cột buồm, vận dụng hết sức mạnh băng qua bầy cá rùa biển ấy và rơi xuống cách con tàu chừng khoảng một trăm bốn mươi cubit (1 cubit: 45cm). Cũng vào ngày đó vua Polajanaka từ trần.
+Nhưng bậc Đại Sĩ đứng trên cột buồm, định hướng thành Mithilà, rồi bay bổng lên từ đỉnh cột buồm, vận dụng hết sức mạnh băng qua bầy cá rùa biển ấy và rơi xuống cách con tàu chừng khoảng một trăm bốn mươi cubit (1 cubit: 45cm). Cũng vào ngày đó vua Polajanaka từ trần.
 
-Sau đó, bậc Ðại Sĩ vượt dòng sóng biếc, rẽ sóng như một khối vàng ròng. Một tuần trôi qua như chỉ một ngày. Khi đã thấy bờ, ngài liền súc miệng và nhịn ăn. Lúc bấy giờ tiên nữ Mammekhalà (Ngọc Ðới) được Bốn vị Thiên vương cai quản thế gian phong làm thần giữ biển. Các vị ấy bảo nàng:
+Sau đó, bậc Đại Sĩ vượt dòng sóng biếc, rẽ sóng như một khối vàng ròng. Một tuần trôi qua như chỉ một ngày. Khi đã thấy bờ, ngài liền súc miệng và nhịn ăn. Lúc bấy giờ tiên nữ Mammekhalà (Ngọc Ðới) được Bốn vị Thiên vương cai quản thế gian phong làm thần giữ biển. Các vị ấy bảo nàng:
 
 – Những con người có đạo hạnh như hiếu thảo với mẹ không đáng bị chết chìm dưới biển. Hãy tìm thử và cứu họ.
 
-Nhưng trong bảy ngày liền, nàng chẳng nhìn ra biển và có người cho là tâm trí nàng đã ngẩn ngơ vì ham hưởng lạc thú thiên giới. Có người lại cho là nàng bận đi dự hội ở thiên đình. Tuy thế, đến ngày thứ bảy nàng cũng nhìn ra biển và tự nhủ: “Hôm nay là ngày thứ bảy rồi ta không nhìn ra biển, ai đang tiến tới kia?” Khi thấy Bậc Ðại Sĩ , nàng nghĩ thầm: “Nếu vương tử Mahàjanaka đã chết chìm dưới biển thì lẽ ra ta đã phải đi dự hội tại thiên đình rồi”.
+Nhưng trong bảy ngày liền, nàng chẳng nhìn ra biển và có người cho là tâm trí nàng đã ngẩn ngơ vì ham hưởng lạc thú thiên giới. Có người lại cho là nàng bận đi dự hội ở thiên đình. Tuy thế, đến ngày thứ bảy nàng cũng nhìn ra biển và tự nhủ: “Hôm nay là ngày thứ bảy rồi ta không nhìn ra biển, ai đang tiến tới kia?” Khi thấy Bậc Đại Sĩ , nàng nghĩ thầm: “Nếu vương tử Mahàjanaka đã chết chìm dưới biển thì lẽ ra ta đã phải đi dự hội tại thiên đình rồi”.
 
 Vì thế này hóa hình thật lộng lẫy đứng trên không gần chỗ Bồ-tát và ngâm vần kệ thứ nhất để thử năng lực của ngài:
 
@@ -1219,13 +1219,13 @@ Nàng liền tung ngài lên không như một tràng hoa, rồi ôm ngài vào 
 
 Lúc bấy giờ vua Polajanaka không có vương tử, chỉ có một công chúa thông thái và hiền đức, tên là Sìvalidevì. Quần thần hỏi nhà vua khi ngài sắp băng hà:
 
-– Tâu Ðại vương, chúng thần sẽ trao ngôi báu cho kẻ nào khi Ðại vương về chầu trời?
+– Tâu Đại vương, chúng thần sẽ trao ngôi báu cho kẻ nào khi Đại vương về chầu trời?
 
 Nhà vua bảo:
 
 – Hãy giao lại cho kẻ nào làm đẹp lòng công chúa Sìvalì, hoặc người nào biết được đâu là phía đầu của chiếc ngự sàng hình vuông, hoặc người nào giương được chiếc cung cần sức mạnh của cả ngàn người, hoặc người nào tìm ra được mười sáu kho báu.
 
-– Tâu Ðại vương, xin cho chúng thần biết danh sách mười sáu kho báu ấy.
+– Tâu Đại vương, xin cho chúng thần biết danh sách mười sáu kho báu ấy.
 
 Nhà vua liền lập lại danh sách ấy:
 
@@ -1248,7 +1248,7 @@ Làm đẹp lòng công chúa, ngự sàng.*
 
 Ngoài các kho báu trên, vua còn nêu danh sách các kho báu khác. Sau khi vua từ trần, các đại thần làm lễ tống táng xong, vào ngày thứ bảy, họ hội họp lại và quyết định:
 
-– Ðại vương ban lệnh chúng ta giao ngôi báu cho kẻ nào làm đẹp lòng con gái ngài, nhưng ai là kẻ có khả năng làm vừa ý công chúa đây?
+– Đại vương ban lệnh chúng ta giao ngôi báu cho kẻ nào làm đẹp lòng con gái ngài, nhưng ai là kẻ có khả năng làm vừa ý công chúa đây?
 
 Họ đồng đáp:
 
@@ -1272,7 +1272,7 @@ Thế rồi họ cho triệu vị này đến. Vị này liền đến trướ
 
 Chúng dạ vang tuân lệnh. Rồi chúng nói với ông:
 
-– Thưa Ðại tướng. . .
+– Thưa Đại tướng. . .
 
 Ông ta đáp:
 
@@ -1310,7 +1310,7 @@ Xe tiến vào ngự viên, trịnh trọng đi vòng quanh bệ đá và dừ
 
 – Thưa các ngài, ta thấy có người nằm đó, ta không biết người đó có đủ tài trí xứng đáng với chiếc lọng trắng của hoàng gia không. Nếu vị này là người có tài thánh thì sẽ không thèm nhìn ta đâu, nhưng nếu đó là một kẻ hạ tiện thì sẽ giật mình khiếp sợ khi nhìn thấy ta, vậy hãy đánh chiếng trống lên cả nào.
 
-Vì thế họ khua dậy hàng trăm thứ trống kèn chẳng khác nào tiếng gầm thét của biển cả. Bậc Ðại Sĩ lúc đó thức giấc vì nghe tiếng ồn ào, mở khăn che đầu ra nhìn quanh, thấy đám đông rầm rộ. Ngài nghĩ có lẽ chiếc lọng trắng đã đến tay ngài nên lại che đầu và quay sang nằm phía bên tả. Vị tế sư mở chân ngài ra xem, ngắm các tướng mạo của ngài và bảo:
+Vì thế họ khua dậy hàng trăm thứ trống kèn chẳng khác nào tiếng gầm thét của biển cả. Bậc Đại Sĩ lúc đó thức giấc vì nghe tiếng ồn ào, mở khăn che đầu ra nhìn quanh, thấy đám đông rầm rộ. Ngài nghĩ có lẽ chiếc lọng trắng đã đến tay ngài nên lại che đầu và quay sang nằm phía bên tả. Vị tế sư mở chân ngài ra xem, ngắm các tướng mạo của ngài và bảo:
 
 – Ðừng nói một châu thiên hạ mà làm gì, vị này có đủ uy lực cai trị cả bốn châu.
 
@@ -1318,7 +1318,7 @@ Thế là ông ta ra lệnh đáng chiêng trống lại lần nữa.
 
 Bồ-tát mở khăn trùm mặt ra, quay người sang bên hữu và nhìn đám đông. Vị tế sư trấn an mọi người xong, chắp hai tay lại, cúi xuống trước ngài cung kính nói:
 
-– Xin Ðại vương đứng dậy, vương quốc này thuộc quyền ngài rồi.
+– Xin Đại vương đứng dậy, vương quốc này thuộc quyền ngài rồi.
 
 Bồ-tát trả lời:
 
@@ -1328,7 +1328,7 @@ Bồ-tát trả lời:
 
 – Ngài không có vương tử, vương đệ gì sao?
 
-– Tâu Ðại vương, không.
+– Tâu Đại vương, không.
 
 – Thôi được, thế thì ta nhận ngai vàng.
 
@@ -1336,7 +1336,7 @@ Rồi ngài đứng dậy, ngồi xếp bằng trên bệ đá. Quần thần 
 
 Lúc bấy giờ công chúa muốn thử tài của ngài qua cách xử sự đầu tiên, liền cho gọi một thị vệđến bảo:
 
-– Ngươi hãy tâu với Ðại vương là công chúa Sìvalì muốn mời ngài đến lập tức.
+– Ngươi hãy tâu với Đại vương là công chúa Sìvalì muốn mời ngài đến lập tức.
 
 Vị vua tài trí này làm như không nghe lời gã, cứ tiếp tục phát họa cung điện:
 
@@ -1344,7 +1344,7 @@ Vị vua tài trí này làm như không nghe lời gã, cứ tiếp tục phát
 
 Biết không thể nào làm nhà vua chú ý tới mình, gã trở lại tâu công chúa:
 
-– Tâu công chúa, Ðại vương nghe công chúa nói vậy mà cứ tiếp tục phát họa sơ đồ hoàng cung thôi, ngài chẳng quan tâm gì đến công chúa cả.
+– Tâu công chúa, Đại vương nghe công chúa nói vậy mà cứ tiếp tục phát họa sơ đồ hoàng cung thôi, ngài chẳng quan tâm gì đến công chúa cả.
 
 Công chúa tự nhủ: “Ðây phải là người có tâm hồn cao cả lắm”. Và nàng cho một sứ giả thứ hai rồi thứ ba đến nữa. Sau cùng vua vào cung, dáng điệu thong dong thư thái, ngáp dài dáng như sư tử. Khi ngài đến gần, công chúa không thể nào đứng yên được trước vẻ uy nghi của ngài, liền bước lên đưa tay ra cho ngài vịn. Ngài cầm lấy tay nàng đi lên bệ vàng và sau khi ngự trên vương sàng, dưới cây lọng trắng, ngài hỏi các đại thần:
 
@@ -1382,7 +1382,7 @@ Rồi ngài hỏi:
 
 Họ đáp:
 
-– Tâu Ðại vương, tiên đế ra lệnh trao ngôi báu cho người nào giương được cây cung cần sức mạnh của cả ngàn người.
+– Tâu Đại vương, tiên đế ra lệnh trao ngôi báu cho người nào giương được cây cung cần sức mạnh của cả ngàn người.
 
 Khi họ đem cây cung đến theo lệnh ngài. Ngài giương nó lên ngay lúc đang ngồi trên long sàng như thể đó là cái khung xe chỉ của đàn bà.
 
@@ -1498,11 +1498,11 @@ Nói xong, ngài đi lên đỉnh tháp hoàng cung một mình và sống đ
 
 Thời gian qua, dân chúng tụ tập trong sân chầu mà không yết kiến Bồ-tát được, họ bảo nhau:
 
-– Ngài chẳng giống Ðại vương của ta ngày trước.
+– Ngài chẳng giống Đại vương của ta ngày trước.
 
 Rồi họ ngâm kệ:
 
-*14. Chúa thượng, Ðại vương cõi thế gian,\
+*14. Chúa thượng, Đại vương cõi thế gian,\
 Ðổi thay thật khác trước hoàn toàn,\
 Hoan ca, ngài chẳng lưu tâm đến,\
 Vũ nữ, ngài không thiết ngó ngàng.*
@@ -1514,7 +1514,7 @@ Tĩnh tọa, ngài thành câm lặng quá,\
 
 Họ lại hỏi thị giả và người hầu cận của vua:
 
-– Ðại vương có bao giờ nới chuyện với quý vị không?
+– Đại vương có bao giờ nới chuyện với quý vị không?
 
 – Không bao giờ cả – Họ đáp.
 
@@ -1588,7 +1588,7 @@ Hoàng hậu Sìvalì cho gọi bảy trăm cung nữ được sủng ái vào b
 
 Thế là từ gác hoàng cung đi xuống sân rồng, hoàng hậu cùng các cung phi xõa tóc ra rũ rượi trên lưng, đấm ngực đi theo nhà vua than khóc thảm thiết:
 
-– Ôi Ðại vương, sao ngài nỡ làm vậy?
+– Ôi Đại vương, sao ngài nỡ làm vậy?
 
 Cả kinh thành náo động lên, dân chúng ùa theo đức vua khóc lóc:
 
@@ -1601,11 +1601,11 @@ Lúc ấy bậc Ðạo Sư tả cảnh các cung phi khóc lóc và nhà vua c�
 *26. Kìa đứng bảy trăm vị thứ phi\
 Dang tay cầu khẩn, dáng sầu bi,\
 Ðiểm trang đầy ngọc vàng châu báu:\
-“Ðại đế sao ngài nỡ bỏ đi?”*
+“Đại đế sao ngài nỡ bỏ đi?”*
 
 27. Giã từ tất cả bảy trăm nàng\
 Xinh đẹp, thanh tao, lại dịu dàng,\
-Ðại đế đi theo lời ước nguyện\
+Đại đế đi theo lời ước nguyện\
 Với lòng kiên định quyết không sờn.
 
 *28. Giã từ chén rượu lễ đăng quang,\
@@ -1636,7 +1636,7 @@ Ta cũng chẳng còn cháy vật chi!*
 
 Nói xong ngài đi ra phía bắc môn, các cung phi cũng theo sau. Hoàng hậu Sìvali ra lệnh bảo họ chỉ cho ngài xem các làng mạc bị tàn phá, đất bị bỏ hoang và họ lại chỉ cho ngài thấy nhiều người mang khí giới chạy đi cướp bóc khắp nơi, trong khi một số người khác được phết sơn đỏ lên người và khiêng đi trên các tấm ván như thể bị thương hay đã chết rồi. Dân chúng la hét lên:
 
-– Tâu Ðại vương, trong khi ngài gìn giữ giang sơn chúng phá phách giết hại đồng bào như vậyđó.
+– Tâu Đại vương, trong khi ngài gìn giữ giang sơn chúng phá phách giết hại đồng bào như vậyđó.
 
 Thế là hoàng hậu ngâm vần kệ van xin vua trở về:
 
@@ -1657,11 +1657,11 @@ Sống chẳng lo âu, chẳng muộn phiền,\
 Thọ hưởng niềm vui trong cực lạc\
 Khác gì một vị Quang âm Thiên.*
 
-Dù ngài nói vậy, dân chúng vẫn đi theo ngài, ngài tự nhủ: “Họ không muốn trở về, vậy ta phải buộc họ trở về”. Rồi khi ngài đi được chừng nửa dặm, ngài quay lui hỏi vị Ðại thần:
+Dù ngài nói vậy, dân chúng vẫn đi theo ngài, ngài tự nhủ: “Họ không muốn trở về, vậy ta phải buộc họ trở về”. Rồi khi ngài đi được chừng nửa dặm, ngài quay lui hỏi vị Đại thần:
 
 – Ðất nước này của ai đây?
 
-– Tâu Ðại vương, đất nước của Ðại vương.
+– Tâu Đại vương, đất nước của Đại vương.
 
 – Vậy thì hãy trừng phạt kẻ nào vượt khỏi ranh giới này.
 
@@ -1671,7 +1671,7 @@ Nói xong ngài vạch một lằn ranh bằng cây gậy của ngài. Không m�
 
 Thế là họ theo gương hoàng hậu bước qua.
 
-Bậc Ðại Sĩ đi về phía bắc rừng Himavat (Tuyết Sơn), hoàng hậu cũng đi theo ngài, kéo theo cả binh sĩ cùng đoàn voi ngựa để cỡi. Vua không ngăn chặn họ được nên cứ tiếp tục cuộc hành trình chừng sáu mươi dặm nữa.
+Bậc Đại Sĩ đi về phía bắc rừng Himavat (Tuyết Sơn), hoàng hậu cũng đi theo ngài, kéo theo cả binh sĩ cùng đoàn voi ngựa để cỡi. Vua không ngăn chặn họ được nên cứ tiếp tục cuộc hành trình chừng sáu mươi dặm nữa.
 
 Lức bấy giờ có một ẩn sĩ tên gọi Nàrada ở trong Kim cốc núi Himavat đã chứng được năm Thắng trì. Sau bảy ngày nhập định, vị ấy xuất Thiền và đắc thắng reo lên:
 
@@ -1700,7 +1700,7 @@ Vẫn còn dao động ở trong mình,\
 Vẫn còn cừu địch ngay đằng trước,\
 Chiến thắng ngài chưa thể đạt thành.*
 
-Bậc Ðại Sĩ lớn tiếng tuyên bố:
+Bậc Đại Sĩ lớn tiếng tuyên bố:
 
 *38. Không dục lạc dầu thuộc loại nào\
 Làm sờn ý chí vững bền đâu,\
@@ -1714,7 +1714,7 @@ Mê đắm, tâm bất mãn, hận sân,\
 Thân đón bọn này như khách quý,\
 Tất nhiều chướng ngại phải đa mang.*
 
-Bậc Ðại Sĩ liền khen ngợi vị ấy qua vần kệ:
+Bậc Đại Sĩ liền khen ngợi vị ấy qua vần kệ:
 
 *40. Ðạo sĩ, lời khuyên đáng bậc hiền,\
 Cám ơn người đã nói lời trên,\
@@ -1738,7 +1738,7 @@ Sống bằng nhẫn nhục, tịnh an đầy.
 Hãy xem giới luật và tri kiến\
 Pháp bảo hộ cho cuộc Thánh cầu.*
 
-Rồi Nàrada bay về cõi an trú của mình. Sau đó một ẩn sĩ khác tên Migàjina, vừa mới xuất Thiền định, đang chiêm ngưỡng bậc Ðại Sĩ và quyết định khuyến khích ngài bảo đám dân chúng ra về, nên vị này hiện ra trên không trước mặt ngài và ngâm các vần kệ sau:
+Rồi Nàrada bay về cõi an trú của mình. Sau đó một ẩn sĩ khác tên Migàjina, vừa mới xuất Thiền định, đang chiêm ngưỡng bậc Đại Sĩ và quyết định khuyến khích ngài bảo đám dân chúng ra về, nên vị này hiện ra trên không trước mặt ngài và ngâm các vần kệ sau:
 
 *44. Các đám ngựa voi, các cỗ xe,\
 Thần dân thành thị lẫn thôn quê,\
@@ -1770,7 +1770,7 @@ Nếu chẳng đạo sư chỉ lối đường,\
 Dù cách thực hành hay lý thuyết,\
 Ai là sư phụ nói cho tường.*
 
-Bậc Ðại Sĩ đáp:
+Bậc Đại Sĩ đáp:
 
 *49. Hiền giả, chưa hề trước đến giờ\
 Ta nghe lời nói động tâm ta\
@@ -1820,7 +1820,7 @@ Khi ẩn sĩ đi rồi, hoàng hậu Sìvalì liền quỳ xuống chân vua v�
 *56. Ở trên vương tượng hoặc vương xa,\
 Kỵ mã, bộ binh khắp mọi nhà,\
 Tất cả thần dân đều khóc lớn:\
-“Ðại vương đã xuất thế ly gia!”*
+“Đại vương đã xuất thế ly gia!”*
 
 *57. Xin trấn an lòng chúng trĩu buồn,\
 Hoàng nhi ngài hãy đợi phong vương,\
@@ -1838,7 +1838,7 @@ Quần thần sẽ hỗ trợ kề gần.*
 
 Hoàng hậu kêu lên:
 
-– Tâu Ðại vương, Ðại vương đã làm ẩn sĩ, vậy thần thiếp phải làm gì bây giờ?
+– Tâu Đại vương, Đại vương đã làm ẩn sĩ, vậy thần thiếp phải làm gì bây giờ?
 
 Nhà vua liền bảo:
 
@@ -1859,13 +1859,13 @@ Hoàng hậu cho cắm trại vào một nơi thích hợp, còn nhà vua đế
 
 Vào giờ khất thực, họ đến kinh thành Thùna. Lúc đó có một người đàn ông mua một miếng thịt lớn ở hàng thịt xong đem nướng chín trên vĩ và đặt trên một tấm thớt chờ nguội. Nhưng trong khi gã bận rộn việc khác thì một con chó đến tha thịt đi mất. Người ấy đuổi theo đến cửa Nam kinh thành, nhưng vì mệt quá phải dừng lại.
 
-Vua và hoàng hậu đang đi đến trước mặt con chó, nó hoảng sợ khi thấy hai vị nên làm rơi miếng thịt và chạy mất. Bậc Ðại Sĩ thấy vậy, liền nghĩ: “Nó đã làm rớt miếng thịt và chạy trốn, không màng đến thịt nữa, mà chủ nhân thì chả biết là ai, thật không có của bố thí nào tốt hơn cái này, ta phải ăn mới được”.
+Vua và hoàng hậu đang đi đến trước mặt con chó, nó hoảng sợ khi thấy hai vị nên làm rơi miếng thịt và chạy mất. Bậc Đại Sĩ thấy vậy, liền nghĩ: “Nó đã làm rớt miếng thịt và chạy trốn, không màng đến thịt nữa, mà chủ nhân thì chả biết là ai, thật không có của bố thí nào tốt hơn cái này, ta phải ăn mới được”.
 
 Thế rồi ngài lấy bình bát đất ra, cầm miếng thịt, phủi bụi dơ, đặt vào bình bát, tìm một nơi dễ chịu mát mẻ, có nước chảy rồi ăn thịt.
 
 Hoàng hậu nghĩ thầm: “Nếu đức vua xứng đáng ngồi trên ngai vàng thì ngài đã không ăn vật thừa đầy bụi bặm của chó, thật bây giờ ngài không còn là quân vương của ta nữa”. Rồi bà nói to:
 
-– Ðại vương ôi! Ngài ăn miếng thịt ghê tởm như vậy sao?
+– Đại vương ôi! Ngài ăn miếng thịt ghê tởm như vậy sao?
 
 – Ấy chính sự ngu dại mù quáng của bà làm cho bà không thấy được giá trị đặc biệt của vật bố thí này.
 
@@ -1879,11 +1879,11 @@ Tuy thế, một người dòng quý tộc\
 Sẽ không nếm vật bẩn kinh hồn!*
 
 *61. Ngài đã làm đây việc trái sai,\
-Ðại vương ôi, đáng thẹn cho ngài,\
+Đại vương ôi, đáng thẹn cho ngài,\
 Lấy ăn đồ vật thừa từ chó\
 Việc bất xứng kia đã phạm rồi!*
 
-Bậc Ðại Sĩ đáp:
+Bậc Đại Sĩ đáp:
 
 *62. Vật thừa từ chó hoặc từ người\
 Ta chắc chẳng là của cấm ai,\
@@ -1944,7 +1944,7 @@ Người ấy nheo con mắt đứng lên,\
 Và với mắt kia nhìn một hướng\
 Ðể làm cho thẳng mũi tên rèn.*
 
-Lúc ấy Bậc Ðại Sĩ bảo gã:
+Lúc ấy Bậc Đại Sĩ bảo gã:
 
 *70. Một mắt sao ngươi cứ nhắm hoài,\
 Chỉ nhìn một mắt chẳng hề sai?\
@@ -1964,7 +1964,7 @@ Muốn hạnh phúc? Ngài cần đơn độc,\
 Người đơn độc hạnh phúc vô song!\
 Sau mấy lời khuyên nhủ này, gã yên lặng.*
 
-Bậc Ðại Sĩ lại tiếp tục đi khất thực, khi đã thọ lãnh đủ loại thức ăn, liền đi ra khỏi thành tìm chỗ mát mẻ có nước chảy ngồi xuống. Khi đã ăn uống xong xuôi, ngài cất bình bát vào chiếc bị và bảo Sìvalì:
+Bậc Đại Sĩ lại tiếp tục đi khất thực, khi đã thọ lãnh đủ loại thức ăn, liền đi ra khỏi thành tìm chỗ mát mẻ có nước chảy ngồi xuống. Khi đã ăn uống xong xuôi, ngài cất bình bát vào chiếc bị và bảo Sìvalì:
 
 *73. Bà nghe lời gã nhắm tên vầy\
 Chẳng khác gì cô gái trước đây,\
@@ -1978,7 +1978,7 @@ Còn lối kia ta chọn chính ta,\
 Ðừng gọi ta là chồng vậy nữa,\
 Ta không có vợ: giã từ bà!*
 
-Dù nghe lời ngài nói vậy, hoàng hậu vẫn đi theo ngài, nhưng bà hiểu bà không thể nào thuyết phức vua quay trở về được nữa, còn đám dân chúng cũng cứ tiếp tục theo sau bà. Lúc bấy giờ có một khu rừng không xa đó mấy, bậc Ðại Sĩ thấy bóng cây đổ xuống tối mờ, ngài muốn bảo hoàng hậu quay về, nên khi thấy cỏ mùnja mọc bên lề đường, ngài ngắt một cọng cỏ, bảo bà:
+Dù nghe lời ngài nói vậy, hoàng hậu vẫn đi theo ngài, nhưng bà hiểu bà không thể nào thuyết phức vua quay trở về được nữa, còn đám dân chúng cũng cứ tiếp tục theo sau bà. Lúc bấy giờ có một khu rừng không xa đó mấy, bậc Đại Sĩ thấy bóng cây đổ xuống tối mờ, ngài muốn bảo hoàng hậu quay về, nên khi thấy cỏ mùnja mọc bên lề đường, ngài ngắt một cọng cỏ, bảo bà:
 
 – Này Sìvalì, thân cây cỏ này không thể nối lại được nữa, vậy từ nay mối liên lạc giữa ta và bà cũng không bao giờ nối lại được nữa đâu.
 
@@ -1993,7 +1993,7 @@ Khi hoàng hậu nghe thế, bà nói:
 
 Rồi không thể ngăn được sầu khổ, bà đấm ngực la khóc và ngất xỉu bên vệ đường. Bồ-tát thấy bà đã bất tỉnh mê man rồi, lập tức đi sâu vào rừng, cẩn thận xóa mờ dấu chân của ngài. Các quan đại thần chạy đến rảy nước vào thân thể hoàng hậu, xoa bóp tay chân của bà một lát thì bà hồi tỉnh. Bà hỏi:
 
-– Ðại vương đâu rồi?
+– Đại vương đâu rồi?
 
 – Thế Hoàng hậu không biết sao? Họ tâu.
 
@@ -2009,7 +2009,7 @@ Rồi được binh lính hộ tống, bà vào thành Mithilà cử hành lễ
 
 *Sau khi kể Pháp thoại xong, Bậc Ðạo Sư nói với các Tỷ-kheo:*
 
-*– Ðây không phải lần đầu tiên Như Lai làm Ðại sự Xuất thế, mà xưa kia Như Lai cũng đã làm như vậy.*
+*– Ðây không phải lần đầu tiên Như Lai làm Đại sự Xuất thế, mà xưa kia Như Lai cũng đã làm như vậy.*
 
 *Rồi Ngài nhận diện tiền thân:*
 

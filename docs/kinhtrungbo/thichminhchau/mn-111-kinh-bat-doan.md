@@ -8,7 +8,7 @@ Một thời Thế Tôn trú ở Savatthi (Xá-vệ), tại Jetavana (Kỳ-đà-
 Ðộc). Ở đấy, Thế Tôn gọi các Tỷ-kheo: "Này các Tỷ-kheo" --"Thưa vâng, bạch Thế Tôn". Các vị Tỷ-
 kheo ấy vâng đáp Thế Tôn. Thế Tôn nói như sau:
 
--- Này các Tỷ-kheo, Sariputta (Xá-lợi-phất) là bậc Hiền trí; này các Tỷ-kheo, Sariputta là bậc Ðại tuệ;
+-- Này các Tỷ-kheo, Sariputta (Xá-lợi-phất) là bậc Hiền trí; này các Tỷ-kheo, Sariputta là bậc Đại tuệ;
 này các Tỷ-kheo, Sariputta là bậc Quảng tuệ; này các Tỷ-kheo, Sariputta là bậc Hỷ tuệ (Hasupanna); này
 các Tỷ-kheo, Sariputta là bậc Tiệp tuệ (javanapanna); này các Tỷ-kheo, Sariputta là bậc Lợi tuệ
 (tikkhapanna); này các Tỷ-kheo, Sariputta là bậc Quyết trạch tuệ (nibbedhikapanna). Này các Tỷ-kheo,

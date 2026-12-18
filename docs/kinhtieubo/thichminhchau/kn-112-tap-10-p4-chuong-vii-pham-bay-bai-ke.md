@@ -50,7 +50,7 @@ Ngay lúc ấy, đám thị nữ đem dâng vua một quả bưởi. Vua bảo 
 
 Bồ-tát cầm bưởi và thưa:
 
-– Tâu Ðại vương, người nào không biết cách ăn bưởi sẽ làm cho nó đắng hoặc cay. Song người có trí biết cách lấy chất đắng ra, và không bỏ chất chua, hoặc làm hỏng hương vị của bưởi khi ăn bưởi.
+– Tâu Đại vương, người nào không biết cách ăn bưởi sẽ làm cho nó đắng hoặc cay. Song người có trí biết cách lấy chất đắng ra, và không bỏ chất chua, hoặc làm hỏng hương vị của bưởi khi ăn bưởi.
 
 Rồi dùng thí dụ này, ngài trình bày cho vua biết cách tạo tài sản chân chánh qua hai vần kệ:
 
@@ -70,7 +70,7 @@ Vua vừa tham vấn Bồ-tát vừa đi đến hồ sen, khi nhìn một hoa s
 
 Bồ-tát liền đáp lại:
 
-– Tâu Ðại vương, một vị vua cũng phải như vậy.
+– Tâu Đại vương, một vị vua cũng phải như vậy.
 
 Rồi Ngài ngâm các vần kệ này để khuyến giáo:
 
@@ -249,17 +249,17 @@ Vua lấy hết can đảm hỏi:
 
 Quỷ Dạ-xoa nhận lời hứa rồi để vua ra về. Khi vua đến kinh thành, ông đem chuyện ấy kể cho vị cận thần nghe và hỏi những gì cần phải làm.
 
-– Tâu Ðại vương, có hạn kỳ nhất định nào không?
+– Tâu Đại vương, có hạn kỳ nhất định nào không?
 
 – Không.
 
-– Thế thì Ðại vương đã tính việc sai rồi đấy. Nhưng không sao cả. Có rất nhiều tù nhân trong ngục.
+– Thế thì Đại vương đã tính việc sai rồi đấy. Nhưng không sao cả. Có rất nhiều tù nhân trong ngục.
 
 – Vậy khanh cố sắp đặt việc này để cứu mạng ta.
 
 Vị cận thần đồng ý, mỗi ngày bắt một tù nhân từ trong ngục gửi ra cho quỷ Dạ-xoa cùng với một dĩa cơm mà không nói gì với kẻ ấy cả. Quỷ Dạ-xoa ăn hết cả cơm lẫn người. Sau một thời gian các ngục thất đều trống vắng. Vua tìm không ra người đi đưa cơm, lòng run rẩy sợ chết. Vị cận thần an ủi ông và bảo:
 
-– Tâu Ðại vương, lòng tham tài sản còn mạnh hơn lòng tham sống. Ta hãy gói một ngàn đồng tiền đặt trên lưng voi, rồi lấy trống truyền lệnh: “Ai muốn đem cơm cho quỷ Dạ-xoa và lãnh số tiền bạc này?”.
+– Tâu Đại vương, lòng tham tài sản còn mạnh hơn lòng tham sống. Ta hãy gói một ngàn đồng tiền đặt trên lưng voi, rồi lấy trống truyền lệnh: “Ai muốn đem cơm cho quỷ Dạ-xoa và lãnh số tiền bạc này?”.
 
 Vua nghe lời làm theo như vậy. Bồ-tát suy nghĩ: “Ta chỉ làm công được một xu rưởi mỗi ngày khó lòng phụng dưỡng mẹ. Nay ta muốn lấy số tiền kia trao cho mẹ rồi đi gặp quỷ Dạ-xoa. Nếu ta thắng nó thì tốt, còn nếu không thì mẹ ta cũng sống an nhàn sung túc”. Vì thế ngài nói chuyện với mẹ, song bà bảo:
 
@@ -277,35 +277,35 @@ Rồi chào mẹ xong, ngài cùng quan quân đi yết kiến vua, rồi kính
 
 – Này, thiện nam tử, cậu muốn đem cơm à?
 
-– Tâu Ðại vương, phải.
+– Tâu Đại vương, phải.
 
 – Thế cậu cần mang theo vật gì bên mình?
 
-– Tâu Ðại vương, đôi hài bằng vàng của ngài.
+– Tâu Đại vương, đôi hài bằng vàng của ngài.
 
 – Tại sao thế?
 
-– Tâu Ðại vương, quỷ Dạ-xoa kia chỉ ăn thịt kẻ nào đứng trên mặt đất dưới gốc cây của nó, còn tiểu tử sẽ đứng trên đôi hài, chứ không phải trên mặt đất.
+– Tâu Đại vương, quỷ Dạ-xoa kia chỉ ăn thịt kẻ nào đứng trên mặt đất dưới gốc cây của nó, còn tiểu tử sẽ đứng trên đôi hài, chứ không phải trên mặt đất.
 
 – Thế còn vật gì nữa?
 
-– Tâu Ðại vương, chiếc lọng của ngài.
+– Tâu Đại vương, chiếc lọng của ngài.
 
 – Tại sao thế?
 
-– Tâu Ðại vương, quỷ Dạ-xoa kia chỉ ăn thịt kẻ nào đứng dưới bóng cây của nó, còn tiểu tử đứng dưới bóng chiếc lọng, chứ không phải bóng cây.
+– Tâu Đại vương, quỷ Dạ-xoa kia chỉ ăn thịt kẻ nào đứng dưới bóng cây của nó, còn tiểu tử đứng dưới bóng chiếc lọng, chứ không phải bóng cây.
 
 – Thế còn vật gì nữa?
 
-– Tâu Ðại vương, thanh kiếm của ngài.
+– Tâu Đại vương, thanh kiếm của ngài.
 
 – Ðể làm gì?
 
-– Tâu Ðại vương, ngay loài quỷ cũng sợ những người mang khí giới trong tay.
+– Tâu Đại vương, ngay loài quỷ cũng sợ những người mang khí giới trong tay.
 
 – Thế còn gì nữa chăng?
 
-– Tâu Ðại vương, cái bát vàng của ngài, đựng đầy ngự thiện dâng lên ngài.
+– Tâu Đại vương, cái bát vàng của ngài, đựng đầy ngự thiện dâng lên ngài.
 
 – Này thiện nam tử, tại sao vậy?
 
@@ -313,7 +313,7 @@ Rồi chào mẹ xong, ngài cùng quan quân đi yết kiến vua, rồi kính
 
 Vua chấp thuận và sai các quan đem đủ mọi thứ ngài đã yêu cầu. Bồ-tát thưa:
 
-– Tâu Ðại vương, đừng sợ gì cả, tiểu tử nguyện sẽ trở về hôm nay sau khi chiến thắng quỷ Dạ-xoa và đem lại an lạc cho ngài.
+– Tâu Đại vương, đừng sợ gì cả, tiểu tử nguyện sẽ trở về hôm nay sau khi chiến thắng quỷ Dạ-xoa và đem lại an lạc cho ngài.
 
 Thế rồi ngài cầm mọi thứ cần dùng và đi đến nới ấy, ngài sắp đặt mọi người đứng không xa nơi ấy rồi mang đôi hài vàng vào chân, đeo thanh kiếm vào đai, che chiếc lọng trên đầu và cầm bát cơm bằng vàng đến gặp Dạ-xoa.
 
@@ -632,7 +632,7 @@ Công khố nhà vua được thịnh hưng.*
 
 \*
 
-Ngày xưa, khi Ðại vương Maddava trị vì Ba-la-nại, Bồ-tát được sinh làm con một gia đình Bà-la-môn. Cha mẹ đặt tên ngài là nam tử Senaka. Khi lớn lên, ngài đi học mọi nghệ thuật tại Takkasilà, và khi về Ba-la-nại Ngài trở thành quốc sư của vua Maddava về thế sự cũng như thánh sự. Ngài được danh hiệu bậc Hiền trí Senaka và được cả kinh thành sùng kính như mặt trăng, mặt trời.
+Ngày xưa, khi Đại vương Maddava trị vì Ba-la-nại, Bồ-tát được sinh làm con một gia đình Bà-la-môn. Cha mẹ đặt tên ngài là nam tử Senaka. Khi lớn lên, ngài đi học mọi nghệ thuật tại Takkasilà, và khi về Ba-la-nại Ngài trở thành quốc sư của vua Maddava về thế sự cũng như thánh sự. Ngài được danh hiệu bậc Hiền trí Senaka và được cả kinh thành sùng kính như mặt trăng, mặt trời.
 
 Thời ấy con trai của vị tế sư hoàng gia đến yết kiến vua, thấy bà chánh hậu trang điểm ngọc vàng cực kỳ diễm lệ, đâm ra si tình, khi về nhà chẳng chịu ăn uống gì cả, cứ nằm dài ra. Bạn hữu liền hỏi thăm và chàng trai kể hết mọi chuyện. Vua hỏi:
 
@@ -642,7 +642,7 @@ Khi nghe duyên cớ, vua cho gọi chàng trai vào và bảo:
 
 – Trẫm trao hoàng hậu cho cậu trong bảy ngày, cứ ở nhà cậu bảy ngày ấy xong, qua ngày thứ tám, cậu trả lại nàng cho ta.
 
-– Thế thì tốt lắm, tâu Ðại vương.
+– Thế thì tốt lắm, tâu Đại vương.
 
 Chàng trai đáp rồi đem hoàng hậu về nhà thọ hưởng lạc thú với nàng. Hai người đâm ra say mê nhau, và bí mật trốn khỏi nhà chạy sang một xứ khác, không ai biết họ đi đâu và đường đi của họ chẳng khác nào đường của con tàu trên biển cả.
 
@@ -650,11 +650,11 @@ Vua truyền đánh trống thông báo khắp kinh thành, nhưng dù đã t�
 
 Bồ-tát suy nghĩ: “Bệnh này không phải do nội thân vua, mà do vua mắc tương tư vì không thấy hoàng hậu. Ta thử dùng vài phương cách chữa trị xem sao. “Ngài liền gọi hai quốc sư hiền trí của vua là Àyura và Pukkusa vào bảo:
 
-– Ðức vua không có bệnh gì, ngoại trừ tâm bệnh chỉ vì ngài không thấy hoàng hậu đó thôi. Giờ đây ngài là bậc cứu hộ cao cả đối với thần dân. Ta quyết tìm mọi cách trị bệnh ngài. Ta muốn triệu tập một đám quần chúng vào sân chầu và bảo một người biết xảo thuật nuốt lưỡi kiếm sắc biểu diễn việc này. Ta sẽ đưa Hoàng thượng ra cửa sổ nhìn xuống đám đông. Ngài sẽ nhìn người nuốt lưỡi kiếm và hỏi: “Có việc gì khó hơn thế chăng?”. Lúc ấy, này Tôn giả Àyura, xin hãy đáp: “Nói: Ta sẽ từ bỏ vật này vật kia, còn khó hơn nữa”. Sau đó ngài sẽ hỏi Tôn giả Pukkusa, và Tôn giả cần phải trả lời: Tâu Ðại vương, nếu một người nói: “Ta từ bỏ vật này vật kia”, rồi lại không bỏ nó được, thì lời nói đó sẽ vô ích thôi. Không ai sống hay uống ăn bằng những lời như vậy, nhưng người nào hành động theo lời nói và đem cho một vật đúng theo lời hứa thì chính họ làm được một việc khó hơn việc kia nữa đấy”. Sau đó ta sẽ tìm cách tiến hành mọi sự tiếp theo.
+– Ðức vua không có bệnh gì, ngoại trừ tâm bệnh chỉ vì ngài không thấy hoàng hậu đó thôi. Giờ đây ngài là bậc cứu hộ cao cả đối với thần dân. Ta quyết tìm mọi cách trị bệnh ngài. Ta muốn triệu tập một đám quần chúng vào sân chầu và bảo một người biết xảo thuật nuốt lưỡi kiếm sắc biểu diễn việc này. Ta sẽ đưa Hoàng thượng ra cửa sổ nhìn xuống đám đông. Ngài sẽ nhìn người nuốt lưỡi kiếm và hỏi: “Có việc gì khó hơn thế chăng?”. Lúc ấy, này Tôn giả Àyura, xin hãy đáp: “Nói: Ta sẽ từ bỏ vật này vật kia, còn khó hơn nữa”. Sau đó ngài sẽ hỏi Tôn giả Pukkusa, và Tôn giả cần phải trả lời: Tâu Đại vương, nếu một người nói: “Ta từ bỏ vật này vật kia”, rồi lại không bỏ nó được, thì lời nói đó sẽ vô ích thôi. Không ai sống hay uống ăn bằng những lời như vậy, nhưng người nào hành động theo lời nói và đem cho một vật đúng theo lời hứa thì chính họ làm được một việc khó hơn việc kia nữa đấy”. Sau đó ta sẽ tìm cách tiến hành mọi sự tiếp theo.
 
 Thế là ngài bảo tập họp một đám đông. Rồi ba bậc trí nhân ấy vào trình vua:
 
-– Tâu Ðại vương, có đám đông trong sân chầu. Nếu ai nhìn xuống đó đổi sầu làm vui. Vậy xin Ðại vương hãy cùng chúng thần đến đó xem sao.
+– Tâu Đại vương, có đám đông trong sân chầu. Nếu ai nhìn xuống đó đổi sầu làm vui. Vậy xin Đại vương hãy cùng chúng thần đến đó xem sao.
 
 Ba vị rước vua đến hé mở cửa sổ cho vua nhìn thấy đám đông. Nhiều người lần lượt biểu diễn các xảo thuật mà mình biết. Sau cùng có một người nuốt lưỡi kiếm sắc cạnh dài ba mươi ba phân (33 phân Anh: khoảng 80 cm).
 
@@ -675,7 +675,7 @@ Cho dẫu lưỡi gươm bén thập toàn,\
 Song nói: “Ta cho, lòng tự nguyện”\
 Là điều khó thực hiện vô cùng,\
 Mọi điều gì khác đều không khó,\
-Ðại đế Kiệt-đà, tôi giải phân.*
+Đại đế Kiệt-đà, tôi giải phân.*
 
 Khi vua nghe lời Àyura, ông liền suy nghĩ: “Thế thì bảo: “Ta cho vật này” còn khó hơn nuốt thanh kiếm. Vậy ta đã nói: “Ta ban hoàng hậu cho con trai tế sư”, tức là ta đã làm một việc rất khó”. Nhờ thế nỗi đau buồn trong tâm vua lắng dịu được một chút. Rồi suy nghĩ: “Có gì khó hơn nói: “Ta cho người khác vật này” chăng?”, ông lại ngâm vần kệ thứ ba nói chuyện với Trí giả Pukkusa:
 
@@ -693,7 +693,7 @@ Lời nói thốt ra uổng phí thôi,\
 Song nếu đem cho không tiếc nuối,\
 Việc này còn khó bội hơn rồi.\
 Mọi điều gì khác đều không khó,\
-Ðại đế, đây lời đáp của tôi.*
+Đại đế, đây lời đáp của tôi.*
 
 Vua nghe vầy, suy nghĩ: “Trước tiên ta nói: “Ta sẽ đem hoàng hậu ban cho con trai tế sư”, rồi ta đã làm theo lời hứa và đem cho nàng. Hiển nhiên ta đã làm một việc rất khó”. Do vậy, nỗi sầu của vua giảm bớt phần nào. Rồi ông chợt nghĩ: “Không có ai thông thái hơn Trí giả Senaka. Ta muốn hỏi vị ấy câu này”.
 
@@ -713,7 +713,7 @@ Bất luận là gì, dẫu nhỏ to,\
 Ðừng tiếc nuối sau khi bố thí,\
 Việc này quả thật khó hơn mà,\
 Mọi điều gì khác đều không khó,\
-Xin đáp Ðại vương Ma-kiệt-đà.*
+Xin đáp Đại vương Ma-kiệt-đà.*
 
 Vua nghe lời Bồ-tát, lại suy nghĩ: “Ta đã đem hoàng hậu ban cho con trai tế sư do ta tự nguyện, nay ta lại không kiềm nỗi ưu tư, ta sinh phiền não, héo mòn: thật không xứng đáng với ta. Nếu nàng thương yêu ta thì nàng đã không bỏ vương quốc mà chạy trốn như vậy. Ta còn phải liên hệ gì với nàng đã không yêu thương ta và bỏ trốn đi?”.
 
@@ -879,7 +879,7 @@ Khi câu hỏi đã được Bồ-tát giải đáp xong, một người nhử
 Vị Bà-la-môn đi đến yết kiến vua, kính chào xong, lại ngâm nửa vần kệ tán tụng vua:
 
 *7. Chúa thượng Jan-ka, lợi lạc thay,\
-Ðại vương có bậc trí nhân này.*
+Đại vương có bậc trí nhân này.*
 
 Sau khi ca tụng vua, lão cầm bảy trăm đồng tiền trong túi ra, vừa tán thán Bồ-tát, vừa ngâm một vần kệ rưởi bày tỏ ước muốn bố thí trong niềm hoan hỷ:
 
@@ -942,7 +942,7 @@ Biết là cô vợ đã báo cho tình nhân rõ, Bồ-tát bảo:
 
 – Thưa Trí giả, có.
 
-Lúc ấy bậc Ðại Sĩ truyền người đem đến một số tiền đủ chi phí trong bảy ngày để cho lão và dặn:
+Lúc ấy bậc Đại Sĩ truyền người đem đến một số tiền đủ chi phí trong bảy ngày để cho lão và dặn:
 
 – Hãy ra về, và hai vợ chồng lão hãy đãi tiệc mời mười bốn vị Bà-la-môn đầu tiên, gồm bảy người bạn lão và bảy người bạn của vợ lão. Rồi từ đó về sau cứ mỗi ngày bớt một vị khách cho đến ngày thứ bảy, lão chỉ mời một Bà-la-môn và vợ lão mời một. Khi ấy nếu lão thấy vị Bà-la-môn được vợ lão mời vào ngày thứ bảy ấy đã đến các lần trước, thì hãy báo cho ta.
 
@@ -1041,7 +1041,7 @@ Nói đi, Thánh giả là thân hữu,\
 
 Như vậy, dù được ban tặng cả vương quốc, Bồ-tát cũng không cầu mong gì. Khi nguyện vọng của nhà vua đã được phát biểu như vậy, Bồ-tát liền bày tỏ đường lối của ẩn sĩ:
 
-– Thưa Ðại vương, người thế tục và gia chủ thường thích thỉnh nguyện, chứ không phải người xuất thế, vì từ khi phát nguyện xuất gia, ẩn sĩ phải sống đời thanh tịnh khác với gia chủ. Rồi ngài ngâm vần kệ thứ sáu bày tỏ nếp sống ẩn sĩ:
+– Thưa Đại vương, người thế tục và gia chủ thường thích thỉnh nguyện, chứ không phải người xuất thế, vì từ khi phát nguyện xuất gia, ẩn sĩ phải sống đời thanh tịnh khác với gia chủ. Rồi ngài ngâm vần kệ thứ sáu bày tỏ nếp sống ẩn sĩ:
 
 *6. Bậc trí không hề thỉnh nguyện đâu,\
 Thế nhân phải biết rõ như sau:\
@@ -1059,7 +1059,7 @@ Trẫm nay phát khởi nghiệp hiền lương.*
 
 Khi vua nói vậy, Bồ-tát từ chối, bảo:
 
-– Thưa Ðại vương, ta đã sống đời tu tập xa lìa cấu uế, ta không cần đàn bò.
+– Thưa Đại vương, ta đã sống đời tu tập xa lìa cấu uế, ta không cần đàn bò.
 
 Vua tuân thủ lời khuyến giáo của ngài, chuyên tâm bố thí và làm nhiều thiện sự khác nên được sinh lên thiên giới.
 
@@ -1115,11 +1115,11 @@ Vị tế sư hoàng gia vẫn luôn tìm cơ hội bắt bầy khỉ. Lúc vị
 
 – Này tế sư, nhiều con voi của ta bị thương và các thú y chuyên về voi lại không biết cách chữa trị, vậy khanh có biết chữa không?
 
-– Tâu Ðại vương, thần biết.
+– Tâu Đại vương, thần biết.
 
 – Cách gì thế?
 
-– Tâu Ðại vương, mỡ khỉ.
+– Tâu Đại vương, mỡ khỉ.
 
 – Làm sao có được thứ ấy?
 
@@ -1457,17 +1457,17 @@ Khi vua đã vui đùa suốt ngày và sắp ra về lúc chiều tối, bọ
 
 – Trái gì thế?
 
-– Tâu Ðại vương, chúng thần không biết.
+– Tâu Đại vương, chúng thần không biết.
 
 – Thế ai biết?
 
-– Tâu Ðại vương, các người kiểm lâm.
+– Tâu Đại vương, các người kiểm lâm.
 
 Vua truyền gọi bọn người kiểm lâm và khi nghe họ bảo đó là trái xoài, vua lấy dao cắt nó ra, rồi trước hết bảo bọn kiểm lâm ăn xoài, sau đó chính nhà vua cũng ăn xoài. Hương vị xoài chín thấm nhuần khắp toàn thân vua. Do lòng ham muốn hương vị câu thúc, vua hỏi bọn kiểm lâm cây ấy ở đâu, và khi nghe rằng cây ấy ở trên bờ sông về hướng Tuyết Sơn, vua truyền ráp các chiếc bè lại và chèo ngược lên thượng nguồn của sông theo lộ trình được đám kiểm lâm hướng dẫn. Số ngày đi đường chính xác là bao nhiêu không được nêu ra.
 
 Theo thời gian, họ đến nơi ấy, và bọn kiểm lâm trình vua:
 
-– Tâu Ðại vương đó là cây xoài.
+– Tâu Đại vương đó là cây xoài.
 
 Vua dừng bè lại và cùng đám quần thần đông đảo đi bộ đến nơi, rồi truyền trải sàng tọa ngay dưới gốc cây, vua nằm ngủ sau khi đã ăn xoài và hưởng đủ mọi thứ hương vị tuyệt hảo. Khắp mọi phía quân lính canh gác cẩn thận và nhóm lửa lên. Khi mọi người đã ngủ yên, Bồ-tát cùng bầy khỉ đến đó lúc nửa đêm.
 
@@ -1483,7 +1483,7 @@ Rồi họ bao vây cả cây với cung tên sẵn sàng.
 
 Bầy khỉ thấy họ, sợ chết vì chúng không thể trốn được, liền nhảy đến Bồ-tát và thưa:
 
-– Tâu Ðại vương, các xạ thủ đang vây quanh cây và bảo: “Ta sẽ bắn chết loài khỉ lang thang trộm cắp này”. Chúng con phải làm gì bây giờ?
+– Tâu Đại vương, các xạ thủ đang vây quanh cây và bảo: “Ta sẽ bắn chết loài khỉ lang thang trộm cắp này”. Chúng con phải làm gì bây giờ?
 
 Chúng vừa đứng vừa run rẩy.
 
@@ -1522,7 +1522,7 @@ Hay bọn chúng là gì ngài đó vậy?*
 
 Nghe lời này, Bồ-tát ngâm các vần kệ khuyến giáo vua:
 
-*2. Tâu Ðại vương, tôi trông nom bọn ấy,\
+*2. Tâu Đại vương, tôi trông nom bọn ấy,\
 Là Hầu vương, tôi làm chủ cả đàn,\
 Khi bọn kia đầy rẫy nỗi kinh hoàng\
 Vì các vị, lòng lo buồn đau đớn.*
@@ -1547,7 +1547,7 @@ Dẫu giam cầm tôi cũng chẳng đau buồn.\
 Khi bình an hạnh phúc với cả đàn,\
 Xưa bọn chúng, tôi đã từng cai trị.
 
-*7. Một ví dụ dành cho ngài, Ðại đế,\
+*7. Một ví dụ dành cho ngài, Đại đế,\
 Nếu ngài mong học Ðạo lý Chánh chân:\
 Niềm an vui hạnh phúc của toàn dân,\
 Cùng quân đội, và kinh thành, chiến mã,\
@@ -1602,15 +1602,15 @@ Như vậy lấy cây sinh trái làm chủ đề, ngài đứng dưới gốc
 
 Sau đó các đại thần bảo:
 
-– Tâu Ðại vương, ngài đứng đã quá lâu.
+– Tâu Đại vương, ngài đứng đã quá lâu.
 
-– Ta không phải Ðại vương, ta là Ðộc Giác Phật.
+– Ta không phải Đại vương, ta là Ðộc Giác Phật.
 
-– Tâu Ðại vương, các Ðộc Giác Phật không giống ngài.
+– Tâu Đại vương, các Ðộc Giác Phật không giống ngài.
 
 – Thế thì các vị ấy ra sao?
 
-– Râu tóc các ngài được cạo sạch, các Ngài khoác y vàng, không còn lưu luyến gia đình bộ tộc, các ngài như mây trôi theo gió cuốn hay mặt trăng thoát khỏi thần Ràhu, và các Ngài an trú trên Tuyết Sơn, ở động Nandamùla. Tâu Ðại vương, các Ngài Ðộc Giác Phật là như vậy.
+– Râu tóc các ngài được cạo sạch, các Ngài khoác y vàng, không còn lưu luyến gia đình bộ tộc, các ngài như mây trôi theo gió cuốn hay mặt trăng thoát khỏi thần Ràhu, và các Ngài an trú trên Tuyết Sơn, ở động Nandamùla. Tâu Đại vương, các Ngài Ðộc Giác Phật là như vậy.
 
 Ngay lúc ấy vua đưa tay lên sờ đầu lập tức các dấu hiệu của một gia chủ biến mất, và các dấu hiệu của một Sa-môn xuất hiện:
 
@@ -1642,7 +1642,7 @@ Cả bốn vị liền đáp:
 
 – Tôi trước kia có tên như vậy, làm vua ở tại kinh thành nọ trong quốc độ kia…
 
-Ðại khái như thế và theo cách này mỗi vị lần lượt ngâm vần kệ nêu nguyên nhân giã từ thế tục của mình:
+Đại khái như thế và theo cách này mỗi vị lần lượt ngâm vần kệ nêu nguyên nhân giã từ thế tục của mình:
 
 *1. Cây xoài ta thấy ở rừng xanh,\
 Ðen rậm, cao to, trái trĩu cành,\
@@ -1679,7 +1679,7 @@ Rồi ngài ngâm hai vần kệ:
 *5. Vua Ka-ran-du xứ Ka-lin-ga,\
 Vua Nag-gà-ji xứ Gan-dhà-ra,\
 Vua Dum-mu-kha xứ Pan-cà-la,\
-Ðại đế Ni-mi xứ Vi-de-ha,\
+Đại đế Ni-mi xứ Vi-de-ha,\
 Tất cả các ngài rời bảo tọa,\
 Sống không lầm lỗi, giã từ nhà.*
 
@@ -1762,15 +1762,15 @@ Sau ngày ấy, hai vị không bao giờ gặp lại nhau. Bồ-tát chứng �
 
 *Khi buổi thọ thực đã xong, Bậc Ðạo Sư nói lời tùy hỷ công đức và hỏi:*
 
-*– Thưa Ðại vương, con voi Bhaddavatikà đâu rồi?*
+*– Thưa Đại vương, con voi Bhaddavatikà đâu rồi?*
 
 *– Bạch Thế Tôn, trẫm không biết.*
 
-*– Thưa Ðại vương, sau khi ban vinh hiển cho đám nô tỳ, ngài tước bỏ mọi ân huệ lúc chúng già là không phải đạo, vậy cần tỏ lòng biết ân chúng. Bhaddavatikà nay đã già, mòn mỏi vì tuổi tác và không được ai bảo vệ, chỉ sống bằng trái cây ketaka trong rừng. Ðại vương để cho nó bơ vơ như vậy lúc già yếu là không hợp lý.*
+*– Thưa Đại vương, sau khi ban vinh hiển cho đám nô tỳ, ngài tước bỏ mọi ân huệ lúc chúng già là không phải đạo, vậy cần tỏ lòng biết ân chúng. Bhaddavatikà nay đã già, mòn mỏi vì tuổi tác và không được ai bảo vệ, chỉ sống bằng trái cây ketaka trong rừng. Đại vương để cho nó bơ vơ như vậy lúc già yếu là không hợp lý.*
 
 *Rồi kể các công đức của con voi Bhaddavatikà, Ngài bảo:*
 
-*– Ðại vương hãy phục hồi mọi vinh quang cũ của nó.*
+*– Đại vương hãy phục hồi mọi vinh quang cũ của nó.*
 
 *Xong Ngài ra đi. Vua làm theo lời Ngài. Cả kinh thành truyền tin rằng vinh quang cũ của con voi đã được phục hồi nhờ đức Phật kể lại mọi công đức của nó.*
 
@@ -1794,13 +1794,13 @@ Từ đó nó không được ai bảo vệ và chỉ sống bằng các thứ 
 
 – Ðồ gốm không đủ dùng.
 
-– Tâu Ðại vương, tiểu thần không có bò kéo xe để mang phân bò về nung đất sét.
+– Tâu Đại vương, tiểu thần không có bò kéo xe để mang phân bò về nung đất sét.
 
 Vua nghe chuyện, liền phán:
 
 – Con voi cái của ta đâu rồi?
 
-– Tâu Ðại vương, nó đang phiêu bạt tùy ý.
+– Tâu Đại vương, nó đang phiêu bạt tùy ý.
 
 Vua bảo đem nó cho người thợ gốm:
 
@@ -1808,7 +1808,7 @@ Vua bảo đem nó cho người thợ gốm:
 
 Người thợ gốm đáp:
 
-– Tâu Ðại vương, tốt quá.
+– Tâu Đại vương, tốt quá.
 
 Rồi gã làm theo lời dặn. Một hôm ra ngoại thành, voi cái chợt thấy Bồ-tát đi đến, liền quỳ xuống chân ngài vừa than khóc vừa nói:
 
@@ -1837,13 +1837,13 @@ Bồ-tát nghe chuyện, liền an ủi nó và bảo:
 
 Vì thế khi vào thành, ngài đi đến chầu vua sau buổi điểm tâm và bắt đầu câu chuyện, ngài bảo:
 
-– Tâu Ðại vương, có phải con voi cái mang tên kia đã ra trận chiến tại những nơi nọ với các vũ khí buộc đầy ngực; rồi ngày khác nó lại mang quốc thư ở cổ đi cả trăm dặm làm sứ giả cho Ðại vương, và Ðại vương ban cho nó nhiều vinh hiển chăng, nay nó đâu rồi?
+– Tâu Đại vương, có phải con voi cái mang tên kia đã ra trận chiến tại những nơi nọ với các vũ khí buộc đầy ngực; rồi ngày khác nó lại mang quốc thư ở cổ đi cả trăm dặm làm sứ giả cho Đại vương, và Đại vương ban cho nó nhiều vinh hiển chăng, nay nó đâu rồi?
 
 – Trẫm đã giao nó cho người thợ gốm chở phân bò.
 
 Bồ-tát liền đáp:
 
-– Có hợp đạo lý chăng, tâu Ðại vương, khi giao nó cho người thợ gốm buộc vào xe chở phân?
+– Có hợp đạo lý chăng, tâu Đại vương, khi giao nó cho người thợ gốm buộc vào xe chở phân?
 
 Rồi để khuyến giáo, ngài ngâm bốn vần kệ:
 
@@ -1974,11 +1974,11 @@ Sau khi khuyến giáo vị khổ hạnh, Sakka trở lại cõi của ngài.
 
 **Tóc ta đen nhánh từ ngày xưa…,**
 
-Bậc Ðạo Sư kể chuyện này trong lúc trú tại Kỳ Viên về Ðại sự Xuất thế.
+Bậc Ðạo Sư kể chuyện này trong lúc trú tại Kỳ Viên về Đại sự Xuất thế.
 
-Tăng chúng lúc ấy đang ngồi trong Chánh pháp đường tán thán Ðại sự Xuất thế của đức Phật. Khi thấy đây là chủ đề của các vị, Ngài bảo:
+Tăng chúng lúc ấy đang ngồi trong Chánh pháp đường tán thán Đại sự Xuất thế của đức Phật. Khi thấy đây là chủ đề của các vị, Ngài bảo:
 
-– Này các Tỷ-kheo, không lạ gì ngày nay ta lại làm Ðại sự Xuất thế và giã từ thế tục, khi Ta đã thực hành các công hạnh viên mãn (Ba-la-mật) trong hàng trăm ngàn kiếp, mà ngày xưa Ta cũng từ bỏ ngai vàng tại quốc độ Kàsi rộng ba trăm dặm và làm Ðại sự Xuất thế.
+– Này các Tỷ-kheo, không lạ gì ngày nay ta lại làm Đại sự Xuất thế và giã từ thế tục, khi Ta đã thực hành các công hạnh viên mãn (Ba-la-mật) trong hàng trăm ngàn kiếp, mà ngày xưa Ta cũng từ bỏ ngai vàng tại quốc độ Kàsi rộng ba trăm dặm và làm Đại sự Xuất thế.
 
 Và vì vậy Ngài kể câu chuyện đời xưa.
 
@@ -1986,7 +1986,7 @@ Và vì vậy Ngài kể câu chuyện đời xưa.
 
 Ngày xưa khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-tát nhập mẫu thai của bà vợ vị tế sư hoàng gia. Trong ngày sinh ra ngài, hoàng hậu cũng sinh một con trai.
 
-Vào ngày lễ đặt tên, bậc Ðại Sĩ được gọi là Nam tử Susìma, và hoàng nam được đặt tên Vương tử Brahmadatta.
+Vào ngày lễ đặt tên, bậc Đại Sĩ được gọi là Nam tử Susìma, và hoàng nam được đặt tên Vương tử Brahmadatta.
 
 Vua thấy đôi trẻ cùng sinh ra một ngày nên truyền đưa Bồ-tát giao cho nhũ mẫu cùng nuôi chung với vương tử. Cả hai trẻ lớn lên tươi đẹp như các Thiên tử trên trời.
 
@@ -2053,7 +2053,7 @@ Mọi người say ngắm bước chân đi.*
 Run run chân bước, tay cầm gậy,\
 Thân thể còng như ngọn liễu rung.*
 
-Trong vần kệ này bậc Ðại Sĩ nêu rõ nỗi khổ đau của dung sắc và giờ đây ngài tuyên bố nỗi bất mãn của ngài với đời tại gia:
+Trong vần kệ này bậc Đại Sĩ nêu rõ nỗi khổ đau của dung sắc và giờ đây ngài tuyên bố nỗi bất mãn của ngài với đời tại gia:
 
 *6. Những ý tưởng này ta xét luôn,\
 Tư duy vẫn đến giữa đêm đơn,\
@@ -2149,13 +2149,13 @@ Nói vậy xong, điểu vương dùng sức mạnh đẩy con chim nhỏ ra k
 
 ***Một hôm minh đế Yu-dhi-la…,***
 
-*Bậc Ðạo Sư kể chuyện này trong lúc trú tại Kỳ Viên về đặc ân của Ðại vương Kosala đối với một người khách lạ.*
+*Bậc Ðạo Sư kể chuyện này trong lúc trú tại Kỳ Viên về đặc ân của Đại vương Kosala đối với một người khách lạ.*
 
 *Chuyện kể rằng có thời vua không dành đặc ân cho các võ tướng cũ vẫn đến chầu vua như thường lệ, mà lại ban vinh dự và tỏ lòng hiếu khách đối với những người mới yết kiến lần đầu. Thời ấy vua đi chinh chiến ở một tỉnh biên địa bị quấy phá. Nhưng các võ tướng cũ của vua không muốn giao chiến vì nghĩ rằng những võ tướng mới được hưởng đặc ân sẽ chiến đấu và đám người mới này cũng không muốn chiến đấu vì nghĩ rằng những vị tướng cũ sẽ làm việc ấy. Do vậy quân phiến loạn thắng trận.*
 
-*Vua biết thất bại của mình là do sai lầm mình đã mắc phải khi ban ân huệ cho bọn người mới, liền trở về thành Xá-vệ. Vua quyết định hỏi đức Thế Tôn Ðại Trí xem mình có phải là ông vua duy nhất chịu thất bại vì lý do kia chăng. Bậc Ðạo Sư đáp:*
+*Vua biết thất bại của mình là do sai lầm mình đã mắc phải khi ban ân huệ cho bọn người mới, liền trở về thành Xá-vệ. Vua quyết định hỏi đức Thế Tôn Đại Trí xem mình có phải là ông vua duy nhất chịu thất bại vì lý do kia chăng. Bậc Ðạo Sư đáp:*
 
-*– Thưa Ðại vương, Ðại vương không phải là trường hợp duy nhất, vua chúa ngày xưa cũng bị bại trận vì đã ban đặc ân cho đám người mới.*
+*– Thưa Đại vương, Đại vương không phải là trường hợp duy nhất, vua chúa ngày xưa cũng bị bại trận vì đã ban đặc ân cho đám người mới.*
 
 *Rồi Ngài kể một chuyện quá khứ.*
 
@@ -2178,9 +2178,9 @@ Tim ai sầu thống thiết hơn ta?”*
 
 Nghe vậy, Bồ-tát đáp:
 
-– Tâu Ðại vương, nỗi sầu của ngài chỉ là điều nhỏ nhặt. Ngày xưa, một Bà-la-môn chăn dê tên gọi Dhùmakàri nuôi một đàn dê lớn, và làm chuồng cho chúng ở trong rừng. Vị ấy đốt lửa xông khói và sống bằng sữa dê tại đó để chăm sóc đàn dê.
+– Tâu Đại vương, nỗi sầu của ngài chỉ là điều nhỏ nhặt. Ngày xưa, một Bà-la-môn chăn dê tên gọi Dhùmakàri nuôi một đàn dê lớn, và làm chuồng cho chúng ở trong rừng. Vị ấy đốt lửa xông khói và sống bằng sữa dê tại đó để chăm sóc đàn dê.
 
-Khi thấy một bầy nai da vàng óng ả chợt đến, ông lại sinh lòng thương mến chúng và xao lãng bầy dê, ông tỏ hết lòng quý trọng bầy nai. Vào mùa thu, bầy nai lại di chuyển về vùng Tuyết Sơn. Trong lúc bầy dê chết dần như thế, bầy nai cũng khuất dạng sau rặng núi. Do quá khổ não, ông mắc bệnh xanh xao võ vàng và từ trần. Ông đã bày tỏ đặc ân với đám nai mới và phải chết vì chịu buồn khổ thống thiết hơn Ðại vương cả trăm ngàn lần.
+Khi thấy một bầy nai da vàng óng ả chợt đến, ông lại sinh lòng thương mến chúng và xao lãng bầy dê, ông tỏ hết lòng quý trọng bầy nai. Vào mùa thu, bầy nai lại di chuyển về vùng Tuyết Sơn. Trong lúc bầy dê chết dần như thế, bầy nai cũng khuất dạng sau rặng núi. Do quá khổ não, ông mắc bệnh xanh xao võ vàng và từ trần. Ông đã bày tỏ đặc ân với đám nai mới và phải chết vì chịu buồn khổ thống thiết hơn Đại vương cả trăm ngàn lần.
 
 Ngài liền ngâm vần kệ nêu rõ trường hợp này:
 
@@ -2214,7 +2214,7 @@ Lại gọi người xa lạ thân thiết\
 Như lão Dhu-ma-kai mục tử,\
 Một mình, dòng lệ đắng cay tuôn.*
 
-Ðấy là câu chuyện do bậc Ðại Sĩ kể lại để an ủi vua. Vua được an ủi, lòng rất hoan hỷ liền ban tặng ngài nhiều châu báu. Từ đó trở đi, vua bày tỏ ân sủng đối với toàn dân, làm nhiều thiện sự công đức nên được sinh lên cõi Thiên.
+Ðấy là câu chuyện do bậc Đại Sĩ kể lại để an ủi vua. Vua được an ủi, lòng rất hoan hỷ liền ban tặng ngài nhiều châu báu. Từ đó trở đi, vua bày tỏ ân sủng đối với toàn dân, làm nhiều thiện sự công đức nên được sinh lên cõi Thiên.
 
 \*
 
@@ -2286,7 +2286,7 @@ Và ngủ khi bao kẻ khác tỉnh rồi,\
 Vậy là ta hiểu câu đố của ngài,\
 Và giải đáp lại lời ngài rồi đó.*
 
-Khi Bậc Ðại Sĩ đã giải đáp lời này, vị Thần rất hoan hỷ và ngâm vần kệ tán thán:
+Khi Bậc Đại Sĩ đã giải đáp lời này, vị Thần rất hoan hỷ và ngâm vần kệ tán thán:
 
 *7. Lành thay ngài tỉnh thức khi người ngủ,\
 Và ngủ khi bao người khác tỉnh rồi!\
@@ -2363,7 +2363,7 @@ Cúng dường đem quả đến tay ta.*
 
 Như vậy trong niềm hỷ lạc, Bồ-tát ngâm khúc hoan ca gồm hai vần kệ nhân ngày lễ giương chiếc Lọng trắng. Từ đó về sau, chúng được xem là khúc ca được quốc vương ái mộ và mọi người đều hát điệu ấy, từ các vũ nữ, vũ công, nhạc sĩ, cung nhân, thị vệ, cho đến dân chúng và ngay cả đám quần thần trong triều.
 
-Sau một thời gian, chánh hậu mong muốn biết ý nghĩa bài hát, song bà không dám hỏi bậc Ðại Sĩ. Một hôm nhà vua đẹp ý vì một đức tính của bà, liền phán:
+Sau một thời gian, chánh hậu mong muốn biết ý nghĩa bài hát, song bà không dám hỏi bậc Đại Sĩ. Một hôm nhà vua đẹp ý vì một đức tính của bà, liền phán:
 
 – Này ái hậu, ta muốn ban cho nàng một điều ước, hãy nhận đặc ân ấy.
 
@@ -2390,7 +2390,7 @@ Khúc ca ngài hát đã bao lần,\
 Trong niềm hoan lạc đầy tâm trí,\
 Cho thiếp đặc ân biết ngọn nguồn.*
 
-Bậc Ðại Sĩ ngâm bốn vần kệ nêu rõ ý nghĩa khúc ca:
+Bậc Đại Sĩ ngâm bốn vần kệ nêu rõ ý nghĩa khúc ca:
 
 *4. Chính tại thành này, kiếp trước đây,\
 Ở trong hoàn cảnh khác ngày nay,\
@@ -2412,9 +2412,9 @@ Quả thành ta gặt được giờ đây:\
 Vinh hoa phú quý đời vương giả,\
 Quốc độ do ta cai trị này.*
 
-Khi hoàng hậu nghe bậc Ðại Sĩ giảng giải đầy đủ thành quả của thiện nghiệp ngài, bà hân hoanđáp:
+Khi hoàng hậu nghe bậc Đại Sĩ giảng giải đầy đủ thành quả của thiện nghiệp ngài, bà hân hoanđáp:
 
-– Tâu Ðại vương, nếu ngài nhận thấy rõ các thành quả của bố thí như vậy, từ nay về sau xin ngài nhận một phần cơm và đừng ăn cho đến khi nào chính ngài đã cúng dường thực phẩm lên các vị Sa-môn Bà-la-môn chân chánh.
+– Tâu Đại vương, nếu ngài nhận thấy rõ các thành quả của bố thí như vậy, từ nay về sau xin ngài nhận một phần cơm và đừng ăn cho đến khi nào chính ngài đã cúng dường thực phẩm lên các vị Sa-môn Bà-la-môn chân chánh.
 
 Rồi hoàng hậu ngâm vần kệ tán thán Bồ-tát:
 
@@ -2451,7 +2451,7 @@ Thiếp chuyên tâm thực hành khiêm tốn,\
 *12. Rồi một ngày kia thiếp cúng dường\
 Phần cơm vào bát một Sa-môn,\
 Tâm tư thiếp ngập tràn từ ái,\
-Nghiệp ấy quả này, tâu Ðại vương!*
+Nghiệp ấy quả này, tâu Đại vương!*
 
 Theo đây, hoàng hậu cũng biết chính xác và kể lại đời trước của mình.
 
@@ -2533,7 +2533,7 @@ Vào ngày thứ ba, vị địch vương đến bao vây kinh thành. Vua bả
 
 – Ngươi sống chết có nghĩa gì đối với ta? Ði ngay!
 
-Bậc Ðại Sĩ tuân lệnh. Cùng đem đám gia nhân theo, ngài tránh cổng thành nơi địch vương đang đón quân và đi ra bằng một cổng khác ngài đã mở sẵn. Khi ngài ra đi, cả kinh thành như thể bị bỏ trống vì mọi người cùng theo ngài. Ngài đóng quân ở một khoảng đất rộng và chờ đợi.
+Bậc Đại Sĩ tuân lệnh. Cùng đem đám gia nhân theo, ngài tránh cổng thành nơi địch vương đang đón quân và đi ra bằng một cổng khác ngài đã mở sẵn. Khi ngài ra đi, cả kinh thành như thể bị bỏ trống vì mọi người cùng theo ngài. Ngài đóng quân ở một khoảng đất rộng và chờ đợi.
 
 Vua suy nghĩ: “Phó vương của ta đã bỏ trống kinh thành và chạy trốn với tất cả quân sĩ của ta, còn kẻ thù đang nằm quanh kinh thành. Ta chỉ là kẻ chết rồi”.
 
@@ -2557,7 +2557,7 @@ Sau đó vị tế sư bước ra khỏi chỗ ẩn. Nay biết vua đã bị c
 
 Parantapa thấy ông, liền hỏi việc gì đã xảy ra cho ông. Ông giả vờ không nhận biết y và nói:
 
-– Tâu Ðại vương, tiểu thần trở về với đôi mắt đã mù. Tiểu nhân đã đứng cạnh một tổ kiến trong rừng đầy rắn và hơi thở của một con rắn độc nào đó đã xông vào người tiểu thần.
+– Tâu Đại vương, tiểu thần trở về với đôi mắt đã mù. Tiểu nhân đã đứng cạnh một tổ kiến trong rừng đầy rắn và hơi thở của một con rắn độc nào đó đã xông vào người tiểu thần.
 
 Parantapa nghĩ vị tế sư đang nói chuyện với y như thể nói với vua vì ông không biết gì nữa, nên yên tâm bảo:
 

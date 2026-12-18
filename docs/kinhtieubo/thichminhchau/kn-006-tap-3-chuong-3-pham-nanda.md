@@ -126,7 +126,7 @@ Các Tỷ-kheo ấy vâng đáp Thế Tôn, từ chỗ ngồi đứng dậy, đ�
 
 Các Tỷ-kheo vâng đáp Tôn giả Yasoja. Rồi các Tỷ-kheo ấy sống viễn ly, không phóng dật, nhiệt tâm, tinh cần, và trong thời gian an cư, tất cả đều giác ngộ ba minh.
 
-Rồi Thế Tôn, sau khi ở tại Sàvatthi cho đến khi vừa ý, liền bộ hành đi đến Vesàli, tiếp tục bộ hành đến Vesàli. Tại đấy, Thế Tôn trú ở Ðại Lâm, tại ngôi nhà có nóc nhọn. Rồi Thế Tôn với tâm cuả mình tác ý đến tâm các Tỷ-kheo ở trên bờ sông Vaggumudà, gọi Tôn giả Ananda: “Như có hào quang, này Ananda, là phương này, như có ánh sáng, này Ananda, là phương này. Tại phương ấy, các Tỷ-kheo đang sống trên bờ sông Vagumudà. Thật là không nhàm chán cho Ta nếu được đi và tác ý đến phương ấy. Này Ananda, hãy gửi một sứ giả đến các Tỷ-kheo ở trên bờ sông Vaggumudà và nói: “Bậc Ðạo sư cho gọi các Tôn giả! Bậc Ðạo sư muốn gặp các Tôn giả!”.
+Rồi Thế Tôn, sau khi ở tại Sàvatthi cho đến khi vừa ý, liền bộ hành đi đến Vesàli, tiếp tục bộ hành đến Vesàli. Tại đấy, Thế Tôn trú ở Đại Lâm, tại ngôi nhà có nóc nhọn. Rồi Thế Tôn với tâm cuả mình tác ý đến tâm các Tỷ-kheo ở trên bờ sông Vaggumudà, gọi Tôn giả Ananda: “Như có hào quang, này Ananda, là phương này, như có ánh sáng, này Ananda, là phương này. Tại phương ấy, các Tỷ-kheo đang sống trên bờ sông Vagumudà. Thật là không nhàm chán cho Ta nếu được đi và tác ý đến phương ấy. Này Ananda, hãy gửi một sứ giả đến các Tỷ-kheo ở trên bờ sông Vaggumudà và nói: “Bậc Ðạo sư cho gọi các Tôn giả! Bậc Ðạo sư muốn gặp các Tôn giả!”.
 
 – Thưa vâng, bạch Thế Tôn.
 
@@ -136,13 +136,13 @@ Tôn giả Ananda vâng đáp Thế Tôn, đi đến một Tỷ-kheo, sau khi đ
 
 – Thưa vâng, Hiền giả.
 
-Vị Tỷ-kheo ấy vâng đáp Tôn giả Ananda, như một người lực sĩ duỗi cánh tay đang co lại hay co lại cánh tay đang duỗi ra, cũng vậy vị ấy biến mất ở ngôi nhà có nóc nhọn tại Ðại Lâm, và hiện ra trước mắt các Tỷ-kheo ở trên bờ sông Vaggumudà. Rồi Tỷ-kheo ấy nói với các Tỷ-kheo ở trên bờ sông Vaggumudà:
+Vị Tỷ-kheo ấy vâng đáp Tôn giả Ananda, như một người lực sĩ duỗi cánh tay đang co lại hay co lại cánh tay đang duỗi ra, cũng vậy vị ấy biến mất ở ngôi nhà có nóc nhọn tại Đại Lâm, và hiện ra trước mắt các Tỷ-kheo ở trên bờ sông Vaggumudà. Rồi Tỷ-kheo ấy nói với các Tỷ-kheo ở trên bờ sông Vaggumudà:
 
 – Bậc Ðạo Sư gọi các Tôn giả! Bậc Ðạo sư muốn gặp các Tôn giả.
 
 – Thưa vâng, Hiền giả.
 
-Các Tỷ-kheo ấy vâng đáp vị Tỷ-kheo ấy, sau khi dọn dẹp sàng tọa, cầm y bát, ví như một nhà lực sĩ… co lại bàn tay đang duỗi ra, cũng vậy các Tỳ-kheo ấy biến mất ở trên bờ sông Vaggumudà, và hiện ra ở Ðại Lâm, tại nhà có nóc nhọn, trước mặt Thế Tôn. Lúc bấy giờ Thế Tôn đang ngồi trong thiền định bất động. Các Tỷ-kheo ấy suy nghĩ: “Nay Thế Tôn đang an trú trong loại an trú nào?”. Rồi các Tỷ-kheo ấy suy nghĩ: “Thế Tôn nay đang an trú trong loại an trú bất động”.
+Các Tỷ-kheo ấy vâng đáp vị Tỷ-kheo ấy, sau khi dọn dẹp sàng tọa, cầm y bát, ví như một nhà lực sĩ… co lại bàn tay đang duỗi ra, cũng vậy các Tỳ-kheo ấy biến mất ở trên bờ sông Vaggumudà, và hiện ra ở Đại Lâm, tại nhà có nóc nhọn, trước mặt Thế Tôn. Lúc bấy giờ Thế Tôn đang ngồi trong thiền định bất động. Các Tỷ-kheo ấy suy nghĩ: “Nay Thế Tôn đang an trú trong loại an trú nào?”. Rồi các Tỷ-kheo ấy suy nghĩ: “Thế Tôn nay đang an trú trong loại an trú bất động”.
 
 Và tất cả các Tỷ-kheo ấy ngồi xuống trong định bất động.
 

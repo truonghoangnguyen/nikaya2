@@ -6,16 +6,16 @@ tags:
  - chú ý, nhớ (niệm)
  - Cái biết (thức)
 ---
-# MN 36. ÐẠI KINH SACCAKA
+# MN 36. ĐẠI KINH SACCAKA
 
 ***(Mahàsaccaka Sutta)***
 
 Như vầy tôi nghe.
 
-Một thời Thế Tôn ở tại Vesali, rừng Ðại Lâm, tại giảng đường Trùng Các.
+Một thời Thế Tôn ở tại Vesali, rừng Đại Lâm, tại giảng đường Trùng Các.
 
 Lúc bấy giờ, Thế Tôn đắp y thật đầy đủ, cầm y bát, muốn vào Vesali để khất thực. Rồi Niganthaputta
-Saccaka tánh hay ngao du thiên hạ, trong khi đi khắp đó đây, đến tại Ðại Lâm, giảng đường Trùng Các.
+Saccaka tánh hay ngao du thiên hạ, trong khi đi khắp đó đây, đến tại Đại Lâm, giảng đường Trùng Các.
 Tôn giả Ananda thấy Niganthaputta Saccaka từ xa đi lại, liền bạch Thế Tôn:
 
 -- Bạch Thế Tôn, Niganthaputta Saccaka đang đến, tánh ưa luận chiến, biện luận thiện xảo, được số

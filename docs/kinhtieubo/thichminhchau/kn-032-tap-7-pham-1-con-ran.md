@@ -8,7 +8,7 @@ title: Ngạ Quỷ Sự - Phẩm I – Phẩm Con Rắn
 
 Ðức Thế Tôn kể chuyện này trong lúc đang trú tại chỗ nuôi sóc ở Veluvana (Trúc Lâm) gần Ràjagaha (Vương Xá).
 
-Thời ấy, ở Vương Xá có một người chủ ngân khố giàu sang vô cùng và chỉ được biết qua danh hiệu Ðại phú ông (Mahàdhanasetthi). Ông có một con trai độc nhất rất khả ái và xinh đẹp. Khi cậu đến tuổi trưởng thành, cha mẹ cậu suy nghĩ như vầy: ‘Nếu con ta chi tiêu một ngàn đồng mỗi ngày, thì dù cả trăm năm nữa số lượng tài sản này cũng sẽ không hết’.
+Thời ấy, ở Vương Xá có một người chủ ngân khố giàu sang vô cùng và chỉ được biết qua danh hiệu Đại phú ông (Mahàdhanasetthi). Ông có một con trai độc nhất rất khả ái và xinh đẹp. Khi cậu đến tuổi trưởng thành, cha mẹ cậu suy nghĩ như vầy: ‘Nếu con ta chi tiêu một ngàn đồng mỗi ngày, thì dù cả trăm năm nữa số lượng tài sản này cũng sẽ không hết’.
 
 Họ chẳng dạy cậu một nghề gì cả, vì suy nghĩ: ‘Việc học nghề sẽ tốn nhiều công sức mệt nhọc, cứ để nó an nhàn thân tâm hưởng thọ giàu sang thỏa thích’.
 
@@ -30,7 +30,7 @@ Bấy giờ, người trong nhà trở dậy, chạy đi thật nhanh, nhìn đ�
 
 – Chúng đây rồi, quân khốn kiếp, lũ trộm cướp, họ vừa chụp lấy cậu đưa đến nhà vua, trình:
 
-– Tâu Ðại vương, tên trộm này bị bắt lúc đang phá nhà.
+– Tâu Đại vương, tên trộm này bị bắt lúc đang phá nhà.
 
 Vua ra lệnh cho đám quân giữ thành:
 
@@ -203,7 +203,7 @@ Khéo đem an trú ở chư Tăng,\
 Quả này hiện tại và sau nữa\
 Lợi lạc lâu dài với cổ nhân.
 
-Ðức Thế Tôn đã thuyết pháp như vậy rồi ra đi. Bà vợ và gia quyến vị Ðại phú ông theo gương vị ấy. Do vậy họ làm lễ đại cúng dường suốt một tháng. Rồi vua Pasenadi (Ba-tư-nặc) nghe tin này cũng dâng lễ vật dồi dào lên Tăng chúng. Khi dân chúng thấy vậy, họ lần lượt làm theo nhà vua và làm lễ đại cúng dường suốt cả tháng, một lễ đại cúng dường có nguồn gốc từ hình tượng bằng bột ấy.
+Ðức Thế Tôn đã thuyết pháp như vậy rồi ra đi. Bà vợ và gia quyến vị Đại phú ông theo gương vị ấy. Do vậy họ làm lễ đại cúng dường suốt một tháng. Rồi vua Pasenadi (Ba-tư-nặc) nghe tin này cũng dâng lễ vật dồi dào lên Tăng chúng. Khi dân chúng thấy vậy, họ lần lượt làm theo nhà vua và làm lễ đại cúng dường suốt cả tháng, một lễ đại cúng dường có nguồn gốc từ hình tượng bằng bột ấy.
 
 ---
 
@@ -213,7 +213,7 @@ Bậc Ðạo sư kể chuyện này trong khi đang trú tại Ràjagaha (Vươn
 
 Chín mươi hai kiếp về trước, có một kinh thành tên là Kàsipuri. Vua Jayasena ngự trị nơi ấy có chánh hậu là Sirimà, vương tử Phussa chứng đắc Vô Thường Chánh Ðẳng Giác, tức là đức Cổ Phật thứ mười tám sau đức Phật Dipankara (Nhiên Ðăng).
 
-Bấy giờ Ðại Vương Jayasena sinh tâm ngã mạn, suy nghĩ: ‘Vì vương tử của ta sinh ra đời làm đức Phật, đã thành tựu đại sự xuất thế, chỉ riêng ta có Phật, chỉ riêng ta có Pháp, chỉ riêng ta có Tăng chúng’. Do đó nhà vua luôn luôn hầu cận bên đức Phật và không dành cơ hội cho kẻ khác.
+Bấy giờ Đại Vương Jayasena sinh tâm ngã mạn, suy nghĩ: ‘Vì vương tử của ta sinh ra đời làm đức Phật, đã thành tựu đại sự xuất thế, chỉ riêng ta có Phật, chỉ riêng ta có Pháp, chỉ riêng ta có Tăng chúng’. Do đó nhà vua luôn luôn hầu cận bên đức Phật và không dành cơ hội cho kẻ khác.
 
 Ba hoàng đệ của đức Thế Tôn ấy do bà mẹ khác sinh ra, bèn suy nghĩ: ‘Quả thật chư Phật ra đời vì lợi ích của quần sinh khắp thế gian này, chứ không phải vì riêng một ai. Nay phụ vương ta không dành cơ hội cho người khác. Làm thế nào ta có thể phụng sự đức Thế Tôn và Tăng chúng? Nào chúng ta hãy thi hành một chiến thuật’.
 
@@ -277,7 +277,7 @@ Rạng ngày, nhà vua hoảng sợ trình đức Thế Tôn về chuyện đã 
 
 Ðức Thế Tôn đáp:
 
-– Thưa Ðại vương, xin đừng sợ, không có gì bất thường xảy ra với Ðại vương đâu, mà thịnh vượng sẽ đến với Ðại vương thôi. Giờ đây, quả thật là quyến thuộc của Ðại vương đã tái sanh vào loài ngạ quỷ. Trong suốt một kiếp, chúng đã lang thang khắp nơi và chỉ mong ước điều này: ‘Nhà vua sẽ làm lễ cúng dường đức Phật và hồi hướng công đức ấy cho chúng ta’. Hôm qua, khi Ðại vương dâng lễ, Ðại vương đã không hồi hướng công đức. Do đó, chúng mất hết hy vọng và thốt tiếng kêu la.
+– Thưa Đại vương, xin đừng sợ, không có gì bất thường xảy ra với Đại vương đâu, mà thịnh vượng sẽ đến với Đại vương thôi. Giờ đây, quả thật là quyến thuộc của Đại vương đã tái sanh vào loài ngạ quỷ. Trong suốt một kiếp, chúng đã lang thang khắp nơi và chỉ mong ước điều này: ‘Nhà vua sẽ làm lễ cúng dường đức Phật và hồi hướng công đức ấy cho chúng ta’. Hôm qua, khi Đại vương dâng lễ, Đại vương đã không hồi hướng công đức. Do đó, chúng mất hết hy vọng và thốt tiếng kêu la.
 
 Nhà vua hỏi:
 
@@ -285,7 +285,7 @@ Nhà vua hỏi:
 
 Ðức Phật đáp:
 
-– Thưa Ðại vương, quả thật chúng có thể nhận.
+– Thưa Đại vương, quả thật chúng có thể nhận.
 
 Nhà vua nói:
 
@@ -895,7 +895,7 @@ Bậc Ðạo Sư kể chuyện này trong lúc đang trú tại Jetavana (Kỳ V
 
 Thuở ấy tại Sàvatthi (Xá-vệ) tương truyền con trai một vị đệ tử tại gia từ trần. Người cha đắm mình vào nỗi sầu khổ khóc than, không bước ra ngoài; vị ấy không thể làm gì được nên chỉ ở trong nhà.
 
-Lúc ấy, Bậc Ðạo Sư vừa xuất định Ðại bi từ sáng sớm đang quán sát cõi trần với Phật nhãn, sau khi thấy người đệ tử tại gia kia, Ngài cầm y bát và đến đứng ngay tại cửa nhà vị ấy.
+Lúc ấy, Bậc Ðạo Sư vừa xuất định Đại bi từ sáng sớm đang quán sát cõi trần với Phật nhãn, sau khi thấy người đệ tử tại gia kia, Ngài cầm y bát và đến đứng ngay tại cửa nhà vị ấy.
 
 Vị đệ tử ấy vội vã đi ra tiếp đón Ngài, đỡ lấy bình bát và mời Ngài vào trong. Ðức Thế Tôn nói với vị ấy:
 

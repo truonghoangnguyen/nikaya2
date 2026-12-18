@@ -27,7 +27,7 @@ Thứ đến là ẩn dật,\
 Thứ hai được trình bày,\
 Phá tan màn hắc ám,\
 Ðã đến bờ bên kia,\
-Bậc Ðại sĩ đạt được,\
+Bậc Đại sĩ đạt được,\
 Quyền lực không lậu hoặc,\
 Ðạt thân mạng tối hậu\
 Trong ái diệt, giải thoát.\

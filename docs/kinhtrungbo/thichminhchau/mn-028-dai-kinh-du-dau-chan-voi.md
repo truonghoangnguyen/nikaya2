@@ -4,7 +4,7 @@ tags:
  - năm tập hợp bị bám giữ (ngũ thủ uẩn)
 ---
 
-# MN 28. ÐẠI KINH DỤ DẤU CHÂN VOI
+# MN 28. ĐẠI KINH DỤ DẤU CHÂN VOI
 ***(Mahàhatthipadopama Sutta)***
 
 Như vầy tôi nghe.

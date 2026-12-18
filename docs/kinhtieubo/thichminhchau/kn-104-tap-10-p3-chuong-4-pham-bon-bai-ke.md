@@ -76,7 +76,7 @@ Ngày xưa, khi vua Kàlinga đang trị vì tại thành phố Dantapura trong
 
 Các đại thần nói:
 
-– Tâu Ðại vương có một cách cho ngài: Ngài có bốn cô con gái đẹp tuyệt trần, ngài hãy bảo họ trang sức ngọc ngà và bảo họ ngồi trong một chiếc xe đóng kín rồi cho một đạo quan hộ tống đi từng làng, từng thành phố, từng kinh đô. Nếu có vị vua nào muốn đưa họ vào hậu cung thì chúng ta sẽ đánh nhau với ông ta.
+– Tâu Đại vương có một cách cho ngài: Ngài có bốn cô con gái đẹp tuyệt trần, ngài hãy bảo họ trang sức ngọc ngà và bảo họ ngồi trong một chiếc xe đóng kín rồi cho một đạo quan hộ tống đi từng làng, từng thành phố, từng kinh đô. Nếu có vị vua nào muốn đưa họ vào hậu cung thì chúng ta sẽ đánh nhau với ông ta.
 
 Vua nghe theo ý kiến ấy. Nhưng đoàn người đi đến xứ nào, vua xứ ấy cũng sợ họ vào thành phố, liền gởi tặng vật và xin họ đóng quân ở bên ngoài tường thành. Cứ thế, họ đi ngang dọc khắp nước Ấn Ðộ cho đến khi tới thành Potali trong xứ Assaka. Nhưng vua Assaka cũng đóng chặt cửa thành và chỉ gửi cho họ một tặng vật.
 
@@ -91,7 +91,7 @@ Sư tử của vua A-ru-na đó.*
 
 Nandisena nói như thế để sai mở cổng thành, rồi đưa các cô gái đến ra mắt vua Assaka. Ông nói với vua:
 
-– Ðại vương chớ sợ. Nếu phải chiến đấu, thần xin lo liệu. Hãy cho các công chúa xinh đẹp này làm chánh hậu.
+– Đại vương chớ sợ. Nếu phải chiến đấu, thần xin lo liệu. Hãy cho các công chúa xinh đẹp này làm chánh hậu.
 
 Thế rồi ông xức nước thánh cho họ để tôn họ lên ngôi hoàng hậu. Ông cho các người hầu ra về, dặn họ bảo với vua Kàlinga rằng các con gái của ông đã được làm chánh hậu. Khi người hầu về kể lại, vua Kàlinga bảo:
 
@@ -109,7 +109,7 @@ Bấy giờ Bồ-tát đang theo đời tu khổ hạnh và sống ẩn dật t
 
 Bồ-tát trả lời:
 
-– Thưa Ðại vương bên này sẽ thắng bên kia sẽ thua? Tôi không thể nói cho ngài biết gì hơn nữa. Nhưng Thiên chủ Ðế Thích, vua của cõi trời, sẽ đến đây. Tôi sẽ hỏi Thiên chủ và sẽ cho ngài biết nếu ngày mai ngài trở lại đây.
+– Thưa Đại vương bên này sẽ thắng bên kia sẽ thua? Tôi không thể nói cho ngài biết gì hơn nữa. Nhưng Thiên chủ Ðế Thích, vua của cõi trời, sẽ đến đây. Tôi sẽ hỏi Thiên chủ và sẽ cho ngài biết nếu ngày mai ngài trở lại đây.
 
 Khi Ðế Thích đến tham bái Bồ-tát, ngài nêu câu hỏi kia Ðế Thích trả lời:
 
@@ -121,7 +121,7 @@ Hôm sau, vua Kàlinga đến và lặp lại câu hỏi ấy. Bồ-tát đưa
 
 Nandisena trả lời:
 
-– Thưa Ðại vương, ai biết được điều ấy? Xin ngài chớ lo lắng về người nào sẽ thắng người nào sẽ thua.
+– Thưa Đại vương, ai biết được điều ấy? Xin ngài chớ lo lắng về người nào sẽ thắng người nào sẽ thua.
 
 Ông trấn an vua xong, liền đến gặp Bồ-tát, kính cẩn ngồi xuống một bên và hỏi:
 
@@ -153,7 +153,7 @@ Tất cả đều thề sẽ làm như thế. Khi chiến trận sắp bắt �
 
 Rồi cả hai vua leo lên lưng ngựa xáp vào định đánh nhau. Còn hai vị thần bảo hộ của họ thì đánh nhau phía trước họ. Thần của Kàlinga hiện hình là một con voi đực toàn trắng, còn thần của vua kia là một con voi đực toàn đen, cả hai cũng xáp gần nhau và đang đánh nhau. Nhưng chỉ riêng hai vua trông thấy hai con voi ấy, ngoài ra chẳng ai trông thấy được chúng. Bấy giờ Nandisen hỏi vua Assaka:
 
-– Tâu Ðại vương, Ðại vương có trông thấy hai vị thần bảo hộ không?
+– Tâu Đại vương, Đại vương có trông thấy hai vị thần bảo hộ không?
 
 – Có, ta có trông thấy họ, vua đáp.
 
@@ -161,7 +161,7 @@ Rồi cả hai vua leo lên lưng ngựa xáp vào định đánh nhau. Còn ha
 
 Thần bảo hộ của Kàlinga hiện hình là một con voi đực trắng, còn thần của chúng ta hiện hình một con voi đen và có vẻ đang nguy khốn.
 
-– Xin Ðại vương đừng sợ, chúng ta sẽ thắng và vua Kàlinga sẽ thua. Ngài chỉ cần xuống khỏi con ngựa Sindh khôn lanh của ngài và cầm lấy cây thương này, rồi dùng tay trái đấm một cú vào sườn nó. Thế rồi ngài cùng với một ngàn người này xông ào lên. Ngài sẽ dùng cây thương đâm vào thần bảo hộ của vua Kàlinga cho ngã xuống. Trong lúc ấy, chúng tôi với một ngàn cây thương sẽ đâm vào thần ấy. Thế là thần bảo hộ của Kàlinga sẽ chết, Kàlinga sẽ thua và chúng ta sẽ thắng.
+– Xin Đại vương đừng sợ, chúng ta sẽ thắng và vua Kàlinga sẽ thua. Ngài chỉ cần xuống khỏi con ngựa Sindh khôn lanh của ngài và cầm lấy cây thương này, rồi dùng tay trái đấm một cú vào sườn nó. Thế rồi ngài cùng với một ngàn người này xông ào lên. Ngài sẽ dùng cây thương đâm vào thần bảo hộ của vua Kàlinga cho ngã xuống. Trong lúc ấy, chúng tôi với một ngàn cây thương sẽ đâm vào thần ấy. Thế là thần bảo hộ của Kàlinga sẽ chết, Kàlinga sẽ thua và chúng ta sẽ thắng.
 
 – Ðược rồi! Vua trả lời
 
@@ -246,17 +246,17 @@ Khi bà vợ làm theo lời ông xong, ông dâng vua đồ ăn ngon nhất m�
 
 Người chủ lại làm đủ mọi việc để chuẩn bị cho vua và con ngựa của ngài. Sau khi dùng bữa xong và sắp từ giã, vua nói:
 
-– Người ta gọi tôi là Ðại kỵ sĩ. Nhà tôi ở tại trung tâm thành phố. Nếu khi nào bạn có công việc gì đến đó, hãy đứng ở cái cửa bên tay phải và hỏi người gác cổng Ðại kỵ sĩ ở chỗ nào, rồi hãy cùng người ấy đến nhà tôi.
+– Người ta gọi tôi là Đại kỵ sĩ. Nhà tôi ở tại trung tâm thành phố. Nếu khi nào bạn có công việc gì đến đó, hãy đứng ở cái cửa bên tay phải và hỏi người gác cổng Đại kỵ sĩ ở chỗ nào, rồi hãy cùng người ấy đến nhà tôi.
 
 Nói xong vua lên đường.
 
 Bấy giờ đạo quân kia không thấy vua ở đâu, vẫn đóng trại ở bên ngoài thành. Nhưng khi thấyđược vua, họ đến đón tiếp ngài rồi hộ tống ngài về. Khi vào thành, vua đứng ở lối vào cổng, gọi người gác cổng và ra lệnh cho mọi người lui ra. Ngài bảo:
 
-– Này bạn, có một người kia sống tại một làng ở biên địa sắp đến đây để mong được gặp ta. Người ấy sẽ hỏi nhà của Ðại kỵ sĩ ở đâu. Hãy dắt tay người ấy và dẫn đến ra mắt ta. Làm xong việc bạn sẽ có một ngàn đồng.
+– Này bạn, có một người kia sống tại một làng ở biên địa sắp đến đây để mong được gặp ta. Người ấy sẽ hỏi nhà của Đại kỵ sĩ ở đâu. Hãy dắt tay người ấy và dẫn đến ra mắt ta. Làm xong việc bạn sẽ có một ngàn đồng.
 
 Nhưng rồi người kia mãi không đến. Vua tăng thuế ở ngôi làng mà ông sống. Thuế đã lên cao, vẫn không thấy ông ta đến. Vì thế, vua lại tăng thuế lần thứ hai, rồi lần thứ ba, ông ta vẫn không đến. Bấy giờ dân làng ấy họp nhau lại và nói với ông ta:
 
-– Thưa ông, từ khi kỵ sĩ kia đến với ông, chúng ta bị sưu thuế đè nặng đến nỗi chúng ta không cất đầu lên được. Ông hãy đến gặp Ðại kỵ sĩ để nhờ ông ta làm đỡ bớt gánh nặng cho chúng ta.
+– Thưa ông, từ khi kỵ sĩ kia đến với ông, chúng ta bị sưu thuế đè nặng đến nỗi chúng ta không cất đầu lên được. Ông hãy đến gặp Đại kỵ sĩ để nhờ ông ta làm đỡ bớt gánh nặng cho chúng ta.
 
 – Ðược rồi, tôi sẽ đi – ông ta đáp – nhưng tôi không thể đi với tay không đâu đấy! Bạn tôi có hai đứa con trai, vậy các người hãy chuẩn bị đồ trang sức, quần áo cho vợ con bạn tôi và cho cả chính anh ta nữa.
 
@@ -264,7 +264,7 @@ Nhưng rồi người kia mãi không đến. Vua tăng thuế ở ngôi làng 
 
 Rồi họ chuẩn bị đầy đủ mọi thứ để làm quà tặng.
 
-Người chủ nhà kia mang cả quà tặng ấy cùng với một cái bánh rán tại nhà ông. Khi ông đến cửa bên tay phải, ông hỏi người gác cổng xem nhà của Ðại kỵ sĩ ở đâu. Người gác cổng đáp:
+Người chủ nhà kia mang cả quà tặng ấy cùng với một cái bánh rán tại nhà ông. Khi ông đến cửa bên tay phải, ông hỏi người gác cổng xem nhà của Đại kỵ sĩ ở đâu. Người gác cổng đáp:
 
 – Hãy lại đây tôi sẽ chỉ cho.
 
@@ -304,7 +304,7 @@ Thế rồi vua cho mời vợ ông ta và gia đình đến, xây cho họ m�
 
 Thái tử chấp thuận ngay và tâu lại hết các lời trên cùng vua và nói:
 
-– Tâu Ðại vương, ngài chớ làm như thế.
+– Tâu Đại vương, ngài chớ làm như thế.
 
 – Con ơi, – vua bảo – Con có biết sau khi bại trận, ta đã trú ở đâu không?
 
@@ -347,7 +347,7 @@ Khi kể xong Pháp thoại này, bậc Ðạo Sư nhận Tiền thân:
 
 ### 303. Chuyện Vị Thánh Vương (Tiền Thân Ekaràja) {#303}
 
-***Xưa Ðại vương sống trong vương quốc …,***
+***Xưa Đại vương sống trong vương quốc …,***
 
 *Chuyện này do bậc Ðạo Sư kể khi Ngài trú tại Kỳ Viên về một cận thần của vua sứ Kosala.*
 
@@ -375,7 +375,7 @@ Vua liền phán:
 
 Quân hầu đến đó và thấy vua ấy đang ngồi tréo chân trên không, liền trở về kể lại cho vua Dabbasena. Thế là vua này vội vã chạy đến cúi mình xin lỗi vị vua kia và đọc bài kệ đầu:
 
-*Xưa Ðại vương sống trong vương quốc\
+*Xưa Đại vương sống trong vương quốc\
 Hưởng bao nhiêu hạnh phúc, ai bằng!\
 Mặt ngài sao quá khinh an\
 Giữa cơn địa ngục nhọc nhằn đớn đau?*
@@ -576,13 +576,13 @@ Bậc Ðạo Sư nhận diện Tiền thân:
 
 *Nhưng bậc Ðạo Sư đã biết hết và quyết định sẽ giảng hòa giữa hai người. Vì thế tờ mờ sáng, Ngài đã mặc áo trong khoác áo ngoài rồi cầm bình bát, dẫn theo năm trăm Tỷ-kheo vào Xá-vệ và đến cổng cung điện. Vua đỡ lấy bình bát của Ngài, đưa Ngài vào nội điện và mời Ngài ngồi vào chỗđược dọn sẵn cho Ngài. Vua rưới nước cúng dường trên tay trái Ngài và các Tỷ-kheo ở sau Ngài, rồi đem cơm bánh ra mời. Nhưng bậc Ðạo Sư lấy tay che bình bát của Ngài lại và nói:*
 
-*– Thưa Ðại vương, hoàng hậu đâu rồi?*
+*– Thưa Đại vương, hoàng hậu đâu rồi?*
 
 *Vua đáp:*
 
 *– Bạch Thế Tôn, Ngài hỏi bà ấy làm gì? Bà ấy còn biết phải trái gì đâu! Bà đang say sưa vì danh dự mà bà được hưởng.*
 
-*– Tâu Ðại vương – bậc Ðạo Sư nói – Trước kia chính ngài ban vinh dự cho người phụ nữ ấy; bây giờ ngài lại lấy hết đi và không chịu xóa bỏ lỗi lầm mà bà đã phạm đối với ngài thì ngài đã sai rồi.*
+*– Tâu Đại vương – bậc Ðạo Sư nói – Trước kia chính ngài ban vinh dự cho người phụ nữ ấy; bây giờ ngài lại lấy hết đi và không chịu xóa bỏ lỗi lầm mà bà đã phạm đối với ngài thì ngài đã sai rồi.*
 
 *Nghe bậc Ðạo Sư dạy như thế, vua cho mời hoàng hậu đến. Bà đến hầu cận bậc Ðạo Sư. Ngài dạy:*
 
@@ -816,7 +816,7 @@ Lúc ấy, vua đang nghe vị giáo sư của ngài giảng kinh. Khi hai ngư
 
 Thế rồi chàng đu vào một cành cây đang treo lơ lửng, buông người xuống khỏi cây, đứng trước vua và giáo sĩ và nói:
 
-– Tâu Ðại vương, tôi là một kẻ đọa đày, ngài là kẻ cuồng si thô tục và giáo sĩ này là một người chết.
+– Tâu Đại vương, tôi là một kẻ đọa đày, ngài là kẻ cuồng si thô tục và giáo sĩ này là một người chết.
 
 Vua hỏi chàng bảo như thế nghĩa là gì, chàng liền đọc bài kệ đầu:
 
@@ -846,7 +846,7 @@ Chúng đưa tới cõi khổ hình đau thương.*
 
 Vua rất hài lòng về việc trình bày giới luật của chàng, hỏi chàng thuộc giai cấp nào. Chàng thưa:
 
-– Tâu Ðại vương, tôi là hạng tiện dân.
+– Tâu Đại vương, tôi là hạng tiện dân.
 
 Vua bảo:
 

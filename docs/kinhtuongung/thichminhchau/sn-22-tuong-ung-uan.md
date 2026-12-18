@@ -5,7 +5,7 @@
 <!--pg-->
 ## I. Phẩm Nakulapità
 
-### I. Nakulapità (Tạp, 5.5 Trưởng Giả, Ðại 2,33a) (Tăng 13.4, Ðại 2,573a) (S.iii,1)
+### I. Nakulapità (Tạp, 5.5 Trưởng Giả, Đại 2,33a) (Tăng 13.4, Đại 2,573a) (S.iii,1)
 
 Như vầy tôi nghe.
 
@@ -132,7 +132,7 @@ khổ, ưu, não.
 25\. Tôn giả Sàriputta thuyết như vậy, gia chủ Nakulapità hoan hỷ, tín thọ lời Tôn giả Sàriputta thuyết.
 
 <!--pg-->
-### II. Devadaha (Tạp 5.6, Tây, Ðại 2,33b) (Tăng 41.4, Ðại 2,745b) (S.iii,5)
+### II. Devadaha (Tạp 5.6, Tây, Đại 2,33b) (Tăng 41.4, Đại 2,745b) (S.iii,5)
 
 1\. Như vầy tôi nghe.
 
@@ -243,7 +243,7 @@ thán.
 18\. Tôn giả Sàriputta thuyết như vậy. Các Tỷ-kheo ấy hoan hỷ, tín thọ lời Tôn giả Sàriputta nói.
 
 <!--pg-->
-### III. Hàliddikàni (Tạp, 20.15, Kha-lê, Ðại 2,144a) (S.iii,9)
+### III. Hàliddikàni (Tạp, 20.15, Kha-lê, Đại 2,144a) (S.iii,9)
 
 1\. Như vầy tôi nghe.
 
@@ -363,7 +363,7 @@ _Bất cứ với một ai"._
 Với lời nói vắn tắt này của Thế Tôn, này Gia chủ, ý nghĩa cần phải hiểu một cách rộng rãi như vậy.
 
 <!--pg-->
-### IV. Hàliddikàni (Tạp 20.16 Kha-lê, Ðại 2,144c) (S.iii,12)
+### IV. Hàliddikàni (Tạp 20.16 Kha-lê, Đại 2,144c) (S.iii,12)
 
 1\. Như vầy tôi nghe.
 
@@ -399,7 +399,7 @@ hoàn toàn; như vậy gọi là tâm khéo giải thoát.
 toàn đạt được mục đích, là bậc tối thượng giữa loài Trời và loài Người".
 
 <!--pg-->
-### V. Thiền Ðịnh (Tạp 3.7-8 Thọ, Ðại 2,17a) (Tạp 3.1. Sanh Diệt, Ðại 2,15b) (Tạp 3.2 Bất Thừa, Ðại
+### V. Thiền Ðịnh (Tạp 3.7-8 Thọ, Đại 2,17a) (Tạp 3.1. Sanh Diệt, Đại 2,15b) (Tạp 3.2 Bất Thừa, Đại
 2,15b) (S.iii,13)
 
 1\. Một thời Thế Tôn trú tại Sàvatthi...
@@ -459,7 +459,7 @@ uẩn này.
 đoạn diệt, đây là thức đoạn diệt.
 
 <!--pg-->
-### VI. Tỉnh Mặc (Tạp, 3.7-8, Thọ, Ðại 2,17a) (S.iii,15)
+### VI. Tỉnh Mặc (Tạp, 3.7-8, Thọ, Đại 2,17a) (S.iii,15)
 
 1\. Nhân duyên tại Sàvatthi...
 
@@ -471,7 +471,7 @@ và đoạn diệt; các hành tập khởi và đoạn diệt; thức tập kh�
 18 ).
 
 <!--pg-->
-### VII. Chấp Thủ Và Ưu Não (Tạp 2.11 Thủ Trước, Ðại 2,10c) (S.iii,15)
+### VII. Chấp Thủ Và Ưu Não (Tạp 2.11 Thủ Trước, Đại 2,10c) (S.iii,15)
 
 1\. Nhân duyên ở Sàvatthi...
 
@@ -543,7 +543,7 @@ có khủng bố, không có chướng ngại, không có khát vọng khởi l�
 16\. Như vậy, này các Tỷ-kheo, là sự không chấp thủ, không ưu não.
 
 <!--pg-->
-### VIII. Chấp Thủ Và Ưu Não (Tạp 2.12, Hị Trước, Ðại 2,11a) (S.iii,18)
+### VIII. Chấp Thủ Và Ưu Não (Tạp 2.12, Hị Trước, Đại 2,11a) (S.iii,18)
 
 1\. Nhân duyên ở Sàvatthi...
 
@@ -588,7 +588,7 @@ là tôi, đây không phải là tự ngã của tôi". Sắc ấy của vị n
 16\. Như vậy, này các Tỷ-kheo, là không chấp thủ, không ưu não.
 
 <!--pg-->
-### IX. Ba Thời Là Vô Thường (Tạp 1.8 Quá Khứ, Ðại 2,1c. Tạp 3.29-30 Lược Thuyết, Ðại 2,20a)
+### IX. Ba Thời Là Vô Thường (Tạp 1.8 Quá Khứ, Đại 2,1c. Tạp 3.29-30 Lược Thuyết, Đại 2,20a)
 (S.iii,19)
 
 1\. Nhân duyên ở Sàvatthi...
@@ -650,7 +650,7 @@ yếm ly, ly tham, đoạn diệt.
 <!--pg-->
 ## II. Phẩm Vô Thường
 
-### I. Vô Thường (Tạp 1.1 Vô thường, Ðại 2,1a) (S.iii,21)
+### I. Vô Thường (Tạp 1.1 Vô thường, Đại 2,1a) (S.iii,21)
 
 1\. Như vầy tôi nghe.
 
@@ -689,7 +689,7 @@ giải thoát. Trong sự giải thoát, trí khởi lên: "Ta được giải t
 thành, những việc nên làm đã làm, không còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### IV. Cái Gì Vô Thường (Tạp 1.9, Vô Thường, Ðại 2,2a) (S.iii,22)
+### IV. Cái Gì Vô Thường (Tạp 1.9, Vô Thường, Đại 2,2a) (S.iii,22)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -713,7 +713,7 @@ không phải tự ngã của tôi".
 thái này nữa".
 
 <!--pg-->
-### V. Cái Gì Khổ (Tạp 1.10 Vô Thường. Ðại 2,2a) (S.iii,22)
+### V. Cái Gì Khổ (Tạp 1.10 Vô Thường. Đại 2,2a) (S.iii,22)
 
 1-2. Nhân duyên tại Sàvatthi...
 
@@ -749,7 +749,7 @@ không phải của tôi; cái này không phải là tôi; cái này không ph�
 thái này nữa".
 
 <!--pg-->
-### VII. Có Nhân Là Vô Thường (Tạp 1.11 Nhân. Ðại 2,2a) (S.iii,23)
+### VII. Có Nhân Là Vô Thường (Tạp 1.11 Nhân. Đại 2,2a) (S.iii,23)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -771,7 +771,7 @@ vô thường. Thức đã được cái vô thường làm cho sanh khởi, nà
 trạng thái này nữa".
 
 <!--pg-->
-### VIII. Có Nhân Là Khổ (Tạp 1.12 Nhân. Ðại 2,2b) (S.iii,23)
+### VIII. Có Nhân Là Khổ (Tạp 1.12 Nhân. Đại 2,2b) (S.iii,23)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -834,7 +834,7 @@ diệt, chịu sự ly tham, chịu sự đoạn diệt. Sự đoạn diệt c�
 <!--pg-->
 ## III. Phẩm Gánh Nặng
 
-### I. Gánh Nặng (Tạp, 2.3, Trọng Ðởm. Ðại 2,19a) (Tăng 25.4, Ðại 2,631c) (S.iii,25)
+### I. Gánh Nặng (Tạp, 2.3, Trọng Ðởm. Đại 2,19a) (Tăng 25.4, Đại 2,631c) (S.iii,25)
 
 1-2. Ở Sàvatthi...
 
@@ -871,7 +871,7 @@ _Không còn đói và khát,_\
 _Ðược giải thoát tịnh lạc!_
 
 <!--pg-->
-### II. Liễu Tri (Parinna) (Tạp 3.22 Trì Pháp. Ðại 2,19a)
+### II. Liễu Tri (Parinna) (Tạp 3.22 Trì Pháp. Đại 2,19a)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -886,7 +886,7 @@ pháp cần phải liễu tri. Những pháp này, này các Tỷ-kheo, là nh�
 tận si, này các Tỷ-kheo, được gọi là liễu tri.
 
 <!--pg-->
-### III. Thắng Tri (Tạp 1.3, Vô Tri. Ðại 2,1a) (S.iii,27)
+### III. Thắng Tri (Tạp 1.3, Vô Tri. Đại 2,1a) (S.iii,27)
 
 1-2. Nhân duyên tại Sàvatthi...
 
@@ -907,7 +907,7 @@ thể đoạn tận khổ.
 12\. Này các Tỷ-kheo, do thắng tri thức, liễu tri, ly tham, từ bỏ, nên có thể đoạn tận khổ.
 
 <!--pg-->
-### IV. Dục Tham (Tạp 3.27 Tham, Ðại 2,19c) (S.iii,27)
+### IV. Dục Tham (Tạp 3.27 Tham, Đại 2,19c) (S.iii,27)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -926,7 +926,7 @@ gốc rễ, làm cho như thân cây ta-la, làm cho không thể tái sanh, kh�
 gốc rễ, làm cho như thân cây ta-la, làm cho không thể tái sanh, không thể sanh khởi trong tương lai.
 
 <!--pg-->
-### V. Vị Ngọt (Tạp 1.14, Vị, Ðại 2,2c) (S.iii,27)
+### V. Vị Ngọt (Tạp 1.14, Vị, Đại 2,2c) (S.iii,27)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1006,7 +1006,7 @@ ngọt, nguy hiểm là sự nguy hiểm, xuất ly là xuất ly, thời này c
 không còn tái sanh nữa".
 
 <!--pg-->
-### VII. Vị Ngọt (Tạp 1.13 Vị, Ðại 2,2bb) (S.iii,29)
+### VII. Vị Ngọt (Tạp 1.13 Vị, Đại 2,2bb) (S.iii,29)
 
 1-2. Nhân duyên tại Sàvatthi...
 
@@ -1050,7 +1050,7 @@ giới chư Thiên, Ma, Phạm thiên, với quần chúng Sa-môn, Bà-la-môn,
 thể sống xuất ly, thoát sự liên hệ, giải thoát, với tâm tự tại.
 
 <!--pg-->
-### VIII. Hoan Hỷ (Tạp 1.7, Ư Sắc Hỷ Lạc, Ðại 2,1c)(Tạp 1.5, Ðại 2,1b) (S.iii,31)
+### VIII. Hoan Hỷ (Tạp 1.7, Ư Sắc Hỷ Lạc, Đại 2,1c)(Tạp 1.5, Đại 2,1b) (S.iii,31)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1080,7 +1080,7 @@ nói, người ấy giải thoát khỏi khổ.
 Ta nói, người ấy giải thoát khỏi khổ.
 
 <!--pg-->
-### IX. Sanh Khởi (Tạp 3.28 Sanh, Ðại 2,20a) (S.iii,31)
+### IX. Sanh Khởi (Tạp 3.28 Sanh, Đại 2,20a) (S.iii,31)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1115,7 +1115,7 @@ khổ; các hành là đau khổ; thức là đau khổ. Ðây, này các Tỷ-k
 với hỷ và tham, tìm cầu hỷ lạc chỗ này, chỗ kia; tức là dục ái, hữu ái, phi hữu ái.
 
 <!--pg-->
-### XI. Hoại Pháp (Tạp 2,19, Hoại Pháp, Ðại 2,12b) (S.iii,32)
+### XI. Hoại Pháp (Tạp 2,19, Hoại Pháp, Đại 2,12b) (S.iii,32)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1136,7 +1136,7 @@ với hỷ và tham, tìm cầu hỷ lạc chỗ này, chỗ kia; tức là dụ
 <!--pg-->
 ## IV. Phẩm Không Phải Của Các Ông
 
-### I. Không Phải Của Các Ông (Tạp 10.14 Kỳ Lâm, Ðại 2,10b) (S.iii,33)
+### I. Không Phải Của Các Ông (Tạp 10.14 Kỳ Lâm, Đại 2,10b) (S.iii,33)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1424,7 +1424,7 @@ vị ấy giải thoát khỏi đau khổ.
 <!--pg-->
 ## V. Phẩm Tự Mình Làm Hòn Ðảo.
 
-### I. Tự Mình Làm Hòn Ðảo (Ðại 2,8a) (S.iii,42)
+### I. Tự Mình Làm Hòn Ðảo (Đại 2,8a) (S.iii,42)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1476,7 +1476,7 @@ nay là vô thường, khổ, chịu sự biến hoại. Do thấy như thật v
 sống an lạc. Do sống an lạc, vị Tỷ-kheo được gọi là vị đã lắng dịu mọi tướng phần, nhứt hướng Niếtbàn..
 
 <!--pg-->
-### II. Con Ðường (Ðại 2,8a) (S.iii,44)
+### II. Con Ðường (Đại 2,8a) (S.iii,44)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1514,7 +1514,7 @@ trong tự ngã, hay không quán tự ngã ở trong thức.
 đoạn diệt có nghĩa là: Sự quán sát đưa đến sự khổ đoạn diệt.
 
 <!--pg-->
-### III. Vô Thường (Tạp 3,35, Thanh Tịnh, Ðại 2,21c) (S.iii,44)
+### III. Vô Thường (Tạp 3,35, Thanh Tịnh, Đại 2,21c) (S.iii,44)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1537,7 +1537,7 @@ vị ấy không ưu não. Do không ưu não, vị ấy tự mình tịch tịn
 thành, những việc nên làm đã làm, không còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### IV. Vô Thường (Tạp 3,36, Chánh Quán Sát, Ðại 2,21c) (S.iii,45)
+### IV. Vô Thường (Tạp 3,36, Chánh Quán Sát, Đại 2,21c) (S.iii,45)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1561,7 +1561,7 @@ một cách viên mãn. Vị ấy biết: "Sanh đã tận, Phạm hạnh đã t
 còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### V. Quán Kiến (Tạp 2,13, Giác, Ðại 2,11b) (S.iii,46)
+### V. Quán Kiến (Tạp 2,13, Giác, Đại 2,11b) (S.iii,46)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1593,7 +1593,7 @@ tưởng"... "Tôi sẽ hiện hữu với vô tưởng", không đi đến ch�
 tưởng".
 
 <!--pg-->
-### VI. Các Uẩn (Tạp 2,23 Ấm, Ðại 2,13b) (S.iii,47)
+### VI. Các Uẩn (Tạp 2,23 Ấm, Đại 2,13b) (S.iii,47)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1624,7 +1624,7 @@ thắng, xa hay gần, có lậu hoặc, được chấp thủ; đây gọi là 
 17\. Này các Tỷ-kheo, đây được gọi là năm thủ uẩn.
 
 <!--pg-->
-### VII. Sona (Tạp 1,20, Thu-lữ-na, Ðại 2,6a) (S.iii,48)
+### VII. Sona (Tạp 1,20, Thu-lữ-na, Đại 2,6a) (S.iii,48)
 
 1\. Như vầy tôi nghe.
 
@@ -1707,7 +1707,7 @@ giải thoát. Trong sự giải thoát, khởi lên chánh trí: "Ta đã giả
 hạnh đã thành, những việc nên làm đã làm, không còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### VIII. Sona (Tạp 1,31, Thu-lữ-na, Ðại 2,6c) (S.iii,50)
+### VIII. Sona (Tạp 1,31, Thu-lữ-na, Đại 2,6c) (S.iii,50)
 
 1\. Như vầy tôi nghe.
 
@@ -1771,7 +1771,7 @@ tận, tâm được giải thoát, vị ấy được gọi là đã được k
 <!--pg-->
 ## I. Phẩm Tham Luyến
 
-### I. Tham Luyến (Tạp 2, Ðại 2,9a) (S.iii,53)
+### I. Tham Luyến (Tạp 2, Đại 2,9a) (S.iii,53)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1799,7 +1799,7 @@ tự mình cảm thấy tịch tịnh hoàn toàn. Vị ấy biết: "Sanh đã 
 đã làm, không còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### II. Chủng Tử (Tạp 2, Ðại 2,8c) (S.iii,54)
+### II. Chủng Tử (Tạp 2, Đại 2,8c) (S.iii,54)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -1845,7 +1845,7 @@ nên tự mình cảm thấy tịch tịnh hoàn toàn. Vị ấy biết: "Sanh 
 làm đã làm, không còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### III. Lời Cảm Hứng (Tạp 2, Ðại 2,16c) (S.iii,55)
+### III. Lời Cảm Hứng (Tạp 2, Đại 2,16c) (S.iii,55)
 
 1\. Nhân duyên ở Sàvatthi...
 
@@ -1969,7 +1969,7 @@ nên tự mình cảm thấy tịch tịnh hoàn toàn. Vị ấy biết: "Sanh 
 làm đã làm, không còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### IV. Thủ Chuyển (Tạp 2, Ðại 2,9b) (S.iii,58)
+### IV. Thủ Chuyển (Tạp 2, Đại 2,9b) (S.iii,58)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -2056,7 +2056,7 @@ thoát. Những ai khéo giải thoát, họ được vẹn toàn. Những ai đ
 luân chuyển của họ.
 
 <!--pg-->
-### V. Bảy Xứ (Sattatthàna) (Tạp 2, Ðại 2,10a; 498c; 875b) (Tăng 35, Ðại 2,754b) (S.iii,61)
+### V. Bảy Xứ (Sattatthàna) (Tạp 2, Đại 2,10a; 498c; 875b) (Tăng 35, Đại 2,754b) (S.iii,61)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -2204,7 +2204,7 @@ Tỷ-kheo, các vị đệ tử là những vị sống theo đạo, tiếp tụ
 Ðẳng Giác và bậc Tỷ-kheo được giải thoát nhờ trí tuệ.
 
 <!--pg-->
-### VII. Năm Vị (Vô ngã tưởng) (Ðại 2,7c) (Luật tạng, Ðại phẩm q.1, từ trang 3) (S.iii,66)
+### VII. Năm Vị (Vô ngã tưởng) (Đại 2,7c) (Luật tạng, Đại phẩm q.1, từ trang 3) (S.iii,66)
 
 1\. Một thời Thế Tôn ở Bàrànasi (Ba-la-nại), tại Isìpatana (Chư Tiên đọa xứ), vườn Lộc Uyển.
 
@@ -2293,11 +2293,11 @@ hạnh đã thành, những việc nên làm đã làm, không còn trở lui tr
 này được nói lên, tâm của nhóm năm vị Tỷ-kheo được giải thoát khỏi các lậu hoặc, không có chấp thủ.
 
 <!--pg-->
-### VIII. Mahàli (Tạp 3,32, Phú-Lâu-Na, Ðại 2,20b)(Siii,68)
+### VIII. Mahàli (Tạp 3,32, Phú-Lâu-Na, Đại 2,20b)(Siii,68)
 
 1\. Như vầy tôi nghe.
 
-Một thời Thế Tôn trú ở Vesàli, trong rừng Ðại Lâm, tại Trùng Các đại giảng đường.
+Một thời Thế Tôn trú ở Vesàli, trong rừng Đại Lâm, tại Trùng Các đại giảng đường.
 
 2\. Rồi Mahàli, người Licchavi, đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn, rồi ngồi xuống một bên.
 Ngồi xuống một bên, Mahàli, người Licchavi, bạch Thế Tôn:
@@ -2436,7 +2436,7 @@ công kích, phẫn nộ, chỉ trích.
 <!--pg-->
 ## II. Phẩm A-La-Hán
 
-### I. Chấp Trước (Tạp 1. Ðại 2,4b) (S.iii,73)
+### I. Chấp Trước (Tạp 1. Đại 2,4b) (S.iii,73)
 
 1\. Như vầy tôi nghe.
 
@@ -2538,7 +2538,7 @@ lời nói vắn tắt này của Ta cần phải hiểu ý nghĩa một cách r
 8-9. Rồi Tỷ-kheo ấy hoan hỷ, tín thọ lời Thế Tôn dạy... Vị Tỷ-kheo ấy trở thành một vị A-la-hán nữa.
 
 <!--pg-->
-### IV. Vô Thường (Tạp 1, Ðại 2,3b) (S.iii,76)
+### IV. Vô Thường (Tạp 1, Đại 2,3b) (S.iii,76)
 
 1-3. Nhân duyên ở Sàvatthi. Rồi một Tỷ-kheo... bạch Thế Tôn:
 
@@ -2589,7 +2589,7 @@ này Tỷ-kheo, Ông cần phải hiểu ý nghĩa một cách rộng rãi như 
 8-9. Rồi Tỷ-kheo ấy hoan hỷ, tín thọ lời Thế Tôn dạy... Tỷ-kheo ấy trở thành một vị A-la-hán nữa.
 
 <!--pg-->
-### VI. Vô Ngã (Tạp 1, Ðại 2,3b) (S.iii,77)
+### VI. Vô Ngã (Tạp 1, Đại 2,3b) (S.iii,77)
 
 1-3. Nhân duyên ở Sàvatthi. Rồi một Tỷ-kheo... bạch Thế Tôn:
 
@@ -2614,7 +2614,7 @@ vắn tắt này của Ta, Ông cần phải hiểu ý nghĩa một cách rộng
 8-9. Rồi Tỷ-kheo ấy hoan hỷ, tín thọ lời Thế Tôn dạy... Tỷ-kheo ấy trở thành một vị A-la-hán nữa.
 
 <!--pg-->
-### VII. Không Ðáng Thuộc Tự Ngã (Tạp 1, Ðại 2,3c) (S.iii,79)
+### VII. Không Ðáng Thuộc Tự Ngã (Tạp 1, Đại 2,3c) (S.iii,79)
 
 1-3. Nhân duyên ở Sàvatthi... Ngồi xuống một bên, Tỷ-kheo ấy bạch Thế Tôn:
 
@@ -2638,7 +2638,7 @@ Lời nói vắn tắt này của Ta, này Tỷ-kheo, Ông cần phải hiểu �
 8-9. Rồi Tỷ-kheo ấy hoan hỷ, tín thọ lời Thế Tôn dạy... Tỷ-kheo ấy trở thành một vị A-la-hán nữa.
 
 <!--pg-->
-### VIII. Chỉ Trú Cho Ô Nhiễm (Tạp 1, Ðại 2,4a) (S.iii,79)
+### VIII. Chỉ Trú Cho Ô Nhiễm (Tạp 1, Đại 2,4a) (S.iii,79)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -2665,7 +2665,7 @@ một cách rộng rãi như vậy.
 8-9. Rồi Tỷ-kheo ấy hoan hỷ, tín thọ lời Thế Tôn dạy... Tỷ-kheo ấy trở thành một vị A-la-hán nữa!
 
 <!--pg-->
-### IX. Ràdha (Tạp 6, Ðại 2,37c) (S.iii,79)
+### IX. Ràdha (Tạp 6, Đại 2,37c) (S.iii,79)
 
 1\. Nhân duyên ở Sàvatthi.
 
@@ -2915,7 +2915,7 @@ _Nghe lời bậc ứng Cúng,_\
 _Ðã giải thoát như vậy._
 
 <!--pg-->
-### VII. Ðáng Ðược Ăn (Tạp 2, Ðại 2,11) (S.iii,86)
+### VII. Ðáng Ðược Ăn (Tạp 2, Đại 2,11) (S.iii,86)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -3062,7 +3062,7 @@ _Ta không có chấp trước,_\
 _Ðối tượng Ông Thiền tư!_
 
 <!--pg-->
-### VIII. Người Khất Thực (Tạp 10, Ðại 2,71c) (Trung 34, Ðại 1,647a) (S.iii,91)
+### VIII. Người Khất Thực (Tạp 10, Đại 2,71c) (Trung 34, Đại 1,647a) (S.iii,91)
 
 1\. Một thời Thế Tôn trú ở giữa dân chúng Sakka, tại Kapilavatthu (Ca-tỳ-la-vệ), ở vườn Cây Bàng
 (Nigrodhàràma)
@@ -3071,7 +3071,7 @@ _Ðối tượng Ông Thiền tư!_
 bát, đi vào thành Kapilavatthu để khất thực.
 
 3\. Ði khất thực ở Kapilavatthu xong, sau buổi ăn, trên con đường đi khất thực trở về, Thế Tôn đi đến
-Mahàvana (Ðại Lâm) để nghỉ buổi trưa. Sau khi đi sâu vào rừng Mahàvana, Ngài ngồi nghỉ trưa dưới
+Mahàvana (Đại Lâm) để nghỉ buổi trưa. Sau khi đi sâu vào rừng Mahàvana, Ngài ngồi nghỉ trưa dưới
 một gốc cây veluvalatthikà.
 
 4\. Trong khi Thế Tôn độc cư Thiền tịnh, tư tưởng như sau được khởi lên:
@@ -3174,7 +3174,7 @@ này là tôi, cái này là tự ngã của tôi"?
 trở lui trạng thái này nữa".
 
 <!--pg-->
-### IX. Pàrileyya (Tạp 2, Ðại 2,13c) (S.iii,94)
+### IX. Pàrileyya (Tạp 2, Đại 2,13c) (S.iii,94)
 
 1\. Một thời Thế Tôn ở Kosambi, tại vườn Ghosita.
 
@@ -3303,7 +3303,7 @@ hữu vi, do duyên sanh. Vô minh ấy là vô thường, hữu vi, do duyên s
 30\. Này các Tỷ-kheo, do biết như vậy, thấy như vậy, các lậu hoặc được đoạn tận lập tức.
 
 <!--pg-->
-### X. Trăng Rằm (Tạp 2, Ðại 2,14b) (S.iii,100) (Kinh Trung Bộ, trang 109, 110 Tham chiếu)
+### X. Trăng Rằm (Tạp 2, Đại 2,14b) (S.iii,100) (Kinh Trung Bộ, trang 109, 110 Tham chiếu)
 
 1\. Một thời Thế Tôn ở Sàvatthi (Xá-vệ), Ðông Viên, Lộc Mẫu giảng đường, cùng với đại chúng Tỷ-kheo.
 
@@ -3473,7 +3473,7 @@ này là tôi, cái này là tự ngã của tôi"?
 <!--pg-->
 ## IV. Phẩm Trưởng Lão
 
-### I. Ananda (Tạp 10, Ðại 2,66a) (S.iii,105)
+### I. Ananda (Tạp 10, Đại 2,66a) (S.iii,105)
 
 1\. Như vầy tôi nghe.
 
@@ -3516,7 +3516,7 @@ Tôn giả ấy giảng cho chúng tôi lời giáo giới này. Sau khi nghe T�
 chúng tôi hoàn toàn chứng tri (Chánh) pháp.
 
 <!--pg-->
-### II. Tissa (Tạp 10, Ðại 2,71a) (S.iii,106)
+### II. Tissa (Tạp 10, Đại 2,71a) (S.iii,106)
 
 1\. Nhân duyên ở Sàvatthi.
 
@@ -3635,7 +3635,7 @@ giảng dạy (cho Ông).
 32\. Thế Tôn thuyết giảng như vậy, Tôn giả Tissa hoan hỷ, tín thọ lời Thế Tôn dạy.
 
 <!--pg-->
-### III. Yamaka (Tạp 5, Ðại 2,30c) (S.iii,109)
+### III. Yamaka (Tạp 5, Đại 2,30c) (S.iii,109)
 
 1\. Một thời Tôn giả Sàriputta trú tại Sàvatthi, Jetavena, tại vườn ông Anàthapindika.
 
@@ -3845,11 +3845,11 @@ như vậy.
 không còn chấp thủ.
 
 <!--pg-->
-### IV. Anuràdha (Tạp 5, Ðại 2,32c) (S.iii,116)
+### IV. Anuràdha (Tạp 5, Đại 2,32c) (S.iii,116)
 
 1\. Như vầy tôi nghe.
 
-Một thời Thế Tôn ở Vesàli, Ðại Lâm, tại Trùng Các giảng đường.
+Một thời Thế Tôn ở Vesàli, Đại Lâm, tại Trùng Các giảng đường.
 
 2\. Lúc bấy giờ Tôn giả Anuràdha ở một cái chòi trong rừng, không xa Thế Tôn bao nhiêu.
 
@@ -3982,7 +3982,7 @@ tồn tại sau khi chết; Như Lai không tồn tại và không không tồn 
 đoạn diệt khổ.
 
 <!--pg-->
-### V. Vakkàli (Tạp 47, Ðại 2,346b) (Tăng 19, Ðại 2,642b) (S.iii,119)
+### V. Vakkàli (Tạp 47, Đại 2,346b) (Tăng 19, Đại 2,642b) (S.iii,119)
 
 1\. Như vầy tôi nghe.
 
@@ -4189,7 +4189,7 @@ Thiện nam tử Vakkali an trú tại chỗ nào?"
 40\. Nhưng này các Tỷ-kheo, với thức không an trú tại một chỗ nào, Thiện nam tử Vakkali đã nhập Niếtbàn một cách hoàn toàn!
 
 <!--pg-->
-### VI. Assaji (Tạp 27, Ðại 2,267b) (S.iii,124)
+### VI. Assaji (Tạp 27, Đại 2,267b) (S.iii,124)
 
 1\. Một thời Thế Tôn ở Ràjagaha (Vương Xá), Veluvana (Trúc Lâm), tại chỗ nuôi dưỡng các con sóc.
 
@@ -4271,7 +4271,7 @@ cảm thọ cùng tận về sinh mạng". Sau khi thân hoại mạng chung tr�
 cùng tận, ở đây tất cả những gì vị ấy cảm thọ, tất cả những gì vị ấy hoan hỷ, sẽ trở thành thanh lương!
 
 <!--pg-->
-### VII. Khemaka (Tạp 5, Ðại 2,29c) (S.iii,126)
+### VII. Khemaka (Tạp 5, Đại 2,29c) (S.iii,126)
 
 1\. Một thời, nhiều Tỷ-kheo Trưởng lão sống ở Kosambi, tại vườn Ghosita.
 
@@ -4430,7 +4430,7 @@ Khemaka giảng.
 hoặc, kể cả Tôn giả Khemaka.
 
 <!--pg-->
-### VIII. Channa (Tạp 10, Ðại 2,66b) (S.iii,132)
+### VIII. Channa (Tạp 10, Đại 2,66b) (S.iii,132)
 
 1\. Một thời, nhiều Tỷ-kheo Trưởng lão trú ở Bàrànasi, Isipatana, vườn Lộc Uyển.
 
@@ -4521,7 +4521,7 @@ hạnh như vậy, những vị có lòng từ mẫn, những vị muốn sự l
 dạy, nghe được lời thuyết pháp này từ Tôn giả Ananda, tôi được an trú vững chắc trong Chánh pháp.
 
 <!--pg-->
-### IX. Ràhula (Tạp 1, Ðại 2,5a) (S.iii, 136)
+### IX. Ràhula (Tạp 1, Đại 2,5a) (S.iii, 136)
 
 1\. Nhân duyên ở Sàvatthi.
 
@@ -4576,7 +4576,7 @@ tịnh, khéo giải thoát.
 <!--pg-->
 ## V. Phẩm Hoa
 
-### I. Dòng Sông (Tạp 10, Ðại 2,70a) (S.iii,137)
+### I. Dòng Sông (Tạp 10, Đại 2,70a) (S.iii,137)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -4614,7 +4614,7 @@ Thức ấy của người ấy bị bựt đứt, do nhân duyên ấy, ngườ
 15-16. Do vậy... Thấy vậy... "... không còn trở lui trạng thái này nữa". Vị ấy biết rõ như vậy.
 
 <!--pg-->
-### II. Bông Hoa (hay Tăng trưởng) (Tạp 2, Ðại 2,8b) (Siii,113)
+### II. Bông Hoa (hay Tăng trưởng) (Tạp 2, Đại 2,8b) (Siii,113)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -4678,7 +4678,7 @@ lớn lên trong nước, vươn lên khỏi nước, và đứng thẳng không
 sống không bị đời ô nhiễm.
 
 <!--pg-->
-### III. Bọt Nước (Tạp 10, Ðại 2,86b) (S.iii,114)
+### III. Bọt Nước (Tạp 10, Đại 2,86b) (S.iii,114)
 
 1\. Một thời Thế Tôn ở Ayujjàya, trên bờ sông Hằng.
 
@@ -4755,7 +4755,7 @@ _Như lý nhìn (các pháp),_\
 _Hiện rõ tánh trống không._
 
 _3) Bắt đầu với thân này,_\
-_Bậc Ðại Tuệ thuyết giảng,_\
+_Bậc Đại Tuệ thuyết giảng,_\
 _Ðoạn tận cả ba pháp,_\
 _Thấy sắc bị quăng bỏ._
 
@@ -4780,7 +4780,7 @@ _Sống như lửa cháy đầu,_\
 _Cầu chứng cảnh bất động._
 
 <!--pg-->
-### IV. Phân Bò (Tạp 10, Ðại 2,67c) (Trang 11, Ðại 1,496a) (Trang 34, Ðại 1,645a) (S.iii,143)
+### IV. Phân Bò (Tạp 10, Đại 2,67c) (Trang 11, Đại 1,496a) (Trang 34, Đại 1,645a) (S.iii,143)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -4888,7 +4888,7 @@ các hành. Như vậy không thường trú, này các Tỷ-kheo, là các hàn
 tham, là vừa đủ để giải thoát.
 
 <!--pg-->
-### V. Ðầu Ngón Tay (Tăng 14, Ðại 2,617b) (S.iii,147)
+### V. Ðầu Ngón Tay (Tăng 14, Đại 2,617b) (S.iii,147)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -4951,7 +4951,7 @@ thể trình bày.
 21-22. Do vậy, thấy vậy... "... không có trở lui trạng thái này nữa". Vị ấy biết rõ như vậy.
 
 <!--pg-->
-### VI. Thanh Tịnh (hay Biển) (Tạp 18, Ðại 2,69c) (S.iii,149)
+### VI. Thanh Tịnh (hay Biển) (Tạp 18, Đại 2,69c) (S.iii,149)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -4970,7 +4970,7 @@ biến hoại, vĩnh viễn thường hằng, vĩnh trú.
 thường trú, không chịu sự biến hoại, vĩnh viễn thường hằng, vĩnh trú.
 
 <!--pg-->
-### VII. Dây Thằng (Hay Dây Buộc) (Tạp 10, Ðại 2,69b) (S.iii,149)
+### VII. Dây Thằng (Hay Dây Buộc) (Tạp 10, Đại 2,69b) (S.iii,149)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -5011,7 +5011,7 @@ vòng theo, chạy vòng tròn xung quanh thức, vị ấy được giải tho�
 khỏi sanh, già chết, sầu, bi, khổ, ưu, não. Ta nói: "Vị ấy được giải thoát khỏi đau khổ".
 
 <!--pg-->
-### VIII. Dây Thằng (Hay Dây Buộc) (Tạp 10, Ðại 2,69c) (S.iii,151)
+### VIII. Dây Thằng (Hay Dây Buộc) (Tạp 10, Đại 2,69c) (S.iii,151)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -5069,7 +5069,7 @@ liên tục làm cho hiện hữu thức.
 như vậy.
 
 <!--pg-->
-### IX. Cán Búa (Hay Chiếc Thuyền) (Tạp 10, Ðại 2,67a) (S.iii,152)
+### IX. Cán Búa (Hay Chiếc Thuyền) (Tạp 10, Đại 2,67a) (S.iii,152)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -5149,7 +5149,7 @@ nước mưa đổ xuống trong mùa mưa, chúng trở thành yếu và hư n�
 hư nát.
 
 <!--pg-->
-### X. Vô Thường Tánh (Hay Tưởng) (Tạp 10, Ðại 2,70c) (S.iii,155)
+### X. Vô Thường Tánh (Hay Tưởng) (Tạp 10, Đại 2,70c) (S.iii,155)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -5208,7 +5208,7 @@ tham được đoạn tận, tất cả sắc tham được đoạn tận; tất
 <!--pg-->
 ## I. Phẩm Biên
 
-### I. Biên Kinh (Tạp 3, Ðại 2,18b) (S.iii,157)
+### I. Biên Kinh (Tạp 3, Đại 2,18b) (S.iii,157)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -5252,7 +5252,7 @@ Tám ngành, tức là chánh tri kiến... chánh định. Này các Tỷ-kheo,
 đoạn diệt.
 
 <!--pg-->
-### III. Hữu Thân (Tạp 3, Ðại 2,18b) (S.iii,159)
+### III. Hữu Thân (Tạp 3, Đại 2,18b) (S.iii,159)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -5274,7 +5274,7 @@ khát ái ấy... sự thoát ly chấp trước. Này các Tỷ-kheo, đây g�
 thân đoạn diệt.
 
 <!--pg-->
-### IV. Sở Biến Tri (Tạp 3, Ðại 2,19a) (S.iii,159)
+### IV. Sở Biến Tri (Tạp 3, Đại 2,19a) (S.iii,159)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -5404,7 +5404,7 @@ biết rõ con đường đưa đến sắc đoạn diệt.
 9\. Này Tỷ-kheo, đây gọi là minh. Và cho đến như vậy, một người là minh.
 
 <!--pg-->
-### III. Vị Thuyết Pháp (Tập 3, Ðại 2,5c) (S.iii,163)
+### III. Vị Thuyết Pháp (Tập 3, Đại 2,5c) (S.iii,163)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -5454,7 +5454,7 @@ chán, ly tham, đoạn diệt đối với thức, được giải thoát, khô
 là Tỷ-kheo đã đạt được Niết-bàn ngay trong hiện tại.
 
 <!--pg-->
-### V. Trói Buộc (Tạp 2, Ðại 2,19b) (S.iii,164)
+### V. Trói Buộc (Tạp 2, Đại 2,19b) (S.iii,164)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -5486,7 +5486,7 @@ trói buộc của thức, không bị trói buộc bởi sự trói buộc nộ
 kia. Ta nói, vị ấy đã giải thoát hoàn toàn khỏi đau khổ.
 
 <!--pg-->
-### VI. Gỉải Thoát (Tạp 2, Ðại 2,19c) (S.iii,165)
+### VI. Gỉải Thoát (Tạp 2, Đại 2,19c) (S.iii,165)
 
 1\. Nhân duyên ở Sàvatthi.
 
@@ -5510,7 +5510,7 @@ của tôi, cái này không phải là tôi, cái này không phải tự ngã 
 7\. Do thấy vậy, này các Tỷ-kheo, vị ấy biết rõ: "... không còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### VII. Gỉải Thoát (Tạp 2, Ðại 2,19c) (S.iii,166)
+### VII. Gỉải Thoát (Tạp 2, Đại 2,19c) (S.iii,166)
 
 1\. Nhân duyên ở Sàvatthi.
 
@@ -5570,7 +5570,7 @@ là pháp bị chấp thủ. Dục và tham đối với sắc là sự chấp t
 9\. Này các Tỷ-kheo, các pháp này, được gọi là các pháp bị chấp thủ. Ðây là sự chấp thủ.
 
 <!--pg-->
-### X. Vị Giữ Giới (Tạp 10, Ðại 2,65b) (S.iii,167)
+### X. Vị Giữ Giới (Tạp 10, Đại 2,65b) (S.iii,167)
 
 1\. Một thời, Tôn giả Sàriputta (Xá-lợi-phất) và Tôn giả Mahà Kotthika trú ở Bàrànasi (Ba-la-nại), tại
 Isipatana (Chư Tiên đọa xứ), vườn Lộc Uyển.
@@ -5623,7 +5623,7 @@ tỉnh giác.
 (Hoàn toàn như kinh trước, chỉ thay thế vị có nghe cho vị giữ giới ).
 
 <!--pg-->
-### XII. Kappa (Tạp 1, Ðại 2,4c) (S.iii,169)
+### XII. Kappa (Tạp 1, Đại 2,4c) (S.iii,169)
 
 1\. Nhân duyên ở Sàvatthi.
 
@@ -5675,7 +5675,7 @@ tâm ý không có (các tư tưởng) ngã kiến, ngã sở kiến, ngã mạn
 <!--pg-->
 ## III. Phẩm Vô Minh
 
-### I. Tập Pháp (Tạp 10, Ðại 2,64b) (S.iii,171)
+### I. Tập Pháp (Tạp 10, Đại 2,64b) (S.iii,171)
 
 1\. Nhân duyên ở Sàvatthi.
 
@@ -5966,7 +5966,7 @@ _(Như kinh trên, chỉ khác là khổ thay thế cho vô thường )._
 _(Như kinh trên, chỉ khác là vô ngã thay thế cho khổ )._
 
 <!--pg-->
-### XI. Thiện Nam Tử Khổ (Tạp 2, Ðại 2,12a) (S.iii,179)
+### XI. Thiện Nam Tử Khổ (Tạp 2, Đại 2,12a) (S.iii,179)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -5997,7 +5997,7 @@ _(Như kinh trên, ở đây chỉ khác là "thấy vô ngã" )._
 <!--pg-->
 ## V. Phẩm Kiến
 
-### I. Nội (Tạp 7, Ðại 2,43b) (S.iii,180)
+### I. Nội (Tạp 7, Đại 2,43b) (S.iii,180)
 
 1-2. Ở Sàvatthi...
 
@@ -6042,7 +6042,7 @@ không?
 15\. Do thấy vậy... "... không còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### II. Cái Này Là Của Tôi (Tạp 7, Ðại 2,43a) (S.iii,181)
+### II. Cái Này Là Của Tôi (Tạp 7, Đại 2,43a) (S.iii,181)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -6077,7 +6077,7 @@ cái này là tôi, cái này là tự ngã của tôi"?
 15\. Do thấy vậy... vị ấy biết rõ... "... không còn trở lui trạng thái này nữa".
 
 <!--pg-->
-### III. Ngã (Tạp 7, Ðại 2,43c) (S.iii,182)
+### III. Ngã (Tạp 7, Đại 2,43c) (S.iii,182)
 
 1-3. Nhân duyên ở Sàvatthi...
 

@@ -21,4 +21,4 @@ Tuy nhiên một số quỷ này được hưởng phước báo khi may mắn g
 - [Phẩm I – Phẩm Con Rắn](/kinhtieubo/thichminhchau/kn-032-tap-7-pham-1-con-ran.md)
 - [Phẩm II – Phẩm Ubbarì](/kinhtieubo/thichminhchau/kn-033-tap-7-pham-2-ubbari.md)
 - [Phẩm III -Tiểu Phẩm](/kinhtieubo/thichminhchau/kn-034-tap-7-pham-3-tieu-pham.md)
-- [Phẩm IV – Ðại Phẩm](/kinhtieubo/thichminhchau/kn-035-tap-7-pham-4-dai-pham.md)
+- [Phẩm IV – Đại Phẩm](/kinhtieubo/thichminhchau/kn-035-tap-7-pham-4-dai-pham.md)

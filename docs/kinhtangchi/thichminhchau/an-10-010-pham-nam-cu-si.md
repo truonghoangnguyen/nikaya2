@@ -524,7 +524,7 @@ không biết,, tôi không thấy”! Thưa Hiền giả: “Tôi có biết, t
 
 − Thưa Hiền giả, Ananda là tên của tôi. Và các vị đồng Phạm hạnh biết tôi là Ananda.
 
-− Ôi tôi đang nói chuyện với Tôn giả Ðại sư, mà tôi không biết là Tôn giả Ananda. Nếu chúng tôi biết là
+− Ôi tôi đang nói chuyện với Tôn giả Đại sư, mà tôi không biết là Tôn giả Ananda. Nếu chúng tôi biết là
 Tôn giả Ananda, tôi đã không nói nhiều như vậy, mong Tôn giả Ananda tha lỗi cho.
 
 <!--pg-->
@@ -555,7 +555,7 @@ như vậy, có thể tự thân bay đến cõi Phạm thiên.
 8\. Sau khi đi sâu vào tâm của chúng sanh, của lời Người với tâm của mình, vị ấy được biết như sau:
 “Tâm có tham biết là tâm có tham; tâm không tham biết là tâm không tham.” “Tâm có sân biết là tâm có
 sân; tâm không sân biết là tâm không sân.” “Tâm có si biết là tâm có si; tâm không si biết biết là tâm
-không si.” “Tâm chuyên chú biết là tâm chuyên chú; tâm tán loạn biết là tâm tán loạn; “Ðại hành tâm
+không si.” “Tâm chuyên chú biết là tâm chuyên chú; tâm tán loạn biết là tâm tán loạn; “Đại hành tâm
 biết là đại hành tâm, không phải đạt hành tâm, biết là không phải đại hành tâm.” “tâm chưa vô thượng
 biết là tâm vô thượng.” “Tâm Thiền định biết là tâm không Thiền định.” “Tâm giải thoát biết là tâm tâm
 giải thoát; tâm không giải thoát biết là tâm không giải thoát.”

@@ -4,7 +4,7 @@
 <!--pg-->
 ## I. Phẩm Thứ Nhất (S.i,46)
 
-### I. Kassapa - Ca-diếp (Tạp 49.24 - Ca-diếp, Ðại 2,361c) Biệt Tạp 15.19, Ðại 2,480c)
+### I. Kassapa - Ca-diếp (Tạp 49.24 - Ca-diếp, Đại 2,361c) Biệt Tạp 15.19, Đại 2,480c)
 Như vầy tôi nghe.
 
 Một thời Thế Tôn ở Sàvatthi (Xá-vệ), Jetavana (Thắng Lâm), tại vườn ông Anàthapindika (Cấp Cô
@@ -28,7 +28,7 @@ _Với tâm tư an tịnh._
 
 
 <!--pg-->
-### II. Kassapa (S.i,46) (Tạp 49.25 Ca-diếp, Ðại 2,361c) (Biệt Tạp 15.20, Ðại 2,480a)
+### II. Kassapa (S.i,46) (Tạp 49.25 Ca-diếp, Đại 2,361c) (Biệt Tạp 15.20, Đại 2,480a)
 
 1\. Tại Sàvatthi.
 
@@ -45,7 +45,7 @@ _Hưởng lợi quả như chơn._
 
 
 <!--pg-->
-### III. Màgha (S.i,47) (Tạp 49.16 Ma-khứu, Ðại 2,360c) (Biệt Tạp 15.11, Ðại 2,478c)
+### III. Màgha (S.i,47) (Tạp 49.16 Ma-khứu, Đại 2,360c) (Biệt Tạp 15.11, Đại 2,478c)
 
 1\. Tại Sàvatthi.
 
@@ -93,7 +93,7 @@ _Sáng này sáng vô thượng_ .
 
 
 <!--pg-->
-### V. Dàmali (Tạp 49.18, Ðàm-ma, Ðại 2,360c) (Biệt Tạp 15.13, Ðại 2,478c)
+### V. Dàmali (Tạp 49.18, Ðàm-ma, Đại 2,360c) (Biệt Tạp 15.13, Đại 2,478c)
 
 1\. Tại Sàvatthi.
 
@@ -136,7 +136,7 @@ _Nên không còn trôi giạt._
 
 
 <!--pg-->
-### VI. Kàmada (S.i,48) (Tạp 49.20 Thực trí, Ðại 2, 361a) (Biệt Tạp 15.15, Ðại 2, 479a)
+### VI. Kàmada (S.i,48) (Tạp 49.20 Thực trí, Đại 2, 361a) (Biệt Tạp 15.15, Đại 2, 479a)
 
 1\. Ðứng một bên, Thiên tử Kàmada bạch Thế Tôn:
 
@@ -187,12 +187,12 @@ _Trên đường mất thăng bằng._
 
 
 <!--pg-->
-### VII. Pancàlacanda (S.i, 48)( Tạp 49.12 Ban-xà-la, Ðại 2,358b) (Biệt Tạp 15.7, Ðại 2, 477a)
+### VII. Pancàlacanda (S.i, 48)( Tạp 49.12 Ban-xà-la, Đại 2,358b) (Biệt Tạp 15.7, Đại 2, 477a)
 
 1\. Ðứng một bên, Thiên tử Pancàlacanda nói lên bài kệ này trước Thế Tôn:
 
 _Dầu giữa những chướng ngại,_\
-_Bậc Ðại trí Chánh giác,_\
+_Bậc Đại trí Chánh giác,_\
 _Vẫn tìm được lối thoát,_\
 _Vượt qua mọi chướng ngại._\
 _Bậc trí hiểu Thiền định,_\
@@ -285,7 +285,7 @@ Phạm hạnh.
 
 
 <!--pg-->
-### IX. Candima (S.i,50) (Nguyệt Thiên tử, Tạp 22.8 Nguyệt Thiên tử, Ðại 2, 155a) (Biệt Tạp 9.7, Ðại 2,
+### IX. Candima (S.i,50) (Nguyệt Thiên tử, Tạp 22.8 Nguyệt Thiên tử, Đại 2, 155a) (Biệt Tạp 9.7, Đại 2,
 436a)
 
 1\. Thế Tôn trú ở Sàvatthi (Xá-vệ).
@@ -444,7 +444,7 @@ _Hưởng lợi quả như chơn._
 1\. Ðứng một bên, Thiên tử Nandana nói bài kệ với Thế Tôn:
 
 _Con hỏi Gotama,_\
-_Bậc Ðại Giác toàn trí,_\
+_Bậc Đại Giác toàn trí,_\
 _Con hỏi đấng Thế Tôn,_\
 _Với tri kiến vạn năng._\
 _Người nào gọi trì giới?_\
@@ -813,16 +813,16 @@ _Công đức trong đời sau."_
 tại bốn cửa thành, bố thí được phân phát nhân danh con, cho những ai đến xin, cho các vị Bà-la-môn và
 Sa-môn, cho các người nghèo đói và tàn phế, cho các nhà lữ hành và hành khất.
 
-4\. Bạch Thế Tôn, khi con đến các cung phi của con, họ thưa với con: "Ðại vương thường hay bố thí, còn
-chúng con chưa bố thí. Lành thay nếu chúng con được nương tựa Ðại vương để bố thí và làm các công
+4\. Bạch Thế Tôn, khi con đến các cung phi của con, họ thưa với con: "Đại vương thường hay bố thí, còn
+chúng con chưa bố thí. Lành thay nếu chúng con được nương tựa Đại vương để bố thí và làm các công
 đức."
 
 5\. Bạch Thế Tôn, con suy nghĩ như sau: "Ta là người ưa bố thí, là thí chủ tán thán bố thí. Nay ta phải trả
 lời như thế nào khi họ đến và thưa: 'Chúng ta hãy bố thí'?". Bạch Thế Tôn, con cho các cung phi cửa
 thành thứ nhất. Ở đây các cung phi được bố thí, và bố thí của con trở lui lại cho con.
 
-6\. Rồi bạch Thế Tôn, các Sát-đế-lỵ (Khattiya) chư hầu của con đến con và thưa: "Ðại vương đã bố thí.
-Các cung phi đã bố thí. Chúng con chưa bố thí. Lành thay nếu chúng con được nương tựa Ðại vương để
+6\. Rồi bạch Thế Tôn, các Sát-đế-lỵ (Khattiya) chư hầu của con đến con và thưa: "Đại vương đã bố thí.
+Các cung phi đã bố thí. Chúng con chưa bố thí. Lành thay nếu chúng con được nương tựa Đại vương để
 bố thí và làm các công đức".
 
 Bạch Thế Tôn, con suy nghĩ như sau: "Ta là người ưa bố thí, là thí chủ tán thán bố thí. Nay ta phải trả
@@ -830,24 +830,24 @@ lời như thế nào khi họ đến và thưa: "Chúng ta hãy bố thí"?". B
 Khattiya cửa thành thứ hai. Ở đây các chư hầu Khattiya được bố thí, và bố thí của con được trở lui lại
 cho con.
 
-7\. Rồi bạch Thế Tôn, quân đội đến con và thưa: "Ðại vương đã bố thí. Các cung phi đã bố thí. Các chư
-hầu Khattiya đã bố thí. Chúng con chưa bố thí. Tốt lành thay nếu chúng con được nương tựa Ðại vương
+7\. Rồi bạch Thế Tôn, quân đội đến con và thưa: "Đại vương đã bố thí. Các cung phi đã bố thí. Các chư
+hầu Khattiya đã bố thí. Chúng con chưa bố thí. Tốt lành thay nếu chúng con được nương tựa Đại vương
 để bố thí và làm các công đức".
 
 Bạch Thế Tôn, con suy nghĩ như sau: "Ta là người ưa bố thí, là thí chủ tán thán bố thí. Nay ta phải trả
 lời như thế nào khi họ đến và thưa: "Chúng ta hãy bố thí"?". Bạch Thế Tôn, con cho quân đội cửa thành
 thứ ba. Ở đây quân đội được bố thí và bố thí của con được trở lui lại cho con.
 
-8\. Rồi bạch Thế Tôn, các Bà-la-môn gia chủ đến con và thưa: "Ðại vương đã bố thí. Các cung phi đã bố
+8\. Rồi bạch Thế Tôn, các Bà-la-môn gia chủ đến con và thưa: "Đại vương đã bố thí. Các cung phi đã bố
 thí. Các chư hầu Khattiya đã bố thí. Quân đội đã bố thí. Chúng con chưa bố thí. Tốt lành thay nếu chúng
-con được nương tựa Ðại vương để bố thí và làm các công đức!".
+con được nương tựa Đại vương để bố thí và làm các công đức!".
 
 Bạch Thế Tôn, con suy nghĩ như sau: "Ta là người ưa bố thí, là thí chủ tán thán bố thí. Nay ta phải trả
 lời như thế nào khi họ đến và thưa: "Chúng ta hãy bố thí"?". Bạch Thế Tôn, con cho các Bà-la-môn gia
 chủ cửa thành thứ tư. Ở đây các Bà-la-môn gia chủ được bố thí và bố thí của con được trở lui lại cho
 con.
 
-9\. Rồi bạch Thế Tôn, các người của con đến con và thưa: "Nay Ðại vương không còn bố thí nào để cho
+9\. Rồi bạch Thế Tôn, các người của con đến con và thưa: "Nay Đại vương không còn bố thí nào để cho
 nữa".
 
 Khi được nói vậy, bạch Thế Tôn, con nói với các người ấy như sau: "Này các Ông, các thuế má thâu
@@ -987,7 +987,7 @@ các Tỷ-kheo ấy:
 _Các Tỷ-kheo thuở xưa,_\
 _Sống thật chơn an lạc,_\
 _Họ thật là đệ tử,_\
-_Bậc Ðại Giác Cù-đàm._\
+_Bậc Đại Giác Cù-đàm._\
 _Không ham tìm món ăn,_\
 _Không ham tìm chỗ trú,_\
 _Biết đời là vô thường,_\
@@ -1101,7 +1101,7 @@ _Ðược hưởng chơn tịch tịnh._
 _Bốn bánh xe chín cửa,_\
 _Ðầy uế, hệ lụy tham,_\
 _Chìm đắm trong bùn nhơ,_\
-_Ôi! Thưa bậc Ðại Hùng,_\
+_Ôi! Thưa bậc Đại Hùng,_\
 _Sanh thú Ngài như vậy,_\
 _Tương lai sẽ thế nào?_
 
@@ -1118,8 +1118,8 @@ _Sanh thú sẽ như vậy._
 
 1\. Nhân duyên ở Sàvatthi.
 
-2\. Rồi Ðại đức Ananda đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Thế Tôn
-nói với Ðại đức Ananda đang ngồi một bên:
+2\. Rồi Đại đức Ananda đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Thế Tôn
+nói với Đại đức Ananda đang ngồi một bên:
 
 − Này Ananda, Ông có hoan hỷ đối với Sàriputta không?
 
@@ -1184,7 +1184,7 @@ hân hoan và thân chói sáng màu sắc thù thắng.
 
 _Ngài Sàriputta,_\
 _Ðược mọi người xác nhận,_\
-_Là bậc Ðại hiền trí,_\
+_Là bậc Đại hiền trí,_\
 _Không phẫn hận, ít dục,_\
 _Nhu thuận và điều phục,_\
 _Ðược Ðạo Sư tán thán._
@@ -1194,7 +1194,7 @@ _Ðược Ðạo Sư tán thán._
 _Về Sàriputta,_\
 _Mọi người đều xác nhận,_
 
-_Là bậc Ðại hiền trí,_\
+_Là bậc Đại hiền trí,_\
 _Không phẫn hận, ít dục,_\
 _Nhu thuận và điều phục,_\
 _Như người khéo điều phục,_\
@@ -1303,7 +1303,7 @@ _Ngọn Bạch Sơn tối thắng._\
 _Giữa các loại không hành,_\
 _Mặt trời là tối thắng._\
 _Giữa các loại thủy lộ,_\
-_Ðại dương là tối thắng._\
+_Đại dương là tối thắng._\
 _Trong các loài tinh tú,_\
 _Mặt trăng là tối thắng._\
 _Giữa Thiên giới, địa giới,_\

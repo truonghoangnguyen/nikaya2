@@ -3,7 +3,7 @@
 
 **Tụng Phẩm I**
 
-1\. Như vầy tôi nghe. Một thời Thế Tôn đang du hành tại nước Kosala (Câu-tát-la), cùng với Ðại chúng
+1\. Như vầy tôi nghe. Một thời Thế Tôn đang du hành tại nước Kosala (Câu-tát-la), cùng với Đại chúng
 Tỷ-kheo khoảng năm trăm vị và đến tại một làng Bà-la-môn ở Kosala tên là Icchànankala. Tại đây, Thế
 Tôn ở tại Icchànankala trong khu rừng tên là Icchànankala.
 
@@ -11,7 +11,7 @@ Lúc bấy giờ, Bà-la-môn Pokkharasàdi ở tại Ukkattha, một chỗ dân
 cốc phong phú, vốn là đất đai của vua, sau vua Pasenadi (Ba-tư-nặc) cấp cho để hưởng một phần lợi tức.
 
 2\. Bà-la-môn Pokkharasàdi nghe đồn: Sa-môn Gotama là Thích tử, xuất gia từ dòng họ Thích ca, nay
-đang du hành tại nước Kosala, cùng với Ðại chúng Tỷ-kheo khoảng năm trăm vị, đã đến Icchànankala, ở
+đang du hành tại nước Kosala, cùng với Đại chúng Tỷ-kheo khoảng năm trăm vị, đã đến Icchànankala, ở
 tại Icchànankala trong khu rừng tên là Icchànankala. Những tiếng đồn tốt đẹp sau đây được truyền đi về
 Sa-môn Gotama: “Ngài là bậc Thế Tôn, A-la-hán, Chánh Ðẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế
 Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Ngài đã tự chứng ngộ
@@ -22,7 +22,7 @@ thiện, nghĩa văn đầy đủ, trình bày phạm hạnh hoàn toàn đầy 
 <!--pg-->
 3\. Lúc bấy giờ, thanh niên Ambattha (A-ma-trú) là đệ tử của Bà-la-môn Pokkharasàdi, một vị đọc tụng
 Thánh điển, chấp trì chú thuật, tinh thông ba tập Vệ đà với tự vựng, lễ nghi, ngữ nguyên và thứ năm là
-các cổ truyện, thông hiểu từ ngữ và văn phạm, thâm hiểu Thuận thế luận và Ðại nhân tướng. Vị này độc
+các cổ truyện, thông hiểu từ ngữ và văn phạm, thâm hiểu Thuận thế luận và Đại nhân tướng. Vị này độc
 đáo về ba minh và được công nhận như vậy khiến các thân giáo sư phải nói: “Ðiều gì ta biết, ngươi cũng
 biết; điều gì ngươi biết, ta cũng biết”.
 
@@ -143,7 +143,7 @@ lớn bên một hồ nước, trên sườn núi Hy-mã-lạp sơn. Vì sợ hu
 thống khác, các vị hoàng tử này ăn nằm với những người chị của mình.
 
 − Này Ambattha, một hôm vua Okkàka nói với vị đại thần tùy tùng: “Này các khanh, các hoàng tử hiện
-nay ở đâu?” - “Bạch Ðại vương, có một khu rừng lớn, bên một hồ nước trên sườn núi Hy-mã-lạp-sơn.
+nay ở đâu?” - “Bạch Đại vương, có một khu rừng lớn, bên một hồ nước trên sườn núi Hy-mã-lạp-sơn.
 Nay các hoàng tử ở tại chỗ ấy. Các hoàng tử, vì sợ huyết thống của mình lẫn lộn huyết thống khác nên
 ăn nằm với những người chị của mình”.
 
@@ -231,11 +231,11 @@ trở thành một tu sĩ vĩ đại. Vị này đi về miền Nam, học các 
 Okkàka và yêu cầu gả công chúa Khuddarùpi cho mình. Vua Okkàka vừa giận, vừa tức, mắng rằng:
 “Ngươi là ai, con đứa nữ tỳ của ta mà dám xin con gái Khuddarùpi của ta”, và vua liền lắp tên vào cung.
 Nhưng vua không thể bắn tên đi, cũng không thể cất mũi tên xuống. Khi bấy giờ, các thanh niên thị giả,
-các đại thần và tùy tùng đến thưa với ẩn sĩ Kanhà: - “Ðại đức, hãy để cho vua an toàn! Ðại đức, hãy để
+các đại thần và tùy tùng đến thưa với ẩn sĩ Kanhà: - “Đại đức, hãy để cho vua an toàn! Đại đức, hãy để
 cho vua được an toàn!” - “Nhà vua sẽ được an toàn, và nếu nhà vua bắn mũi tên xuống đất, thời toàn thể
-quốc độ nhà vua sẽ bị hạn, khô héo!” - “Ðại đức hãy để cho vua được an toàn! Hãy để cho quốc độ được
+quốc độ nhà vua sẽ bị hạn, khô héo!” - “Đại đức hãy để cho vua được an toàn! Hãy để cho quốc độ được
 an toàn!” - “Nhà vua sẽ được an toàn, quốc độ sẽ được an toàn! Nhưng nếu nhà vua bắn tên lên trời, thời
-toàn thể quốc độ sẽ không mưa trong bảy năm!” - “Ðại đức, hãy để cho nhà vua được an toàn, hãy để
+toàn thể quốc độ sẽ không mưa trong bảy năm!” - “Đại đức, hãy để cho nhà vua được an toàn, hãy để
 cho quốc độ được an toàn! Và hãy để cho trời mưa!” - “Nhà vua sẽ được an toàn, quốc độ sẽ được an
 toàn và trời sẽ mưa. Nhưng vua hãy nhắm cây cung đến phía thái tử. Một sợi lông của thái tử cũng sẽ
 được an toàn!”.

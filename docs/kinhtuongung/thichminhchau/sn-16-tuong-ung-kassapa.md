@@ -46,7 +46,7 @@ giới, các Ông cần phải thực hành như vậy.
 
 1\. Như vầy tôi nghe.
 
-Một thời Tôn giả Mahà Kassapa (Ðại Ca-diếp), và Tôn giả Sàriputta (Xá-lợi-phất) trú ở Barànasi (Ba-lanại), chỗ Isipatana (chư Tiên đọa xứ), tại Migadàya (Lộc Uyển).
+Một thời Tôn giả Mahà Kassapa (Đại Ca-diếp), và Tôn giả Sàriputta (Xá-lợi-phất) trú ở Barànasi (Ba-lanại), chỗ Isipatana (chư Tiên đọa xứ), tại Migadàya (Lộc Uyển).
 
 2\. Rồi Tôn giả Sàriputta vào buổi chiều, từ Thiền tịnh độc cư đứng dậy, đi đến Tôn giả Mahà Kassapa;
 sau khi đến, nói lên với Tôn giả Mahà Kassapa những lời chào đón hỏi thăm; sau khi nói lên những lời
@@ -119,8 +119,8 @@ Như vậy, này Hiền giả, là có biết sợ.
 đến chứng đạt vô thượng an ổn khỏi các khổ ách.
 
 <!--pg-->
-### III. Ví Dụ Với Trăng (Tạp 41.18. Nguyệt Dụ, Ðại 2, 199a. Nguyệt Dụ Kinh, Ðại 2, 544b, Biệt Tạp 6.5,
-Ðại 2, 444a) (S.v,197)
+### III. Ví Dụ Với Trăng (Tạp 41.18. Nguyệt Dụ, Đại 2, 199a. Nguyệt Dụ Kinh, Đại 2, 544b, Biệt Tạp 6.5,
+Đại 2, 444a) (S.v,197)
 
 1\. ... Trú ở Sàvatthi...
 
@@ -193,7 +193,7 @@ khác".
 giới, các Ông phải như thật thực hành.
 
 <!--pg-->
-### IV. Ði Ðến Các Gia Ðình (Tạp 41.19 Thí Dụ. Ðại 2, 300a) ( Biệt Tạp 6.6, Ðại 2, 414c). (S.ii,200)
+### IV. Ði Ðến Các Gia Ðình (Tạp 41.19 Thí Dụ. Đại 2, 300a) ( Biệt Tạp 6.6, Đại 2, 414c). (S.ii,200)
 
 1\. ... Trú tại Sàvatthi.
 
@@ -244,7 +244,7 @@ nhân duyên ấy mà cảm thọ khổ ưu.
 giới, các Ông hãy như vậy thọ trì.
 
 <!--pg-->
-### V. Trở Về Già (Tạp 41.23, Lực Lão, Ðại 2, 301c Tăng 41.5, Ðại 2, 746a Biệt Tạp 6.10, Ðại 2, 416b)
+### V. Trở Về Già (Tạp 41.23, Lực Lão, Đại 2, 301c Tăng 41.5, Đại 2, 746a Biệt Tạp 6.10, Đại 2, 416b)
 (S.ii,202)
 
 1\. Như vầy tôi nghe.
@@ -293,8 +293,8 @@ Thiên và loài Người.
 trú ở trong rừng!
 
 <!--pg-->
-### VI. Giáo Giới (Tạp 41.30, Phụ Thắng, Ðại 2, 300b. Tăng 31.11 Vô Trách Tụng, Ðại 2, 673b Biệt Tạp
-6.7, Ðại 2, 415a). (S.ii,203).
+### VI. Giáo Giới (Tạp 41.30, Phụ Thắng, Đại 2, 300b. Tăng 31.11 Vô Trách Tụng, Đại 2, 673b Biệt Tạp
+6.7, Đại 2, 415a). (S.ii,203).
 
 1\. ... Tại Ràjagaha, Veluvana...
 
@@ -362,7 +362,7 @@ lỗi ấy cho các Ông!
 lỗi là tội lỗi, như pháp sám hối để ngăn ngừa trong tương lai!
 
 <!--pg-->
-### VII. Giáo Giới (Tạp 41.21 Vô Tín, Ðại 2, 300c. Biệt Tạp 6.8, Ðại 2, 415b) (S.ii,205)
+### VII. Giáo Giới (Tạp 41.21 Vô Tín, Đại 2, 300c. Biệt Tạp 6.8, Đại 2, 415b) (S.ii,205)
 
 1\. ... Trú ở Ràjagaha (Vương Xá), tại Veluvana (Trúc Lâm).
 
@@ -439,7 +439,7 @@ Người tinh tấn... Người có trí tuệ... Người không phẫn nộ...
 nghĩa là không tổn giảm. Có Tỷ-kheo giáo giới này Kassapa, tức có nghĩa là không tổn giảm.
 
 <!--pg-->
-### VIII. Giáo Giới (Tạp 41.22, Phật Vi Căn Bổn, Ðại 2, 301a. Biệt Tạp 6.9, Ðại 2, 415c). (S.ii,208)
+### VIII. Giáo Giới (Tạp 41.22, Phật Vi Căn Bổn, Đại 2, 301a. Biệt Tạp 6.9, Đại 2, 415c). (S.ii,208)
 
 1\. ... Trú ở Rajagaha (Vương Xá), tại chỗ nuôi dưỡng các con sóc.
 
@@ -500,7 +500,7 @@ vậy, này Kassapa, là nói một cách chơn chánh. Người sống Phạm h
 của Phạm hạnh. Người sống Phạm hạnh phải bị bức não bởi những áp bức của Phạm hạnh.
 
 <!--pg-->
-### IX. Thiền Và Thắng Trí (Tạp 41.21, Lực Lão, Ðại 2, 302a) (Biệt Tạp 6.11, Ðại 2, 416c) (S.ii,210)
+### IX. Thiền Và Thắng Trí (Tạp 41.21, Lực Lão, Đại 2, 302a) (Biệt Tạp 6.11, Đại 2, 416c) (S.ii,210)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -616,7 +616,7 @@ Này các Tỷ-kheo, Kassapa cũng với sự đoạn tận các lậu hoặc, n
 chứng ngộ vô lậu tâm giải thoát, tuệ giải thoát, chứng đạt và an trú.
 
 <!--pg-->
-### X. Trú Xứ (Tạp 41.25, Thử Thời, Ðại 2. 302b. Biệt Tạp 6.12, Ðại 2, 417a) (S.ii,214)
+### X. Trú Xứ (Tạp 41.25, Thử Thời, Đại 2. 302b. Biệt Tạp 6.12, Đại 2, 417a) (S.ii,214)
 
 1\. Như vầy tôi nghe.
 
@@ -712,7 +712,7 @@ có thể lấy một lá cây ta-la mà che đậy một con voi lớn đến b
 33\. Nhưng Tỷ-kheo-ni Thullatissà đã từ bỏ đời sống Phạm hạnh.
 
 <!--pg-->
-### XI. Y Áo (Tạp 41.26, Chúng Giảm Thiểu, Ðại 2, 302c Biệt Tạp 6,13, Ðại 2, 417c) (S.ii,217)
+### XI. Y Áo (Tạp 41.26, Chúng Giảm Thiểu, Đại 2, 302c Biệt Tạp 6,13, Đại 2, 417c) (S.ii,217)
 
 1\. Một thời Tôn giả Mahà Kassapa trú ở Ràjagaha (Vương Xá), Veluvana (Trúc Lâm) tại chỗ nuôi
 dưỡng các con sóc.
@@ -853,7 +853,7 @@ thể lấy một lá cây ta-la mà che đậy một con voi lớn đến bảy
 49\. Nhưng Tỷ-kheo-ni Thullatissà đã từ bỏ đời sống Phạm hạnh.
 
 <!--pg-->
-### XII. Sau Khi Chết (Tạp 32.1, Ngoại Ðạo, Ðại 2, 226a) (Biệt Tạp 6.14, Ðại 2, 419a) (S.ii.222).
+### XII. Sau Khi Chết (Tạp 32.1, Ngoại Ðạo, Đại 2, 226a) (Biệt Tạp 6.14, Đại 2, 419a) (S.ii.222).
 
 1\. Một thời Tôn giả Mahà Kassapa và Tôn giả Sàriputta trú ở Bàrànasi (Ba-la-nại), tại Isipatana (chư
 
@@ -897,7 +897,7 @@ Vì đây, này Hiền giả, đưa đến lợi ích, đưa đến cứu cánh 
 thắng trí, giác ngộ, Niết-bàn. Do vậy, Thế Tôn đã tuyên bố như vậy.
 
 <!--pg-->
-### XIII. Tượng Pháp (Tạp 32.2 Pháp Giảm Diệt, Ðại 2, 226b (Biệt Tạp 6.15, Ðại 2, 419b) (S.ii,223)
+### XIII. Tượng Pháp (Tạp 32.2 Pháp Giảm Diệt, Đại 2, 226b (Biệt Tạp 6.15, Đại 2, 419b) (S.ii,223)
 
 1\. Như vầy tôi nghe.
 

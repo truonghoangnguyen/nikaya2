@@ -331,14 +331,14 @@ Rồi vua Koravya nói với người thợ săn:
 
 -- Này thợ Săn, hãy dọn dẹp đất vườn ở Lộc Uyển, ta muốn đi thăm viếng cảnh đẹp.
 
--- Thưa vâng, Ðại vương.
+-- Thưa vâng, Đại vương.
 
 Người thợ săn vâng đáp vua Koravya, trong khi dọn dẹp vườn Nai, thấy Tôn giả Ratthapala đang ngồi
 dưới gốc cây để nghỉ trưa. Sau khi thấy vậy, người ấy liền đến vua Koravya, sau khi đến liền tâu vua
 Koravya:
 
--- Tâu Ðại vương, vườn Nai đã được dọn dẹp. Và ở đấy có thiện nam tử tên là Ratthapala là con một thế
-gia ở Thullakotthita mà Ðại vương thường hay tán thán, vị ấy đang ngồi dưới một gốc cây để nghỉ trưa.
+-- Tâu Đại vương, vườn Nai đã được dọn dẹp. Và ở đấy có thiện nam tử tên là Ratthapala là con một thế
+gia ở Thullakotthita mà Đại vương thường hay tán thán, vị ấy đang ngồi dưới một gốc cây để nghỉ trưa.
 
 -- Này Thợ săn, hôm nay thế là vừa đủ về vườn cảnh. Nay chúng ta muốn cung kính cúng dường Tôn
 giả Ratthapala.
@@ -353,7 +353,7 @@ bạch Tôn giả Ratthapala:
 
 -- Ở đây xin mời Tôn giả Ratthapala ngồi xuống trên nệm voi.
 
--- Thôi vừa rồi, Ðại vương! Ðại vương hãy ngồi. Tôi đã ngồi trên chỗ ngồi của tôi.
+-- Thôi vừa rồi, Đại vương! Đại vương hãy ngồi. Tôi đã ngồi trên chỗ ngồi của tôi.
 
 Rồi vua Koravya ngồi trên chỗ ngồi đã soạn sẵn. Sau khi ngồi, vua Koravya bạch Tôn giả Ratthapala:
 
@@ -411,34 +411,34 @@ người cạo bỏ râu tóc, đắp áo cà-sa, xuất gia từ bỏ gia đìn
 có những loại ấy? Vậy Tôn giả đã biết gì, đã thấy gì, hay đã nghe gì mà xuất gia từ bỏ gia đình, sống
 không gia đình?
 
--- Thưa Ðại vương, có bốn sự thuyết giáo Chánh pháp, được Thế Tôn, bậc Tri Giả, Kiến giả, bậc A-la-
+-- Thưa Đại vương, có bốn sự thuyết giáo Chánh pháp, được Thế Tôn, bậc Tri Giả, Kiến giả, bậc A-la-
 hán, Chánh Ðẳng Giác giảng dạy. Do tôi biết, tôi thấy và tôi nghe thuyết giáo ấy, mà tôi xuất gia từ bỏ
 gia đình, sống không gia đình. Thế nào là bốn?
 
-"Thế giới là vô thường, đi đến hủy diệt", thưa Ðại vương, đó là thuyết giáo Chánh pháp thứ nhất, do Thế
+"Thế giới là vô thường, đi đến hủy diệt", thưa Đại vương, đó là thuyết giáo Chánh pháp thứ nhất, do Thế
 Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác, thuyết giảng. Do tôi biết, tôi thấy và tôi
 nghe thuyết giáo ấy, mà tôi xuất gia, từ bỏ gia đình, sống không gia đình.
 
-"Thế giới là vô hộ, vô chủ", thưa Ðại vương, đó là thuyết giáo Chánh pháp thứ hai, do Thế Tôn, bậc Tri
+"Thế giới là vô hộ, vô chủ", thưa Đại vương, đó là thuyết giáo Chánh pháp thứ hai, do Thế Tôn, bậc Tri
 Giả. Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác thuyết giảng. Do tôi biết, tôi thấy và tôi nghe thuyết giáo
 ấy, mà tôi xuất gia từ bỏ gia đình, sống không gia đình.
 
-"Thế giới là vô sở hữu, ra đi cần phải từ bỏ tất cả", thưa Ðại vương đó là thuyết giáo Chánh pháp thứ ba,
+"Thế giới là vô sở hữu, ra đi cần phải từ bỏ tất cả", thưa Đại vương đó là thuyết giáo Chánh pháp thứ ba,
 do Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác thuyết giảng. Do tôi biết, tôi thấy,
 tôi nghe thuyết giáo ấy, mà tôi xuất gia từ bỏ gia đình, sống không gia đình.
 
-"Thế giới là thiếu thốn, khao khát, nô lệ cho tham ái", thưa Ðại vương, đó là thuyết giáo Chánh pháp thứ
+"Thế giới là thiếu thốn, khao khát, nô lệ cho tham ái", thưa Đại vương, đó là thuyết giáo Chánh pháp thứ
 tư, do Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác thuyết giảng. Do tôi biết, tôi
 thấy, tôi nghe thuyết giáo ấy, mà tôi xuất gia từ bỏ gia đình, sống không gia đình.
 
-Thưa Ðại vương, đây là bốn sự thuyết giáo Chánh pháp, được Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-
+Thưa Đại vương, đây là bốn sự thuyết giáo Chánh pháp, được Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-
 hán, Chánh Ðẳng Giác giảng dạy. Do tôi biết, tôi thấy và tôi nghe thuyết giáo ấy, mà tôi xuất gia từ bỏ
 gia đình, sống không gia đình.
 
 -- Tôn giả Ratthapala đã nói: "Thế giới là vô thường đi đến hủy diệt," ý nghĩa của lời nói này cần phải
 được hiểu như thế nào, thưa Tôn giả Ratthapala?
 
--- Thưa Ðại vương, Ðại vương nghĩ thế nào? Khi Ngài 20 tuổi, hay 25 tuổi, Ngài có thiện nghệ về voi,
+-- Thưa Đại vương, Đại vương nghĩ thế nào? Khi Ngài 20 tuổi, hay 25 tuổi, Ngài có thiện nghệ về voi,
 thiện nghệ về ngựa, thiện nghệ về xe, thiện nghệ về cung, thiện nghệ về kiếm, bắp vế mạnh và cánh tay
 mạnh, có khả năng và thiện nghệ trong nghề đánh giặc?
 
@@ -447,14 +447,14 @@ thiện nghệ về xe, thiện nghệ về cung, thiện nghệ về kiếm, b�
 và thiện nghệ trong nghề đánh giặc. Có đôi lúc, thưa Tôn giả Ratthapala, tôi cảm thấy có thần lực và
 xem không ai có thể bằng tôi về sức mạnh.
 
--- Thưa Ðại vương, Ðại vương nghĩ thế nào? Nay Ðại vương vẫn còn bắp vế mạnh, cánh tay mạnh, có
+-- Thưa Đại vương, Đại vương nghĩ thế nào? Nay Đại vương vẫn còn bắp vế mạnh, cánh tay mạnh, có
 khả năng và thiện nghệ đánh giặc như vậy không?
 
 -- Không như vậy, thưa Tôn giả Ratthapala, nay tôi đã già, niên cao, lạp lớn, đã đến tuổi trưởng thượng,
 đã sống mãn kỳ, đã gần mệnh chung, gần 80 tuổi thọ. Có đôi lúc, thưa Tôn giả Ratthapala, tôi nghĩ: "Ở
 đây, ta sẽ bước chân", nhưng tôi lại bước chân tại chỗ khác.
 
--- Chính liên hệ với nghĩa này, này Ðại vương mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh
+-- Chính liên hệ với nghĩa này, này Đại vương mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh
 Ðẳng Giác đã nói: "Thế giới là vô thường, đi đến hủy diệt", và tôi sau khi biết, sau khi thấy và sau khi
 nghe như vậy đã xuất gia từ bỏ gia đình, sống không gia đình.
 
@@ -467,23 +467,23 @@ quân xa, cũng có đội quân bộ, nếu chúng tôi gặp nguy khốn thờ
 Ratthapala đã nói: "Thế giới là vô hộ, vô chủ", ý nghĩa của lời nói này, cần phải được hiểu như thế nào,
 thưa Tôn giả Ratthapala?
 
--- Thưa Ðại vương, Ðại vương nghĩ thế nào? Ðại vương có mắc chứng bệnh kinh niên nào không?
+-- Thưa Đại vương, Đại vương nghĩ thế nào? Đại vương có mắc chứng bệnh kinh niên nào không?
 
 -- Thưa Tôn giả Ratthapala, tôi có bệnh phong kinh niên. Nhiều khi, thân hữu quen biết, bà con huyết
 thống đứng xung quanh tôi và nói: "Nay vua Koravya sẽ mệnh chung, nay vua Koravya sẽ mệnh
 chung".
 
--- Thưa Ðại vương, Ðại vương nghĩ thế nào? Ðại vương có thể nói chăng, với các thân hữu quen biết, bà
-con huyết thống của Ðại vương: "Mong rằng Tôn giả thân hữu quen biết, bà con huyết thống làm vơi
+-- Thưa Đại vương, Đại vương nghĩ thế nào? Đại vương có thể nói chăng, với các thân hữu quen biết, bà
+con huyết thống của Đại vương: "Mong rằng Tôn giả thân hữu quen biết, bà con huyết thống làm vơi
 nhẹ sự đau khổ của tôi! Mong tất cả hãy san sẻ cảm thọ này, để tôi có thể có một cảm thọ nhẹ nhàng
-hơn"; hay là Ðại vương chỉ có thể thọ lãnh cảm thọ ấy một mình?
+hơn"; hay là Đại vương chỉ có thể thọ lãnh cảm thọ ấy một mình?
 
 -- Thưa Tôn giả Ratthapala, tôi không có thể nói với các thân hữu quen biết, bà con huyết thống của tôi:
 "Mong rằng các Tôn giả thân hữu quen biết, bà con huyết thống làm vơi nhẹ sự đau khổ của tôi. Mong
 tất cả hãy san sẻ cảm thọ này để có thể có một cảm thọ nhẹ nhàng hơn"; và tôi chỉ có thể thọ lãnh cảm
 thọ ấy một mình".
 
--- Chính liên hệ với nghĩa này, này Ðại vương mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh
+-- Chính liên hệ với nghĩa này, này Đại vương mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh
 Ðẳng Giác đã nói: "Thế giới là vô hộ, vô chủ", và tôi sau khi biết, sau khi thấy và sau khi nghe như vậy
 đã xuất gia từ bỏ gia đình, sống không gia đình.
 
@@ -495,16 +495,16 @@ Nhưng thưa Tôn giả Ratthapala, ở vương quốc này có rất nhiều v�
 mặt đất". Tôn giả Ratthapala đã nói: "Thế giới là vô sở hữu, ra đi cần phải từ bỏ tất cả". Ý nghĩa của lời
 nói này cần phải được hiểu như thế nào, thưa Tôn giả Ratthapala?
 
--- Thưa Ðại vương, Ðại vương nghĩ thế nào? Dầu cho nay Ðại vương sống thụ hưởng mãn túc, cụ túc
-năm món dục trưởng dưỡng, Ðại vương có thể nói được như sau: "Chính như vậy, tôi thọ hưởng mãn
-túc, cụ túc năm món dục trưởng dưỡng này"; hay là người khác sẽ thọ hưởng tài sản này, còn Ðại vương
+-- Thưa Đại vương, Đại vương nghĩ thế nào? Dầu cho nay Đại vương sống thụ hưởng mãn túc, cụ túc
+năm món dục trưởng dưỡng, Đại vương có thể nói được như sau: "Chính như vậy, tôi thọ hưởng mãn
+túc, cụ túc năm món dục trưởng dưỡng này"; hay là người khác sẽ thọ hưởng tài sản này, còn Đại vương
 sẽ phải đi theo nghiệp của mình?
 
 -- Thưa Tôn giả Ratthapala, dầu cho nay tôi sống thụ hưởng mãn túc, cụ túc năm món dục trưởng
 dưỡng. Tôi không có thể nói được như sau: "Chính như vậy tôi thọ hưởng mãn túc, cụ túc năm món dục
 trưởng này". Chính người khác sẽ thọ hưởng tài sản này, còn tôi phải đi theo nghiệp của tôi.
 
--- Chính liên hệ với nghĩa này, này Ðại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh
+-- Chính liên hệ với nghĩa này, này Đại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh
 Ðẳng Giác đã nói: "Thế giới là vô sở hữu, cần phải ra đi, từ bỏ tất cả". Và tôi sau khi biết, sau khi thấy
 và sau khi nghe như vậy, đã xuất gia từ bỏ gia đình, sống không gia đình.
 
@@ -516,30 +516,30 @@ cả.
 Tôn giả Ratthapala đã nói: "Thế giới là thiếu thốn, khao khát, nô lệ cho tham ái". Ý nghĩa của lời nói
 này cần phải được hiểu như thế nào, thưa Tôn giả Ratthapala?
 
--- Thưa Ðại vương, Ðại vương nghĩ thế nào? Có phải Ðại vương trị vì ở Kuru, một nước phồn thịnh?
+-- Thưa Đại vương, Đại vương nghĩ thế nào? Có phải Đại vương trị vì ở Kuru, một nước phồn thịnh?
 
 -- Thưa vâng, Tôn giả Ratthapala. Tôi trị vì ở Kuru, một nước phồn thịnh.
 
--- Thưa Ðại vương, Ðại vương nghĩ thế nào? Nếu có người đáng tin cậy, chánh trực đến với Ðại vương
-từ phương Ðông, và sau khi đến tâu với Ðại Vương: "Tâu Ðại vương, Ðại vương có biết chăng? Tôi từ
+-- Thưa Đại vương, Đại vương nghĩ thế nào? Nếu có người đáng tin cậy, chánh trực đến với Đại vương
+từ phương Ðông, và sau khi đến tâu với Đại Vương: "Tâu Đại vương, Đại vương có biết chăng? Tôi từ
 phương Ðông lại. Ở đấy, tôi có thấy một quốc độ lớn, phú cường, phồn thịnh, dân cư trù mật. Tại đấy có
 nhiều đội voi, đội ngựa, đội xe, bộ đội. Tại đấy có nhiều ngà voi, tại đấy có nhiều vàng nén, tiền vàng
-chưa làm và đã làm, có nhiều phụ nữ. Và có thể chinh phục quốc độ ấy với vũ lực như thế ấy. Tâu Ðại
-vương, hãy đi chinh phục !" Ðại vương sẽ hành động như thế nào?
+chưa làm và đã làm, có nhiều phụ nữ. Và có thể chinh phục quốc độ ấy với vũ lực như thế ấy. Tâu Đại
+vương, hãy đi chinh phục !" Đại vương sẽ hành động như thế nào?
 
 -- Thưa Tôn giả Ratthapala, sau khi chinh phục, quốc độ ấy tôi sẽ trị vì.
 
--- Thưa Ðại vương, Ðại vương nghĩ thế nào? Ở đây có người đến với Ðại vương từ phương Tây ... từ
-phương Bắc ... từ phương Nam ... từ bờ biển bên kia, người ấy đáng tin cậy, chánh trực, tâu với Ðại
-vương: "Tâu Ðại vương, Ðại vương có biết chăng? Tôi từ bờ biển bên kia lại. Ở đây, tôi thấy có một
+-- Thưa Đại vương, Đại vương nghĩ thế nào? Ở đây có người đến với Đại vương từ phương Tây ... từ
+phương Bắc ... từ phương Nam ... từ bờ biển bên kia, người ấy đáng tin cậy, chánh trực, tâu với Đại
+vương: "Tâu Đại vương, Đại vương có biết chăng? Tôi từ bờ biển bên kia lại. Ở đây, tôi thấy có một
 quốc độ lớn, phú cường, phồn thịnh, dân cư trù mật. Tại đấy có nhiều đội voi, đội ngựa, đội xe, bộ đội.
 Tại đấy có nhiều ngà voi. Tại đấy có nhiều vàng nén, tiền vàng chưa làm và đã làm, có nhiều phụ nữ. Và
-có thể chinh phục quốc độ ấy với vũ lực như thế ấy. Tâu Ðại vương , hãy đi chinh phục". Ðại vương sẽ
+có thể chinh phục quốc độ ấy với vũ lực như thế ấy. Tâu Đại vương , hãy đi chinh phục". Đại vương sẽ
 hành động như thế nào?
 
 -- Thưa Tôn giả Ratthapala, sau khi chinh phục, tôi sẽ trị vì.
 
--- Chính liên hệ với nghĩa này, này Ðại vương mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh
+-- Chính liên hệ với nghĩa này, này Đại vương mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh
 Ðẳng Giác đã nói: "Thế giới là thiếu thốn, khao khát, nô lệ cho tham ái, " và tôi sau khi biết, sau khi
 thấy, sau khi nghe như vậy, đã xuất gia từ bỏ gia đình, sống không gia đình.
 
@@ -610,14 +610,14 @@ Tôn giả Ratthapala đã giảng như vậy, sau khi giảng như vậy xong, 
 *Nhiễu loạn tâm dưới nhiều hình thức,*
 *Thấy hoạn nạn trong dục trưởng dưỡng,*
 
-*Nên tôi xuất gia, tâu Ðại vương !*
+*Nên tôi xuất gia, tâu Đại vương !*
 
 *Như quả từ đây, người bị rụng,*
 *Cả già lẫn trẻ, khi thân hoại,*
 *Do thấy chính vậy, tôi xuất gia,*
 *Hạnh Sa-môn phải là tối thắng,*
 
-*Thưa Ðại vương!*
+*Thưa Đại vương!*
 
 **-ooOoo-**
 

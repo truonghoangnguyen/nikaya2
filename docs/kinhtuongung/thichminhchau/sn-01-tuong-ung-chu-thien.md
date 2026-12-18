@@ -57,7 +57,7 @@ _Cho các loại chúng sanh._
 
 
 <!--pg-->
-### III. Ðưa Ðến Ðoạn Tận - (Tạp 36.9. Ðại 2,262b. Biệt Tạp 8.7, Ðại 2,427b). (S.i,2)
+### III. Ðưa Ðến Ðoạn Tận - (Tạp 36.9. Đại 2,262b. Biệt Tạp 8.7, Đại 2,427b). (S.i,2)
 
 ... Ðứng một bên, vị Thiên ấy nói lên bài kệ này trước mặt Thế Tôn:
 
@@ -83,7 +83,7 @@ _Tâm hướng cầu tịch tịnh._
 
 
 <!--pg-->
-### IV. Thời Gian Trôi Qua (Biệt Tạp 8.8, Ðại 2,427b) (S.i,3)
+### IV. Thời Gian Trôi Qua (Biệt Tạp 8.8, Đại 2,427b) (S.i,3)
 
 ... (Nhân duyên ở (Sàvatthi ), đứng một bên, vị Thiên ấy nói lên bài kệ này trước mặt Thế Tôn:
 
@@ -184,7 +184,7 @@ _Họ bước thật thăng bằng._
 
 
 <!--pg-->
-### VIII. Mê Loạn (Tạp 22.5, Ðại 2,154b. Biệt Tạp 9.5, Ðại 2,435c) (S.i,4)
+### VIII. Mê Loạn (Tạp 22.5, Đại 2,154b. Biệt Tạp 9.5, Đại 2,435c) (S.i,4)
 
 ... Ðứng một bên, vị Thiên ấy nói lên bài kệ này trước mặt Thế Tôn:
 
@@ -210,7 +210,7 @@ _Họ bước thật thăng bằng._
 
 
 <!--pg-->
-### IX. Mong Muốn Kiêu Mạn (Tạp 36.4, Ðại 2,261a. Biệt Tạp 8.2, Ðại 2,426a) (S.i,4)
+### IX. Mong Muốn Kiêu Mạn (Tạp 36.4, Đại 2,261a. Biệt Tạp 8.2, Đại 2,426a) (S.i,4)
 
 ... Ðứng một bên, vị Thiên ấy nói lên bài kệ này trước mặt Thế Tôn:
 
@@ -236,7 +236,7 @@ _Sự chi phối ma lực._
 
 
 <!--pg-->
-### X. Rừng Núi (Tạp 36.3, Ðại 2,260c. Biệt Tạp 8.1, Ðại 2,426a) (S.i,5)
+### X. Rừng Núi (Tạp 36.3, Đại 2,260c. Biệt Tạp 8.1, Đại 2,426a) (S.i,5)
 
 ... Ðứng một bên, vị Thiên ấy nói lên bài kệ này trước mặt Thế Tôn:
 
@@ -262,7 +262,7 @@ _Như lau xanh rời cành._
 ## II. Phẩm Vườn Hoan Hỷ
 
 ### I. Vườn Hoan Hỷ
-(Tạp 22.1, Ðại 2,153c) (S.i,5) (Tăng 31.9. Tứ Lạc, Ðại 2,672b) (Biệt Tạp 9.1, Ðại2,435a)
+(Tạp 22.1, Đại 2,153c) (S.i,5) (Tăng 31.9. Tứ Lạc, Đại 2,672b) (Biệt Tạp 9.1, Đại2,435a)
 
 Như vậy tôi nghe.
 
@@ -291,7 +291,7 @@ _Nhiếp chúng là an lạc."_
 
 <!--pg-->
 ### II. Vui Thích
-(Tạp 36.12,Ðại 2,263a) (S.i,6) (Biệt Tạp 8,11, Ðại 2,428a)
+(Tạp 36.12,Đại 2,263a) (S.i,6) (Biệt Tạp 8,11, Đại 2,428a)
 
 ... Ðứng một bên, vị Thiên ấy nói lên bài kệ này trước mặt Thế Tôn:
 
@@ -309,7 +309,7 @@ _Không sanh y, không sầu._
 
 
 <!--pg-->
-### III. Không Ai Bằng Con (Tạp 36.14, Ðại 2,263b) (S.1,6) (Biệt Tạp 12.19, Ðại 2,458c)
+### III. Không Ai Bằng Con (Tạp 36.14, Đại 2,263b) (S.1,6) (Biệt Tạp 12.19, Đại 2,458c)
 
 ... Ðứng một bên, vị Thiên ấy nói lên bài kệ này trước mặt Thế Tôn:
 
@@ -327,7 +327,7 @@ _Nước nào hơn mưa rào._
 
 
 <!--pg-->
-### IV. Giai Cấp Sát Ðế Lỵ (Tạp 36.15 Sát-lỵ, Ðại 2,263b) (S.i,6)
+### IV. Giai Cấp Sát Ðế Lỵ (Tạp 36.15 Sát-lỵ, Đại 2,263b) (S.i,6)
 
 _Giữa các hàng hai chân,_\
 _Sát-lỵ là tối thắng,_\
@@ -351,8 +351,8 @@ _Trung thành là tối thắng._
 
 
 <!--pg-->
-### V. Tiếng Ðộng Rừng Sâu (hay Thân tịch tịnh) (S.i,7) (Tạp 50.II, An trú, Ðại 2,360b) (Biệt Tạp 16.26,
-Ðại 2,490b)
+### V. Tiếng Ðộng Rừng Sâu (hay Thân tịch tịnh) (S.i,7) (Tạp 50.II, An trú, Đại 2,360b) (Biệt Tạp 16.26,
+Đại 2,490b)
 
 _Nay là thời giữa trưa,_\
 _Loài chim nghỉ yên lặng,_\
@@ -368,7 +368,7 @@ _Ta vui, Ta thích thú._
 
 
 <!--pg-->
-### VI. Ngủ Gục, Biếng Nhác (Tạp 22.23, Ðại 2,160a) (S.i,7) (Biệt Tạp 9.15, Ðại 2,437c)
+### VI. Ngủ Gục, Biếng Nhác (Tạp 22.23, Đại 2,160a) (S.i,7) (Biệt Tạp 9.15, Đại 2,437c)
 
 _Ngủ gục, nhác, ngáp dài,_\
 _Không vui, ăn quá độ,_\
@@ -381,7 +381,7 @@ _Thánh đạo được thanh tịnh._
 
 
 <!--pg-->
-### VII. Khó Làm (hay Con rùa) (Tạp 22.25, Ðại 2,169b) (S.i,7) (Biệt Tạp 9,14, Ðại 2,437b)
+### VII. Khó Làm (hay Con rùa) (Tạp 22.25, Đại 2,169b) (S.i,7) (Biệt Tạp 9,14, Đại 2,437b)
 
 _Khó làm, khó kham nhẫn,_\
 _Thiếu trí, hành Sa-môn,_\
@@ -454,7 +454,7 @@ _Lành thay, Ngài thoát phược!_
 
 
 <!--pg-->
-### X. Samiddhi (Tạp 38.17, Ðại 2,281c) (S.i,8) (Biệt Tạp I.17) Ðại 2,379a)
+### X. Samiddhi (Tạp 38.17, Đại 2,281c) (S.i,8) (Biệt Tạp I.17) Đại 2,379a)
 
 1\. Như vầy tôi nghe.
 
@@ -704,7 +704,7 @@ _Chỗ ấy chế ngự ý._
 
 
 <!--pg-->
-### V. Vị A-La-Hán (Tạp 22.6 - 7, La-hán, Ðại 2,154b (S.i,14) ( Biệt Tạp 9.6, Ðại 2,435c)
+### V. Vị A-La-Hán (Tạp 22.6 - 7, La-hán, Đại 2,154b (S.i,14) ( Biệt Tạp 9.6, Đại 2,435c)
 
 _Vị Tỷ-kheo La-hán,_\
 _Ðã làm điều phải làm,_\
@@ -763,7 +763,7 @@ _Vị ấy cũng danh xưng._
 
 
 <!--pg-->
-### VI. Ánh Sáng (Tạp, Ðại 2,360b) (S.i,15) (Biệt Tạp 15.12, Ðại 2,478c)
+### VI. Ánh Sáng (Tạp, Đại 2,360b) (S.i,15) (Biệt Tạp 15.12, Đại 2,478c)
 
 _Vật gì chiếu sáng đời,_\
 _Do chúng, đời chói sáng?_\
@@ -826,7 +826,7 @@ _Không dao động giữa đời._
 _Bốn bánh xe, chín cửa,_\
 _Ðầy uế, hệ lụy tham,_\
 _Chìm đắm trong bùn nhơ,_\
-_Ôi, thưa bậc Ðại Hùng,_\
+_Ôi, thưa bậc Đại Hùng,_\
 _Sanh thú người như vậy,_\
 _Tương lai sẽ thế nào?_
 
@@ -921,7 +921,7 @@ Thế Tôn thuyết giảng như vậy. Quần Tiên ấy hoan hỷ tín thọ l
 
 
 <!--pg-->
-### II. Xan Tham (Tạp, Ðại 2,354c) (Biệt Tạp, Ðại 2,473b) (S.i,18)
+### II. Xan Tham (Tạp, Đại 2,354c) (Biệt Tạp, Đại 2,473b) (S.i,18)
 
 1\. Một thời Thế Tôn trú ơ ủ Sà vatthi, Jetavana, tại vườn ông Anàthapindika.
 
@@ -1300,7 +1300,7 @@ _Ta nhận tội các Ông._
 
 
 <!--pg-->
-### VI. Lòng Tin (S.i,25), (Tạp, Ðại 2,354b) - (Biệt Tạp, Ðại 2,473a)
+### VI. Lòng Tin (S.i,25), (Tạp, Đại 2,354b) - (Biệt Tạp, Đại 2,473a)
 
 1\. Một thời, Thế Tôn trú ở Sàvatthi (Xá-vệ), Jetavana (Thắng Lâm) tại vườn ông Anàthapindika (Cấp
 Cô Ðộc).
@@ -1336,17 +1336,17 @@ _Ðạt được tối thắng lạc._
 
 
 <!--pg-->
-### VII. Tụ Hội (S.i,26) - (Tạp, Ðại 2.323a) (Biệt Tạp, Ðại 2.411a) (S.i,26) (D. 20 Mahàsamaya, Trường,
-Ðại 1,79b - 81b)
+### VII. Tụ Hội (S.i,26) - (Tạp, Đại 2.323a) (Biệt Tạp, Đại 2.411a) (S.i,26) (D. 20 Mahàsamaya, Trường,
+Đại 1,79b - 81b)
 
 1\. Như vầy tôi nghe.
 
-Một thời Thế Tôn ở giữa dòng họ Sakka (Thích-ca), tại Kapilavatthu (Ca-tỳ-la-vệ), ở rừng Ðại Lâm,
+Một thời Thế Tôn ở giữa dòng họ Sakka (Thích-ca), tại Kapilavatthu (Ca-tỳ-la-vệ), ở rừng Đại Lâm,
 cùng với đại chúng Tỷ-kheo khoảng 500 vị, tất cả là bậc A-la-hán. Và chư Thiên ở mười phương thế
 giới phần lớn cũng thường tập hội để chiêm ngưỡng Thế Tôn và chúng Tỷ-kheo.
 
 2\. Rồi bốn vị Tịnh cư thiên (Suddàvàsà) suy nghĩ như sau: "Thế Tôn nay ở giữa dân chúng Sakka, thành
-Kapilavatthu, rừng Ðại Lâm, cùng với đại chúng Tỷ-kheo khoảng 500 vị, tất cả đều là bậc A-la-hán. Và
+Kapilavatthu, rừng Đại Lâm, cùng với đại chúng Tỷ-kheo khoảng 500 vị, tất cả đều là bậc A-la-hán. Và
 chư Thiên ở mười phương thế giới, phần lớn cũng thường tập hội để chiêm ngưỡng Thế Tôn và chúng
 Tỷ-kheo. Vậy chúng ta hãy đi đến Thế Tôn; sau khi đến, mỗi chúng ta đọc một bài kệ dâng lên Thế
 Tôn."
@@ -1357,7 +1357,7 @@ Tịnh cư thiên và hiện ra trước mặt Thế Tôn.
 4\. Chư Thiên ấy đảnh lễ Thế Tôn và đứng một bên. Sau khi đứng một bên, một vị Thiên đọc bài kệ
 trước Thế Tôn:
 
-_Ðại hội tại Ðại Lâm,_\
+_Đại hội tại Đại Lâm,_\
 _Chư Thiên đồng tụ tập,_\
 _Chúng con đến Pháp hội,_\
 _Ðảnh lễ chúng Bất thắng._
@@ -1385,7 +1385,7 @@ _Sẽ sanh làm chư Thiên._
 
 
 <!--pg-->
-### VIII. Miếng Ðá Vụn - (Tạp, Ðại 2,355a) - (Biệt Tạp, Ðại 2,473c) - (S.i,27)
+### VIII. Miếng Ðá Vụn - (Tạp, Đại 2,355a) - (Biệt Tạp, Đại 2,473c) - (S.i,27)
 
 1\. Như vầy tôi nghe.
 
@@ -1474,21 +1474,21 @@ _Sự chinh phục tử thần._
 
 
 <!--pg-->
-### IX. Con Gái Của Pajjunna (Tạp, Ðại 2,350a) (Biệt Tạp, 14.4, Ðại 2,469a) (S.i,29)
+### IX. Con Gái Của Pajjunna (Tạp, Đại 2,350a) (Biệt Tạp, 14.4, Đại 2,469a) (S.i,29)
 
 1\. Như vầy tôi nghe.
 
-Một thời Thế Tôn ở Vesàli, Ðại Lâm, tại Trùng Các giảng đường.
+Một thời Thế Tôn ở Vesàli, Đại Lâm, tại Trùng Các giảng đường.
 
 2\. Rồi Kokanadà, con gái của Pajjunna, sau khi đêm vừa mãn, với dung sắc thù thắng chiếu sáng toàn
-vùng Ðại Lâm, đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi đứng một bên.
+vùng Đại Lâm, đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi đứng một bên.
 
 3\. Ðứng một bên, Thiên nữ Kokanadà, con gái của Pajjunna, nói lên bài kệ này trước mặt Thế Tôn:
 
 _Bậc Chánh Ðẳng Chánh Giác,_\
 _Thượng thủ các chúng sanh,_
 
-_Nay an trú Ðại Lâm,_\
+_Nay an trú Đại Lâm,_\
 _Tại thành Vesàli,_\
 _Hãy để con đảnh lễ,_\
 _Con gái Pajjunna,_\
@@ -1514,14 +1514,14 @@ _Viên mãn thân chư Thiên._
 
 
 <!--pg-->
-### X. Con Gái Của Pajjunna (Tạp, Ðại 2, 349c) (Biệt Tạp 14.3, Ðại 2, 469a) (S.i,30)
+### X. Con Gái Của Pajjunna (Tạp, Đại 2, 349c) (Biệt Tạp 14.3, Đại 2, 469a) (S.i,30)
 
 1\. Như vầy tôi nghe.
 
-Một thời Thế Tôn trú ở Vesàli, Ðại Lâm, tại Trùng Các giảng đường.
+Một thời Thế Tôn trú ở Vesàli, Đại Lâm, tại Trùng Các giảng đường.
 
 2\. Rồi Cùla - Kokanadà, con gái của Pajjunna, sau khi đêm đã gần mãn, với dung sắc thù thắng chói
-sáng toàn vùng Ðại Lâm đi đến Thế Tôn; sau khi đi đến, đảnh lễ Thế Tôn rồi đứng một bên. Ðứng một
+sáng toàn vùng Đại Lâm đi đến Thế Tôn; sau khi đi đến, đảnh lễ Thế Tôn rồi đứng một bên. Ðứng một
 bên, Cùla-Kokanadà, con gái của Pajjunna, nói lên bài kệ này trước mặt Thế Tôn:
 
 _Con gái Pajjunna,_\
@@ -1552,7 +1552,7 @@ Một thời Thế Tôn ở Sàvatthi (Xá-vệ), Jetavana (Thắng Lâm), tại
 kệ này trước mặt Thế Tôn:
 
 
-### I. Thiêu Cháy (Biệt Tạp 5.4, Ðại 2,403) (S.i,31)
+### I. Thiêu Cháy (Biệt Tạp 5.4, Đại 2,403) (S.i,31)
 
 _Trong ngôi nhà thiêu cháy,_\
 _Vật dụng đem ra ngoài,_\
@@ -1577,7 +1577,7 @@ _Vị ấy được sanh Thiên._
 
 
 <!--pg-->
-### II. Cho Gì? (Tạp 36.6 Vân hà đại đắc, Ðại 2,261b) (Biệt Tạp 8.4, Ðại 2,526b) (S.i,32)
+### II. Cho Gì? (Tạp 36.6 Vân hà đại đắc, Đại 2,261b) (Biệt Tạp 8.4, Đại 2,526b) (S.i,32)
 
 _Cho gì là cho lực?_\
 _Cho gì là cho sắc?_\
@@ -1637,7 +1637,7 @@ _Ban phát chân trí tuệ,_\
 _Thoát ly khỏi dục tạng,_\
 _Thấy được bậc toàn trí,_\
 _Bậc Thiện tuệ trí giác._\
-_Vị Ðại Thánh dấn bước,_\
+_Vị Đại Thánh dấn bước,_\
 _Trên con đường Thánh đạo._
 
 
@@ -1777,7 +1777,7 @@ _Ðời sau sanh Thiên giới._
 
 
 <!--pg-->
-### X. Thợ Ðồ Gốm (S.i,35) (Tạp 22.10 Vô phiền thiên, Ðại 2,159b) (Biệt Tạp, 9.29, Ðại 2,442b)
+### X. Thợ Ðồ Gốm (S.i,35) (Tạp 22.10 Vô phiền thiên, Đại 2,159b) (Biệt Tạp, 9.29, Đại 2,442b)
 
 _Ðược sanh Vô phiền thiên,_\
 _Bảy Tỷ-kheo giải thoát,_\

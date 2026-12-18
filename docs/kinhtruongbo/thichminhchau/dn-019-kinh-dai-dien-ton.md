@@ -1,4 +1,4 @@
-# 19. KINH ÐẠI ÐIỂN TÔN
+# 19. KINH ĐẠI ÐIỂN TÔN
 **_(Mahàgovinda Sutta)_\**
 
 1\. Như vậy tôi nghe.
@@ -15,13 +15,13 @@ thiên, bạch Thế Tôn con muốn bạch lại Thế Tôn.
 
 2\. - Bạch Thế Tôn, trong những ngày xưa, những ngày xa xưa, nhân đêm trăng rằm Bố-tát (Uposatha),
 trong tháng nhập cư mùa mưa, toàn thể chư Thiên ở cõi Tam thập tam thiên ngồi hội họp tại Thiện Pháp
-đường, xung quanh có Ðại thiên chúng ngồi khắp mọi phía; tại bốn phương hướng có bốn vị đại vương
-ngồi. Ðại vương Dhatarattha (Trì Quốc Thiên vương), vua ở phương Ðông, ngồi xây mặt hướng Tây,
-trước mặt Thiên chúng. Ðại vương Virùlhaka (Tăng Trưởng thiên vương), vua ở phương Nam, ngồi xây
-mặt hướng Bắc, trước mặt Thiên chúng. Ðại vương Virùpakkha (Quảng Mục Thiên vương), vua ở
-phương Tây, ngồi xây mặt hướng Ðông, trước mặt Thiên chúng. Ðại vương Vessavana (Tỳ-sa-môn
+đường, xung quanh có Đại thiên chúng ngồi khắp mọi phía; tại bốn phương hướng có bốn vị đại vương
+ngồi. Đại vương Dhatarattha (Trì Quốc Thiên vương), vua ở phương Ðông, ngồi xây mặt hướng Tây,
+trước mặt Thiên chúng. Đại vương Virùlhaka (Tăng Trưởng thiên vương), vua ở phương Nam, ngồi xây
+mặt hướng Bắc, trước mặt Thiên chúng. Đại vương Virùpakkha (Quảng Mục Thiên vương), vua ở
+phương Tây, ngồi xây mặt hướng Ðông, trước mặt Thiên chúng. Đại vương Vessavana (Tỳ-sa-môn
 Thiên vương), vua ở phương Bắc, ngồi xây mặt hướng Nam, trước mạt Thiên chúng. Bạch Thế Tôn, khi
-nào toàn thể chư Thiên ở cõi Tam thập tam thiên ngồi hội họp tại Thiện Pháp đường, xung quanh có Ðại
+nào toàn thể chư Thiên ở cõi Tam thập tam thiên ngồi hội họp tại Thiện Pháp đường, xung quanh có Đại
 thiên chúng ngồi khắp mọi phía và tại bốn phương hướng có bốn vị đại vương ngồi, như vậy là thứ tự
 các chỗ ngồi của các vị này, rồi đến chỗ ngồi của chúng con. Bạch Thế Tôn, chư Thiên nào trước sống
 phạm hạnh theo Thế Tôn và nay mới sanh lên cõi Tam thập tam thiên, những vị này thắng xa chư Thiên
@@ -41,7 +41,7 @@ _Các vị sống phạm hạnh,_\
 _Nay sanh tại cõi này._\
 _Họ thắng về quang sắc,_\
 _Thọ mạng và danh xưng._\
-_Ðệ tử bậc Ðại Tuệ,_\
+_Ðệ tử bậc Đại Tuệ,_\
 _Thù thắng sanh cõi này._\
 _Chư Tam thập tam thiên,_\
 _Cùng Ðế-thích hoan hỷ,_\
@@ -65,8 +65,8 @@ như sau:
 
 5\. “- Này chư Thiện hữu ở Tam thập tam thiên các vị nghĩ thế nào? Như Lai dấn thân vì hạnh phúc cho
 chúng sanh, vì an lạc cho chúng sanh, vì lòng thương tưởng cho đời, vì hạnh phúc vì an lạc cho loài Trời
-và lời Người. Một vị Ðại sư dấn thân vì hạnh phúc cho chúng sanh, vì an lạc cho chúng sanh, vì lòng
-thương tưởng cho đời, vì hạnh phúc vì an lạc cho loài Trời và loài Người như vậy, một vị Ðại sư đầy đủ
+và lời Người. Một vị Đại sư dấn thân vì hạnh phúc cho chúng sanh, vì an lạc cho chúng sanh, vì lòng
+thương tưởng cho đời, vì hạnh phúc vì an lạc cho loài Trời và loài Người như vậy, một vị Đại sư đầy đủ
 đức tánh như vậy, chúng ta thật khó tìm thấy được trong quá khứ cũng như trong hiện tại, trừ Thế Tôn.
 
 6\. “Chánh pháp được Thế Tôn khéo léo thuyết giảng, một Chánh pháp thiết thực hiện tại, vượt ngoài
@@ -78,7 +78,7 @@ thuyết pháp hướng thượng như vậy, một vị Ðạo sư đầy đủ
 “đây cần phải tuân theo”, “đây cần phải né tránh”, “đây là hạ liệt”, “đây là cao thượng”, “đây là đen
 trắng đồng đẳng”, được Thế Tôn khéo giải thích. Một vị khéo giải thích các pháp thiện, bất thiện, có tội,
 không có tội, cần phải thuận theo, cần phải né tránh, hạ liệt, cao thượng, đen trắng đồng đẳng, một vị
-Ðại sư đầy đủ đức tánh như vậy, chúng ta thật khó tìm thấy được trong quá khứ, cũng như trong hiện tại,
+Đại sư đầy đủ đức tánh như vậy, chúng ta thật khó tìm thấy được trong quá khứ, cũng như trong hiện tại,
 trừ Thế Tôn.
 
 8\. “Con đường đưa đến Niết-bàn cho các đệ tử, Niết-bàn và con đường phối hợp thành một, đã được Thế
@@ -198,7 +198,7 @@ _Các vị sống phạm hạnh,_\
 _Nay sanh tại cõi này,_\
 _Thắng xa về quang sắc,_\
 _Thọ mạng và danh xưng,_\
-_Ðệ tử bậc Ðại Tuệ,_\
+_Ðệ tử bậc Đại Tuệ,_\
 _Thù thắng sanh cõi nầy._\
 _Chư Tam thập tam thiên,_\
 _Cùng Ðế Thích hoan hỷ,_\
@@ -221,12 +221,12 @@ chủ Sakka đã nói đến tám pháp như thật của Thế Tôn; và chúng
 
 “- Thật lành thay, Thiên chủ, nếu chúng tôi được nghe tám pháp như thật của Thế Tôn.
 
-“- Vâng, Ðại Phạm thiên.
+“- Vâng, Đại Phạm thiên.
 
 Bạch Thế Tôn, Thiên chủ Ðế-thích, giải thích tám pháp như thật của Thế Tôn cho Phạm thiên
 Sanamkumàra:
 
-20\. “- Này Thiện hữu Ðại Phạm thiên, Ngài nghĩ thế nào? Như Lai dấn thân vì hạnh phúc cho chúng
+20\. “- Này Thiện hữu Đại Phạm thiên, Ngài nghĩ thế nào? Như Lai dấn thân vì hạnh phúc cho chúng
 sanh, vì an lạc cho chúng sanh, vì lòng thương tưởng cho đời, vì hạnh phúc, vì an lạc cho loài Trời, loài
 Người. Một vị Ðạo sư dấn thân vì hạnh phúc cho chúng sanh, vì an lạc cho chúng sanh, vì lòng thương
 tưởng cho đời, vì hạnh phúc, vì an lạc cho loài Trời, loài Người như vậy, một vị Ðạo sư đầy đủ đức tánh
@@ -294,13 +294,13 @@ thọ hưởng năm món dục tăng thịnh chính khi ấy Bà-la-môn lại m
 
 “Nghe nói vậy, hoàng tử Renu tâu với vua Disampati:
 
-“- Tâu Ðại vương, chớ có quá sầu khổ than khóc vì Bà-la-môn Govinda từ trần. Tâu Ðại vương, con của
+“- Tâu Đại vương, chớ có quá sầu khổ than khóc vì Bà-la-môn Govinda từ trần. Tâu Đại vương, con của
 Bà-la-môn Govinda, thanh niên Jotipàla còn sáng suốt hơn phụ thân, còn biết kế hoạch sinh lợi hơn phụ
-thân. Những trách nhiệm gì Ðại vương giao cho phụ thân, nay hãy giao cho thanh niên Jotipàla.
+thân. Những trách nhiệm gì Đại vương giao cho phụ thân, nay hãy giao cho thanh niên Jotipàla.
 
 “- Như vậy là phải, Hoàng tử.
 
-“- Xin vâng, tâu Ðại vương.
+“- Xin vâng, tâu Đại vương.
 
 <!--pg-->
 30\. “Rồi vua Disampati cho gọi một người và bảo:
@@ -309,7 +309,7 @@ thân. Những trách nhiệm gì Ðại vương giao cho phụ thân, nay hãy 
 niên Jotipàla! Vua Disampati có cho gọi thanh niên Jotipàla! Vua Disampati muốn được gặp thanh niên
 Jotipàla!”.
 
-“- Tâu Ðại vương, xin vâng!
+“- Tâu Đại vương, xin vâng!
 
 “Người ấy vâng lệnh vua Disampati, đến chỗ thanh niên Jotipàta ở, khi đến xong liền nói với thanh niên
 Jotipàla:
@@ -326,7 +326,7 @@ thanh niên Jotipàla đang ngồi bên như sau:
 “- Này thanh niên Jotipàla! Nay ta muốn khanh chấp chánh! Thanh niên Jotipàla, chớ có từ chối chấp
 chánh! Ta sẽ đặt Khanh trong đại vị của phụ thân. Ta sẽ phong cho Khanh chức chưởng của Govinda!
 
-“- Tâu Ðại vương, xin vâng!
+“- Tâu Đại vương, xin vâng!
 
 “Thanh niên Jotipàla vâng theo lời dạy của vua Disampati.
 
@@ -390,7 +390,7 @@ liền tâu vua Renu như sau:
 nhớ lời hứa của mình không?
 
 “- Chư Thiện hữu, tôi có nhớ lời hứa của tôi. Chư Thiện hữu, ai có thể khéo phân chia đại địa này thành
-bảy phần đồng đều. Ðại địa này, phía Bắc thì rộng, phía Nam như bộ phận trước của cổ xe?
+bảy phần đồng đều. Đại địa này, phía Bắc thì rộng, phía Nam như bộ phận trước của cổ xe?
 
 “- Này Thiện hữu, ai có thể làm được, ngoại trừ Bà la môn Mahà Govinda?
 
@@ -439,7 +439,7 @@ Bharata (Minh Ái vương), Renu (Lê-nô vương) và hai Dhataratthà (Trì Qu
 Bharata (Bà-la-đa vương).
 
 <!--pg-->
-37\. “Rồi sáu vị Sát-đế-lỵ ấy đến tại chỗ Bà-la-môn Màhà Govinda ở, khi đến xong liền nói với Bà-la-môn  Mahà Govinda (Ðại Ðiển Tôn)
+37\. “Rồi sáu vị Sát-đế-lỵ ấy đến tại chỗ Bà-la-môn Màhà Govinda ở, khi đến xong liền nói với Bà-la-môn  Mahà Govinda (Đại Ðiển Tôn)
 
 “- Như thiện hữu Govinda là bạn hữu thân tình, thân ái, tâm đầu ý hiệp với vua Renu, cũng vậy Thiện
 hữu Mahà Govinda và bạn hữu thân tình, thân ái, tâm đầu ý hiệp với chúng tôi. Thiện hữu Govinda hãy

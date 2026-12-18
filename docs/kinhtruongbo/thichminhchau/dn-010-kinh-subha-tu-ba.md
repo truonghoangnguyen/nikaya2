@@ -3,7 +3,7 @@
 
 **Tụng Phẩm I**
 
-1\. Như vậy tôi nghe. Một thời, Ðại đức Ananda ở tại Sàvatthi (Xá-vệ), tại rừng Jetavana (Kỳ-đà), vườn
+1\. Như vậy tôi nghe. Một thời, Đại đức Ananda ở tại Sàvatthi (Xá-vệ), tại rừng Jetavana (Kỳ-đà), vườn
 ông Anàthapindika (Cấp Cô Ðộc), sau khi đức Thế Tôn nhập diệt không bao lâu. Lúc bây giờ thanh niên
 Bà-la-môn Subha Todeyyaputta ở tại Sàvatthi vì một vài công việc.
 
@@ -32,7 +32,7 @@ Rồi thanh niên Bà-la-môn ấy từ chỗ ngồi đứng dậy, đến tại
 Todeyyaputta; khi đến xong, liền thưa với thanh niên Bà-la-môn Subha Todeyyaputta:
 
 − Chúng tôi đã thay mặt Tôn giả thưa với Tôn giả Ananda: “Thanh niên Bà-la-môn Subha Todeyyaputta
-hỏi thăm Ðại đức Ananda có ít bệnh ít não, khinh an, khí lực an ổn. Hân hạnh thay, nếu Tôn giả Ananda
+hỏi thăm Đại đức Ananda có ít bệnh ít não, khinh an, khí lực an ổn. Hân hạnh thay, nếu Tôn giả Ananda
 có lòng từ mẫn đến tại trú xá của thanh niên Bà-la-môn, Subha Todeyyaputta”. Này Tôn giả, khi được
 nói vậy Sa-môn Ananda nói với tôi: “Này thanh niên Bà-la-môn, nay không phải thời, vì hôm nay tôi
 mới vừa uống thuốc. Ngày mai, tôi sẽ đến, vừa hợp thời hợp nghi”. Này Tôn giả, sự việc đã như vậy,

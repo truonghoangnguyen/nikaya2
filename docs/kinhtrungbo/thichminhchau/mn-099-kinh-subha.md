@@ -92,8 +92,8 @@ này tác phước, đắc thiện. Thưa Tôn giả Gotama, các vị Bà-la-m�
 
 -- Thưa không, Tôn giả Gotama.
 
--- Thế nào, này Thanh niên Bà-la-môn? Có một Ðạo sư nào trong những Bà-la-môn, một Ðại tôn sư, cho
-đến bảy đời Tôn sư, Ðại tôn sư, vị ấy đã nói: "Sau khi tự mình chứng tri với thượng trí, tôi tuyên thuyết
+-- Thế nào, này Thanh niên Bà-la-môn? Có một Ðạo sư nào trong những Bà-la-môn, một Đại tôn sư, cho
+đến bảy đời Tôn sư, Đại tôn sư, vị ấy đã nói: "Sau khi tự mình chứng tri với thượng trí, tôi tuyên thuyết
 quả dị thục của năm pháp này"?
 
 -- Thưa không, Tôn giả Gotama.
@@ -110,7 +110,7 @@ pháp này"?
 
 -- Như vậy, này Thanh niên Bà-la-môn, không có một vị Bà-la-môn nào trong các vị Bà-la-môn đã nói
 như sau: "Sau khi tự chứng tri với thượng trí, tôi tuyên thuyết kết quả dị thục của năm pháp này". Không
-có một Ðạo sư nào trong các Bà-la-môn, một Ðại tôn sư, cho đến bảy đời Tôn sư, Ðại tôn sư nào nói
+có một Ðạo sư nào trong các Bà-la-môn, một Đại tôn sư, cho đến bảy đời Tôn sư, Đại tôn sư nào nói
 như sau: "Sau khi tự chứng tri với thượng trí, chúng tôi tuyên thuyết kết quả dị thục của năm pháp này".
 Những vị tu sĩ thời cổ trong các vị Bà-la-môn, những vị sáng tác các thần chú... không có một vị nào đã
 nói như sau: "Sau khi tự chứng tri với thượng trí, chúng tôi tuyên thuyết kết quả dị thục của năm pháp

@@ -14,46 +14,46 @@ bấy giờ Ajàtasattu con bà Videhi, vua xứ Magadha, nhân ngày Bố Tát 
 thay, này các khanh, đêm rằm sáng trăng! Thật diễm lệ thay, này các khanh, đêm rằm sáng trăng! Thật
 mỹ miều thay, này các khanh, đêm rằm sáng trăng! Thật êm dịu thay, này các khanh, đêm rằm sáng
 trăng! Thật điềm lành thay, này các khanh, đêm rằm sáng trăng! Nay chúng ta nên đến chiêm bái vị Samôn hay Bà-la-môn nào, nhờ sự chiêm bái này tâm chúng ta được tịnh tín?”. Khi nghe nói vậy, một đại
-thần tâu với Ajàtasattu, con bà Videhi vua nước Magadha: “Tâu Ðại vương, có Pùrana Kassapa (Phú-la
+thần tâu với Ajàtasattu, con bà Videhi vua nước Magadha: “Tâu Đại vương, có Pùrana Kassapa (Phú-la
 Ca-diếp) là vị hội chủ, vị giáo trưởng, vị sư trưởng giáo hội, có tiếng tốt, có danh vọng, khai tổ giáo
 phái, được quần chúng tôn sùng, dồi dào kinh nghiệm lâu ngày, xuất gia đã lâu năm, đã đến tuổi trưởng
-thượng. Mong Ðại vương đến chiêm bái Pùrana Kassapa này. Chiêm bái Pùrana Kassapa có thể khiến
-tâm Ðại vương được tịnh tín”. Khi nghe nói vậy Ajàtasattu, con bà Videhi, vua nước Magadha yên lặng
+thượng. Mong Đại vương đến chiêm bái Pùrana Kassapa này. Chiêm bái Pùrana Kassapa có thể khiến
+tâm Đại vương được tịnh tín”. Khi nghe nói vậy Ajàtasattu, con bà Videhi, vua nước Magadha yên lặng
 không nói gì.
 
-3\. Lại một đại thần khác tâu với Ajàtasattu, con bà Videhi, vua nước Magadha: “Tâu Ðại vương, có
+3\. Lại một đại thần khác tâu với Ajàtasattu, con bà Videhi, vua nước Magadha: “Tâu Đại vương, có
 Makkhali Gosàla (Mặc-già-lê Cù-xá-lợi) là vị hội chủ, vị giáo trưởng, vị sư trưởng giáo hội, có tiếng tốt,
 có danh vọng khai tổ giáo phái, được quần chúng tôn sùng, dồi dào kinh nghiệm lâu ngày, xuất gia đã
-lâu năm, đã đến tuổi trưởng thượng. Mong Ðại vương chiêm bái Makkhali Gosàla này. Chiêm bái vị
-Makkhali Gosàla có thể khiến tâm Ðại vương được tịnh tín”. Khi nghe nói vậy. Ajàtasattu, con bà
+lâu năm, đã đến tuổi trưởng thượng. Mong Đại vương chiêm bái Makkhali Gosàla này. Chiêm bái vị
+Makkhali Gosàla có thể khiến tâm Đại vương được tịnh tín”. Khi nghe nói vậy. Ajàtasattu, con bà
 Videhi vua nước Magadha yên lặng không nói gì.
 
-4\. Lại một đại thần khác tâu với Ajàtasattu, con bà Videhi, vua nước Magadha: “Tâu Ðại vương, có
+4\. Lại một đại thần khác tâu với Ajàtasattu, con bà Videhi, vua nước Magadha: “Tâu Đại vương, có
 Ajita Kesakambàli (A-kỳ-đa Kỳ-xá-khâm-bà-la) là vị hội chủ, vị giáo trưởng, vị sư trưởng giáo hội, có
 tiếng tốt, có danh vọng, khai tổ giáo phái, được quần chúng tôn sùng, dồi dào kinh nghiệm lâu ngày,
-xuất gia đã lâu năm, đã đến tuổi trưởng thượng. Mong Ðại vương đến chiêm bái Ajita Kesakambàli này.
-Chiêm bái Ajita Kesakambàli có thể khiến tâm Ðại vương được tịnh tín”. Khi nghe nói vậy, Ajàtasattu,
+xuất gia đã lâu năm, đã đến tuổi trưởng thượng. Mong Đại vương đến chiêm bái Ajita Kesakambàli này.
+Chiêm bái Ajita Kesakambàli có thể khiến tâm Đại vương được tịnh tín”. Khi nghe nói vậy, Ajàtasattu,
 còn bà Videhi, vua nước Magadha yên lặng không nói gì.
 
-5\. Lại một đại thần khác tâu với Ajàtasattu, con bà Videhi vua nước Magadha: “Tâu Ðại vương, có
+5\. Lại một đại thần khác tâu với Ajàtasattu, con bà Videhi vua nước Magadha: “Tâu Đại vương, có
 Pakudha Kaccayana (Bà-phù-đà Ca-chiên-nê) là vị hội chủ, vị giáo trưởng, vị sư trưởng giáo hội, có
 tiếng tốt, có danh vọng, khai tổ giáo phái, được quần chúng tôn sùng, dồi dào kinh nghiệm lâu ngày,
-xuất gia đã lâu năm, đã đến tuổi trưởng thượng. Mong Ðại vương đến chiêm bái Pakudha Kaccàyana
-này. Chiêm bái Pakudha Kaccayana này có thể khiến tâm Ðại vương được tịnh tín”. Khi nghe nói vậy.
+xuất gia đã lâu năm, đã đến tuổi trưởng thượng. Mong Đại vương đến chiêm bái Pakudha Kaccàyana
+này. Chiêm bái Pakudha Kaccayana này có thể khiến tâm Đại vương được tịnh tín”. Khi nghe nói vậy.
 Ajàtasattu, con bà Videhi, vua nước Magadha yên lặng không nói gì.
 
-6\. Lại một đại thần khác tâu với Ajàtasattu, con bà Videhi, vua nước Magadha: “Tâu Ðại vương, có
+6\. Lại một đại thần khác tâu với Ajàtasattu, con bà Videhi, vua nước Magadha: “Tâu Đại vương, có
 Sanjaya Belathiputta (Tán-nhã-di Tỳ-la-phê-phất) là vị hội chủ, vị giáo trưởng, vị sư trưởng giáo hội, có
 tiếng tốt, có danh vọng, khai tổ giáo phái, được quần chúng tôn sùng, dồi dào kinh nghiệm lâu ngày,
-xuất gia đã lâu năm, đã đến tuổi trưởng thượng. Mong Ðại vương đến chiêm bái Sanjaya Belathiputta
-này. Chiêm bái Sanjaya Belathiputta này có thể khiến tâm Ðại vương tịnh tín”. Khi nghe nói vậy,
+xuất gia đã lâu năm, đã đến tuổi trưởng thượng. Mong Đại vương đến chiêm bái Sanjaya Belathiputta
+này. Chiêm bái Sanjaya Belathiputta này có thể khiến tâm Đại vương tịnh tín”. Khi nghe nói vậy,
 Ajàtasattu, con bà Videhi, vua nước Magadha yên lặng không nói gì.
 
-7\. Lại một đại thần khác tâu với Ajàtasattu, còn bà Videhi, vua nước Magadha: “Tâu Ðại vương, có
+7\. Lại một đại thần khác tâu với Ajàtasattu, còn bà Videhi, vua nước Magadha: “Tâu Đại vương, có
 Nigantha Nàtaputta (Ni-kiền-tử) là vị hội chủ, vị giáo trưởng, vị sư trưởng giáo hội, có tiếng tốt, có danh
 vọng, khai tổ giáo phái, được quần chúng tôn sùng, dồi dào kinh nghiệm lâu ngày, xuất gia đã lâu năm,
-đã đến tuổi trưởng thượng. Mong Ðại vương đến chiêm bái Nigantha Nàtaputta này. Chiêm bái
-Nigantha Nàtaputta có thể khiến tâm Ðại vương được tịnh tín”. Khi nghe nói vậy, Ajàtasattu, con bà
+đã đến tuổi trưởng thượng. Mong Đại vương đến chiêm bái Nigantha Nàtaputta này. Chiêm bái
+Nigantha Nàtaputta có thể khiến tâm Đại vương được tịnh tín”. Khi nghe nói vậy, Ajàtasattu, con bà
 Videhi, vua nước Magadha yên lặng không nói gì.
 
 <!--pg-->
@@ -63,20 +63,20 @@ Komàrabhacca:
 
 − Này khanh Jìvaka, sao ngươi lại yên lặng như vậy?
 
-− Tâu Ðại vương, chính tại vườn xoài này của chúng con, có Thế Tôn, bậc A-la-hán, Chánh Ðẳng Chánh
+− Tâu Đại vương, chính tại vườn xoài này của chúng con, có Thế Tôn, bậc A-la-hán, Chánh Ðẳng Chánh
 Giác, hiện đang trú ngụ với đại chúng Tỷ-kheo một nghìn hai trăm năm mươi vị. Thế Tôn Gotama có
 tiếng đồn tốt đẹp sau đây lan rộng: “Ðây là Thế Tôn, bậc A-la-hán, Chánh Ðẳng Chánh Giác, Minh
 Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế
-Tôn”. Ðại vương hãy đến chiêm bái Thế Tôn này. Rất có thể, nhờ chiêm bái Thế Tôn, tâm của Ðại
+Tôn”. Đại vương hãy đến chiêm bái Thế Tôn này. Rất có thể, nhờ chiêm bái Thế Tôn, tâm của Đại
 vương được tịnh tín.
 
 − Vậy khanh Jìvaka, hãy cho thắng kiệu voi.
 
-− Vâng, tâu Ðại vương.
+− Vâng, tâu Đại vương.
 
 9\. Jìvaka Komàrabhacca vâng theo lời dạy của Ajàtasattu, con bà Videhi, vua nước Magadha, sai người
 thắng năm trăm con voi cái, và con vương tượng vua thường cởi, rồi tâu với Ajàtasattu, con bà Videhi,
-vua nước Magadha: “Tâu Ðại vương, các kiệu voi đã sẵn sàng. Ngài hãy làm những gì Ngài xem là phải
+vua nước Magadha: “Tâu Đại vương, các kiệu voi đã sẵn sàng. Ngài hãy làm những gì Ngài xem là phải
 thời”. Khi bấy giờ Ajàtasattu, con bà Videhi, vua nước Magadha biểu các cung phi leo lên năm trăm con
 voi cái mỗi người một con, còn mình thì leo lên vương tượng vua thường cởi, xuất hành ra khỏi
 Ràjagaha, dưới ánh sáng của các ngọn đuốc được cầm cao, với oai nghi của bậc đại vương, thẳng tiến
@@ -90,8 +90,8 @@ dựng lên, nói với Jìvaka Komàrabhacca:
 Jìvaka, ngươi nạp ta cho kẻ thù chăng? Tại sao trong một đại chúng lớn như thế này gần một nghìn hai
 trăm năm mươi vị, mà không có một tiếng đằng hắng, không có một tiếng ho, không một tiếng ồn?
 
-− Tâu Ðại vương, thần không phản lại Ngài, thần không lường gạt Ngài, tâu Ðại vương, thần không nạp
-Ngài cho kẻ thù, tâu Ðại Vương, hãy đi thẳng tới; tâu Ðại vương hãy đi thẳng tới. Tại chỗ kia trong căn
+− Tâu Đại vương, thần không phản lại Ngài, thần không lường gạt Ngài, tâu Đại vương, thần không nạp
+Ngài cho kẻ thù, tâu Đại Vương, hãy đi thẳng tới; tâu Đại vương hãy đi thẳng tới. Tại chỗ kia trong căn
 nhà tròn chỗ có những ngọn đèn đang thắp sáng.
 
 <!--pg-->
@@ -100,14 +100,14 @@ xuống voi đi đến cửa căn nhà tròn. Khi đến nơi liền nói với 
 
 − Này khanh Jìvaka, Thế Tôn ở tại đâu?
 
-− Tâu Ðại vương, vị ấy là Thế Tôn. Tâu Ðại vương, Thế Tôn ngồi dựa vào cột chính giữa, mặt hướng
+− Tâu Đại vương, vị ấy là Thế Tôn. Tâu Đại vương, Thế Tôn ngồi dựa vào cột chính giữa, mặt hướng
 phía Nam, ngồi trước mặt chúng Tỷ-kheo.
 
 12\. Ajàtasattu, con bà Videhi, vua nước Magadha liền tiến đến chỗ Thế Tôn. Khi đến rồi, vua đứng một
 bên. Sau đi đứng một bên, Ajàtasattu, con bà Videhi, vua nước Magadha nhìn khắp chúng Tỷ-kheo đang
 yên lặng an tịnh như một hồ nước trong, cảm hứng nói rằng: “Mong hoàng tử Udàyibhadda (Ưu-đà-dibạt-đà) cũng được sự trầm lặng như sự trầm lặng của các vị Tỷ-kheo này vậy”.
 
-− Ðại vương, hình như tâm trí của Ðại vương nặng nhiều về tình thương thì phải?
+− Đại vương, hình như tâm trí của Đại vương nặng nhiều về tình thương thì phải?
 
 − Bạch Thế Tôn, con thương hoàng tử Udàyibhadda rất nhiều. Mong rằng hoàng tử Udàyibhadda cũng
 được sự trầm lặng như sự trầm lặng của chúng Tỷ-kheo này vậy.
@@ -118,7 +118,7 @@ nước Magadha bạch Thế Tôn:
 
 − Bạch Thế Tôn, con muốn hỏi Thế Tôn một vấn đề này, nếu Ngài cho phép con hỏi.
 
-− Ðại vương cứ hỏi tùy theo ý muốn của Ðại vương.
+− Đại vương cứ hỏi tùy theo ý muốn của Đại vương.
 
 14\. - Cũng như các công nghệ chức nghiệp này, như điều tượng sư, điều mã sư, xa thuật sư, quân thuật
 sư, quân kỳ binh, nguyên súy, chiến sĩ, thượng sĩ quan, thám tử, dõng sĩ can đảm như voi chúa, anh
@@ -131,16 +131,16 @@ hạnh phúc. Chúng dâng các vật cúng dường cho Sa-môn, Bà-la-môn, s
 đến đời sau, liên hệ đến thiên giới, thọ hưởng phước báo an lạc, thác sanh lên cõi trời. Bạch Thế Tôn,
 Ngài có thể chỉ cho rõ ràng kết quả thiết thực, hiện tại của hạnh Sa-môn chăng?
 
-15\. - Này Ðại vương, Ðại vương có nhớ đã hỏi câu hỏi ấy với các vị Sa-môn, Bà-la-môn khác chăng?
+15\. - Này Đại vương, Đại vương có nhớ đã hỏi câu hỏi ấy với các vị Sa-môn, Bà-la-môn khác chăng?
 
 − Bạch Ngài, con nhớ đã hỏi câu hỏi ấy với Sa-môn, Bà-la-môn khác.
 
-− Này Ðại vương, hãy nói lại cho nghe, các vị ấy đã trả lời với Ðại vương như thế nào, nếu Ðại vương
+− Này Đại vương, hãy nói lại cho nghe, các vị ấy đã trả lời với Đại vương như thế nào, nếu Đại vương
 không thấy gì trở ngại.
 
 − Bạch Thế Tôn, con không thấy gì trở ngại đối với đức Thế Tôn và các bậc như đức Thế Tôn.
 
-− Vậy Ðại vương hãy nói đi.
+− Vậy Đại vương hãy nói đi.
 
 <!--pg-->
 16\. - Bạch Thế Tôn, một thời con đến Pùrana Kassapa, khi đến nơi, con nói lên những lời đón chào,
@@ -156,7 +156,7 @@ giúp cho bạn bè được sống an lạc, hạnh phúc. Chúng dâng các v�
 sự cúng dường này có ảnh hưởng đến đời sau, liên hệ đến thiên giới, thọ hưởng phước báo an lạc, thác
 sanh lên cõi trời. Bạch Ngài, Ngài có thể cho biết kết quả thiết thực hiện tại của hạnh Sa-môn chăng?”
 
-17\. Bạch Thế Tôn, khi nghe nói vậy, Pùrana Kassapa đã nói với con: “Này Ðại vương, tự làm hay khiến
+17\. Bạch Thế Tôn, khi nghe nói vậy, Pùrana Kassapa đã nói với con: “Này Đại vương, tự làm hay khiến
 người làm, chém giết hay khiến người chém giết, đốt nấu hay khiến người đốt nấu, gây phiền muộn hay
 khiến người gây phiền muộn, gây áo não hay khiến người gây áo não, tự mình gây sợ hãi hay khiến
 người gây sợ hãi, sát sanh, lấy của không cho, phá cửa nhà mà vào, cướp bóc, đánh cướp một nhà lẻ loi,
@@ -180,7 +180,7 @@ những lời đón chào tụng thân hữu và xã giao với Makkhali Gosàla
 xuống một bên, con nói với Makkhali Gosàla: “Ngài Gosàla, cũng như các công kỹ nghệ chức nghiệp
 như điều tượng sư... (như trên)... Bạch Ngài, Ngài có thể cho biết kết quả thiết thực hiện tại của hạnh Samôn chăng?”
 
-20\. Bạch Thế Tôn, khi nghe nói vậy, Makkhali Gosàla đã nói với con: “Này Ðại vương, không có nhơn,
+20\. Bạch Thế Tôn, khi nghe nói vậy, Makkhali Gosàla đã nói với con: “Này Đại vương, không có nhơn,
 không có duyên, các loài hữu tình bị nhiễm ô; vô nhân, vô duyên, các loài hữu tình bị nhiễm ô. Không
 có nhân, không có duyên, các loài hữu tình được thanh tịnh; vô nhân, vô duyên, các loài hữu tình được
 thanh tịnh. Không có tự tác, không có tha tác, không có nhân tác, không có lực, không có tinh tấn,
@@ -218,7 +218,7 @@ Sau khi ngồi xuống một bên, con nói với Ajita Kesakambala: “Ngài Aj
 công nghệ chức nghiệp như điều tượng sư... (như trên)... Bạch Ngài, Ngài có thể chỉ cho biết kết quả
 thiết thực hiện tại của hạnh Sa-môn chăng?”
 
-23\. Bạch Thế Tôn, khi được nói vậy, Ajita Kesakambàli đã nói với con: “Này Ðại vương, không có bố
+23\. Bạch Thế Tôn, khi được nói vậy, Ajita Kesakambàli đã nói với con: “Này Đại vương, không có bố
 thí, không có lễ hy sinh, không có tế tự, không có quả dị thục các nghiệp thiện ác, không có đời này,
 không có đời khác, không có mẹ, không có cha, không có loại hóa sanh, ở đời không có những vị Samôn, những vị Bà-la-môn chánh hướng, chánh hạnh, đã tự mình chứng tri giác ngộ đời này đời khác và
 truyền dạy lại. Con người này do bốn đại hợp thành, khi mệnh chung, địa đại trở về trả lại cho địa giới,
@@ -245,7 +245,7 @@ bên. Sau khi ngồi xuống một bên, con nói với Pakudha Kaccayana: “Ng
 như các công nghệ chức nghiệp, như điều tượng sư... (như trên)... Bạch Ngài, Ngài có thể cho biết kết
 quả thiết thực hiện tại của hạnh Sa-môn chăng?”
 
-26\. Bạch Thế Tôn, khi được nói vậy, Pakudha Kaccàyana nói với con: “Này Ðại vương, có bảy thân
+26\. Bạch Thế Tôn, khi được nói vậy, Pakudha Kaccàyana nói với con: “Này Đại vương, có bảy thân
 không bị làm ra, không làm ra, không bị sáng tạo, không sáng tạo, không sanh sản, thường tại như đỉnh
 núi, đứng thẳng như trụ đá. Chúng bất động không chuyển biến, không xâm lăng nhau. Chúng không
 ảnh hưởng đến lạc hay khổ với nhau hoặc cả khổ và lạc. Bảy thân ấy là gì? Ðịa thân, thủy thân, hỏa
@@ -271,11 +271,11 @@ ngồi xuống một bên, con nói với Nigantha Nàtaputta: “Ngài Aggivess
 như điều tượng sư, ... (như trên) ... Bạch Ngài, Ngài có thể cho biết kết quả thiết thực hiện tại của hạnh
 Sa-môn ?”
 
-29\. Bạch Thế Tôn, khi được hỏi vậy, Nigantha Nàtaputta nói với con: “Này Ðại vương, một người
-Nigantha (Ni kiền tử) sống chế ngự bởi bốn loại cấm giới. Này Ðại vương, thế nào là một người
-Nigantha sống chế ngự bởi bốn loại cấm giới? Này Ðại vương, một Nigantha sống gìn giữ đối với tất cả
+29\. Bạch Thế Tôn, khi được hỏi vậy, Nigantha Nàtaputta nói với con: “Này Đại vương, một người
+Nigantha (Ni kiền tử) sống chế ngự bởi bốn loại cấm giới. Này Đại vương, thế nào là một người
+Nigantha sống chế ngự bởi bốn loại cấm giới? Này Đại vương, một Nigantha sống gìn giữ đối với tất cả
 loại nước, gìn giữ đối với mọi ác pháp, sống tẩy sạch tất cả ác pháp và sống với ý chí gìn giữ đối với tất
-cả ác pháp. Này Ðại vương, như vậy một Nigantha sống chế ngự bởi bốn loại cấm giới. Này Ðại vương,
+cả ác pháp. Này Đại vương, như vậy một Nigantha sống chế ngự bởi bốn loại cấm giới. Này Đại vương,
 vì một Nigantha sống chế ngự bởi bốn loại cấm giới, nên vị ấy được gọi là Gotatto (một vị đã đi đến
 đích), Yatatto (một vị đã điều phục tự tâm) và Thitatto (một vị đã an trú được tự tâm)”.
 
@@ -336,11 +336,11 @@ Chúng giúp cho bạn bè được sống an lạc hạnh phúc. Chúng dâng c
 lạc, thác sanh lên cõi trời. Bạch Thế Tôn, Thế Tôn có thể cho biết kết quả thiết thực hiện tại của hạnh
 Sa-môn chăng?
 
-− Ðại vương có thể được. Này Ðại vương, ta sẽ hỏi Ðại vương về vấn đề này. Ðại vương hãy trả lời tùy
-theo ý muốn của Ðại vương.
+− Đại vương có thể được. Này Đại vương, ta sẽ hỏi Đại vương về vấn đề này. Đại vương hãy trả lời tùy
+theo ý muốn của Đại vương.
 
-35\. Ðại vương nghĩ sao? Nếu Ðại vương có một người nô bộc, dậy sớm, thức khuya, thi hành mọi mệnh
-lệnh của chủ, làm đẹp lòng mọi người, lời nói kính ái, chú ý từng nét mặt (của Ðại vương). Người ấy
+35\. Đại vương nghĩ sao? Nếu Đại vương có một người nô bộc, dậy sớm, thức khuya, thi hành mọi mệnh
+lệnh của chủ, làm đẹp lòng mọi người, lời nói kính ái, chú ý từng nét mặt (của Đại vương). Người ấy
 nghĩ: “Thật hy hữu thay! Thật kỳ diệu thay quả vị thác sanh của các công đức, quả dị thục của các công
 đức. Ðức vua Ajàtasattu, con của bà Videhi của nước Magadha, là người, tôi đây là người. Vị vua
 Ajàtasattu con bà Videhi, của nước Magadha, sống tận hưởng đầy đủ năm món dục lạc, tôi nghĩ không
@@ -349,13 +349,13 @@ mệnh lệnh của chủ, làm đẹp lòng mọi người, lời nói kính á
 làm các công đức như vua kia, ta hãy cạo bỏ râu tóc, khoác áo cà sa, từ bỏ gia đình xuất gia tu đạo”. Và
 người nô lệ ấy, một thời khác, cạo bỏ râu tóc, khoác áo cà sa, từ bỏ gia đình, sống không gia đình, xuất
 gia tu đạo. Sau khi xuất gia như vậy, người ấy sống chế ngự thân, sống chế ngự lời nói, sống chế ngự ý
-nghĩ, bằng lòng với nhu cầu tối thiểu về ăn uống, y áo, hoan hỉ sống an tịnh. Nếu những người của Ðại
-vương đến tâu với Ðại vương. “Ðại vương có biết chăng? Có người nô bộc của Ðại vương, làm mọi
+nghĩ, bằng lòng với nhu cầu tối thiểu về ăn uống, y áo, hoan hỉ sống an tịnh. Nếu những người của Đại
+vương đến tâu với Đại vương. “Đại vương có biết chăng? Có người nô bộc của Đại vương, làm mọi
 công việc, dậy sớm, thức khuya, thi hành mọi mệnh lệnh của chủ, làm đẹp lòng mọi người, lời nói kính
-ái, chú ý từng nét mặt (của Ðại vương). Tâu Ðại vương, người ấy đã cạo bỏ râu tóc, khoác áo cà sa, từ
+ái, chú ý từng nét mặt (của Đại vương). Tâu Đại vương, người ấy đã cạo bỏ râu tóc, khoác áo cà sa, từ
 bỏ gia đình, sống không gia đình, xuất gia tu đạo. Sau khi xuất gia như vậy, người ấy sống chế ngự thân,
 chế ngự lời nói, chế ngự ý nghĩ, bằng lòng với nhu cầu tối thiểu về ăn uống, y áo, hoan hỷ sống trong an
-tịnh”. Này Ðại vương, Ðại vương có nói như sau chăng?: “Người ấy hãy lại với ta, hãy làm lại người nô
+tịnh”. Này Đại vương, Đại vương có nói như sau chăng?: “Người ấy hãy lại với ta, hãy làm lại người nô
 bộc, làm mọi công việc, dậy sớm, thức khuya, thi hành mọi mệnh lệnh của chủ, làm đẹp lòng mọi người,
 lời nói kính ái chú ý từng nét mặt?”
 
@@ -363,18 +363,18 @@ lời nói kính ái chú ý từng nét mặt?”
 người ấy ngồi xuống ghế, cúng dường người ấy các dụng cụ như y, đồ ăn khất thực, sàng tọa, thuốc men
 trị bệnh và chúng con sẽ ra lệnh để bảo vệ, che chở người ấy đúng theo luật pháp.
 
-− Này Ðại vương, Ðại vương nghĩ thế nào? Nếu quả như vậy, thì đó có phải chăng là kết quả thiết thực
+− Này Đại vương, Đại vương nghĩ thế nào? Nếu quả như vậy, thì đó có phải chăng là kết quả thiết thực
 hiện tại hạnh Sa-môn?
 
 − Bạch Thế Tôn, như vậy chính là kết quả thiết thực hiện tại của hạnh Sa-môn.
 
-− Này Ðại vương đó là kết quả thiết thực hiện tại thứ nhất của hạnh Sa-môn mà Ta đã trình bày.
+− Này Đại vương đó là kết quả thiết thực hiện tại thứ nhất của hạnh Sa-môn mà Ta đã trình bày.
 
 <!--pg-->
 37\. - Bạch Thế Tôn, có thể cho biết một kết quả thiết thực hiện tại khác hơn nữa của hạnh Sa-môn?
 
-− Này Ðại vương, có thể được. Này Ðại vương. Ta sẽ hỏi Ðại vương về vấn đề này. Ðại vương hãy trả
-lời tùy theo ý muốn của Ðại vương. Ðại vương nghĩ sao? Nếu Ðại vương có một người nông phu, gia
+− Này Đại vương, có thể được. Này Đại vương. Ta sẽ hỏi Đại vương về vấn đề này. Đại vương hãy trả
+lời tùy theo ý muốn của Đại vương. Đại vương nghĩ sao? Nếu Đại vương có một người nông phu, gia
 chủ, nạp thuế má, làm giàu công khố. Người ấy nghĩ: “Thật hy hữu thay! Thật kỳ diệu thay quả vị thác
 sanh của các công đức, quả vị thục của các công đức. Vị vua Ajàtasattu, con của bà Videhi, nước
 Magadha, là người, tôi cũng là người. Vị vua Ajàtasattu, con bà Videhi nước Magadha, sống tận hưởng
@@ -383,33 +383,33 @@ thuế má, làm giàu công khố. Vậy ta hãy làm các công đức như vu
 cà sa, từ bỏ gia đình, sống không gia đình, xuất gia tu đạo”. Và người nông phu ấy, một thời khác, cạo
 bỏ râu tóc, khoác áo cà sa, từ bỏ gia đình, sống không gia đình, xuất gia tu đạo. Sau khi xuất gia như
 vậy, người ấy sống chế ngự thân, chế ngự lời nói, chế ngự ý nghĩ, bằng lòng với nhu cầu tối thiểu về ăn
-uống, y áo, hoan hỷ sống an tịnh. Nếu những người của Ðại vương đến tâu với Ðại vương: “Ðại vương
-có biết chăng? Có người nông phu của Ðại vương, người gia chủ, nạp thuế má, làm giàu công khố. Tâu
-Ðại vương, người ấy đã cạo bỏ râu tóc, khoác áo cà sa, từ bỏ gia đình, sống không gia đình, xuất gia tu
+uống, y áo, hoan hỷ sống an tịnh. Nếu những người của Đại vương đến tâu với Đại vương: “Đại vương
+có biết chăng? Có người nông phu của Đại vương, người gia chủ, nạp thuế má, làm giàu công khố. Tâu
+Đại vương, người ấy đã cạo bỏ râu tóc, khoác áo cà sa, từ bỏ gia đình, sống không gia đình, xuất gia tu
 đạo. Sau khi xuất gia như vậy, người ấy sống chế ngự thân, chế ngự lời nói, chế ngự ý nghĩ, bằng lòng
-với nhu cầu tối thiểu về ăn uống, y áo, hoan hỷ sống an tịnh”. Này Ðại vương, Ðại vương có nói:
+với nhu cầu tối thiểu về ăn uống, y áo, hoan hỷ sống an tịnh”. Này Đại vương, Đại vương có nói:
 “Người hãy đến lại với ta, hãy làm lại người nông phu, gia chủ, nạp thuế má, làm giàu công khố”?
 
 38\. - Bạch Thế Tôn, không như vậy. Trái lại chúng con kính nể người ấy, đứng dậy trước người ấy, mời
 người ấy ngồi xuống ghế, cúng dường người ấy các dụng cụ như y, đồ ăn khất thực, sàng tọa, thuốc men
 trị bịnh. Và chúng con sẽ ra lệnh để bảo vệ, che chở người ấy đúng theo luật pháp.
 
-− Này Ðại vương, Ðại vương nghĩ thế nào? Nếu quả như vậy thời đó có phải là kết quả thiết thực hiện tại
+− Này Đại vương, Đại vương nghĩ thế nào? Nếu quả như vậy thời đó có phải là kết quả thiết thực hiện tại
 của hạnh Sa-môn chăng?
 
 − Bạch Thế Tôn, như vậy chính là kết quả thiết thực hiện tại của hạnh Sa-môn.
 
-− Này Ðại vương, đó là kết quả thiết thực hiện tại của hạnh Sa-môn, mà Ta trình bày.
+− Này Đại vương, đó là kết quả thiết thực hiện tại của hạnh Sa-môn, mà Ta trình bày.
 
 <!--pg-->
 39\. Bạch Thế Tôn, có thể cho biết một kết quả thiết thực hiện tại khác nữa của hạnh Sa-môn, vi diệu
 hơn, thù thắng hơn những kết quả thiết thực hiện tại của hạnh Sa-môn vừa kể trên?
 
-− Này Ðại vương có thể được. Này Ðại vương, hãy lóng tai nghe và khéo tác ý, Ta sẽ giảng.
+− Này Đại vương có thể được. Này Đại vương, hãy lóng tai nghe và khéo tác ý, Ta sẽ giảng.
 
 − Vâng, Thế Tôn. Vua Ajàtasattu con bà Videhi vua xứ Magadha trả lời Thế Tôn. Thế Tôn nói:
 
-40\. - Này Ðại vương, nay ở đời, Như Lai xuất hiện là bậc A-la-hán, Chánh Biến Tri, Minh Hạnh Túc,
+40\. - Này Đại vương, nay ở đời, Như Lai xuất hiện là bậc A-la-hán, Chánh Biến Tri, Minh Hạnh Túc,
 Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên Nhơn Sư, Phật, Thế Tôn. Như
 Lai sau khi riêng tự chứng ngộ với thượng trí thế giới này với thiên giới, ma giới, phạm thiên giới, gồm
 cả thế giới này với Sa-môn, Bà-la-môn, Thiên Nhơn, lại tuyên thuyết điều Ngài đã chứng ngộ. Ngài
@@ -431,7 +431,7 @@ nghiệp, ngữ nghiệp thanh tịnh. Sanh hoạt trong sạch giới hạnh c�
 giác, và biết tri túc.
 
 <!--pg-->
-43\. Ðại Vương! Thế nào là Tỷ-kheo giới hạnh cụ túc? Ở đây, này Ðại Vương, Tỷ-kheo từ bỏ sát sanh,
+43\. Đại Vương! Thế nào là Tỷ-kheo giới hạnh cụ túc? Ở đây, này Đại Vương, Tỷ-kheo từ bỏ sát sanh,
 tránh xa sát sanh, bỏ trượng, bỏ kiếm, biết tàm quý, có lòng từ, sống thương xót đến tất cả hạnh phúc
 của chúng sanh và loài hữu tình. Như vậy là giới hạnh của vị ấy trong giới luật.
 
@@ -597,34 +597,34 @@ mắt, cho thuốc qua lỗ mũi, xức thuốc mắt, thoa dầu cho mắt, ch�
 chữa bệnh cho con nít, cho thuốc uống bằng các loại rễ cây, ngăn ngừa công hiệu của thuốc. Còn vị ấy
 thì tránh xa các tà mạng kể trên. Như vậy là giới hạnh của vị ấy trong giới luật.
 
-63\. Và như vậy, Ðại vương, vị Tỷ-kheo ấy, nhờ đầy đủ giới luật nên không thấy sợ hãi từ một chỗ nào
-về phương diện hộ trì giới luật. Ðại vương, như một vị Sát đế lỵ đã làm lễ quán đảnh, đã hàng phục kẻ
-thù địch, không còn thấy sợ hãi từ chỗ nào nữa về phương diện thù địch. Cũng vậy, này Ðại vương, Tỷ-kheo ấy nhờ đầy đủ giới luật, nên không thấy sợ hãi từ một chỗ nào về phương diện hộ trì giới luật. Vị
-ấy nhờ đầy đủ giới luật cao quý này, nên hưởng lạc thọ, nội tâm không vẩn đục. Như vậy, này Ðại
+63\. Và như vậy, Đại vương, vị Tỷ-kheo ấy, nhờ đầy đủ giới luật nên không thấy sợ hãi từ một chỗ nào
+về phương diện hộ trì giới luật. Đại vương, như một vị Sát đế lỵ đã làm lễ quán đảnh, đã hàng phục kẻ
+thù địch, không còn thấy sợ hãi từ chỗ nào nữa về phương diện thù địch. Cũng vậy, này Đại vương, Tỷ-kheo ấy nhờ đầy đủ giới luật, nên không thấy sợ hãi từ một chỗ nào về phương diện hộ trì giới luật. Vị
+ấy nhờ đầy đủ giới luật cao quý này, nên hưởng lạc thọ, nội tâm không vẩn đục. Như vậy, này Đại
 vương, Tỷ-kheo đầy đủ giới luật.
 
 <!--pg-->
-64\. Ðại vương, thế nào là Tỷ-kheo hộ trì các căn? Này Ðại vương, khi mắc thấy sắc, Tỷ-kheo không
+64\. Đại vương, thế nào là Tỷ-kheo hộ trì các căn? Này Đại vương, khi mắc thấy sắc, Tỷ-kheo không
 nắm giữ tướng chung, không nắm giữ tướng riêng. Những nguyên nhân gì, khiến nhãn căn không được
 chế ngự, khiến tham ái, ưu bi, các ác, bất thiện pháp khởi lên, Tỷ-kheo tự chế ngự nguyên nhân ấy, hộ trì
 nhãn căn, thực hành sự hộ trì nhãn căn. Khi tai nghe tiếng... mũi ngửi hương... thân cảm xúc... ý nhận
 thức các pháp, vị ấy không nắm giữ tướng chung, không nắm giữ tướng riêng. Những nguyên nhân gì
 khiến ý căn không được chế ngự, khiến tham ái, ưu bi, các ác, bất thiện pháp khởi lên, Tỷ-kheo chế ngự
 nguyên nhân ấy, hộ trì ý căn, thực hành sự hộ trì ý căn. Vị ấy, nhờ sự hộ trì cao quý các căn ấy, nên
-hưởng lạc thọ nội tâm, không vẩn đục. Như vậy, này Ðại vương, Tỷ-kheo hộ trì các căn.
+hưởng lạc thọ nội tâm, không vẩn đục. Như vậy, này Đại vương, Tỷ-kheo hộ trì các căn.
 
 <!--pg-->
-65\. Ðại vương, thế nào là Tỷ-kheo chánh niệm tỉnh giác? Ðại vương, ở đây, Tỷ-kheo khi đi tới, khi đi lui
+65\. Đại vương, thế nào là Tỷ-kheo chánh niệm tỉnh giác? Đại vương, ở đây, Tỷ-kheo khi đi tới, khi đi lui
 đều tỉnh giác; khi nhìn thẳng, khi nhìn quanh đều tỉnh giác; khi co tay, khi duỗi tay đều tỉnh giác; khi
 mang y kép, bình bát, thượng y đều tỉnh giác, khi ăn, uống, nhai, nuốt đều tỉnh giác; khi đi đại tiện, tiểu
-tiện đều tỉnh giác; khi đi, đứng, ngồi, nằm, thức, nói, yên lặng đều tỉnh giác. Như vậy, này Ðại vương,
+tiện đều tỉnh giác; khi đi, đứng, ngồi, nằm, thức, nói, yên lặng đều tỉnh giác. Như vậy, này Đại vương,
 Tỷ-kheo chánh niệm tỉnh giác.
 
 <!--pg-->
-66\. Ðại vương, thế nào là Tỷ-kheo biết đủ? Ở đây Tỷ-kheo bằng lòng với tấm y để che thân, với đồ ăn
-khất thực để nuôi bụng, đi tại chỗ nào cũng mang theo (y và bình bát). Ðại vương, cũng như con chim
-bay đến chỗ nào cũng mang theo hai cánh; cũng vậy, Ðại vương, vị Tỷ-kheo bằng lòng với tấm y để che
-thân, với đồ ăn khất thực để nuôi bụng, đi tại chỗ nào cũng mang theo. Như vậy, này Ðại vương, là Tỷ-kheo biết đủ.
+66\. Đại vương, thế nào là Tỷ-kheo biết đủ? Ở đây Tỷ-kheo bằng lòng với tấm y để che thân, với đồ ăn
+khất thực để nuôi bụng, đi tại chỗ nào cũng mang theo (y và bình bát). Đại vương, cũng như con chim
+bay đến chỗ nào cũng mang theo hai cánh; cũng vậy, Đại vương, vị Tỷ-kheo bằng lòng với tấm y để che
+thân, với đồ ăn khất thực để nuôi bụng, đi tại chỗ nào cũng mang theo. Như vậy, này Đại vương, là Tỷ-kheo biết đủ.
 
 <!--pg-->
 67\. Vị ấy, với giới uẩn cao quý này, với sự hộ trì các căn cao quý này, với chánh niệm tỉnh giác cao quý
@@ -639,35 +639,35 @@ sáng, chánh niệm tỉnh giác, gột rửa tâm hết hôn trầm, thụy mi
 không trạo cử, nội tâm trầm lặng, gột rửa tâm hết trạo cử, hối tiếc. Từ bỏ nghi ngờ, vị ấy sống thoát khỏi
 nghi ngờ, không phân vân lưỡng lự, gột rửa tâm hết nghi ngờ đối với thiện pháp.
 
-69\. Này Ðại vương, như một người mắc nợ, liền làm các nghề nghiệp. Những nghề này được phát đạt,
+69\. Này Đại vương, như một người mắc nợ, liền làm các nghề nghiệp. Những nghề này được phát đạt,
 người ấy không những trả được nợ cũ, còn có tiền dư để nuôi dưỡng vợ. Người ấy nghĩ: “Ta trước kia
 mắc nợ nên làm các nghề nghiệp. Những nghề này được phát đạt, ta không những trả được nợ cũ, còn có
 tiền dư để nuôi dưỡng vợ”. Người ấy nhờ vậy được sung sướng, hoan hỷ.
 
-70\. Này Ðại vương, như một người bị bệnh, đau đớn, trầm trọng, ăn uống không tiêu, thể lực suy yếu.
+70\. Này Đại vương, như một người bị bệnh, đau đớn, trầm trọng, ăn uống không tiêu, thể lực suy yếu.
 Sau một thời gian người ấy khỏi bệnh, ăn uống tiêu thông, thể lực khôi phục. Người ấy nghĩ: “Ta trước
 kia bị bệnh, đau đớn trầm trọng, ăn uống không tiêu, thể lực suy yếu. Nay ta khỏi bệnh, ăn uống tiêu
 thông, thể lực khôi phục”. Người ấy nhờ vậy được sung sướng hoan hỷ.
 
-71\. Này Ðại vương, như một người bị nhốt trong ngục. Người ấy sau một thời gian, được khỏi tù tội, an
+71\. Này Đại vương, như một người bị nhốt trong ngục. Người ấy sau một thời gian, được khỏi tù tội, an
 lạc kiện toàn, tài sản không bị giảm tổn. Người ấy nghĩ: “Ta trước kia bị nhốt trong ngục, nay ta được
 khỏi tù tội, an lạc kiện toàn, tài sản không bị giảm tổn”. Người ấy nhờ vậy được sung sướng hoan hỷ.
 
-72\. Này Ðại vương, như một người nô lệ, không được tự chủ, lệ thuộc người khác, không được tự do đi
+72\. Này Đại vương, như một người nô lệ, không được tự chủ, lệ thuộc người khác, không được tự do đi
 lại. Người ấy, sau một thời gian, thoát khỏi cảnh nô lệ, được tự chủ, không lệ thuộc người khác, một
 người được giải thoát, được tự do đi lại. Người ấy nghĩ: “Ta trước kia bị cảnh nô lệ, không được tự chủ,
 lệ thuộc người khác, không được tự do đi lại. Nay ta thoát cảnh nô lệ, được tự chủ, không lệ thuộc người
 khác, một người được giải thoát, được tự do đi lại”. Người ấy nhờ vậy được sung sướng hoan hỷ.
 
-73\. Này Ðại vương, như một người giàu có, nhiều tài sản, đang đi qua bãi sa mạc, thiếu lương thực, đầy
+73\. Này Đại vương, như một người giàu có, nhiều tài sản, đang đi qua bãi sa mạc, thiếu lương thực, đầy
 những nguy hiểm. Người ấy, sau một thời gian đã đi khỏi sa mạc, đến đầu làng vô sự, yên ổn, không có
 nguy hiểm. Người ấy nghĩ: “Ta trước kia giàu có, nhiều tài sản, đi qua bãi sa mạc thiếu lương thực, đầy
 những nguy hiểm. Nay ta đã đi qua khỏi bãi sa mạc ấy, đến đầu làng vô sự, yên ổn, không có nguy
 hiểm”. Người ấy nhờ vậy được sung sướng hoan hỷ.
 
-74\. Như vậy, này Ðại vương, Tỷ-kheo tự mình quán năm triền cái chưa xả ly, như món nợ, như bệnh
-hoạn, như ngục tù, như cảnh nô lệ, như con đường sa mạc. Này Ðại vương, cũng như không mắc nợ,
-như không bệnh tật, như được khỏi tù tội, như được tự do, như đất lành yên ổn, này Ðại vương, Tỷ-kheo
+74\. Như vậy, này Đại vương, Tỷ-kheo tự mình quán năm triền cái chưa xả ly, như món nợ, như bệnh
+hoạn, như ngục tù, như cảnh nô lệ, như con đường sa mạc. Này Đại vương, cũng như không mắc nợ,
+như không bệnh tật, như được khỏi tù tội, như được tự do, như đất lành yên ổn, này Đại vương, Tỷ-kheo
 quán năm triền cái khi diệt trừ chúng.
 
 <!--pg-->
@@ -677,61 +677,61 @@ pháp, chứng và trú thiền thứ nhất, một trạng thái hỷ lạc do 
 nhuần, tẩm ướt, làm cho sung mãn, tràn đầy thân mình với hỷ lạc do ly dục sanh, không một chỗ nào
 trên toàn thân không được hỷ lạc do ly dục sanh ấy thấm nhuần.
 
-76\. Này Ðại vương, như một người hầu tắm lão luyện hay đệ tử người hầu tắm. Sau khi rắc bột tắm
+76\. Này Đại vương, như một người hầu tắm lão luyện hay đệ tử người hầu tắm. Sau khi rắc bột tắm
 trong thau bằng đồng, liền nhồi bột ấy với nước, cục bột tắm ấy được thấm nhuần nước ướt, nhào trộn
-với nước ướt, thấm ướt cả trong lẫn ngoài với nước, nhưng không chảy thành giọt. Cũng vậy, này Ðại
+với nước ướt, thấm ướt cả trong lẫn ngoài với nước, nhưng không chảy thành giọt. Cũng vậy, này Đại
 vương, Tỷ-kheo thấm nhuần, tẩm ướt, làm cho sung mãn, tràn đầy thân hình với hỷ lạc do ly dục sanh,
 không một chỗ nào trên toàn thân không được hỷ lạc do ly dục sanh ấy thấm nhuần.
 
-Này Ðại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
+Này Đại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
 thiết thực hiện tại của hạnh Sa-môn trước.
 
 <!--pg-->
-77\. Lại nữa, này Ðại vương, Tỷ-kheo ấy diệt tầm và tứ, chứng và trú thiền thứ hai, một trạng thái hỷ lạc
+77\. Lại nữa, này Đại vương, Tỷ-kheo ấy diệt tầm và tứ, chứng và trú thiền thứ hai, một trạng thái hỷ lạc
 do định sanh, không tầm không tứ, nội tĩnh nhất tâm Tỷ-kheo ấy thấm nhuần, tẩm ướt làm cho sung
 mãn, tràn đầy thân mình với hỷ lạc do định sanh, không một chỗ nào trên toàn thân không được hỷ lạc
 do định sanh ấy thấm nhuần.
 
-78\. Này Ðại vương, ví như một hồ nước, nước tự trong dâng lên, phương Ðông không có lỗ nước chảy
+78\. Này Đại vương, ví như một hồ nước, nước tự trong dâng lên, phương Ðông không có lỗ nước chảy
 ra, phương Tây không có lỗ nước chảy ra, phương Bắc không có lỗ nước chảy ra, phương Nam không
 có lỗ nước chảy ra, và thỉnh thoảng trời lại mưa lớn. Suối nước mát từ hồ nước ấy phun ra thấm nhuần,
 tẩm ướt, làm cho sung mãn tràn đầy hồ nước ấy, với nước mát lạnh, không một chỗ nào của hồ nước ấy
-không được nước mát lạnh thấm nhuần. Cũng vậy, này Ðại vương, Tỷ-kheo thấm nhuần tẩm ướt, làm
+không được nước mát lạnh thấm nhuần. Cũng vậy, này Đại vương, Tỷ-kheo thấm nhuần tẩm ướt, làm
 cho sung mãn tràn đầy thân mình với hỷ lạc do định sanh, không một chỗ nào trên toàn thân, không
 được hỷ lạc do định sanh ấy thấm nhuần.
 
-Này Ðại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
+Này Đại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
 thiết thực hiện tại của hạnh Sa-môn trước.
 
 <!--pg-->
-79\. Lại nữa, này Ðại vương, Tỷ-kheo ly hỷ trú xả, chánh niệm tỉnh giác, thân cảm sự lạc thọ mà các bậc
+79\. Lại nữa, này Đại vương, Tỷ-kheo ly hỷ trú xả, chánh niệm tỉnh giác, thân cảm sự lạc thọ mà các bậc
 Thánh gọi là “Xả niệm lạc trú”, chứng và an trú thiền thứ ba. Tỷ-kheo thấm nhuần, tẩm ướt, làm cho
 sung mãn tràn đầy thân mình với lạc thọ không có hỷ ấy, không một chỗ nào trên toàn thân, không được
 lạc thọ không có hỷ ấy thấm nhuần.
 
-80\. Này Ðại vương, ví như trong hồ sen xanh, hồ sen hồng, hồ sen trắng, có những sen xanh, sen hồng
+80\. Này Đại vương, ví như trong hồ sen xanh, hồ sen hồng, hồ sen trắng, có những sen xanh, sen hồng
 hay sen trắng. Những bông sen ấy sanh trong nước, lớn lên trong nước, không vượt khỏi nước, nuôi
 sống dưới nước, từ đầu ngọn cho đến gốc rễ đều thấm nhuần tẩm ướt, đầy tràn thấu suốt bởi nước mát
 lạnh ấy, không một chỗ nào của toàn thể sen xanh, sen hồng hay sen trắng không được nước mát lạnh ấy
-thấm nhuần. Cũng vậy, này Ðại vương Tỷ-kheo thấm nhuần, tẩm ướt, làm cho sung mãn, tràn đầy thân
+thấm nhuần. Cũng vậy, này Đại vương Tỷ-kheo thấm nhuần, tẩm ướt, làm cho sung mãn, tràn đầy thân
 mình với lạc thọ không có hỷ ấy, không một chỗ nào trên toàn thân không được lạc thọ không có hỷ ấy
 thấm nhuần.
 
-Này Ðại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
+Này Đại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
 thiết thực hiện tại của hạnh Sa-môn trước.
 
 <!--pg-->
-81\. Lại nữa, này Ðại vương, Tỷ-kheo, xả lạc, xả khổ, diệt hỷ ưu đã cảm thọ trước, chứng và trú vào
+81\. Lại nữa, này Đại vương, Tỷ-kheo, xả lạc, xả khổ, diệt hỷ ưu đã cảm thọ trước, chứng và trú vào
 thiền thứ tư, không khổ, không lạc, xả niệm thanh tịnh. Tỷ-kheo ấy thấm nhuần toàn thân mình với tâm
 thuần tịnh trong sáng, không một chỗ nào trên toàn thân không được tâm thuần tịnh trong sáng ấy thấm
 nhuần.
 
-82\. Này Ðại vương, ví như một người ngồi, dùng tấm vải trắng trùm đầu, không một chỗ nào trên toàn
-thân không được vải trắng ấy che thấu. Cũng vậy, này Ðại vương, Tỷ-kheo thấm nhuần toàn thân mình
+82\. Này Đại vương, ví như một người ngồi, dùng tấm vải trắng trùm đầu, không một chỗ nào trên toàn
+thân không được vải trắng ấy che thấu. Cũng vậy, này Đại vương, Tỷ-kheo thấm nhuần toàn thân mình
 với tâm thuần tịnh, trong sáng, không một chỗ nào trên toàn thân không được tâm thuần tịnh trong sáng
 ấy thấm nhuần.
 
-Này Ðại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu, thù thắng hơn những quả
+Này Đại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu, thù thắng hơn những quả
 thiết thực hiện tại của hạnh Sa-môn trước.
 
 <!--pg-->
@@ -740,17 +740,17 @@ chắc, bình thản như vậy, Tỷ-kheo dẫn tâm, hướng tâm đến chá
 của ta là sắc pháp, do bốn đại thành, do cha mẹ sanh, nhờ cơm cháo nuôi dưỡng, vô thường, biến hoại,
 phấn toái, đoạn tuyệt, hoại diệt, trong thân ấy thức ta lại nương tựa và bị trói buộc.
 
-84\. Này Ðại vương, ví như một hòn lưu ly bảo châu, đẹp đẽ, trong suốt, có tám mặt, khéo dũa, khéo mài,
+84\. Này Đại vương, ví như một hòn lưu ly bảo châu, đẹp đẽ, trong suốt, có tám mặt, khéo dũa, khéo mài,
 sáng chói, không uế trược, đầy đủ tất cả mỹ tướng. Và một sợi giây được xâu qua hòn ngọc ấy, sợi giây
 màu xanh, màu vàng, màu đỏ, màu trắng hay màu vàng nhạt. Một người có mắt cầm hòn ngọc ấy trên
 tay sẽ thấy: Hòn lưu ly bảo châu này, đẹp đẽ, trong suốt, có tám mặt, khéo dũa, khéo mài, sáng chói,
 không uế trược, đầy đủ tất cả mỹ tướng. Và sợi giây này được xâu qua hòn ngọc ấy, sợi giây màu xanh,
-màu vàng, màu đỏ, màu trắng hay màu vàng nhạt. Cũng vậy, này Ðại vương, với tâm định tĩnh, thuần
+màu vàng, màu đỏ, màu trắng hay màu vàng nhạt. Cũng vậy, này Đại vương, với tâm định tĩnh, thuần
 tịnh, không cấu nhiễm, không phiền não, nhu nhuyến, dễ sử dụng, vững chắc, bình thản như vậy. Tỷ-kheo dẫn tâm, hướng tâm đến chánh trí, chánh kiến. Vị ấy biết: Thân này của ta là sắc pháp, do bốn đại
 thành, do cha mẹ sanh, nhờ cơm cháo nuôi dưỡng, vô thường, biến hoại, phấn toái, đoạn tuyệt, hoại diệt.
 Trong thân ấy thức ta lại nương tựa và bị trói buộc.
 
-Này Ðại vương, đó là quả thiết thực, hiện tại của hạnh Sa-môn, còn vi diệu và thù thắng hơn những quả
+Này Đại vương, đó là quả thiết thực, hiện tại của hạnh Sa-môn, còn vi diệu và thù thắng hơn những quả
 thiết thực hiện tại của hạnh Sa-môn trước.
 
 <!--pg-->
@@ -759,16 +759,16 @@ chắc, bình thản như vậy, Tỷ-kheo chú tâm, hướng tâm đến sự 
 một thân khác từ nơi thân này, cũng là sắc pháp, do ý làm ra, đầy đủ các chi tiết lớn nhỏ, không thiếu
 một căn nào.
 
-86\. Này Ðại vương, ví như mọt người rút một cây lau ra ngoài vỏ. Người ấy nghĩ: Ðây là vỏ, đây là cây
-lau; vỏ khác, cây lau khác và cây lau từ vỏ rút ra. Này Ðại vương, ví như một người rút thanh kiếm từ
-bao kiếm; thanh kiếm khác, bao kiếm khác, và thanh kiếm từ nơi bao kiếm rút ra. Này Ðại vương, ví
+86\. Này Đại vương, ví như mọt người rút một cây lau ra ngoài vỏ. Người ấy nghĩ: Ðây là vỏ, đây là cây
+lau; vỏ khác, cây lau khác và cây lau từ vỏ rút ra. Này Đại vương, ví như một người rút thanh kiếm từ
+bao kiếm; thanh kiếm khác, bao kiếm khác, và thanh kiếm từ nơi bao kiếm rút ra. Này Đại vương, ví
 như một người lột xác một con rắn. Người ấy nghĩ: Ðây là con rắn, đây là xác rắn, con rắn khác, xác rắn
-khác, và con rắn từ nơi xác rắn được lột ra. Cũng vậy, này Ðại vương, với tâm định tĩnh, thuần tịnh,
+khác, và con rắn từ nơi xác rắn được lột ra. Cũng vậy, này Đại vương, với tâm định tĩnh, thuần tịnh,
 không cấu nhiễm, không phiền não, nhu nhuyến, dễ sử dụng, vững chắc, bình thản như vậy, Tỷ-kheo
 dẫn tâm, hướng tâm đến sự hiện hóa một thân do ý làm ra. Vị ấy tạo một thân khác từ nơi thân này, cũng
 là sắc pháp, do ý tạo thành, đầy đủ các chi tiết lớn nhỏ, không thiếu một căn nào.
 
-Này Ðại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
+Này Đại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
 thiết thực hiện tại của hạnh Sa-môn trước.
 
 <!--pg-->
@@ -780,11 +780,11 @@ vách, qua tường, qua núi như đi ngang hư không; độn thổ, trồi l�
 chạm và rờ mặt trăng và mặt trời, những vật có đại oai lực, đại oai thần như vậy; có thể tự thân bay đến
 cõi Phạm thiên.
 
-88\. Này Ðại vương, ví như một người thợ gốm khéo tay, hay đệ tử người thợ gốm, với đất sét khéo nhồi
-nhuyễn, có thể làm các loại đồ gốm tùy theo sở thích. Này Ðại vương, ví như một người thợ ngà khéo
-tay, hay đệ tử người thợ ngà, với ngà khéo đẽo dũa có thể làm các loại đồ ngà tùy theo sở thích. Này Ðại
+88\. Này Đại vương, ví như một người thợ gốm khéo tay, hay đệ tử người thợ gốm, với đất sét khéo nhồi
+nhuyễn, có thể làm các loại đồ gốm tùy theo sở thích. Này Đại vương, ví như một người thợ ngà khéo
+tay, hay đệ tử người thợ ngà, với ngà khéo đẽo dũa có thể làm các loại đồ ngà tùy theo sở thích. Này Đại
 vương, ví như người thợ vàng khéo tay hay đệ tử người thợ vàng, với vàng khéo tinh nhuyễn có thể làm
-các loại đồ vàng tùy theo sở thích. Cũng vậy này Ðại vương, với tâm định tĩnh, thuần tịnh, không cấu
+các loại đồ vàng tùy theo sở thích. Cũng vậy này Đại vương, với tâm định tĩnh, thuần tịnh, không cấu
 nhiễm, không phiền não, nhu nhuyến, dễ sử dụng, vững chắc, bình thản như vậy, Tỷ-kheo dẫn tâm
 hướng tâm đến các thần thông. Vị ấy chứng được các thần thông một thân hiện ra nhiều thân, nhiều thân
 hiện ra một thân; hiện hình biến hình, đi ngang qua vách, qua tường, qua núi, như đi ngang qua hư
@@ -792,7 +792,7 @@ không; độn thổ trồi lên, ngang qua đất liền như ở trong nước
 liền; ngồi kiết già đi trên hư không như còn chim; với bàn tay chạm và rờ mặt trời và mặt trăng, những
 vật có đại oai lực, đại oai thần như vậy; có thể tự thân bay đến cõi Phạm thiên.
 
-Này Ðại vương đó là quả thiết thực hiện tại của hạnh Sa-môn còn vi diệu thù thắng hơn những quả thiết
+Này Đại vương đó là quả thiết thực hiện tại của hạnh Sa-môn còn vi diệu thù thắng hơn những quả thiết
 thực hiện tại của hạnh Sa-môn trước.
 
 <!--pg-->
@@ -800,14 +800,14 @@ thực hiện tại của hạnh Sa-môn trước.
 chắc, bình thản như vậy, Tỷ-kheo dẫn tâm, hướng tâm đến thiên nhĩ thông. Tỷ-kheo với thiên nhĩ thanh
 tịnh siêu nhân có thể nghe hai loại tiếng, chư Thiên và Người, xa và gần.
 
-90\. Này Ðại vương, ví như một người đang đi qua đường, nghe tiếng trống lớn, tiếng trống nhỏ, tiếng
+90\. Này Đại vương, ví như một người đang đi qua đường, nghe tiếng trống lớn, tiếng trống nhỏ, tiếng
 loa, tiếng xập xõa và tiếng kiểng. Người ấy nghĩ: “Ðây là tiếng trống lớn, đây là tiếng trống nhỏ, đây là
-tiếng loa, tiếng xập xõa, tiếng kiểng”. Cũng vậy, này Ðại vương, với tâm định tĩnh, thuần tịnh, không
+tiếng loa, tiếng xập xõa, tiếng kiểng”. Cũng vậy, này Đại vương, với tâm định tĩnh, thuần tịnh, không
 cấu nhiễm, không phiền não, nhu nhuyến, dễ sử dụng, vững chắc, bình thản như vậy, Tỷ-kheo dẫn tâm,
 hướng tâm đến thiên nhĩ thông. Tỷ-kheo với thiên nhĩ thanh tịnh siêu nhân, có thể nghe hai loại tiếng,
 chư Thiên và Người, xa và gần.
 
-Này Ðại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
+Này Đại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
 thiết thực hiện tại của hạnh Sa-môn trước.
 
 <!--pg-->
@@ -819,15 +819,15 @@ Tâm có tham, biết là tâm có tham. Tâm không có tham, biết là tâm k
 Tâm có sân, biết là tâm có sân. Tâm không có sân, biết là tâm không có sân.
 Tâm có si, biết là tâm có si. Tâm không có si, biết là tâm không có si.
 Tâm chuyên chú, biết là tâm chuyên chú. Tâm tán loạn, biết là tâm tán loạn.
-Ðại hành tâm, biết là đại hành tâm. Không phải đại hành tâm, biết không phải là đại hành
+Đại hành tâm, biết là đại hành tâm. Không phải đại hành tâm, biết không phải là đại hành
 tâm.
 Tâm chưa vô thượng, biết là tâm chưa vô thượng, Tâm vô thượng, biết là tâm vô thượng.
 Tâm thiền định, biết là tâm thiền định. Tâm không thiền định, biết là tâm không thiền định.
 Tâm giải thoát, biết là tâm giải thoát. Tâm không giải thoát, biết là tâm không giải thoát.
-92\. Này Ðại vương, ví như một người đàn bà, một người đàn ông, một thiếu niên trẻ hay một thanh niên
+92\. Này Đại vương, ví như một người đàn bà, một người đàn ông, một thiếu niên trẻ hay một thanh niên
 ưa trang sức, nhìn mặt của mình trong tấm gương trong sạch, sáng suốt hay một chậu nước trong. Nếu
 mặt có tỳ vết, liền biết mặt có tỳ vết; nếu mặt không có tỳ vết, liền biết mặt không có tỳ vết. Cũng vậy,
-này Ðại vương, với tâm định tĩnh, không cấu nhiễm, không phiền não, nhu nhuyến, dễ sử dụng, vững
+này Đại vương, với tâm định tĩnh, không cấu nhiễm, không phiền não, nhu nhuyến, dễ sử dụng, vững
 chắc, bình thản như vậy, Tỷ-kheo dẫn tâm, hướng tâm đến tha tâm thông. Tỷ-kheo sau khi đi sâu vào
 tâm của chúng sanh, của mọi người với tâm của mình, vị ấy biết được như sau:
 
@@ -835,7 +835,7 @@ Tâm có tham, biết tâm có tham. Tâm không có tham, biết tâm không c�
 Tâm có sân biết tâm có sân. Tâm không có sân, biết tâm không có sân.
 Tâm có si, biết tâm có si. Tâm không có si, biết tâm không có si.
 Tâm chuyên chú, biết là tâm chuyên chú. Tâm tán loạn, biết là tâm tán loạn.
-Ðại hành tâm, biết là đại hành tâm; không phải là đại hành tâm, biết không phải là đại hành
+Đại hành tâm, biết là đại hành tâm; không phải là đại hành tâm, biết không phải là đại hành
 tâm.
 Tâm chưa vô thượng, biết là tâm chưa vô thượng. Tâm vô thượng, biết là tâm vô thượng.
 Tâm thiền định, biết là tâm thiền định. Tâm không thiền định, biết là tâm không thiền định.
@@ -852,10 +852,10 @@ chỗ kia, ta được sanh ra tại chỗ nọ. Tại chỗ ấy, ta có tên n
 thế này, thọ khổ lạc như thế này, tuổi thọ đến mức như thế này. Sau khi chết tại chỗ nọ, ta được sanh ra
 ở đây”. Như vậy Tỷ-kheo nhớ đến nhiều đời sống quá khứ cùng với các nét đại cương và các chi tiết.
 
-94\. Này Ðại vương, ví như một người đi từ làng mình đến làng khác, từ làng ấy đi đến một làng khác
+94\. Này Đại vương, ví như một người đi từ làng mình đến làng khác, từ làng ấy đi đến một làng khác
 nữa, và từ làng này lại trở về làng của mình. Người ấy nghĩ: “Ta từ làng của mình đi đến làng kia, nơi
 đây ta đã đứng như thế này, đã ngồi như thế này, đã nói như thế này, đã yên lặng như thế này. Từ nơi
-làng nọ, ta đã trở về làng của ta”. Như vậy, này Ðại vương, với tâm định tĩnh, thuần tịnh, không cấu
+làng nọ, ta đã trở về làng của ta”. Như vậy, này Đại vương, với tâm định tĩnh, thuần tịnh, không cấu
 nhiễm, không phiền não, nhu nhuyến, dễ sử dụng, vững chắc, bình thản như vậy, Tỷ-kheo dẫn tâm,
 hướng tâm đến túc mạng minh. Vị ấy nhớ đến các đời sống quá khứ, như một đời, hai đời, ba đời, bốn
 đời, năm đời, mười đời, hai mươi đời, ba mươi đời, bốn mươi đời, năm mươi đời, một trăm đời, hai trăm
@@ -866,7 +866,7 @@ chỗ nọ, tại đây, ta có tên như thế này, dòng họ như thế này
 thọ khổ lạc như thế này, tuổi thọ đến mức như thế này. Sau khi chết tại chỗ nọ, ta được sanh ra ở đây”.
 Như vậy, Tỷ-kheo nhớ đến nhiều đời sống quá khứ cùng với các nét đại cương và các chi tiết.
 
-Này Ðại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu, thù thắng hơn những quả
+Này Đại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu, thù thắng hơn những quả
 thiết thực hiện tại của hạnh Sa-môn trước.
 
 <!--pg-->
@@ -883,10 +883,10 @@ Như vậy vị ấy với thiên nhãn thuần tịnh siêu nhân thấy sự s
 chúng sanh, người hạ liệt kẻ cao sang, người đẹp đẽ kẻ thô xấu, người may mắn kẻ bất hạnh, đều do
 hạnh nghiệp của chúng.
 
-96\. Này Ðại vương, ví như một tòa lầu có thượng đài, giữa ngã tư đường, một người có mắt đứng trên
+96\. Này Đại vương, ví như một tòa lầu có thượng đài, giữa ngã tư đường, một người có mắt đứng trên
 ấy, sẽ thấy những người đi vào nhà, đi từ nhà ra, đi qua lại trên đường, ngồi ở giữa ngã tư hay trên đài
 thượng. Người ấy nghĩ: “Những người này đi vào nhà, những người này đi từ nhà ra, những người này
-đi qua lại trên đường, những người này ngồi giữa ngã tư, trên đài thượng”. Cũng vậy, này Ðại vương với
+đi qua lại trên đường, những người này ngồi giữa ngã tư, trên đài thượng”. Cũng vậy, này Đại vương với
 tâm định tĩnh, thuần tịnh, không cấu nhiễm, không phiền não, nhu nhuyến, dễ sử dụng, vững chắc, bình
 thản như vậy, Tỷ-kheo dẫn tâm, hướng tâm đến trí tuệ về sanh tử của chúng sanh. Vị ấy với thiên nhãn
 thuần tịnh, siêu nhân, thấy sự sống và chết của chúng sanh.
@@ -899,7 +899,7 @@ chúng sanh nào làm các thiện hạnh về thân, lời và ý, không phỉ
 tạo các nghiệp theo chánh kiến, những người này, sau khi thân hoại mạng chung, được sanh lên các
 thiện thú, cõi trời, trên đời này. Như vậy, với thiên nhãn thuần tịnh, siêu nhân, thấy sự sống chết của
 chúng sanh, vị ấy biết rõ rằng chúng sanh, người hạ liệt kẻ cao sang, người đẹp đẽ kẻ thô xấu, người
-may mắn kẻ bất hạnh, đều do hạnh nghiệp của chúng. Này Ðại vương, đó là quả thiết thực, hiện tại của
+may mắn kẻ bất hạnh, đều do hạnh nghiệp của chúng. Này Đại vương, đó là quả thiết thực, hiện tại của
 hạnh Sa-môn, còn vi diệu thù thắng hơn những quả thiết thực hiện tại của hạnh Sa-môn trước.
 
 <!--pg-->
@@ -913,11 +913,11 @@ khỏi hữu lậu, thoát khỏi vô minh lậu. Ðối với tự thân đã g
 giải thoát. Vị ấy biết: Sanh đã tận, phạm hạnh đã thành, việc cần làm đã làm; sau đời hiện tại, không có
 đời sống nào khác nữa.
 
-98\. Này Ðại vương, ví như tại dãy núi lớn có một hồ nước, thuần tịnh, trong sáng, không cấu nhiễm.
+98\. Này Đại vương, ví như tại dãy núi lớn có một hồ nước, thuần tịnh, trong sáng, không cấu nhiễm.
 Một người có mắt, đứng trên bờ sẽ thấy con hến, con sò, những hòn đá, hòn sạn, những đàn cá bơi qua
 lại hay đứng một chỗ. Vị ấy nghĩ: “Ðây là hồ nước thuần tịnh, trong sáng, không cấu nhiễm. Ðây là
 những con hến, con sò, những hòn đá, hòn sạn, những đàn cá đang bơi qua lại hay đứng yên một chỗ”.
-Cũng vậy, này Ðại vương, với tâm định tĩnh, thuần tịnh, không cấu nhiễm, không phiền não, nhu nhuyến
+Cũng vậy, này Đại vương, với tâm định tĩnh, thuần tịnh, không cấu nhiễm, không phiền não, nhu nhuyến
 dễ sử dụng, vững chắc, bình thản như vậy. Tỷ-kheo dẫn tâm, hướng tâm đến lậu tận trí. Vị ấy biết như
 thật: “Ðây là khổ”, biết như thật “đây là nguyên nhân của khổ”, biết như thật “đây là khổ diệt”, biết như
 thật “đây là con đường đưa đến khổ diệt”, biết như thật “đây là những lậu hoặc”, biết như thật “đây là
@@ -927,8 +927,8 @@ thoát khỏi dục lậu, thoát khỏi hữu lậu, thoát khỏi vô minh l�
 Sanh đã tận, phạm hạnh đã thành, những việc cần làm đã làm; sau đời hiện tại, không có đời sống nào
 khác nữa.
 
-Này Ðại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
-thiết thực hiện tại của hạnh Sa-môn trước. Này Ðại vương, không có một quả thiết thực hiện tại của
+Này Đại vương, đó là quả thiết thực hiện tại của hạnh Sa-môn, còn vi diệu thù thắng hơn những quả
+thiết thực hiện tại của hạnh Sa-môn trước. Này Đại vương, không có một quả thiết thực hiện tại của
 hạnh Sa-môn nào vi diệu và thù thắng hơn quả thiết thực hiện tại của hạnh Sa-môn này.
 
 <!--pg-->
@@ -941,15 +941,15 @@ trở đi cho đến mạng chúng, con trọn đời quy ngưỡng. Bạch Th�
 si, vì vô minh, vì bất thiện, con đã hại mạng phụ vương con, một vị vua chơn chánh, để đạt vương
 quyền. Mong Thế Tôn nhận cho con tội ấy là một tội để con ngăn chận về tương lai”.
 
-100\. - Ðại vương, thật là một trọng tội. Vì ngu si, vì vô minh, vì bất thiện, Ðại vương đã hại mạng phụ
-vương, một vị vua chơn chánh, để đoạt vương quyền. Vì Ðại vương đã thấy tội ấy là một tội, đã thú tội
-đúng với Chánh pháp, Ta nhận tội ấy cho Ðại vương. Ðó là một sự tiến bộ, này Ðại vương, trong luật
+100\. - Đại vương, thật là một trọng tội. Vì ngu si, vì vô minh, vì bất thiện, Đại vương đã hại mạng phụ
+vương, một vị vua chơn chánh, để đoạt vương quyền. Vì Đại vương đã thấy tội ấy là một tội, đã thú tội
+đúng với Chánh pháp, Ta nhận tội ấy cho Đại vương. Ðó là một sự tiến bộ, này Đại vương, trong luật
 pháp của bậc Thánh, những ai thấy tội là tội, thú tội đúng với Chánh pháp, và ngăn chận ở tương lai.
 
 101\. Ðược nghe nói vậy, Ajàtasattu, con bà Videhi, vua nước Magadha bạch Thế Tôn: “Bạch Thế Tôn,
 nay chúng con phải cáo từ, chúng con có nhiều bổn phận, nhiều việc phải làm”.
 
-− Ðại vương hãy làm những gì Ðại vương nghĩ ra là phải thời.
+− Đại vương hãy làm những gì Đại vương nghĩ ra là phải thời.
 
 Lúc bấy giờ, Ajàtasattu, con bà Videhi, vua nước Magadha hoan hỷ tán thán lời dạy của Thế Tôn, từ chỗ
 ngồi đứng dậy, đảnh lễ Thế Tôn, thân phía hữu hướng về Thế Tôn và từ biệt.

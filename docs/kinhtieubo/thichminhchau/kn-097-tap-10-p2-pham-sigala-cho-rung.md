@@ -63,7 +63,7 @@ Con chó rừng liền đọc bài chú, ra lệnh cho hàng trăm con chó rừ
 
 Dân chúng Ba-la-nại hốt hoảng lo sợ, đóng các cửa thành và đứng chờ bên trong. Bồ-tát đi đến gần vua và thưa:
 
-– Thưa Ðại Vương, chớ sợ. Thần chịu trách nhiệm giao chiến với con chó rừng Sabbadàtha. Ngoài thần ra, không một ai khác có thể đánh nó được cả.
+– Thưa Đại Vương, chớ sợ. Thần chịu trách nhiệm giao chiến với con chó rừng Sabbadàtha. Ngoài thần ra, không một ai khác có thể đánh nó được cả.
 
 Như vậy, Bồ-tát trấn an vua và dân chúng ở trong thành. Bồ-tát leo lên một tháp canh trên cửa thành và hỏi to:
 
@@ -75,7 +75,7 @@ Bồ-tát biết được như vậy, bèn từ tháp canh đi xuống bảo đ�
 
 – Toàn dân ở thành Ba-la-nại trong khoảng muời hai dặm hãy lấy bột gạo bịt tai lại.
 
-Ðại chúng vâng lệnh, bịt tai với bột gạo, cho đến khi họ không thể nghe tiếng của người khác, và họ cũng bịt tai các con mèo và các thú nhà khác.
+Đại chúng vâng lệnh, bịt tai với bột gạo, cho đến khi họ không thể nghe tiếng của người khác, và họ cũng bịt tai các con mèo và các thú nhà khác.
 
 Rồi Bồ-tát leo lên tháp canh lần thứ hai và gọi to:
 
@@ -279,7 +279,7 @@ Sư trưởng nói:
 
 Bồ-tát đi tâu với vua:
 
-– Ðệ tử của thần muốn hầu hạ Ðại vương. Hãy trả tiền lương cho nó!
+– Ðệ tử của thần muốn hầu hạ Đại vương. Hãy trả tiền lương cho nó!
 
 – Nó sẽ nhận phân nửa lương của khanh.
 
@@ -307,19 +307,19 @@ Khi vua được tin báo về việc này, vua nói:
 
 – Lành thay ! Ngày nào ngươi sẽ trổ tài?
 
-– Tâu Ðại vương, từ nay đến ngày thứ bảy.
+– Tâu Đại vương, từ nay đến ngày thứ bảy.
 
 Vua hỏi:
 
 – Có thật chăng ngươi sẽ thi tài với Sư trưởng của ngươi?
 
-– Thưa Ðại vương, thật vậy!
+– Thưa Đại vương, thật vậy!
 
 Vua muốn ngăn chận ông ta nên nói:
 
 – Không nên có sự cạnh tranh giữa đệ tử và Sư trưởng! Chớ làm như vậy!
 
-– Thôi vừa rồi, tâu Ðại vương. Ðến ngày thứ bảy sẽ có cuộc thử tài giữa thần với Sư trưởng của thần.
+– Thôi vừa rồi, tâu Đại vương. Ðến ngày thứ bảy sẽ có cuộc thử tài giữa thần với Sư trưởng của thần.
 
 Vua chấp thuận và cho người đánh trống truyền rao khắp kinh thành lời bố cáo này:
 
@@ -375,9 +375,9 @@ Rồi Ðế Thích dặn:
 
 Vào buổi sáng Bồ-tát đi về nhà. Tại cửa cung vua, một cái đình tròn được dựng lên và đặt một chiếc ngai. Vua từ trên lầu xuống, ngồi chính giữa trên sàng tọa ở trong cái đình được trang hoàng rực rỡ. Mười ngàn nữ nhân phục sức diễm lệ, cùng với các đại thần Bà-la-môn, nhân dân v.v… vây xung quanh vua. Tất cả những người ở trong thành đều tụ họp lại. Trong sân chầu, họ sắp chỗ ngồi theo hình vòng tròn, hàng hàng lớp lớp chồng chất lên nhau.
 
-Bồ-tát được tắm rửa, trang sức và xoa dầu thơm; sau khi ăn nhiều món thượng vị, ngài cầm cây đàn tỳ bà và ngồi trên chỗ đã soạn sẵn. Còn Ðế Thích cũng đến, với phép tàng hình đứng trên hư không, được một hội chúng đông đảo vây quanh, nhưng chỉ Bồ-tát có thể thấy Ðế Thích. Mùsila cũng đến và ngồi trên chỗ của mình. Ðại quần chúng bao vây xung quanh họ.
+Bồ-tát được tắm rửa, trang sức và xoa dầu thơm; sau khi ăn nhiều món thượng vị, ngài cầm cây đàn tỳ bà và ngồi trên chỗ đã soạn sẵn. Còn Ðế Thích cũng đến, với phép tàng hình đứng trên hư không, được một hội chúng đông đảo vây quanh, nhưng chỉ Bồ-tát có thể thấy Ðế Thích. Mùsila cũng đến và ngồi trên chỗ của mình. Đại quần chúng bao vây xung quanh họ.
 
-Ðầu tiên, cả hai đều gảy đàn giống nhau. Ðại quần chúng thích thú với hai người gảy đàn và vỗ tay không ngớt. Ðế Thích đứng trên hư không nói với Bồ-tát:
+Ðầu tiên, cả hai đều gảy đàn giống nhau. Đại quần chúng thích thú với hai người gảy đàn và vỗ tay không ngớt. Ðế Thích đứng trên hư không nói với Bồ-tát:
 
 – Hãy cắt đứt các dây!
 
@@ -452,7 +452,7 @@ Ta hỏi nàng điều này\
 Nàng tạo công đức gì,\
 Khi nàng là nữ nhân,\
 Khiến nay nàng đạt được\
-Ðại thần lực chói sáng,\
+Đại thần lực chói sáng,\
 Và dung sắc rực rỡ\
 Chiếu tỏa khắp mười phương?
 
@@ -788,7 +788,7 @@ Các đại thần biết được Pàdanjali chỉ là kẻ ngu đần, nên h�
 
 *Câu chuyện này, khi ở Kỳ Viên, bậc Ðạo Sư kể về Kinh Kimsukopama (Thí dụ cây Kimsuka).*
 
-*Một hôm bốn Tỷ-kheo đi đến gặp đức Như Lai và xin đề tài thiền quán để tu tập. Bậc Ðại Sư gợi ý cho các vị ấy về đề tài thiền quán. Họ nhận được đề tài thiền quán Sáu xứ, đi về trú xứ của mình. Một vị trong số họ liễu tri Sáu xứ đã chứng quả A-la-hán. Một vị liễu tri Năm uẩn. Một vị liễu tri Bốn đại. Một vị liễu tri Mười tám giới đều chứng quả A-la-hán.*
+*Một hôm bốn Tỷ-kheo đi đến gặp đức Như Lai và xin đề tài thiền quán để tu tập. Bậc Đại Sư gợi ý cho các vị ấy về đề tài thiền quán. Họ nhận được đề tài thiền quán Sáu xứ, đi về trú xứ của mình. Một vị trong số họ liễu tri Sáu xứ đã chứng quả A-la-hán. Một vị liễu tri Năm uẩn. Một vị liễu tri Bốn đại. Một vị liễu tri Mười tám giới đều chứng quả A-la-hán.*
 
 *Bốn vị Tỷ-kheo trình lên bậc Ðạo Sư các quả chứng của mình. Khi ấy một Tỷ-kheo khởi lên tư tưởng: “Những đề tài thiền quán này có khả năng đưa đến Niết-bàn, vì sao tất cả lại đạt được quả A-la-hán?”, và vị này hỏi bậc Ðạo Sư.*
 

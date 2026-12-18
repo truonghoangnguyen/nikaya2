@@ -193,7 +193,7 @@ lừa đảo, nói lời siểm nịnh, gợi ý, dèm pha, lấy lợi cầu l�
 và siểm nịnh như trên. Này các Tỷ-kheo, như vậy kẻ phàm phu tán thán Như Lai.
 
 <!--pg-->
-#### _(Ðại Giới)_
+#### _(Đại Giới)_
 
 21\. Trong khi một số Sa-môn, Bà-la-môn, dầu đã dùng các món ăn do tín thí cúng dường, vẫn còn tự
 nuôi sống bằng những tà hạnh như xem tướng tay chân, chiêm tướng, triệu tướng, mộng tướng, thân
@@ -388,13 +388,13 @@ cung để làm bạn với vị hữu tình kia. Những loại hữu tình ở
 chiếu hào quang, phi hành trên hư không, sống trong sự quang vinh, và sống như vậy, trong một thời
 gian khá dài.
 
-5\. Lúc bấy giờ, này các Tỷ-kheo, vị hữu tình đầu tiên sanh qua nghĩ rằng: “Ta là Phạm thiên, Ðại Phạm
-thiên, Toàn năng, Tối thắng, Biến nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Ðại tôn,
+5\. Lúc bấy giờ, này các Tỷ-kheo, vị hữu tình đầu tiên sanh qua nghĩ rằng: “Ta là Phạm thiên, Đại Phạm
+thiên, Toàn năng, Tối thắng, Biến nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Đại tôn,
 Chúa tể mọi định mạng, đấng Tự tại, Tổ phụ các chúng sanh đã và sẽ sanh. Những loài hữu tình ấy do
 chính ta sanh ra. Tại sao vậy? Vì chính do ta khởi niệm: Mong sao các loài hữu tình khác cũng đến tại
 chỗ này - Chính do sở nguyện của ta mà những loài hữu tình ấy đến tại chỗ này”. Các loài hữu tình đến
-sau cũng nghĩ như thế này: “Vị ấy là Phạm thiên, Ðại Phạm thiên, đấng Toàn năng, Tối thắng, Biến
-nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Ðại tôn, Chúa tể mọi định mạng, đấng Tự
+sau cũng nghĩ như thế này: “Vị ấy là Phạm thiên, Đại Phạm thiên, đấng Toàn năng, Tối thắng, Biến
+nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Đại tôn, Chúa tể mọi định mạng, đấng Tự
 tại, Tổ phụ các chúng sanh đã và sẽ sanh. Chúng ta do vị Phạm thiên này hóa sanh. Vì sao vậy? Vì ta đã
 thấy vị này sanh trước ở đây rồi. Còn chúng ta thì sanh sau”
 
@@ -404,8 +404,8 @@ nhiều uy quyền hơn. Còn các loài hữu tình sanh sau thì sống ngắn
 lại thác sanh đến cõi này. Khi đến cõi này, vị ấy xuất gia từ bỏ gia đình, sống không gia đình. Sau khi
 xuất gia từ bỏ gia đình, sống không gia đình, vị ấy, nhờ nhiệt tâm, nhờ tinh tấn, nhờ cần mẫn, nhờ không
 phóng dật, nhờ chánh ức niệm, nên tâm nhập định. Khi tâm nhập định, vị ấy nhớ tới đời sống quá khứ
-ấy, chớ không nhớ xa hơn đời sống ấy. Vị ấy nói rằng: “Vị kia là Phạm thiên, Ðại Phạm thiên, đấng
-Toàn năng, Tối thắng, Biến nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Ðại tôn, Chúa tể
+ấy, chớ không nhớ xa hơn đời sống ấy. Vị ấy nói rằng: “Vị kia là Phạm thiên, Đại Phạm thiên, đấng
+Toàn năng, Tối thắng, Biến nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Đại tôn, Chúa tể
 mị định mạng, đấng Tự Tại, Tổ phụ các chúng sanh đã và sẽ sanh. Chúng ta do vị Phạm thiên ấy hóa
 sanh. Vị ấy là thường hằng, kiên cố, thường trú, không bị chuyển biến, thường trú như vậy mãi mãi. Còn
 chúng ta do vị Phạm thiên ấy hóa sanh đến tại chỗ này. Chúng ta là vô thường, không kiên cố, yểu thọ

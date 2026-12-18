@@ -148,7 +148,7 @@ Bồ-tát chấp thuận, bảo cưa các ngà còn lại như trước. Ngườ
 
 – Ðược lắm!
 
-Con voi nói và ngồi xuống như lần trước. Con người độc ác ấy đạp lên trên cái vòi giống như sợi dây bạc của bậc Ðại Sĩ, leo lên trên đầu voi như đỉnh núi Kelasa đánh vào gốc chân của hai cái ngà, cho đến khi móc thịt ra. Rồi kẻ ấy dùng cưa sắc bén cưa cái gốc chân ngà, và lấy đem đi. Khi người ác độc ấy vừa ra khỏi tầm mắt của Bồ-tát, thì quả đất cứng dày đặc, dài hơn hai trăm ngàn dặm, có thể chở nổi sức nặng kinh khủng của núi Tu-di, với các triền núi bao vây, với tất cả phân tiểu ghê tởm hôi thối; nhưng quả đất không thể chịu nổi sự độc ác kia, nên đã nứt ra tạo thành một vực thẳm. Các ngọn lửa từ đáy đại A-tỳ địa ngục phun lên, bao phủ con người phản bạn với một cái màn tử vong, cuốn lấy kẻ ấy đem đi. Như vậy, khi con người độc ác ấy bị nuốt vào lòng đất, vị thần trú ở khóm rừng làm vang dậy khắp cả khu rừng với lời nói:
+Con voi nói và ngồi xuống như lần trước. Con người độc ác ấy đạp lên trên cái vòi giống như sợi dây bạc của bậc Đại Sĩ, leo lên trên đầu voi như đỉnh núi Kelasa đánh vào gốc chân của hai cái ngà, cho đến khi móc thịt ra. Rồi kẻ ấy dùng cưa sắc bén cưa cái gốc chân ngà, và lấy đem đi. Khi người ác độc ấy vừa ra khỏi tầm mắt của Bồ-tát, thì quả đất cứng dày đặc, dài hơn hai trăm ngàn dặm, có thể chở nổi sức nặng kinh khủng của núi Tu-di, với các triền núi bao vây, với tất cả phân tiểu ghê tởm hôi thối; nhưng quả đất không thể chịu nổi sự độc ác kia, nên đã nứt ra tạo thành một vực thẳm. Các ngọn lửa từ đáy đại A-tỳ địa ngục phun lên, bao phủ con người phản bạn với một cái màn tử vong, cuốn lấy kẻ ấy đem đi. Như vậy, khi con người độc ác ấy bị nuốt vào lòng đất, vị thần trú ở khóm rừng làm vang dậy khắp cả khu rừng với lời nói:
 
 – Người bạn vô ơn phản bội, dầu được cho quốc độ của vua Chuyển luân, cũng không cảm thấy thỏa mãn.
 
@@ -273,7 +273,7 @@ Vua ra hiệu các người tùy tùng, và họ hỏi vua bảo họ làm gì. 
 
 – Ta nghĩ rằng tên khổ hạnh khốn nạn này muốn đến xin ta một việc gì đó. Ðừng cho ta thấy tên quỷ đen tu khổ hạnh ấy. Hãy bắt nó trói chặt tay ra đàng sau, đánh nó tại những ngã tư đường, đưa nó ra khỏi thành, chặt đầu tại pháp trường, và bêu đầu trên cây nhọn.
 
-Họ vâng lời đi đến, trói bậc Ðại Sĩ vô tội, đánh ngài tại ngã tư đường, rồi dẫn ngài đến pháp trường. Bồ-tát, trong khi bị đánh, không than khóc, không kêu mẹ, kêu cha, không bị dao động, chỉ nói lên bài kệ này:
+Họ vâng lời đi đến, trói bậc Đại Sĩ vô tội, đánh ngài tại ngã tư đường, rồi dẫn ngài đến pháp trường. Bồ-tát, trong khi bị đánh, không than khóc, không kêu mẹ, kêu cha, không bị dao động, chỉ nói lên bài kệ này:
 
 Như vậy, họ nói thật,\
 Những người hiểu đời này:\
@@ -340,13 +340,13 @@ Lành thay, nhiều bà con…,
 
 Câu chuyện này, khi ở tại Kỳ Viên, bậc Ðạo Sư đã kể về một cuộc tranh chấp nước. Do cuộc tranh chấp này, bà con của Ngài gặp nạn diệt vong. Biết việc này, bậc Ðạo Sư đi ngang qua hư không, ngồi kiết già trên sông Rohini, chiếu sáng hào quang xanh, làm các bà con Ngài hoảng sợ. Rồi từ hư không bước xuống, bậc Ðạo Sư ngồi trên bờ sông kể câu chuyện tranh chấp này. (Ðây chỉ là tóm tắt. Phần chi tiết được nói đến trong Tiền thân Kunala số 536). Lúc bấy giờ, bậc Ðạo Sư gọi các bà con lại nói và với vua:
 
-– Thưa Ðại vương, các bà con cần phải đối xử với nhau hòa hợp và hoan hỷ. Khi các bà con hòa hợp đoàn kết, kẻ thù không tìm được cơ hội để phá hoại. Không phải chỉ riêng loài người mới cần phải đoàn kết mà các loài vật vô tri cũng cần phải hòa hợp đoàn kết. Thuở trước, trong dãy Hy-mã-lạp Sơn, một ngọn gió thổi qua rừng cây Sà-la, tuy thế vì các cây, lùm cây, bụi cây, dây leo v.v… của khu rừng ấy cột chặt với nhau, nên cơn gió không thể làm ngã một cây nào, chỉ thổi lướt qua trên đầu cây thôi. Nhưng trong sân có một cây Sà-la rất lớn đứng một mình, đầy đủ cành cây, thân cây, nhưng không cột chặt với các cây khác, nên gió thổi bật gốc ngã xuống đất. Vì lý do này, các vị cần phải sống hòa hợp, hoan hỷ với nhau.
+– Thưa Đại vương, các bà con cần phải đối xử với nhau hòa hợp và hoan hỷ. Khi các bà con hòa hợp đoàn kết, kẻ thù không tìm được cơ hội để phá hoại. Không phải chỉ riêng loài người mới cần phải đoàn kết mà các loài vật vô tri cũng cần phải hòa hợp đoàn kết. Thuở trước, trong dãy Hy-mã-lạp Sơn, một ngọn gió thổi qua rừng cây Sà-la, tuy thế vì các cây, lùm cây, bụi cây, dây leo v.v… của khu rừng ấy cột chặt với nhau, nên cơn gió không thể làm ngã một cây nào, chỉ thổi lướt qua trên đầu cây thôi. Nhưng trong sân có một cây Sà-la rất lớn đứng một mình, đầy đủ cành cây, thân cây, nhưng không cột chặt với các cây khác, nên gió thổi bật gốc ngã xuống đất. Vì lý do này, các vị cần phải sống hòa hợp, hoan hỷ với nhau.
 
 Nói vậy xong, theo lời các Tỷ-kheo yêu cầu, bậc Ðạo Sư kể câu chuyện quá khứ.
 
 \*
 
-Thuở xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Ðại vương Vessavana (Tỳ-sa-môn) thứ nhất mệnh chung. Ðế Thích đặt một vị vua khác thay thế. Trong sự thay đổi này, vau Vessavana mới kế vị gửi thông điệp đến các thần cây, lùm cây, bụi cây, cây leo…
+Thuở xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Đại vương Vessavana (Tỳ-sa-môn) thứ nhất mệnh chung. Ðế Thích đặt một vị vua khác thay thế. Trong sự thay đổi này, vau Vessavana mới kế vị gửi thông điệp đến các thần cây, lùm cây, bụi cây, cây leo…
 
 – Các ngươi hãy tự lựa chọn trú xứ mình ưa thích.
 
@@ -379,7 +379,7 @@ Bồ-tát thuyết pháp như vậy và sống cho đến khi mạng chung, Bồ
 
 Bậc Ðạo Sư nói:
 
-– Như vậy, thưa Ðại vương, các bà con cần sống với nhau trong hòa hợp, hòa thuận, hoan hỷ, ái kính nhau.
+– Như vậy, thưa Đại vương, các bà con cần sống với nhau trong hòa hợp, hòa thuận, hoan hỷ, ái kính nhau.
 
 Sau khi thuyết pháp thoại này, bậc Ðạo Sư nhận diện Tiền thân như sau:
 
@@ -539,11 +539,11 @@ Các vị Bà-la-môn đều nắm chặt bàn tay lại. Nhà vua hỏi:
 
 – Này các quốc sư, sao nắm tay lại thế?
 
-– Tâu Ðại vương, vì chính toàn ác mộng cả.
+– Tâu Đại vương, vì chính toàn ác mộng cả.
 
 – Vậy chuyện gì sẽ xảy ra? Vua hỏi.
 
-– Tâu Ðại vương, một trong ba đại nạn sẽ xảy ra làm hại vương quyền, tính mạng cùng tài sản của Ðại vương.
+– Tâu Đại vương, một trong ba đại nạn sẽ xảy ra làm hại vương quyền, tính mạng cùng tài sản của Đại vương.
 
 – Vậy có cách gì cứu chữa được chăng?
 
@@ -551,7 +551,7 @@ Các vị Bà-la-môn đều nắm chặt bàn tay lại. Nhà vua hỏi:
 
 – Vậy chư vị Hiền khanh định làm gì để tránh tai họa đó?
 
-– Tâu Ðại vương, ở bất kỳ ngã tư đường nào, chúng thần cũng xin lập tế đàn cúng bái cả.
+– Tâu Đại vương, ở bất kỳ ngã tư đường nào, chúng thần cũng xin lập tế đàn cúng bái cả.
 
 Nhà vua trong lúc lo sợ, vội kêu lên:
 
@@ -581,11 +581,11 @@ Nhà vua đáp:
 
 Thế là vua liền ngự đến tinh xá, đảnh lễ bậc Ðạo Sư và ngồi xuống.
 
-– Có việc gì khiến Ðại vương đến đây từ sáng tinh mơ thế này? Bậc Ðạo Sư hỏi bằng giọng êm dịu.
+– Có việc gì khiến Đại vương đến đây từ sáng tinh mơ thế này? Bậc Ðạo Sư hỏi bằng giọng êm dịu.
 
 – Bạch Thế Tôn, nhà vua đáp. Lúc gần tảng sáng, trẫm đã mơ mười sáu giấc mộng kỳ bí khiến trẫm kinh hoàng và kể lại cho các vị Bà-la-môn nghe. Các vị ấy bảo giấc mộng kia báo trước điềm dữ, vậy để tránh tai họa xảy ra, chư vị ấy phải dâng lễ tế đàn ở bất kỳ ngã tư đường nào. Và chư vị ấy bận rộn chuẩn bị tế lễ, trong khi nhiều sinh vật lo sợ cái chết đang kề trước mắt. Song bạch Thế Tôn, xin hãy cho biết những gì sẽ xảy ra từ những giấc mộng kia, Thế Tôn là bậc tối thượng của chư Thiên và loài người, bậc toàn trí về mọi việc hiện tại, quá khứ và vị lai.
 
-– Thật vậy, này Ðại dương, không có ai ngoài Ta có thể nói đúng ý nghĩa các giấc mộng của Ðại vương và những gì sẽ xảy ra sau đó. Ta sẽ nói. Vậy trước tiên ngài hãy kể cho Ta nghe những giấc mộng xuất hiện ra sao.
+– Thật vậy, này Đại dương, không có ai ngoài Ta có thể nói đúng ý nghĩa các giấc mộng của Đại vương và những gì sẽ xảy ra sau đó. Ta sẽ nói. Vậy trước tiên ngài hãy kể cho Ta nghe những giấc mộng xuất hiện ra sao.
 
 – Thưa vâng, bạch Thế Tôn.
 
@@ -608,61 +608,61 @@ Như vậy, bạch Thế Tôn, trẫm đã mơ thấy những giấc mơ này ng
 
 1. – Hình như có bốn con bò đực, sắc đen tuyền từ bốn hướng chạy vào sân chầu với vẻ muốn đánh nhau, dân chúng đổ xô đến xem đấu bò, họp thành một đám đông, nhưng bầy bò chỉ giương oai múa võ, gầm thét ầm ĩ rồi cuối cùng bỏ đi chứ không đánh nhau. Ðó là giấc mơ đầu của trẫm. Nó báo trước điều gì sẽ xảy ra chăng?
 
-– Này Ðại vương, giấc mơ ấy không có hậu quả gì ngay trong thời Ðại vương hay trong thời của Ta đâu. Mà sau này, vào thời kỳ vua chúa xan tham, bất công, khi dân chúng không theo Chánh pháp, thế giới đảo điên, việc thiện suy giảm, và điều ác đồng thời tăng trưởng. Trong những ngày thế giới điêu tàn ấy, sẽ không có mưa từ trời rơi xuống, gió không thổi, mùa màng cây cỏ khô héo, nạn đói nổi lên trên địa cầu. Rồi mây sẽ kéo đến từ góc trời như thể sắp mưa, khiến dân chúng vội vã, trước tiên là mang vào nhà mọi thứ thóc lúa, hoa màu mà phụ nữ đã đem phơi nắng, vị sợ ướt hết. Sau đó đám đàn ông đem xẻng, thúng… đi đắp đê. Bầu trời như thể có dấu hiệu mưa tới, sấm nổ ầm ầm, chớp lóe sáng lòa xé mây, nhưng rồi cũng như bầy bò trong giấc mơ nọ không đánh nhau thì mây kia cũng sẽ tan nhanh và mưa chẳng đến. Những việc nọ mà các Bà-la-môn bảo ngài làm chỉ cốt để sinh lợi cho họ thôi.
+– Này Đại vương, giấc mơ ấy không có hậu quả gì ngay trong thời Đại vương hay trong thời của Ta đâu. Mà sau này, vào thời kỳ vua chúa xan tham, bất công, khi dân chúng không theo Chánh pháp, thế giới đảo điên, việc thiện suy giảm, và điều ác đồng thời tăng trưởng. Trong những ngày thế giới điêu tàn ấy, sẽ không có mưa từ trời rơi xuống, gió không thổi, mùa màng cây cỏ khô héo, nạn đói nổi lên trên địa cầu. Rồi mây sẽ kéo đến từ góc trời như thể sắp mưa, khiến dân chúng vội vã, trước tiên là mang vào nhà mọi thứ thóc lúa, hoa màu mà phụ nữ đã đem phơi nắng, vị sợ ướt hết. Sau đó đám đàn ông đem xẻng, thúng… đi đắp đê. Bầu trời như thể có dấu hiệu mưa tới, sấm nổ ầm ầm, chớp lóe sáng lòa xé mây, nhưng rồi cũng như bầy bò trong giấc mơ nọ không đánh nhau thì mây kia cũng sẽ tan nhanh và mưa chẳng đến. Những việc nọ mà các Bà-la-môn bảo ngài làm chỉ cốt để sinh lợi cho họ thôi.
 
 Khi bậc Ðạo Sư đã nói xong giấc mộng này, Ngài bảo:
 
-– Ðại vương hãy kể cho ta nghe giấc mộng thứ hai.
+– Đại vương hãy kể cho ta nghe giấc mộng thứ hai.
 
 2. – Bạch Thế Tôn, vua đáp, giấc mộng thứ hai của trẫm như vầy: Hình như có những bụi cây con từ dưới đất trồi lên, khi chúng chỉ mới cao chừng vài tấc thì chúng đã đơm hoa kết trái. Ðó là giấc mơ thứ hai, và chuyện gì sẽ xảy ra từ đây chăng?
 
-– Này Ðại vương, giấc mộng này sẽ thành hiện thực vào thời thế giới này suy đồi và con người yểu mệnh. Trong thời vị lai, dục vọng sẽ rất mãnh liệt, có những bọn con gái rất non trẻ đi đến sống chung với bọn đàn ông và rồi cũng theo lề lối đàn bà, chúng sẽ thụ thai và sinh con cái. Hoa quả kia tượng trưng cho con cái của chúng. Nhưng Ðại vương chẳng có gì phải lo sợ cả. Ðại vương hãy nói cho Ta nghe giấc mơ thứ ba đi.
+– Này Đại vương, giấc mộng này sẽ thành hiện thực vào thời thế giới này suy đồi và con người yểu mệnh. Trong thời vị lai, dục vọng sẽ rất mãnh liệt, có những bọn con gái rất non trẻ đi đến sống chung với bọn đàn ông và rồi cũng theo lề lối đàn bà, chúng sẽ thụ thai và sinh con cái. Hoa quả kia tượng trưng cho con cái của chúng. Nhưng Đại vương chẳng có gì phải lo sợ cả. Đại vương hãy nói cho Ta nghe giấc mơ thứ ba đi.
 
 3. – Bạch Thế Tôn, hình như trẫm mơ thấy bầy bò cái bú sữa con mà chúng vừa sinh ra trong một ngày thôi. Ðó là giấc mơ thứ ba. Vậy điều gì sẽ xảy ra chăng?
 
-– Giấc mơ này, thưa Ðại vương, chỉ thành hiện thực trong thời vị lai, khi các người già không còn được kính trọng nữa. Trong thời ấy, con người đời không tỏ lòng kính trọng cha mẹ mình hay nhạc phụ nhạc mẫu. Chính con cháu sẽ cai quản tài sản gia đình, và nếu họ muốn, họ sẽ cho cha mẹ thức ăn, áo mặc, còn nếu không thích thì họ sẽ cất hết các quà biếu ấy lại. Lúc ấy đám người già sống thiếu thốn và lệ thuộc vào bọn con cháu, tùy theo ân huệ ban bố của con cháu mình, giống như bò cái bú sữa bò con vừa mới sinh một ngày! Nhưng Ðại vương chẳng cần phải lo sợ gì cả. Hãy kể cho Ta nghe giấc mơ thứ tư đi.
+– Giấc mơ này, thưa Đại vương, chỉ thành hiện thực trong thời vị lai, khi các người già không còn được kính trọng nữa. Trong thời ấy, con người đời không tỏ lòng kính trọng cha mẹ mình hay nhạc phụ nhạc mẫu. Chính con cháu sẽ cai quản tài sản gia đình, và nếu họ muốn, họ sẽ cho cha mẹ thức ăn, áo mặc, còn nếu không thích thì họ sẽ cất hết các quà biếu ấy lại. Lúc ấy đám người già sống thiếu thốn và lệ thuộc vào bọn con cháu, tùy theo ân huệ ban bố của con cháu mình, giống như bò cái bú sữa bò con vừa mới sinh một ngày! Nhưng Đại vương chẳng cần phải lo sợ gì cả. Hãy kể cho Ta nghe giấc mơ thứ tư đi.
 
 4. – Bạch Thế Tôn, hình như trẫm thấy người ta mở dây buộc đàn bò lực lưỡng mạnh bạo ra, rồi đem đàn bò con bắt kéo xe, và chúng không đủ sức mang gánh nặng đặt lên đầu chúng, nên không chịu đi, chỉ đứng yên, khiến xe cộ không chạy được trên đường sá. Ðó là giấc mộng thứ tư của trẫm, và việc gì sẽ xảy ra chăng?
 
-– Giấc mộng này, thưa Ðại vương, cũng chẳng thành hiện thực mãi cho đến ngày vị lai, thời có các vua chúa bất minh. Trong thời vị lai ấy, các vua chúa xan tham bất chánh không có lòng tôn kính các bậc trưởng thượng thông thái, am hiểu luật pháp cổ kim, đa mưu túc kế, thành thạo việc đời, nên vua không bổ nhiệm vào pháp đình những vị phán quan thông minh uyên bác về luật vua phép nước. Chẳng những thế, bọn vua chúa ấy quý trọng những người quá non trẻ ngu si và chỉ định chúng vào những chức chủ tọa tòa án. Ðám người này vừa ngu dốt việc triều chính, vừa kém cỏi không thể vận dụng kiến thức và thực hành, nên không đủ sức mang nổi trách nhiệm cao cả của chúng hoặc trị dân trị nước, mà sẽ làm nghiêng ngả giềng mối quốc sự vì thiếu năng lực tài ba. Do đó những bậc cao niên trưởng thượng thông thái kia, dù đầy đủ tài năng đương đầu với mọi trở lực gian lao, vẫn nhớ rõ là họ đã bị bỏ rơi như thế nào rồi, nên sẽ từ chối giúp sức và bảo: “Ðây không phải là việc của chúng ta, chúng ta là người ngoài cuộc, cứ để cho bọn trẻ nội bộ lo liệu”. Từ đó, các vị ấy đứng tách rời ra, và cảnh suy tàn sẽ vây hãm đám vua chúa kia từ mọi phía. Chuyện ấy cũng giống như dây thắng đem buộc vào bầy bò con chưa đủ sức kéo xe nặng nề, chứ không phải buộc vào đàn bò kéo xe lực lưỡng từ xưa, chính bọn chúng đã thừa khả năng đảm đang việc ấy. Tuy vậy, Ðại vương chẳng có gì phải sợ hãi cả. Hãy kể tiếp giấc mơ thứ năm đi.
+– Giấc mộng này, thưa Đại vương, cũng chẳng thành hiện thực mãi cho đến ngày vị lai, thời có các vua chúa bất minh. Trong thời vị lai ấy, các vua chúa xan tham bất chánh không có lòng tôn kính các bậc trưởng thượng thông thái, am hiểu luật pháp cổ kim, đa mưu túc kế, thành thạo việc đời, nên vua không bổ nhiệm vào pháp đình những vị phán quan thông minh uyên bác về luật vua phép nước. Chẳng những thế, bọn vua chúa ấy quý trọng những người quá non trẻ ngu si và chỉ định chúng vào những chức chủ tọa tòa án. Ðám người này vừa ngu dốt việc triều chính, vừa kém cỏi không thể vận dụng kiến thức và thực hành, nên không đủ sức mang nổi trách nhiệm cao cả của chúng hoặc trị dân trị nước, mà sẽ làm nghiêng ngả giềng mối quốc sự vì thiếu năng lực tài ba. Do đó những bậc cao niên trưởng thượng thông thái kia, dù đầy đủ tài năng đương đầu với mọi trở lực gian lao, vẫn nhớ rõ là họ đã bị bỏ rơi như thế nào rồi, nên sẽ từ chối giúp sức và bảo: “Ðây không phải là việc của chúng ta, chúng ta là người ngoài cuộc, cứ để cho bọn trẻ nội bộ lo liệu”. Từ đó, các vị ấy đứng tách rời ra, và cảnh suy tàn sẽ vây hãm đám vua chúa kia từ mọi phía. Chuyện ấy cũng giống như dây thắng đem buộc vào bầy bò con chưa đủ sức kéo xe nặng nề, chứ không phải buộc vào đàn bò kéo xe lực lưỡng từ xưa, chính bọn chúng đã thừa khả năng đảm đang việc ấy. Tuy vậy, Đại vương chẳng có gì phải sợ hãi cả. Hãy kể tiếp giấc mơ thứ năm đi.
 
 5. – Bạch Thế Tôn, hình như trẫm mơ thấy một co ngựa có cái mồm cả hai bên, thức ăn được bỏ vào cả hai bên, nên nó ăn luôn cả hai mồm cùng một lúc, đó là giấc mơ thứ năm. Vậy việc gì sẽ xảy ra chăng?
 
-– Giấc mơ này cũng chỉ thành hiện thực trong tương lai, thời kỳ các vua chúa ngu si bất chánh bổ nhiệm bọn người tham lam bất chánh làm phán quan. Bọn người hèn hạ này là một bọn ngu si, khinh chê điều thiện, sẽ nhận tiền của hối lộ từ cả hai bên trong lúc chúng ngồi ghế xét xử, chúng sẽ nhét đầy túi tham với cách nhũng lạm cả hai phía này, chẳng khác nào con ngựa ăn cỏ cả hai mồm cùng một lúc. Tuy thế, Ðại vương chẳng có gì phải lo sợ chuyện đó cả. Hãy kể tiếp giấc mộng thứ sáu.
+– Giấc mơ này cũng chỉ thành hiện thực trong tương lai, thời kỳ các vua chúa ngu si bất chánh bổ nhiệm bọn người tham lam bất chánh làm phán quan. Bọn người hèn hạ này là một bọn ngu si, khinh chê điều thiện, sẽ nhận tiền của hối lộ từ cả hai bên trong lúc chúng ngồi ghế xét xử, chúng sẽ nhét đầy túi tham với cách nhũng lạm cả hai phía này, chẳng khác nào con ngựa ăn cỏ cả hai mồm cùng một lúc. Tuy thế, Đại vương chẳng có gì phải lo sợ chuyện đó cả. Hãy kể tiếp giấc mộng thứ sáu.
 
 6. – Bạch Thế Tôn, hình như trẫm thấy người ta cầm một cái bát vàng sáng loáng đáng giá trăm ngàn đồng tiền, lại đưa ra mời một con chó rừng già nua tiểu tiện vào đấy. Và trẫm thấy con vật kia đã làm như vậy. Ðó là giấc mộng thứ sáu. Việc gì sẽ xảy ra chăng?
 
-– Giấc mộng này cũng chỉ thành hiện thực trong tương lai, khi các vua chúa, dù xuất thân từ dòng dõi hoàng tộc, lại không tin dùng các vương tôn công tử quí phái từ xưa, mà đem ban chức tước cho bọn hạ đẳng, khiến đám quí tộc phải sa sút nghèo hèn và đám cùng đinh lên ngôi cao trọng. Sau đó những danh gia vọng tộc bị quẩn bách bần cùng phải cố tìm kế mưu sinh bằng cách nương tựa vào đám người trưởng giả mới lên, và đem con gái mình gả cho chúng. Như vậy mối nhân duyên kết hợp bầy tiểu thư đài các với đám tục tử hạ lưu có khác gì việc con chó rừng giả tiểu tiện vào cái bát vàng kia! Tuy thế Ðại vương chẳng có gì phải lo ngại cả. Hãy kể tiếp giấc mộng thứ bảy đi.
+– Giấc mộng này cũng chỉ thành hiện thực trong tương lai, khi các vua chúa, dù xuất thân từ dòng dõi hoàng tộc, lại không tin dùng các vương tôn công tử quí phái từ xưa, mà đem ban chức tước cho bọn hạ đẳng, khiến đám quí tộc phải sa sút nghèo hèn và đám cùng đinh lên ngôi cao trọng. Sau đó những danh gia vọng tộc bị quẩn bách bần cùng phải cố tìm kế mưu sinh bằng cách nương tựa vào đám người trưởng giả mới lên, và đem con gái mình gả cho chúng. Như vậy mối nhân duyên kết hợp bầy tiểu thư đài các với đám tục tử hạ lưu có khác gì việc con chó rừng giả tiểu tiện vào cái bát vàng kia! Tuy thế Đại vương chẳng có gì phải lo ngại cả. Hãy kể tiếp giấc mộng thứ bảy đi.
 
 7. – Bạch Thế Tôn, có một kẻ đan sợi dây thừng, trong khi vừa đan, nó lại vừa thả dây này xuống chân, dưới ghế ngồi khi ấy có một con chó cái rừng đói mồi, nên cứ ăn mãi sợi dây thừng kia mà người ấy chẳng hề biết. Ðó là giấc mơ thứ bảy mà trẫm đã thấy. Việc gì sẽ xảy ra chăng?
 
-– Giấc mộng này cũng không thành hiện thực cho tới thời vị lai, khi ấy đám nữ nhân đầy tham dục chạy theo bọn đàn ông và rượu nồng, ngọc ngà, trang sức vàng bạc, lê bước khắp nẻo đường thọ hưởng mọi lạc thú trần gian. Trong lối sống phóng đãng hoang phí kia, chúng cũng say sưa bên men rượu nồng cùng bọn tình nhân, chúng cứ phô trương đủ thứ vòng hoa, sáp thơm thật bóng lộn, chẳng còn quan tâm đến việc tề gia nội trợ dù cấp bách đến đâu đi nữa, chúng chỉ suốt ngày chờ đợi bọn tình nhân, cứ nhìn qua khe hở cao tít ở ngoài vách tường quanh nhà; chúng lại đem hết thóc giống để dành gieo hạt ngày sau ra giã làm bột, cốt để ăn chơi thỏa thích. Bằng mọi cách trên, chúng lấy hết kho thóc lúa do công lao của chồng chúng làm ra trên đồng ruộng, chúng xâu xé tài sản của bọn đàn ông khốn khổ kia, có khác gì con chó rừng đói mồi dưới chân ghế cứ gặm hết đoạn dây thừng trong lúc người ấy đang kết dây lại. Tuy vậy, Ðại vương chẳng có gì phải sợ hãi cả. Hãy kể giấc mộng thứ tám của Ðại vương đi.
+– Giấc mộng này cũng không thành hiện thực cho tới thời vị lai, khi ấy đám nữ nhân đầy tham dục chạy theo bọn đàn ông và rượu nồng, ngọc ngà, trang sức vàng bạc, lê bước khắp nẻo đường thọ hưởng mọi lạc thú trần gian. Trong lối sống phóng đãng hoang phí kia, chúng cũng say sưa bên men rượu nồng cùng bọn tình nhân, chúng cứ phô trương đủ thứ vòng hoa, sáp thơm thật bóng lộn, chẳng còn quan tâm đến việc tề gia nội trợ dù cấp bách đến đâu đi nữa, chúng chỉ suốt ngày chờ đợi bọn tình nhân, cứ nhìn qua khe hở cao tít ở ngoài vách tường quanh nhà; chúng lại đem hết thóc giống để dành gieo hạt ngày sau ra giã làm bột, cốt để ăn chơi thỏa thích. Bằng mọi cách trên, chúng lấy hết kho thóc lúa do công lao của chồng chúng làm ra trên đồng ruộng, chúng xâu xé tài sản của bọn đàn ông khốn khổ kia, có khác gì con chó rừng đói mồi dưới chân ghế cứ gặm hết đoạn dây thừng trong lúc người ấy đang kết dây lại. Tuy vậy, Đại vương chẳng có gì phải sợ hãi cả. Hãy kể giấc mộng thứ tám của Đại vương đi.
 
 8. – Bạch Thế Tôn, hình như trẫm thấy tại hoàng môn có một bình lớn đầy nước tận miệng, ở giữa một số bình trống không. Rồi từ bốn phương có bốn dòng người gồm cả bốn giai cấp (Sát-đế-ly, Bà-la-môn, Vệ-xá, Thủ-đà), liên tục mang nước trong các bình đất đến đổ vào chiếc bình lớn kia, làm nước tràn chảy hết ra ngoài. Tuy vậy, họ vẫn cứ đổ mãi nước vào bình đã tràn ấy, mà chẳng có người nào thèm liếc mắt tới những bình trống trơn cả. Ðó là giấc mơ thứ tám của trẫm. Xin cho biết có việc gì xảy ra chăng?
 
-– Giấc mơ này cũng chẳng thành hiện thực cho tới thời vị lai. Khi ấy thế giới sẽ suy tàn, vương quốc trở thành kiệt quệ, vua chúa sẽ nghèo khó và sinh thói xan tham, người giàu nhất trong đám vua chúa cũng không thể có nhiều hơn một trăm ngàn đồng tiền trong kho. Trong lúc túng quẩn, bọn vua chúa này bắt toàn dân ra sức làm việc cho họ; vì thế, để phụng sự vua, dân chúng bỏ hết công việc riêng của mình, đi gieo hạt lúa, đậu, trông coi gặt hái, đập giã và cất vào công khố; để phụng sự vua, dân chúng phải trồng mía làm đường, nấu mật; để phụng sự vua, dân chúng phải trồng vườn hoa vườn trái, và thu hoạch hoa màu. Khi thu hoạch đủ loại sản phẩm, chúng đem chứa đầy vào các kho tích trữ của vua chúa đến tràn lan, mà chẳng khác gì đổ tràn các bình đã đầy và chẳng quan tâm những bình trống rỗng. Tuy nhiên, Ðại vương chẳng có gì phải lo sợ vì việc ấy cả. Hãy kể cho Ta nghe giấc mộng thứ chín.
+– Giấc mơ này cũng chẳng thành hiện thực cho tới thời vị lai. Khi ấy thế giới sẽ suy tàn, vương quốc trở thành kiệt quệ, vua chúa sẽ nghèo khó và sinh thói xan tham, người giàu nhất trong đám vua chúa cũng không thể có nhiều hơn một trăm ngàn đồng tiền trong kho. Trong lúc túng quẩn, bọn vua chúa này bắt toàn dân ra sức làm việc cho họ; vì thế, để phụng sự vua, dân chúng bỏ hết công việc riêng của mình, đi gieo hạt lúa, đậu, trông coi gặt hái, đập giã và cất vào công khố; để phụng sự vua, dân chúng phải trồng mía làm đường, nấu mật; để phụng sự vua, dân chúng phải trồng vườn hoa vườn trái, và thu hoạch hoa màu. Khi thu hoạch đủ loại sản phẩm, chúng đem chứa đầy vào các kho tích trữ của vua chúa đến tràn lan, mà chẳng khác gì đổ tràn các bình đã đầy và chẳng quan tâm những bình trống rỗng. Tuy nhiên, Đại vương chẳng có gì phải lo sợ vì việc ấy cả. Hãy kể cho Ta nghe giấc mộng thứ chín.
 
 9. – Bạch Thế Tôn, hình như trẫm thấy một hồ sâu có bờ cao bao quanh mọc đầy năm loại hoa sen. Từ bốn phía hồ các loài vật hai chân, bốn chân kéo đến từng đàn để uống nước. Chính giữa hồ thì nước sâu lại đục ngầu như quấy bùn, nhưng nước lại trong trẻo lấp lánh ở các bờ hổ, nơi đủ loại súc vật bước xuống uống ăn. Ðó là giấc mộng thứ chín của trẫm. Chuyện gì sẽ xảy ra từ điềm ấy chăng?
 
-– Giấc mơ này cũng chỉ thành hiện thực ở thời tương lai. Thời ấy vua chúa trở thành bất công, cai trị theo ý muốn và sở thích riêng của mình, nên không xử án theo công lý. Bọn vua chúa này thèm khát vàng bạc và gia tăng việc nhận hối lộ, họ không tỏ lòng thương xót yêu mến dân chúng mình, mà lại tàn ác vơ vét của cải bằng cách chà đạp bọn bề tôi như ép mía và đánh thuế dân đến độ đồng xu chẳng còn dính túi. Vì không thể nào trả nổi sưu thuế đè nặng trên lưng, dân chúng khắp thị thành làng mạc sẽ bỏ trốn, tìm nơi trú ẩn ở các vùng biên địa của xứ sở nên trung tâm của tổ quốc trở thành chốn hoang vu, trong khi vùng biên địa lại đông đúc dân chúng. Chuyện ấy cũng giống như nước giữ hồ vẩn đục, còn ở bờ hồ lại trong trẻo. Tuy vậy, Ðại vương chẳng có gì phải lo sợ gì việc ấy cả, hãy kể cho Ta nghe giấc mộng thứ mười.
+– Giấc mơ này cũng chỉ thành hiện thực ở thời tương lai. Thời ấy vua chúa trở thành bất công, cai trị theo ý muốn và sở thích riêng của mình, nên không xử án theo công lý. Bọn vua chúa này thèm khát vàng bạc và gia tăng việc nhận hối lộ, họ không tỏ lòng thương xót yêu mến dân chúng mình, mà lại tàn ác vơ vét của cải bằng cách chà đạp bọn bề tôi như ép mía và đánh thuế dân đến độ đồng xu chẳng còn dính túi. Vì không thể nào trả nổi sưu thuế đè nặng trên lưng, dân chúng khắp thị thành làng mạc sẽ bỏ trốn, tìm nơi trú ẩn ở các vùng biên địa của xứ sở nên trung tâm của tổ quốc trở thành chốn hoang vu, trong khi vùng biên địa lại đông đúc dân chúng. Chuyện ấy cũng giống như nước giữ hồ vẩn đục, còn ở bờ hồ lại trong trẻo. Tuy vậy, Đại vương chẳng có gì phải lo sợ gì việc ấy cả, hãy kể cho Ta nghe giấc mộng thứ mười.
 
 10. – Bạch Thế Tôn, hình như trẫm thấy cơm sôi trong nồi mà không được trộn cho đều. Vì không được khuấy đều, nên nồi gạo giống như được chia ra ba phần rõ rệt theo ba giai đoạn nấu cơm: phần thì nhão nhẹt, phần thì sống sượng, phần thì vừa chín thật ngon lành! Ðó là giấc mộng thứ mười của trẫm. Việc gì sẽ xảy ra từ điềm ấy chăng?
 
-– Giấc mộng này cũng chẳng thành sự thật cho đến thời vị lai. Thời ấy vua chúa bất công, dân chúng dưới quyền cũng trở thành bất chánh, các Bà-la-môn, gia chủ, thị dân, nông dân cũng thế; đúng vậy, dân chúng đều thành ra bất chánh cả, ngay cả những Bà-la-môn thông thái. Kế đó là các thần linh hộ trì chúng, những thần linh mà chúng thường dân tế lễ, như thần cây cối, thần giữa không gian, cũng trở thành bất chánh luôn, ngay cả gió thổi qua quốc độ của các hôn quân này cũng trở thành cuồng phong hỗn loạn, làm rung chuyển các đền đài trên Thiên giới, khiến chư thần trên đó phẫn nộ, không cho mưa rơi xuống; hoặc là nếu có mưa đi nữa cũng chẳng rơi đều khắp quốc độ cùng một lúc, cũng chẳng có những cơn mưa dông lớn tốt lành tưới đều trên các vùng đất cày cấy gieo hạt để giúp dân chúng đang cơn túng quẩn. Vì thế, trong một quốc gia rộng lớn, trong mỗi thôn làng, hồ, ao, mưa không rơi xuống cùng một lúc trong cùng một phạm vi; nếu mưa ở phần trên, thì không mưa ở phần dưới, nơi này mùa màng bị hư hại nặng vì úng thủy, nơi kia lại khô cằn vì hạn hán, nơi khác nữa lại thịnh vượng nhờ những cơn mưa thuận gió hòa đều đặn. Thế là mùa màng trong cùng một quốc độ – như cơm trong một nồi – sẽ không giống nhau. Tuy thế, Ðại vương không có gì phải lo sợ vì chuyện đó cả. Hãy kể cho Ta nghe giấc mộng thứ mười một đi.
+– Giấc mộng này cũng chẳng thành sự thật cho đến thời vị lai. Thời ấy vua chúa bất công, dân chúng dưới quyền cũng trở thành bất chánh, các Bà-la-môn, gia chủ, thị dân, nông dân cũng thế; đúng vậy, dân chúng đều thành ra bất chánh cả, ngay cả những Bà-la-môn thông thái. Kế đó là các thần linh hộ trì chúng, những thần linh mà chúng thường dân tế lễ, như thần cây cối, thần giữa không gian, cũng trở thành bất chánh luôn, ngay cả gió thổi qua quốc độ của các hôn quân này cũng trở thành cuồng phong hỗn loạn, làm rung chuyển các đền đài trên Thiên giới, khiến chư thần trên đó phẫn nộ, không cho mưa rơi xuống; hoặc là nếu có mưa đi nữa cũng chẳng rơi đều khắp quốc độ cùng một lúc, cũng chẳng có những cơn mưa dông lớn tốt lành tưới đều trên các vùng đất cày cấy gieo hạt để giúp dân chúng đang cơn túng quẩn. Vì thế, trong một quốc gia rộng lớn, trong mỗi thôn làng, hồ, ao, mưa không rơi xuống cùng một lúc trong cùng một phạm vi; nếu mưa ở phần trên, thì không mưa ở phần dưới, nơi này mùa màng bị hư hại nặng vì úng thủy, nơi kia lại khô cằn vì hạn hán, nơi khác nữa lại thịnh vượng nhờ những cơn mưa thuận gió hòa đều đặn. Thế là mùa màng trong cùng một quốc độ – như cơm trong một nồi – sẽ không giống nhau. Tuy thế, Đại vương không có gì phải lo sợ vì chuyện đó cả. Hãy kể cho Ta nghe giấc mộng thứ mười một đi.
 
 11. – Bạch Thế Tôn, hình như trẫm thấy bơ tươi được đem đi đổi lấy gỗ chiên- đàn (trầm hương) quý trị giá cả một trăm ngàn đồng tiền. Ðó là giấc mơ thứ mười một. Có điều gì xảy ra từ đó chăng?
 
-– Giấc mộng này cũng không thành hiện thực cho đến thời vị lai, ngày mà Giáo pháp của Ta suy tàn. Vào thời đó, nhiều Tỷ-kheo tham lam vô tàm vô quý sẽ xuất hiện, chỉ vì miếng cơm manh áo mà chúng thuyết giảng chính Giáo pháp Ta đã truyền bá cốt để tận diệt dục tham! Do chúng từ bỏ Giáo hội chỉ vì lợi dưỡng tấm thân và đứng vào hàng ngũ của bọn tà giáo, nên chúng không thể giảng Chánh pháp đưa đến Niết-bàn. Không, chúng chỉ suy nghĩ, trong lúc giảng pháp, làm sao dùng đủ lời lẽ hoa mỹ và giọng nói ngọt ngào để dụ dỗ quần chúng đem cho chúng thực phẩm, y phục đắt tiền cùng các thứ đại loại như thế và chỉ chuyên tâm đến lợi dưỡng cúng dường. Có những kẻ ngồi ở đại lộ, góc đường, hoàng môn… cúi mình xuống giảng pháp vì tiền, vì các đồng tiền lớn nhỏ. Và trong khi chúng đem bán rẻ Giáo pháp đưa đến Niết-bàn vô giá để đổi lấy thực phẩm, y phục, vàng bạc thì chúng có khác gì kẻ đem đổi gỗ chiên-đàn đáng giá trăm ngàn đồng để lấy thứ bơ tươi kia? Tuy thế, Ðại vương chẳng có gì phải lo sợ chuyện ấy cả, hãy kể giấc mộng thứ mười hai cho Ta nghe.
+– Giấc mộng này cũng không thành hiện thực cho đến thời vị lai, ngày mà Giáo pháp của Ta suy tàn. Vào thời đó, nhiều Tỷ-kheo tham lam vô tàm vô quý sẽ xuất hiện, chỉ vì miếng cơm manh áo mà chúng thuyết giảng chính Giáo pháp Ta đã truyền bá cốt để tận diệt dục tham! Do chúng từ bỏ Giáo hội chỉ vì lợi dưỡng tấm thân và đứng vào hàng ngũ của bọn tà giáo, nên chúng không thể giảng Chánh pháp đưa đến Niết-bàn. Không, chúng chỉ suy nghĩ, trong lúc giảng pháp, làm sao dùng đủ lời lẽ hoa mỹ và giọng nói ngọt ngào để dụ dỗ quần chúng đem cho chúng thực phẩm, y phục đắt tiền cùng các thứ đại loại như thế và chỉ chuyên tâm đến lợi dưỡng cúng dường. Có những kẻ ngồi ở đại lộ, góc đường, hoàng môn… cúi mình xuống giảng pháp vì tiền, vì các đồng tiền lớn nhỏ. Và trong khi chúng đem bán rẻ Giáo pháp đưa đến Niết-bàn vô giá để đổi lấy thực phẩm, y phục, vàng bạc thì chúng có khác gì kẻ đem đổi gỗ chiên-đàn đáng giá trăm ngàn đồng để lấy thứ bơ tươi kia? Tuy thế, Đại vương chẳng có gì phải lo sợ chuyện ấy cả, hãy kể giấc mộng thứ mười hai cho Ta nghe.
 
 12. – Bạch Thế Tôn, trẫm thấy dây bí bầu rỗng ruột lại chìm xuống nước. Vậy có điều gì sẽ xảy ra chăng?
 
-– Giấc mộng này cũng không thành hiện thực cho đến thời vị lai có vua chúa bất công, thế giới điên đảo. Thời ấy vua chúa không quý trọng những người dòng dõi quý tộc mà chỉ ưu đãi bọn hạ đẳng, nên bọn này sẽ thành ra những chúa tể quyền cao chức trọng trong khi đám quý tộc phải bị dìm xuống cảnh nghèo khổ. Cũng vậy ở chốn triều đình, ở cung môn, tại sảnh đường hay tòa án chỉ có lời nói của bọn hạ đẳng – mà xác lập vững vàng, như thể chìm tận đáy nước. Ngay trong tứ sự cúng dường: thực phẩm y phục, sàng tọa, dược liệu… cũng vậy, chỉ ý kiến của kẻ ác dục, suy đồi được xem là có quyền định đoạt chứ không phải ý kiến của các Tỷ-kheo biết thiểu dục trí túc. Chuyện như thế khắp nơi chẳng khác gì cảnh dây bầu bí rỗng ruột lại chìm. Tuy vậy, Ðại vương không có gì phải lo sợ chuyện đó cả. Hãy kể giấc mộng thứ mười ba cho Ta nghe.
+– Giấc mộng này cũng không thành hiện thực cho đến thời vị lai có vua chúa bất công, thế giới điên đảo. Thời ấy vua chúa không quý trọng những người dòng dõi quý tộc mà chỉ ưu đãi bọn hạ đẳng, nên bọn này sẽ thành ra những chúa tể quyền cao chức trọng trong khi đám quý tộc phải bị dìm xuống cảnh nghèo khổ. Cũng vậy ở chốn triều đình, ở cung môn, tại sảnh đường hay tòa án chỉ có lời nói của bọn hạ đẳng – mà xác lập vững vàng, như thể chìm tận đáy nước. Ngay trong tứ sự cúng dường: thực phẩm y phục, sàng tọa, dược liệu… cũng vậy, chỉ ý kiến của kẻ ác dục, suy đồi được xem là có quyền định đoạt chứ không phải ý kiến của các Tỷ-kheo biết thiểu dục trí túc. Chuyện như thế khắp nơi chẳng khác gì cảnh dây bầu bí rỗng ruột lại chìm. Tuy vậy, Đại vương không có gì phải lo sợ chuyện đó cả. Hãy kể giấc mộng thứ mười ba cho Ta nghe.
 
 13. – Khi ấy nhà vua nói:
 
 – Bạch Thế Tôn, hình như trẫm thấy những tảng đá lớn bằng ngôi nhà, lại nổi bồng bềnh như thuyền bè trên nước. Vậy việc gì sẽ xảy ra chăng?
 
-– Giấc mộng này cũng không thành sự thật cho tới thời vị lai như Ta đã nói trên. Thời ấy, vua chúa bất công, tận dụng đám người hạ đẳng, chúng sẽ trở thành các chúa tể đầy quyền lực trong lúc đám người quý tộc sa sút nghèo khổ. Người ta không còn tôn sùng quý tộc, mà chỉ tôn sùng bọn mới giàu sang thôi. Lúc vua lâm triều, trong phòng họp cơ mật, hay ở chốn pháp đình, lời nói của các vị quý tộc tinh thông luật pháp – chính các tảnh đá lớn tượng trưng cho hạng người này – lại trôi giạt bồng bềnh, chứ không lắng sâu vào tâm tư mọi người. Khi các vị này cất tiếng thì bọn trưởng giả mới nổi sẽ cười nhạo khinh bỉ, bảo nhau: “Các tên kia đang nói gì thế?”. Cũng vậy, trong các hội chúng Tỷ-kheo, giống như đã nói trên đây, người ta không biết kính trọng những bậc tối thắng giữa hàng Sa-môn, nên lời nói của các vị này không lắng đọng lại, mà chỉ trôi dật dờ đi mất, chẳng khác nào các tảng đá nổi bồng bềnh trên mặt nước. Tuy nhiên, Ðại vương không có gì phải sợ hãi chuyện ấy cả. Hãy kể tiếp cho ta nghe giấc mộng thứ mười bốn cho ta nghe.
+– Giấc mộng này cũng không thành sự thật cho tới thời vị lai như Ta đã nói trên. Thời ấy, vua chúa bất công, tận dụng đám người hạ đẳng, chúng sẽ trở thành các chúa tể đầy quyền lực trong lúc đám người quý tộc sa sút nghèo khổ. Người ta không còn tôn sùng quý tộc, mà chỉ tôn sùng bọn mới giàu sang thôi. Lúc vua lâm triều, trong phòng họp cơ mật, hay ở chốn pháp đình, lời nói của các vị quý tộc tinh thông luật pháp – chính các tảnh đá lớn tượng trưng cho hạng người này – lại trôi giạt bồng bềnh, chứ không lắng sâu vào tâm tư mọi người. Khi các vị này cất tiếng thì bọn trưởng giả mới nổi sẽ cười nhạo khinh bỉ, bảo nhau: “Các tên kia đang nói gì thế?”. Cũng vậy, trong các hội chúng Tỷ-kheo, giống như đã nói trên đây, người ta không biết kính trọng những bậc tối thắng giữa hàng Sa-môn, nên lời nói của các vị này không lắng đọng lại, mà chỉ trôi dật dờ đi mất, chẳng khác nào các tảng đá nổi bồng bềnh trên mặt nước. Tuy nhiên, Đại vương không có gì phải sợ hãi chuyện ấy cả. Hãy kể tiếp cho ta nghe giấc mộng thứ mười bốn cho ta nghe.
 
 14. – Bạch Thế Tôn, hình như trẫm thấy những con nhái bén chẳng lớn hơn những cánh hoa bé tí teo, lại nhanh nhẹn săn bắt những con rắn khổng lồ, cắn xé chúng ra từng khúc như các ngó sen và nhai ngấu nghiến chúng trong chốc lát là xong. Việc gì sẽ xảy ra chăng?
 
@@ -670,17 +670,17 @@ Khi bậc Ðạo Sư đã nói xong giấc mộng này, Ngài bảo:
 
 15. – Bạch Thế Tôn, hình như trẫm thấy một con quạ đồng quê, đầy đủ mười ác hạnh, lại được một đoàn tùy tùng gồm toàn chim quý hộ tống, những con chim này màu lông vàng ánh, thường được đặt tên là Kim nga vương giả. Việc gì sẽ xảy ra chăng?
 
-– Giấc mơ này, thưa Ðại vương, cũng không thành tựu cho đến thời vị lai, thời đại các quốc vương suy thoái. Ðó là thời xuất hiện những vị vua chẳng hiểu biết gì về võ thuật, voi, ngựa, và lại hèn nhát khi ra trận, vì sợ bị truất phế hay tống xuất ra khỏi vương quốc, nên chúng đưa những bọn cận vệ, hầu tắm, hớt tóc, đại loại như thế lên nắm quyền thay vì đưa nhóm người quý tộc lên. Như vậy, đám người này không được hưởng ơn vua lộc nước, nên không đủ sức cấp dưỡng cho mình, đành phải cam chịu hạ mình chầu hầu bọn trưởng giả mới, giống như chim quạ được đám Kim nga vương giả theo hầu. Tuy thế, Ðại vương không có gì phải lo sợ về điều ấy cả. Hãy kể giấc mơ thứ mười sáu cho Ta.
+– Giấc mơ này, thưa Đại vương, cũng không thành tựu cho đến thời vị lai, thời đại các quốc vương suy thoái. Ðó là thời xuất hiện những vị vua chẳng hiểu biết gì về võ thuật, voi, ngựa, và lại hèn nhát khi ra trận, vì sợ bị truất phế hay tống xuất ra khỏi vương quốc, nên chúng đưa những bọn cận vệ, hầu tắm, hớt tóc, đại loại như thế lên nắm quyền thay vì đưa nhóm người quý tộc lên. Như vậy, đám người này không được hưởng ơn vua lộc nước, nên không đủ sức cấp dưỡng cho mình, đành phải cam chịu hạ mình chầu hầu bọn trưởng giả mới, giống như chim quạ được đám Kim nga vương giả theo hầu. Tuy thế, Đại vương không có gì phải lo sợ về điều ấy cả. Hãy kể giấc mơ thứ mười sáu cho Ta.
 
 16. – Xưa nay, chính loài hổ báo săn bắt sơn dương, nhưng hình như trẫm mơ thấy sơn dương săn bắt hổ báo và xé xác ăn rau ráu. Trong lúc vừa thấy bóng bầy dê từ đàn xa bầy chó sói hoảng hốt chạy trốn và lập tức giấu mình vào bụi rậm. Ðó là giấc mơ của trẫm. Việc gì sẽ xảy ra chăng?
 
-– Giấc mơ này, thưa Ðại vương, cũng không thành hiện thực cho đến thời vị lai, thời vua chúa bất minh cai trị. Thời ấy, bọn hạ đẳng được nắm quyền cao chức trọng và được nhiều ân sủng của vua chúa, trong lúc đám quý tộc sa vào cảnh bần cùng tối tăm. Vì có được nhiều thế lực trong tòa án do ân sủng của vua ban, bọn mới giàu sang này đòi tước đoạt quyền tư hữu đất đai, y phục, và mọi tài sản do tổ tiên để lại của đám quý tộc xưa. Khi đám người này cố bênh vực cho quyền lợi của họ trước tòa án, liền bị đám hầu cận thân tín của vua lấy gậy gộc đánh đập, nắm cổ quẳng ra ngoài với lời thô bỉ, đại khái là: “Liệu thần hồn đấy, bọn ngu si kia! Sao? Các ngươi muốn tranh giành với chúng ta ư? Ðức vua sẽ biết được sự hỗn láo của các ngươi, rồi chúng ta sẽ sai chặt tay chân của các ngươi ra và trừng phạt thích đáng cả lũ!”. Sau đó đám người quý tộc kinh hoảng nhận ra rằng tài sản của họ nay đã trở thành tài sản của đám người thống trị mới quá khắc nghiệt kia, nên phải yêu cầu bọn mới được ân sủng này nhận lấy tài sản của họ. Rồi họ vội vã về nhà trốn tránh trong nỗi lo âu sợ hãi. Cũng vậy, các ác Tỷ-kheo tha hồ khủng bố, tiêu diệt các Tỷ-kheo hiền thiện, xứng đáng, cho đến khi các người này không thấy còn ai bảo vệ mình nữa, đành phải trốn vào rừng sâu. Như vậy sự đàn áp hội chúng quý tộc và thiện Tỷ-kheo cũng giống như bầy chó sói bị bầy dê hăm dọa.
+– Giấc mơ này, thưa Đại vương, cũng không thành hiện thực cho đến thời vị lai, thời vua chúa bất minh cai trị. Thời ấy, bọn hạ đẳng được nắm quyền cao chức trọng và được nhiều ân sủng của vua chúa, trong lúc đám quý tộc sa vào cảnh bần cùng tối tăm. Vì có được nhiều thế lực trong tòa án do ân sủng của vua ban, bọn mới giàu sang này đòi tước đoạt quyền tư hữu đất đai, y phục, và mọi tài sản do tổ tiên để lại của đám quý tộc xưa. Khi đám người này cố bênh vực cho quyền lợi của họ trước tòa án, liền bị đám hầu cận thân tín của vua lấy gậy gộc đánh đập, nắm cổ quẳng ra ngoài với lời thô bỉ, đại khái là: “Liệu thần hồn đấy, bọn ngu si kia! Sao? Các ngươi muốn tranh giành với chúng ta ư? Ðức vua sẽ biết được sự hỗn láo của các ngươi, rồi chúng ta sẽ sai chặt tay chân của các ngươi ra và trừng phạt thích đáng cả lũ!”. Sau đó đám người quý tộc kinh hoảng nhận ra rằng tài sản của họ nay đã trở thành tài sản của đám người thống trị mới quá khắc nghiệt kia, nên phải yêu cầu bọn mới được ân sủng này nhận lấy tài sản của họ. Rồi họ vội vã về nhà trốn tránh trong nỗi lo âu sợ hãi. Cũng vậy, các ác Tỷ-kheo tha hồ khủng bố, tiêu diệt các Tỷ-kheo hiền thiện, xứng đáng, cho đến khi các người này không thấy còn ai bảo vệ mình nữa, đành phải trốn vào rừng sâu. Như vậy sự đàn áp hội chúng quý tộc và thiện Tỷ-kheo cũng giống như bầy chó sói bị bầy dê hăm dọa.
 
-Tuy nhiên, ngài không có gì phải sợ hãi chuyện ấy cả. Vì giấc mộng này cũng chỉ liên hệ đến thời tương lai mà thôi. Như vậy, không phải vì chân lý hay lòng yêu mến Ðại vương khiến cho các Bà-la-môn tiên đoán như cách họ đã nói với Ðại vương đâu. Ðó chỉ là lòng tham muốn lợi dưỡng, cái tri thức được nuôi dưỡng bởi tham dục làm cho họ thốt ra những lời nói đem mối lợi phần mình mà thôi.
+Tuy nhiên, ngài không có gì phải sợ hãi chuyện ấy cả. Vì giấc mộng này cũng chỉ liên hệ đến thời tương lai mà thôi. Như vậy, không phải vì chân lý hay lòng yêu mến Đại vương khiến cho các Bà-la-môn tiên đoán như cách họ đã nói với Đại vương đâu. Ðó chỉ là lòng tham muốn lợi dưỡng, cái tri thức được nuôi dưỡng bởi tham dục làm cho họ thốt ra những lời nói đem mối lợi phần mình mà thôi.
 
 Như vậy bậc Ðạo Sư đã thuyết giảng ý nghĩa của mười sáu giấc mộng lớn trên xong, và Ngài nói thêm:
 
-– Này Ðại vương, ngài không phải là người đầu tiên nằm mộng như thế; mà ngày xưa, các vua chúa cũng từng mơ thấy những giấc mộng này, và cũng như giờ đây, các Bà-la-môn tìm thấy những cớ đó để dâng lễ tế đàn; vì việc này, theo lời thỉnh cầu của người hiền thiện và có trí, Bồ-tát đã được tham vấn, và các giấc mộng đã được các bậc hiền trí ngày xưa giải thích giống hệt như cách chúng được giải thích giờ đây.
+– Này Đại vương, ngài không phải là người đầu tiên nằm mộng như thế; mà ngày xưa, các vua chúa cũng từng mơ thấy những giấc mộng này, và cũng như giờ đây, các Bà-la-môn tìm thấy những cớ đó để dâng lễ tế đàn; vì việc này, theo lời thỉnh cầu của người hiền thiện và có trí, Bồ-tát đã được tham vấn, và các giấc mộng đã được các bậc hiền trí ngày xưa giải thích giống hệt như cách chúng được giải thích giờ đây.
 
 Nói vậy xong, theo lời thỉnh cầu của vua, Ngài kể một câu chuyện quá khứ.
 
@@ -712,11 +712,11 @@ Thanh niên Bà-la-môn đáp:
 
 Sau khi được Bồ-tát nhận lời, chàng đến bệ kiến vua và tâu:
 
-– Trong ngự viên vừa có một ẩn sĩ phi hành qua không gian và giáng hạ, vị này bảo có thể giải thích các giấc mộng của Ðại vương, kính mong Ðại vương kể lại các giấc mộng này cho vị ẩn sĩ ấy được chăng?
+– Trong ngự viên vừa có một ẩn sĩ phi hành qua không gian và giáng hạ, vị này bảo có thể giải thích các giấc mộng của Đại vương, kính mong Đại vương kể lại các giấc mộng này cho vị ẩn sĩ ấy được chăng?
 
 Khi vua nghe việc này, liền lập tức cùng đoàn tùy tùng đến ngự viên. Vừa đảnh lễ vị ẩn sĩ, vua ngồi xuống bên ngài và hỏi có thật là ngài hiểu rõ việc gì sẽ xảy ra từ những giấc mộng ấy chăng. Bồ-tát đáp:
 
-– Dĩ nhiên là đúng vậy. Nhưng trước hết hãy kể cho ta nghe những giấc mộng của Ðại vương.
+– Dĩ nhiên là đúng vậy. Nhưng trước hết hãy kể cho ta nghe những giấc mộng của Đại vương.
 
 – Bạch tôn giả, trẫm xin sẵn sàng, vua đáp và bắt đầu kể như sau:
 
@@ -735,13 +735,13 @@ Chó sói sợ dê rừng!
 
 Và kế đó vua kể các giấc mộng giống như vua Pasenadi (Ba-tư-nặc) đã kể trên.
 
-Bậc Ðại Sĩ bảo:
+Bậc Đại Sĩ bảo:
 
-– Thôi đủ rồi, Ðại vương không có gì phải sợ hãi về việc này cả.
+– Thôi đủ rồi, Đại vương không có gì phải sợ hãi về việc này cả.
 
 Sau khi trấn an nhà vua xong và giải thoát cho đám sinh vật kia khỏi bị giam giữ, Bồ-tát liền trụ trên không, khuyến giáo vua, và an trú vua vào Ngũ giới rồi kết luận với những lời này:
 
-– Thưa Ðại vương, từ nay về sau Ðại vương đừng cộng tác với các Bà-la-môn trong việc giết súc vật để tế đàn.
+– Thưa Đại vương, từ nay về sau Đại vương đừng cộng tác với các Bà-la-môn trong việc giết súc vật để tế đàn.
 
 Sau khi thuyết giảng xong, Bồ-tát du hành qua không gian để trở lại nơi trú ngụ của ngài. Còn nhà vua, chấp trì lời dạy đã được nghe, chuyên sống đời bố thí, cùng làm nhiều thiện sự công đức khác và khi mạng chung đi theo nghiệp của mình.
 
@@ -749,7 +749,7 @@ Sau khi thuyết giảng xong, Bồ-tát du hành qua không gian để trở l�
 
 Khi chấm dứt Pháp thoại này, bậc Ðạo Sư bảo:
 
-– Ðại vương không có gì phải sợ các giấc mộng ấy cả. Vậy hãy hủy bỏ việc tế đàn đi.
+– Đại vương không có gì phải sợ các giấc mộng ấy cả. Vậy hãy hủy bỏ việc tế đàn đi.
 
 Sau khi bảo vua hủy bỏ việc tế đàn và giải cứu vô số sinh linh, Ngài kết hợp hai câu chuyện và nhận diện Tiền thân:
 
@@ -823,7 +823,7 @@ Nghe nói vậy, sợ hao hụt tài sản, ông nằm im lặng. Người vợ 
 
 Người vợ vâng lời, đem theo những đồ cần dùng, leo lên trên lầu, bảo các nô tỳ đi chỗ khác, cho mời vị triệu phú lên. Người triệu phú, từ dưới leo lên, gài chốt tất cả các cửa, sau cùng đến sàn lớn lầu thứ bảy. Tại đấy, ông đóng cửa lại và ngồi xuống. Người vợ đốt lửa nhen lò, đặt chảo lên và bắt đầu chiên bánh.
 
-Lúc ấy, bậc Ðạo Sư, vào buổi sáng, bảo Trưởng lão Ðại Mục-kiền-liên:
+Lúc ấy, bậc Ðạo Sư, vào buổi sáng, bảo Trưởng lão Đại Mục-kiền-liên:
 
 Này Mục-kiền-liên, có người triệu phú hà tiện ở tại thị trấn Sakkara, không xa Vương Xá bao nhiêu, ông ta muốn ăn bánh chiên trong chảo, nhưng sợ các người khác thấy, nên cho làm bánh trên tầng lầu bảy. Ông hãy đến đó, nhiếp phục triệu phú ấy, khiến ông ta từ bỏ tất cả, rồi dùng thần lực của ông đem cả hai vợ chồng và tất cả bánh, sữa, bơ chín, mật, và đường cục về Kỳ Viên. Hôm nay, Ta cùng năm trăm Tỷ-kheo sẽ ngồi tại Kỳ Viên, và Ta làm cho Tăng chúng sẽ dùng bữa với bánh ấy.
 
@@ -875,15 +875,15 @@ Người vợ lấy cái giỏ đi đến Trưởng lão. Rồi vị ấy thuy�
 
 Trưởng lão nói:
 
-– Này Ðại triệu phú, bậc Chánh Ðẳng Giác muốn ăn bánh, Ngài đang ngồi tại tinh xá với năm trăm Tỷ-kheo. Nếu hai vị hoan hỷ, ông bà hãy đem bánh, sữa…. và chúng ta cùng đi đến cúng dường bậc Ðạo Sư.
+– Này Đại triệu phú, bậc Chánh Ðẳng Giác muốn ăn bánh, Ngài đang ngồi tại tinh xá với năm trăm Tỷ-kheo. Nếu hai vị hoan hỷ, ông bà hãy đem bánh, sữa…. và chúng ta cùng đi đến cúng dường bậc Ðạo Sư.
 
 – Thưa Tôn giả, bậc Ðạo Sư nay ở tại đâu?
 
-– Này Ðại Triệu phú, từ đây đến tinh xá Kỳ Viên khoảng bốn trăm dặm.
+– Này Đại Triệu phú, từ đây đến tinh xá Kỳ Viên khoảng bốn trăm dặm.
 
 – Làm sao chúng ta đi hết khoảng đường ấy mà không mất nhiều thì giờ?
 
-– Này Ðại triệu phú, nếu ông hoan hỷ, ta sẽ đưa ông bà đến đó với thần thông lực của ta! Ðầu thang lâu đài của ông sẽ ở tại chỗ này, còn chân thang lầu sẽ đến tại cửa tinh xá Kỳ Viên. Với cách này, ta sẽ đưa ông bà đến tinh xá Kỳ Viên bằng thời gian đi từ đầu thang xuống chân thang lầu.
+– Này Đại triệu phú, nếu ông hoan hỷ, ta sẽ đưa ông bà đến đó với thần thông lực của ta! Ðầu thang lâu đài của ông sẽ ở tại chỗ này, còn chân thang lầu sẽ đến tại cửa tinh xá Kỳ Viên. Với cách này, ta sẽ đưa ông bà đến tinh xá Kỳ Viên bằng thời gian đi từ đầu thang xuống chân thang lầu.
 
 Vị triệu phú bằng lòng chấp thuận. Vị trưởng lão giữ đầu thang lầu ở tại chỗ đó và bảo:
 
@@ -891,7 +891,7 @@ Vị triệu phú bằng lòng chấp thuận. Vị trưởng lão giữ đầu 
 
 Sự kiện xảy ra đúng như vậy! Rồi trưởng lão đưa vị triệu phú và bà vợ bước từ đầu thang lầu đến chân thang lầu rất nhanh vào Kỳ Viên.
 
-Cả hai vợ chồng đi đến yết kiến bậc Ðạo Sư và báo giờ cúng dường. Bậc Ðạo Sư đi vào phòng ăn, ngồi trên Phật tọa đã soạn sẵn cùng với chúng Tỷ-kheo. Ðại triệu phú đổ nước cúng dường trên tay đức Phật và Tăng chúng, trong khi bà vợ đặt bánh trong bình bát của Như Lai. Bậc Ðạo Sư lấy bánh vừa đủ ăn, và năm trăm Tỷ-kheo cũng lấy tương tợ như vậy.
+Cả hai vợ chồng đi đến yết kiến bậc Ðạo Sư và báo giờ cúng dường. Bậc Ðạo Sư đi vào phòng ăn, ngồi trên Phật tọa đã soạn sẵn cùng với chúng Tỷ-kheo. Đại triệu phú đổ nước cúng dường trên tay đức Phật và Tăng chúng, trong khi bà vợ đặt bánh trong bình bát của Như Lai. Bậc Ðạo Sư lấy bánh vừa đủ ăn, và năm trăm Tỷ-kheo cũng lấy tương tợ như vậy.
 
 Rồi vị triệu phú đi quanh cúng dường sữa, bơ chín, mật, đường cục. Bậc Ðạo Sư cùng với năm trăm Tỷ-kheo dùng xong, cuối cùng đại triệu phú cùng với vợ ăn cho đến thỏa thích, tuy vậy, bánh cũng không hết. Cho đến khi tất cả Tỷ-kheo và các người ăn mót đồ thừa khắp Kỳ Viên đã có đủ phần của mình, bánh cũng không thấy hết. Họ báo lên Thế Tôn:
 
@@ -905,7 +905,7 @@ Vị đại triệu phú và vợ đi đến Thế Tôn rồi đứng một bên
 
 Ngày sau, bậc Chánh Ðẳng Giác đi khất thực ở Xá-vệ, đi đến Kỳ Viên, nói lời khuyến giáo của bậc Thiện Thệ cho các Tỷ-kheo xong, Ngài đi vào Hương phòng tĩnh tọa. Vào buổi chiều, các Tỷ-kheo tụ họp tại Pháp đường, rồi nói lên lời tán thán công đức của Trưởng lão đại Mục-kiền-liên:
 
-– Này các Hiền giả, hãy xem uy lực của Trưởng lão Ðại Mục-kiền-liên! Trưởng lão nhiếp phục vị triệu phú hà tiện trong giây lát, khiến ông ta từ bỏ tất cả, đem theo các thứ bánh, đưa ông bà đến Kỳ Viên, trước mặt bậc Ðạo Sư và an trú, họ vào quả Dự lưu. Ôi, Trưởng lão thật có đại uy lực!
+– Này các Hiền giả, hãy xem uy lực của Trưởng lão Đại Mục-kiền-liên! Trưởng lão nhiếp phục vị triệu phú hà tiện trong giây lát, khiến ông ta từ bỏ tất cả, đem theo các thứ bánh, đưa ông bà đến Kỳ Viên, trước mặt bậc Ðạo Sư và an trú, họ vào quả Dự lưu. Ôi, Trưởng lão thật có đại uy lực!
 
 Bậc Ðạo Sư đến Pháp đường và hỏi:
 
@@ -950,7 +950,7 @@ Người cha đời trước của ông do làm các công đức như bố thí
 
 Thế rồi Thiên chủ xuống cõi nhân thế, hóa hiện thành triệu phú Illisa, cũng què chân, cũng còm lưng, cũng lé mắt không khác gì Illisa. Với hình thù như vậy, vị ấy đi vào thành Vương Xá, đứng trước cửa hoàng cung, tự tin báo cho vua biết mình tới. Khi được mời vào, vị ấy vào đảnh lễ vua và đứng hầu bên cạnh. Vua hỏi:
 
-– Việc gì đưa Ðại triệu phú lại đây quá sớm như vậy?
+– Việc gì đưa Đại triệu phú lại đây quá sớm như vậy?
 
 – Thưa Thiên tử, tôi đến đây để thưa rằng trong nhà tôi có tài sản đến tám trăm triệu đồng tiền. Xin Thiên tử hãy truyền mang về đổ đầy ngân khố của mình.
 
@@ -1040,7 +1040,7 @@ Thưa Thiên tử, nhìn vào đầu tôi sẽ nhận ra!
 
 Trong giờ phút ấy, Ðế Thích làm cho một nốt ruồi nổi lên trên đầu mình. Bồ-tát nhìn lên hai cái đầu, thấy hai cái nốt ruồi, liền thưa:
 
-– Tâu Ðại Vương, cả hai cái đầu đều có nốt ruồi. Tôi không thể nhận biết giữa hai người này ai thật sự là Illisa.
+– Tâu Đại Vương, cả hai cái đầu đều có nốt ruồi. Tôi không thể nhận biết giữa hai người này ai thật sự là Illisa.
 
 Sau đó, Bồ-tát đọc bài kệ:
 
@@ -1052,7 +1052,7 @@ Ai là Il-li-sa.
 
 Nghe Bồ-tát nói như vậy, vị triệu phú run lập cập, và vì ưu sầu mất tài sản, ông không thể chịu đựng được liền ngã xuống bất tỉnh. Lúc bấy giờ, Ðế Thích mới nói:
 
-– Thưa Ðại Vương, ta không phải là Illisa, ta là Ðế Thích.
+– Thưa Đại Vương, ta không phải là Illisa, ta là Ðế Thích.
 
 Rồi ngài bay lên, đứng trên hư không, với tất cả uy lực siêu phàm. Người ta lau mặt cho Illisa và rưới nước lên người ông. Illisa hồi tỉnh đứng dậy, đảnh lễ Thiên chủ và đứng một bên. Ðế Thích nói:
 
@@ -1086,7 +1086,7 @@ Câu chuyện này, khi ở Kỳ Viên, bậc Ðạo Sư đã kể về một v�
 
 Nói vậy xong, vào tảng sáng, vị ấy tụ họp các người làng ấy lại, dẫn họ đi vào rừng. Rồi các tên cướp đến ngôi làng không được bảo vệ ấy, giết trâu bò ăn thịt, cướp bóc làng và bỏ đi. Ðến chiều vị ấy về làng với đám tùy tùng. Không bao lâu, việc làm của vị ấy bị bại lộ và được trình báo với vua. Vua cho gọi vị ấy đến, xác nhận tội của vị ấy, xử phạt vị ấy đúng theo luật nước, và sau đó cử một người khác lên thay. Rồi vua đi đến Kỳ Viên báo cáo với Thế Tôn sự việc ấy. Thế Tôn nói:
 
-– Thưa Ðại vương, không phải chỉ nay đạo đức vị ấy mới vậy. Trước kia vị ấy đã như vậy rồi.
+– Thưa Đại vương, không phải chỉ nay đạo đức vị ấy mới vậy. Trước kia vị ấy đã như vậy rồi.
 
 Nói vậy xong, Thế Tôn kể câu chuyện quá khứ.
 
@@ -1109,7 +1109,7 @@ Như vậy, Bồ-tát đọc bài kệ này chỉ trích người thôn trưởn
 
 Bậc Ðạo Sư nói:
 
-– Thưa Ðại Vương, không phải chỉ nay đạo đức của kẻ ấy như vậy. Thuở trước, đạo đức của kẻ ấy cũng như vậy rồi.
+– Thưa Đại Vương, không phải chỉ nay đạo đức của kẻ ấy như vậy. Thuở trước, đạo đức của kẻ ấy cũng như vậy rồi.
 
 Sau khi bậc Ðạo Sư kể pháp loại này, Ngài kết hợp các câu chuyện và nhận diện Tiền thân như sau:
 

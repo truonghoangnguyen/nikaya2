@@ -238,9 +238,9 @@ Cho con trường thọ ở thiên đường.
 
 Bấy giờ, bậc Ðạo Sư trú tại Sàvatthi, ở Kỳ Viên. Thời ấy có một cô gái tên Latà, con của một đệ tử cư sĩ sống ở Sàvatthi, một thiếu nữ có học thức, nhiều tài năng và thông minh, về nhà chồng. Nàng rất khả ái đối với chồng, cha mẹ chồng, nói năng dịu dàng, nhân từ đối với gia nhân, có khả năng đảm đương công việc gia đình, tánh tình hiền thiện, thực hành giới hạnh hoàn hảo, thích thú bố thí, nàng lại tinh cần giữ Ngũ giới trọn vẹn và tuân thủ các ngày Bát quan trai giới.
 
-Sau một thời gian nàng từ trần, và tái sanh làm con gái của Ðại Thiên Vương Vessavana (Tỳ-sa-môn). Song nàng vẫn có tên là Latà. Ngoài ra còn có bốn chị em khác là Sajjà, Pavarà, Acchimatì và Sutà.
+Sau một thời gian nàng từ trần, và tái sanh làm con gái của Đại Thiên Vương Vessavana (Tỳ-sa-môn). Song nàng vẫn có tên là Latà. Ngoài ra còn có bốn chị em khác là Sajjà, Pavarà, Acchimatì và Sutà.
 
-Tất cả năm chị em đều được Sakka Thiên chủ bảo dưỡng và đưa vào vị trí thị giả của ngài nhờ khả năng ca múa. Song Latà được sủng ái nhất vì tài đàn hát múa của nàng. Khi nào các nàng hội họp, đều có tranh luận về tài năng âm nhạc. Cả năm đều đi đến Ðại Thiên vương Vessavana và hỏi:
+Tất cả năm chị em đều được Sakka Thiên chủ bảo dưỡng và đưa vào vị trí thị giả của ngài nhờ khả năng ca múa. Song Latà được sủng ái nhất vì tài đàn hát múa của nàng. Khi nào các nàng hội họp, đều có tranh luận về tài năng âm nhạc. Cả năm đều đi đến Đại Thiên vương Vessavana và hỏi:
 
 – Tân phụ vương, ai trong chúng con có tài nhất về đàn hát múa ca?
 
@@ -254,10 +254,10 @@ Nhưng khi các nàng khác nhảy múa thì chư vị ngồi yên lặng như s
 
 Sau đó tư tưởng này khởi lên trong tâm Thiên nữ Sutà: ‘Vì hạnh nghiệp gì nàng Latà này đã vượt trội chúng ta về vinh quang hiển đạt? Nào, ta muốn hỏi về hạnh nghiệp Latà đã làm’. Nàng đến hỏi và nàng kia giải thích vấn đề cho nàng rõ.
 
-Ðại vương Vessavana bèn trình toàn thể câu chuyện với Tôn giả Mahà-Moggallàna nhân dịp Tôn giả du hành lên thiên giới. Khi trình bày vấn đề lên đức Thế Tôn từ duyên cớ đầu tiên của câu chuyện, Tôn giả nói về các nàng Latà, Sajjà, Pavatà, Acchimatì và Sutà như sau:
+Đại vương Vessavana bèn trình toàn thể câu chuyện với Tôn giả Mahà-Moggallàna nhân dịp Tôn giả du hành lên thiên giới. Khi trình bày vấn đề lên đức Thế Tôn từ duyên cớ đầu tiên của câu chuyện, Tôn giả nói về các nàng Latà, Sajjà, Pavatà, Acchimatì và Sutà như sau:
 
 1. Năm nàng đây chính các tiên nương,\
-Con gái Tỳ-sa-môn Ðại vương,\
+Con gái Tỳ-sa-môn Đại vương,\
 Thiên đế huy hoàng, cao cả ấy,\
 Sáng ngời đức tính, tỏa hào quang.
 
@@ -820,7 +820,7 @@ Xá-lợi-phất vừa xả báo thân.
 
 12. Sau khi con kính lễ ngài xong,\
 Ngài đã về nơi tối thượng tầng,\
-Ðại giác giả mang thân cuối ấy,\
+Đại giác giả mang thân cuối ấy,\
 Con từ giã thể xác phàm trần,\
 Ði lên Tam thập tam thiên giới,\
 Con đến nơi này để trú thân.
@@ -885,7 +885,7 @@ Vô sầu, vô bệnh, mãi an khương.
 
 ### **9. (37) Chuyện thứ bảy – Lâu Ðài Của Visàlakkhì (Visàlakkhì-Vimàna)**
 
-Sau khi đức Thế Tôn đã viên tịch, khi Ðại vương Ajàtasattu (A-xà-thế) đã xây một đại Tháp ở Ràjagaha trên phần xá-lợi mà vua nhận được và cử hành lễ hội cúng dường xong, cô con gái một nhà làm vòng hoa tên Sunandà, một tín nữ, một vị Thánh đệ tử đắc quả Dự Lưu, gửi nhiều tràng hoa thơm đến cúng bảo Tháp, và vào các ngày trai giới, chính nàng đi đến đó lễ bái.
+Sau khi đức Thế Tôn đã viên tịch, khi Đại vương Ajàtasattu (A-xà-thế) đã xây một đại Tháp ở Ràjagaha trên phần xá-lợi mà vua nhận được và cử hành lễ hội cúng dường xong, cô con gái một nhà làm vòng hoa tên Sunandà, một tín nữ, một vị Thánh đệ tử đắc quả Dự Lưu, gửi nhiều tràng hoa thơm đến cúng bảo Tháp, và vào các ngày trai giới, chính nàng đi đến đó lễ bái.
 
 Về sau, lúc từ trần, nàng được tái sanh làm thị nữ của Sakka Thiên chủ và một hôm Thiên chủ đi vào Lâm viên Cittalatà, thấy nàng đứng đó mà không bị ảnh hưởng bởi ánh hào quang của tất cả các vị Thiên thần chung quanh nàng.
 

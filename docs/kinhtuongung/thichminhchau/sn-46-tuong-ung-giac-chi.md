@@ -527,7 +527,7 @@ thuyết giảng, được tu tập, được làm cho sung mãn, đưa đến t
 − Thật vậy, này Cunda, chúng là giác chi. Thật vậy, này Cunda, chúng là giác chi.
 
 6\. Tôn giả Mahà Cunda thuyết như vậy, bậc Ðạo Sư chấp nhận. Và Thế Tôn thoát khỏi bệnh ấy. Bệnh
-ấy của Thế Tôn được đoạn tận như vậy. (Kinh Hán Tạng: Tăng, Ðại 2,73la)
+ấy của Thế Tôn được đoạn tận như vậy. (Kinh Hán Tạng: Tăng, Đại 2,73la)
 
 <!--pg-->
 ### 17.VII. Ðến Bờ Bên Kia Hay Không Có Hơn Nữa (S.v,81)
@@ -624,7 +624,7 @@ hệ đến đoạn diệt, hướng đến từ bỏ.
 5\. Ðưa đến giác ngộ, này Tỷ-kheo, cho nên được gọi là giác chi.
 
 <!--pg-->
-### 22.II. Thuyết Giảng (Tạp 26,17 Ðại 2, 196a) (S.v,83)
+### 22.II. Thuyết Giảng (Tạp 26,17 Đại 2, 196a) (S.v,83)
 
 1\. ...
 
@@ -632,7 +632,7 @@ hệ đến đoạn diệt, hướng đến từ bỏ.
 thế nào là bảy giác chi? Niệm giác chi... xả giác chi. Này các Tỷ-kheo, có bảy giác chi này.
 
 <!--pg-->
-### 23.III. Trú Xứ (Thànà) (Tạp 26,71 Ðại 2, 190b) (S.v,84)
+### 23.III. Trú Xứ (Thànà) (Tạp 26,71 Đại 2, 190b) (S.v,84)
 
 1\. ...
 
@@ -658,7 +658,7 @@ chưa sanh được sanh khởi; và niệm giác chi đã sanh đi đến tăng
 sanh được sanh khởi; và xả giác chi đã sanh đi đến tăng trưởng, quảng đại.
 
 <!--pg-->
-### 24.IV. Phi Như Lý (Ayoniso) (Tạp 27, 14 Ðại 2, 195b) (S.v,84)
+### 24.IV. Phi Như Lý (Ayoniso) (Tạp 27, 14 Đại 2, 195b) (S.v,84)
 
 1\. ...
 
@@ -735,7 +735,7 @@ nên khổ được đoạn tận.
 13\. Như vậy, này Udàyi, do khát ái đoạn tận nên nghiệp đoạn tận. Do nghiệp đoạn tận nên khổ đoạn tận.
 
 <!--pg-->
-### 27.VII. Ðoạn Diệt (Tạp 27, 18 Ðại 2, 196a) (S.v,87)
+### 27.VII. Ðoạn Diệt (Tạp 27, 18 Đại 2, 196a) (S.v,87)
 
 1\. ...
 
@@ -917,7 +917,7 @@ nhu nhuyến, không có kham nhậm, không có chói sáng, dễ bị bể v�
 tỉnh để đoạn diệt các lậu hoặc.
 
 <!--pg-->
-### 34.IV. Các Cấu Uế (2) (Tạp 26,67, Ðại 2,189b) (S.v,93)
+### 34.IV. Các Cấu Uế (2) (Tạp 26,67, Đại 2,189b) (S.v,93)
 
 1\. ...
 
@@ -960,7 +960,7 @@ sanh, nhờ tu tập, đi đến viên mãn... xả giác chi chưa sanh đượ
 tập, đi đến viên mãn.
 
 <!--pg-->
-### 37.VII. Tăng Trưởng Hay Không Giảm Thiểu (Tạp 26,67, Ðại 2, 189b) (S.v,94)
+### 37.VII. Tăng Trưởng Hay Không Giảm Thiểu (Tạp 26,67, Đại 2, 189b) (S.v,94)
 
 1\. ...
 
@@ -973,7 +973,7 @@ không đưa đến giảm thiểu. Thế nào là bảy?
 đưa đến giảm thiểu.
 
 <!--pg-->
-### 38.VIII. Chướng Ngại, Triền Cái (Tạp 26, 69, Ðại 2, 189c) (S.v,94)
+### 38.VIII. Chướng Ngại, Triền Cái (Tạp 26, 69, Đại 2, 189c) (S.v,94)
 
 1\. ...
 
@@ -1013,7 +1013,7 @@ tai nghe pháp; trong khi ấy, năm triền cái không có hiện hữu trong 
 nhờ tu tập, đi đến viên mãn.
 
 <!--pg-->
-### 39.IX. Cây (Tạp 26,70, Ðại 2, 190a) (S.v,96)
+### 39.IX. Cây (Tạp 26,70, Đại 2, 190a) (S.v,96)
 
 1\. ...
 
@@ -1045,7 +1045,7 @@ quả minh và giải thoát. Bảy giác chi này, này các Tỷ-kheo, không 
 bao trùm tâm, được tu tập, được làm cho sung mãn, đưa đến chứng ngộ quả minh và giải thoát.
 
 <!--pg-->
-### 40.X. Triền Cái (Tạp 26, 68, Ðại 2, 189c) (S.v,97)
+### 40.X. Triền Cái (Tạp 26, 68, Đại 2, 189c) (S.v,97)
 
 1\. ...
 
@@ -1067,7 +1067,7 @@ thành trí, làm tăng trưởng trí tuệ, không dự phần vào tổn hạ
 <!--pg-->
 ## V. Phẩm Chuyển Luân
 
-### 41.I. Các Kiêu Mạn (Vidhà) (Tạp 27, 19, Ðại 2, 196a) (S.v,98)
+### 41.I. Các Kiêu Mạn (Vidhà) (Tạp 27, 19, Đại 2, 196a) (S.v,98)
 
 1\. Nhân duyên ở Sàvatthi...
 
@@ -1082,7 +1082,7 @@ và làm cho sung mãn bảy giác chi. Các Sa-môn hay Bà-la-môn nào, này 
 những vị ấy đều nhờ tu tập và làm cho sung mãn bảy giác chi này.
 
 <!--pg-->
-### 42.II. Chuyển Luân (Tạp 27, 10. Ðại 2, 194a) (S.v,99)
+### 42.II. Chuyển Luân (Tạp 27, 10. Đại 2, 194a) (S.v,99)
 
 1\. ...
 
@@ -1184,7 +1184,7 @@ bảy giác chi, được làm cho sung mãn bảy giác chi?
 Tỷ-kheo làm bạn với thiện, tu tập bảy giác chi, làm cho sung mãn bảy giác chi.
 
 <!--pg-->
-### 49.IX. Chi Phần (1) (Tạp 27, 20, Ðại 2, 196a) (S.v,101)
+### 49.IX. Chi Phần (1) (Tạp 27, 20, Đại 2, 196a) (S.v,101)
 
 1\. ...
 
@@ -1224,7 +1224,7 @@ giác chi.
 
 1\. Tất cả nhân duyên ở Sàvatthi...
 
-### 51.I. Ðồ Ăn (Tạp 27, 4, Ðại 2, 192a) (S.v,102)
+### 51.I. Ðồ Ăn (Tạp 27, 4, Đại 2, 192a) (S.v,102)
 
 1\. ...
 
@@ -1376,7 +1376,7 @@ khiến cho xả giác chi chưa sanh được sanh khởi, hay xả giác chi �
 mãn.
 
 <!--pg-->
-### 52.II. Pháp Môn (Pariyàya) (Tạp 27, 4, Ðại 2, 192a) (S.v,108)
+### 52.II. Pháp Môn (Pariyàya) (Tạp 27, 4, Đại 2, 192a) (S.v,108)
 
 1\. ...
 
@@ -1483,7 +1483,7 @@ hai.
 28\. Này các Tỷ-kheo, chính là pháp môn này, y cứ pháp môn này, bảy giác chi trở thành mười bốn.
 
 <!--pg-->
-### 53.III.Lửa (Tạp 27,3, Ðại 2, 191c) (S.v,112)
+### 53.III.Lửa (Tạp 27,3, Đại 2, 191c) (S.v,112)
 
 1\. ...
 
@@ -1569,7 +1569,7 @@ dễ được tịnh chỉ nhờ các pháp này.
 21\. Nhưng đối với niệm, này các Tỷ-kheo, Ta nói rằng lợi ích trong mọi trường hợp.
 
 <!--pg-->
-### 54.IV. Từ (Tạp 27,32, Ðại 2, 197b) (S.v,115)
+### 54.IV. Từ (Tạp 27,32, Đại 2, 197b) (S.v,115)
 
 1\. Một thời, Thế Tôn trú ở giữa dân chúng Koliya, tại thị trấn của dân Koliya tên là Haliddavasana.
 
@@ -1817,7 +1817,7 @@ nhiễm tâm, được tu tập, được làm cho sung mãn, đưa đến chứ
 − Thật vi diệu thay, bạch Thế Tôn!... từ nay cho đến mạng chung, con trọn đời quy ngưỡng.
 
 <!--pg-->
-### 56. VI. Abhaya (Vô úy) (Tạp 27,1, Ðại 2,191a) (S.v,126)
+### 56. VI. Abhaya (Vô úy) (Tạp 27,1, Đại 2,191a) (S.v,126)
 
 1\. Như vầy tôi nghe.
 
@@ -1892,7 +1892,7 @@ an, nhẹ nhàng và pháp đã được con hoàn toàn chứng đắc.
 <!--pg-->
 ## VII. Phẩm Hơi Thở Vô Gơi Thở Ra
 
-### 57. I. Bộ Xương (Tạp 27,38, Ðại 2,198a) (S.v,129)
+### 57. I. Bộ Xương (Tạp 27,38, Đại 2,198a) (S.v,129)
 
 #### I. Quả Lớn, Lợi Ích lớn
 
@@ -1968,7 +1968,7 @@ I-VI. Tu tập tưởng xác bị nứt nẻ, này các Tỷ-kheo...
 I-VI. Tu tập tưởng xác bị sưng phồng lên, này các Tỷ-kheo...
 
 <!--pg-->
-### 62. VI. Từ (Tạp 27,33, Ðại 2,197c)
+### 62. VI. Từ (Tạp 27,33, Đại 2,197c)
 
 I-VI. Tu tập từ tâm, này các Tỷ-kheo...
 
@@ -1995,17 +1995,17 @@ I-VI. Tu tập hơi thở vô hơi thở ra, này các Tỷ-kheo...
 <!--pg-->
 ## VIII. Phẩm Ðoạn Diệt (S.v,132)
 
-### 67. I. Bất Tịnh (Tạp 27,30, Ðại 2,197a)
+### 67. I. Bất Tịnh (Tạp 27,30, Đại 2,197a)
 
 I-VI. Tu tập tưởng bất tịnh, này các Tỷ-kheo...
 
 <!--pg-->
-### 68.II. Chết (Tạp 27,31, Ðại 2,197b)
+### 68.II. Chết (Tạp 27,31, Đại 2,197b)
 
 I-VI. Tu tập tưởng chết này, này các Tỷ-kheo...
 
 <!--pg-->
-### 69. III. Ghê Tởm (Tạp 27,38, Ðại 2,198b)
+### 69. III. Ghê Tởm (Tạp 27,38, Đại 2,198b)
 
 I-VI. Tu tập tưởng ghê tởm đối với đồ ăn, này các Tỷ-kheo...
 
@@ -2015,12 +2015,12 @@ I-VI. Tu tập tưởng ghê tởm đối với đồ ăn, này các Tỷ-kheo..
 I-VI. Tu tập tưởng bất khả lạc đối với toàn thế giới, này các Tỷ-kheo...
 
 <!--pg-->
-### 71.V. Vô Thường (Tạp 27,37, Ðại 2,198a)
+### 71.V. Vô Thường (Tạp 27,37, Đại 2,198a)
 
 I-VI. Tu tập tưởng vô thường, này các Tỷ-kheo...
 
 <!--pg-->
-### 72. VI. Khổ (Tạp 27,38, Ðại 2,198a)
+### 72. VI. Khổ (Tạp 27,38, Đại 2,198a)
 
 I-VI. Tu tập khổ tưởng, này các Tỷ-kheo...
 

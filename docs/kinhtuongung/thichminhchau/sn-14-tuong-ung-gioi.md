@@ -5,7 +5,7 @@
 **Phần Một: Nội Giới Năm Kinh**
 
 <!--pg-->
-### I. Giới (Tạp 16.51 Giới, Ðại 2, 115c) (S.ii,140)
+### I. Giới (Tạp 16.51 Giới, Đại 2, 115c) (S.ii,140)
 1\. ... Trú ở Sàvatthi.
 
 2\. − Này các Tỷ-kheo, Ta sẽ giảng cho các Ông giới sai biệt. Hãy nghe và khéo suy nghiệm, Ta sẽ
@@ -25,7 +25,7 @@ giới; thiệt giới, vị giới, thiệt thức giới; thân giới, xúc g
 Này các Tỷ-kheo, đây gọi là giới sai biệt.
 
 <!--pg-->
-### II. Xúc (Tạp 16.52-53 Xúc, Ðại 2, 116a) (S.ii,140)
+### II. Xúc (Tạp 16.52-53 Xúc, Đại 2, 116a) (S.ii,140)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -127,7 +127,7 @@ giới.
 4\. Này các Tỷ-kheo, đây gọi là giới sai biệt.
 
 <!--pg-->
-### VII. Tưởng (Tạp 16.54 Tưởng, Ðại 2, 116b) 16.52 Giới, 52 Xúc, 53 Thọ (S.ii,143)
+### VII. Tưởng (Tạp 16.54 Tưởng, Đại 2, 116b) 16.52 Giới, 52 Xúc, 53 Thọ (S.ii,143)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -290,7 +290,7 @@ tưởng sai biệt, giới sai biệt sanh khởi.
 <!--pg-->
 ## II. Phẩm Thứ Hai
 
-### I. Bảy (Pháp) Này (Tạp 17.1, Ðại 2, 116c) (S.ii,149)
+### I. Bảy (Pháp) Này (Tạp 17.1, Đại 2, 116c) (S.ii,149)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -334,7 +334,7 @@ sở hữu xứ giới, những giới này lấy tưởng Thiền chứng (Sann
 14\. Này các Tỷ-kheo, Diệt thọ tưởng giới này lấy diệt đẳng nhập được chứng đắc.
 
 <!--pg-->
-### II. Có Nhân (Ðại 2, 115c, Ðan Tạp 2, Ðại 2,497c, Ðại 2, 504) (S.ii,151)
+### II. Có Nhân (Đại 2, 115c, Ðan Tạp 2, Đại 2,497c, Đại 2, 504) (S.ii,151)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -394,7 +394,7 @@ bỏ, nhiếp phục, chấm dứt, tiêu diệt; vị ấy ngay trong hiện t�
 có sầu não, không có nhiệt não; sau khi thân hoại mạng chung, được sanh vào thiện thú.
 
 <!--pg-->
-### III. Căn Nhà Bằng Gạch (Tạp, Ðại 2, 117a) (S.ii,153)
+### III. Căn Nhà Bằng Gạch (Tạp, Đại 2, 117a) (S.ii,153)
 
 1\. Một thời Thế Tôn trú ở Natika, tại căn nhà bằng gạch.
 
@@ -427,7 +427,7 @@ bày, vị ấy đề xướng, vị ấy hiển thị, vị ấy phân biệt, 
 vị ấy.
 
 <!--pg-->
-### IV. Liệt Ý Chí (Tạp, Ðại 2, 115a) (S.ii,154)
+### IV. Liệt Ý Chí (Tạp, Đại 2, 115a) (S.ii,154)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -448,7 +448,7 @@ sanh liệt ý chí cùng hòa hợp, cùng đi với chúng sanh liệt ý chí
 cùng đi với chúng sanh thiện ý chí.
 
 <!--pg-->
-### V. Nghiệp (Tạp, Ðại 2, 115a) (S.ii,155)
+### V. Nghiệp (Tạp, Đại 2, 115a) (S.ii,155)
 
 1\. Một thời Thế Tôn trú ở Ràjagaha (Vương Xá), tại núi Gijjakùta (Linh Thứu) .
 
@@ -538,7 +538,7 @@ Chúng sanh liệt ý chí cùng hòa hợp, cùng đi với chúng sanh liệt 
 hợp, cùng đi với chúng sanh thiện ý chí.
 
 <!--pg-->
-### VI. Kinh Với Các Bài Kệ (Tạp, Ðại 2,115a) (S.ii,157)
+### VI. Kinh Với Các Bài Kệ (Tạp, Đại 2,115a) (S.ii,157)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -799,7 +799,7 @@ tuệ.
 11-13. ... thời quá khứ... thời vị lai... thời hiện tại.
 
 <!--pg-->
-### XI. Hai Kinh Về Ít Nghe (Tạp 16.50 Thiếu văn đẳng. Ðại 2,115c) (S.ii,164)
+### XI. Hai Kinh Về Ít Nghe (Tạp 16.50 Thiếu văn đẳng. Đại 2,115c) (S.ii,164)
 
 1\. Sàvatthi.
 

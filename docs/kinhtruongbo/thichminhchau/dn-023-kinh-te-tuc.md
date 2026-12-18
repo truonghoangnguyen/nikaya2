@@ -4,14 +4,14 @@
 1\. Như vầy tôi nghe.
 
 Một thời tôn giả Kumàra Kassapa (Cưu-ma-la Ca-diếp) đang du hành trong nước Kosala (Câu-tát-la)
-cùng với Ðại chúng Tỷ kheo khoảng năm trăm vị, đi đến một đô thị của Kosala tên là Setavyà (Tư-ba-ê).
+cùng với Đại chúng Tỷ kheo khoảng năm trăm vị, đi đến một đô thị của Kosala tên là Setavyà (Tư-ba-ê).
 Rồi tôn giả Kumàra Kassapa trú về phía Bắc thành này, trong rừng Simsapà (Thi-xá-bà). Lúc bấy giờ,
 vua Pàyàsi (Tệ-túc) cư trú tại Setavyà, một chỗ dân cư đông đúc, cây cỏ, ao nước, lúa gạo phì nhiêu, một
 vương địa do vua Pasenadi (Ba-tư-nặc) nước Kosala cấp, một ân tứ của vua, một tịnh ấp.
 
 2\. Lúc bấy giờ, vua Pàyàsi khởi lên ác, tà kiến như sau: “Không có đời sau, không có các loại hóa sanh,
 hành vi thiện ác không có quả báo”. Các Bà -la-môn và Gia chủ ở Setavyà được nghe: “Sa môn Kumàra
-Kassapa, đệ tử Sa môn Gotama đang du hành trong nước Kosala cùng với Ðại chúng Tỷ kheo khoảng
+Kassapa, đệ tử Sa môn Gotama đang du hành trong nước Kosala cùng với Đại chúng Tỷ kheo khoảng
 năm trăm vị, đã đến Setavyà, trú về phía Bắc thành này, trong rừng Simsapà. Tiếng đồn tốt đẹp sau đây
 về tôn giả Kumàra Kassapa được khởi lên: “Tôn giả là bậc học rộng, tài cao, diệu trí, đa văn, lời nói thấu
 tâm, thiện xảo biện tài, bậc trưởng lão và bậc A la hán như vậy.” Rồi các vị Bà -la-môn và Gia chủ ở
@@ -24,7 +24,7 @@ Simsapà. Thấy vậy vua cho gọi quan hộ thành và hỏi:
 − Này Khanh, vì sao các Bà-la-môn và Gia chủ ở Setavyà đi ra khỏi thành Setavyà, từng đoàn, từng
 chúng, từng nhóm, đi về hướng Bắc, đến tại rừng Simsapà như vậy?
 
-− Có Sa môn Kumàra Kassapa, đệ tử Sa môn Gotama đang du hành trong nước Kosala cùng với Ðại
+− Có Sa môn Kumàra Kassapa, đệ tử Sa môn Gotama đang du hành trong nước Kosala cùng với Đại
 chúng Tỷ kheo khoảng năm trăm vị, đã đến Setavyà, trú về phía Bắc thành này, trong rừng Simsapà.
 Tiếng đồn tốt đẹp sau đây về tôn giả Kumàra Kassapa được khởi lên: “Tôn giả là bậc học rộng, tài cao,
 diệu trí, đa văn, lời nói thấu tâm, thiện xảo, biện tài” và các vị ấy đi đến yết kiến tôn giả Kumàra
@@ -774,7 +774,7 @@ chủ Pàyàsi ăn, đem phân phát các thứ vải, giống như các thứ v
 
 Tôn chủ Pàyàsi vì đã bố thí không được cho hoàn vị, vì đã bố thí không tự tay mình làm, vì đã bố thí
 không có suy tư, vì đã bố thí các đồ vật phế thải, sau khi thân hoại mạng chung, được sanh nhập chúng
-với Bốn Ðại Thiên vương, trong cung điện trống không của Serisaka. Còn thanh niên Uttàra bị bỏ qua
+với Bốn Đại Thiên vương, trong cung điện trống không của Serisaka. Còn thanh niên Uttàra bị bỏ qua
 trong cuộc bố thí này, vì đã bố thí một cách hoàn bị, vì đã bố thí tự tay mình làm, vì đã bố thí có suy tư,
 vì đã bố thí các đồ không phế thải, sau khi thân hoại mạng chung, được sanh lên thiện thú, Thiên giới
 nhập chúng với chư Thiên ở Tam thập tam thiên.
@@ -798,11 +798,11 @@ không có quả báo”, nhưng nhờ tôn giả Kumàra Kassapa, con tự tho�
 bố thí tự tay mình làm, vì đã bố thí có suy tư, vì đã bố thí các đồ không phế thải, sau khi thân hoại mạng
 chung, được sanh lên thiện thú, Thiên giới, nhập chúng với chư Thiên ở Tam thập tam thiên. Còn con, vì
 đã bố thí không tự tay mình làm, vì đã bố thí không có suy tư, vì đã bố thí các đồ phế thải, sau khi thân
-hoại mạng chung, được sanh nhập chúng với Bốn Ðại Thiên vương, trong cung điện trống không của
+hoại mạng chung, được sanh nhập chúng với Bốn Đại Thiên vương, trong cung điện trống không của
 Serasaka. Do vậy, bạch Tôn giả Gavampati, hãy đi đến thế giới loài Người và nói như sau: “Hãy bố thí
 một cách hoàn bị, hãy bố thí với tự tay mình làm, hãy bố thí một cách có suy tư, hãy bố thí với đồ không
 phế thải. Tôn chủ Pàyàsi, vì bố thí không hoàn bị, vì bố thí không tự tay mình làm, vì bố thí không có
-suy tư, vì bố thí các đồ phế thải, sau khi thân hoại mạng chung, được sanh nhập chúng với Bốn Ðại
+suy tư, vì bố thí các đồ phế thải, sau khi thân hoại mạng chung, được sanh nhập chúng với Bốn Đại
 Thiên vương trong cung điện trống không của Serisaka. Còn thanh niên Uttàra, bị bỏ qua trong cuộc bố
 thí này, vĩ đã bố thí một cách hoàn bị, vì đã bố thí tự tay mình làm, vì bố thí một cách có suy tư, vì bố thí
 các đồ không phế thải, sau khi thân hoại mạng chung, được sanh lên thiện thú, Thiên giới, nhập chúng
@@ -811,7 +811,7 @@ với chư Thiên ở Tam thập tam thiên”.
 34\. Rồi Tôn giả Gavampati đi vào trong thế giới loài Người và nói như sau: “Hãy bố thí một cách hoàn
 bị. Hãy bố thí với tự tay mình làm. Hãy bố thí một cách có suy tư. Hãy bố thí các đồ không phế thải.
 Tôn chủ Pàyàsi, vì bố thí không hoàn bị, vì bố thí không tự tay mình làm, vì bố thí không có suy tư, vì
-bố thí đồ phế thải, sau khi thân hoại mạng chung, được sanh nhập chúng với Bốn Ðại Thiên vương,
+bố thí đồ phế thải, sau khi thân hoại mạng chung, được sanh nhập chúng với Bốn Đại Thiên vương,
 trong cung điện trống không của Serisaka. Còn thanh niên Uttàra, bị bỏ qua trong một cuộc bố thí này,
 vì đã bố thí một cách có hoàn bị, vì đã bố thí với tự tay mình làm, vì đã bố thí một cách suy tư, vì đã bố
 thí với các đồ không phế thải, sau khi thân hoại mạng chung, được sanh lên thiện thú, Thiên giới, nhập

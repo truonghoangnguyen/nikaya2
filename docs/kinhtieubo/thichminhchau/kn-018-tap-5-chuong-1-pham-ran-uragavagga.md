@@ -333,7 +333,7 @@ Chúng ta được chiêm ngưỡng,\
 Bậc Chánh Giác, Thế Tôn.\
 Ôi! Kính bậc Pháp nhãn,\
 Con xin quy y Ngài,\
-Kính bậc Ðại ẩn sĩ,\
+Kính bậc Đại ẩn sĩ,\
 Hãy là Thầy chúng con.
 
 32. Vợ con và cả con, {#32}\
@@ -840,7 +840,7 @@ Rồi Bà-la-môn Kasibhàradvàja được xuất gia với Sa-môn Gotama, đ�
 
 83. Người thợ rèn Cunda, {#83}\
 Nói lên lời như sau:\
-Con hỏi bậc Ðại sĩ,\
+Con hỏi bậc Đại sĩ,\
 Bậc trí tuệ rộng lớn,\
 Ðấng Giác ngộ, Pháp chủ,\
 Ðã đoạn tận khát ái,\
@@ -1637,7 +1637,7 @@ Bậc ban bố trí tuệ,\
 Không tham đắm dục tạng.\
 Hãy yết kiến vị ấy,\
 Vị Toàn trí, Thiện tuệ,\
-Bậc Ðại sĩ tiến bước\
+Bậc Đại sĩ tiến bước\
 Trên con đường Thánh đạo.
 
 178. Hôm nay thật chúng con {#178}\

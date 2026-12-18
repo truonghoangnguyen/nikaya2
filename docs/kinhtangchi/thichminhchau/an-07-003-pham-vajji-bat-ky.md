@@ -55,7 +55,7 @@ quyết chinh phạt dân Vajjì này, dầu họ có uy quyền, có hùng mạ
 tieu diệt dân Vajjì. Ta sẽ làm cho dân Vajjì bị hoại vong”. Thế Tôn trả lời khanh thế nào, hãy ghi nhớ kỹ
 và nói lại ta biết. Các bậc Như Lai không bao giờ nói không như thật.
 
-− Tâu Ðại vương, xin vâng.
+− Tâu Đại vương, xin vâng.
 
 Bà-la-môn Vassakàra, đại thần nước Magadha vâng theo lời dạy của Ajàtasattu, con bà Videhi, vua
 nước Magadha, cho thắng những cỗ xe thù thắng, tự mình cỡi lên một chiếc, cùng với các cỗ xe ấy đi ra

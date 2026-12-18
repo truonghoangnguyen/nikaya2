@@ -348,7 +348,7 @@ Tràng kỷ chân vàng, lót thảm lông.
 9. Tiên nữ hầu chàng khéo điểm trang,\
 Vòng hoa đủ loại, với kim hoàn,\
 Làm chàng thích thú, chàng an hưởng\
-Ðại lực thần như đấng Ngọc hoàng.
+Đại lực thần như đấng Ngọc hoàng.
 
 10. Tù và, kèn, trống với huyền cầm,\
 Trống lớn, trong con đánh bập bùng,\
@@ -396,7 +396,7 @@ Với tâm phấn khởi đầy hoan hỷ\
 Tuân lệnh trên, con vội hý dài.
 
 19. Khi biết hoàng nam Tịnh Phạn vương,\
-Ðại danh lừng lẫy, cỡi lưng con,\
+Đại danh lừng lẫy, cỡi lưng con,\
 Với tâm phấn khởi đầy hoan hỷ\
 Con rước người vô thượng chí tôn.
 
@@ -408,7 +408,7 @@ Bỏ con cùng với chú Chan-na.
 21. Con liếm chân Ngài với lưỡi con,\
 Chân Ngài có các móng màu đồng,\
 Và con kêu khóc nhìn theo mãi,\
-Khi thấy Ngài đi, bậc Ðại Hùng.
+Khi thấy Ngài đi, bậc Đại Hùng.
 
 22. Vì không còn thấy bóng huy hoàng\
 Của Thái tử, con Tịnh Phạn vương,\
@@ -430,7 +430,7 @@ Và yết kiến Ngài, bậc Ðạo Sư,\
 Tôn giả nói giùm con kính lễ\
 Dưới chân đức Phật Go-ta-ma.
 
-26. Con sẽ hầu thăm bậc Ðại Hùng,\
+26. Con sẽ hầu thăm bậc Đại Hùng,\
 Là người không có kẻ ngang bằng,\
 Khó tìm thấy được người che chở\
 Như đức Phật che chở cõi trần.
@@ -514,7 +514,7 @@ Bấy giờ, đức Thế Tôn trú tại Sàvatthi, ở Kỳ Viên. Có một B
 
 Ông lại thường dạy bảo con trai là Mattakundalin đừng đến gần đức Thế Tôn hay các đệ tử của Ngài. Chàng tuân lệnh. Khi chàng lâm bệnh, ông cha cũng không cung cấp thuốc thang gì cho đến khi chàng nguy kịch, các thầy thuốc được mời đến đều bảo bệnh đã vô phương cứu chữa.
 
-Bấy giờ bậc Ðạo Sư vừa xuất định Ðại bi, thấy Ngài có thể cứu độ cả hai cha con, bèn đến gần nhà họ và phóng hào quang. Chàng trai rúng động toàn thân vì hoan hỷ, đảnh lễ Ngài và nằm xuống.
+Bấy giờ bậc Ðạo Sư vừa xuất định Đại bi, thấy Ngài có thể cứu độ cả hai cha con, bèn đến gần nhà họ và phóng hào quang. Chàng trai rúng động toàn thân vì hoan hỷ, đảnh lễ Ngài và nằm xuống.
 
 Ngay sau khi đức Thế Tôn ra đi, chàng từ trần và được tái sanh vào một Lâu đài mười hai dặm trong hội chúng cõi trời Ba mươi ba. Ngày hôm sau tang lễ, ông cha ra nghĩa địa vừa khóc than vừa gọi tên con.
 
@@ -668,7 +668,7 @@ Và tri túc với vợ mình thôi.
 
 Sau khi đức Thế Tôn đã viên tịch, Tôn giả Kumàra-Kassapa (Cưu-ma-la Ca-diếp) cùng với năm trăm Tỷ-kheo đến thành Setavyà. Tại đó, Tôn giả thuyết phục vua Pàyàsi (Tệ Túc) từ bỏ các tà kiến, và an trú vua vào chánh kiến.
 
-Từ đó về sau, nhà vua thích làm công đức, cúng dường các Sa-môn, Bà-la-môn, song không được chu đáo, vì trước kia chưa quen việc ấy, nên sau khi từ trần, vua được tái sanh vào một Lâu đài ở nơi hoang vắng trong rừng cây Sirìsa thuộc trú xứ của Tứ Ðại Thiên vương.
+Từ đó về sau, nhà vua thích làm công đức, cúng dường các Sa-môn, Bà-la-môn, song không được chu đáo, vì trước kia chưa quen việc ấy, nên sau khi từ trần, vua được tái sanh vào một Lâu đài ở nơi hoang vắng trong rừng cây Sirìsa thuộc trú xứ của Tứ Đại Thiên vương.
 
 Tục truyền rằng ngày xưa một số thương nhân nước Anga-Magadha đi đến xứ Sindhu và Sovìra, thường du hành ban đêm vì sợ cơn nóng ban ngày, nên đã đi lạc đường. Trong số ấy có một đệ tử cư sĩ đầy đủ mọi khả năng chứng đắc quả A-la-hán, và đã tham gia đoàn lữ hành để kiếm tiền cấp dưỡng cha mẹ.
 
@@ -779,7 +779,7 @@ Ngài được cung nghênh với tán xưng.
 Thượng lầu kỳ thú của thiên đàng,\
 Ngài oai nghi hưởng đầy ân phước,\
 Lộng lẫy cao sang chẳng nghĩ bàn,\
-Như Ðại Thiên vương Tỳ-xá ngự\
+Như Đại Thiên vương Tỳ-xá ngự\
 Na-li-nì thượng uyển vinh quang.
 
 20. Ngài là Thiên nữ, Dạ-xoa thần,\

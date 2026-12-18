@@ -515,7 +515,7 @@ Con ba con vật ấy làm bạn với nhau trọn đời sống trong tình b�
 
 Thuở xưa, tại nước Kàsi, vua Assaka trị vì thành Potali. Hoàng hậu tên Ubbarì rất được vua yêu thương. Hoàng hậu khả ái, kiều diễm vượt xa sắc đẹp của các nữ nhân, dù chưa là một Thiên nữ. Sau một thời gian, bà bị bệnh và mệnh chung. Khi hoàng hậu mệnh chung, vua sầu khổ, đau đớn, ưu tư. Vua để xác hoàng hậu nằm trong một cái hòm, ướp với dầu và chất dẻo đặt dưới long sàng. Vua đau khổ nằm dài, không ăn, khóc lóc, than thở. Mẹ cha, các bà con khác, thân hữu và các cận thần, Bà-la-môn, gia chủ…đều đến khuyên giải:
 
-– Thưa Ðại vương, chớ sầu muộn. Cuộc đời là vô thường.
+– Thưa Đại vương, chớ sầu muộn. Cuộc đời là vô thường.
 
 Nhưng họ không thể làm vua nghe lời. Trong khi vua than khóc như vậy bảy ngày đã trôi qua.
 
@@ -531,7 +531,7 @@ Lúc bấy giờ, Bồ-tát là vị tu khổ hạnh đã đạt được năm T
 
 Thanh niên ấy được Bồ-tát hứa, liền đi đến cung vua, báo tin ấy và khuyên vua:
 
-– Ðại vương nên đi đến gặp vị có thiên nhãn ấy.
+– Đại vương nên đi đến gặp vị có thiên nhãn ấy.
 
 Vua nói:
 
@@ -541,15 +541,15 @@ Vua vô cùng hoan hỷ ngự lên xe, đi đến đảnh lễ Bồ-tát, ngồi
 
 – Có đúng sự thật chăng, trẫm nghe nói Tôn giả biết được chỗ đầu thai của hoàng hậu?
 
-– Tôi có biết, thưa Ðại vương.
+– Tôi có biết, thưa Đại vương.
 
 – Hoàng hậu thọ sanh ở đâu?
 
-– Thưa Ðại vương, hoàng hậu say mê sắc đẹp của mình, vì vậy đã sống phóng dật, không làm các thiện nghiệp, nay sanh làm con sâu nhỏ ăn phân ngay chính trong vườn này.
+– Thưa Đại vương, hoàng hậu say mê sắc đẹp của mình, vì vậy đã sống phóng dật, không làm các thiện nghiệp, nay sanh làm con sâu nhỏ ăn phân ngay chính trong vườn này.
 
 – Trẫm không tin chuyện ấy.
 
-– Nay tôi sẽ chỉ hoàng hậu cho Ðại vương và bảo hoàng hậu nói cho Ðại vương rõ.
+– Nay tôi sẽ chỉ hoàng hậu cho Đại vương và bảo hoàng hậu nói cho Đại vương rõ.
 
 Bồ-tát dùng thần lực của mình, và ra lệnh:
 
@@ -557,11 +557,11 @@ Bồ-tát dùng thần lực của mình, và ra lệnh:
 
 Bồ-tát sai khiến hai con sâu đi đến như vậy rồi chỉ một con và nói:
 
-– Thưa Ðại vương, đây là hoàng hậu Ubbarì của Ðại vương. Nó bỏ Ðại vương đi theo sau con sâu ăn phân làm chồng nó. Ðại vương hãy nhìn xem.
+– Thưa Đại vương, đây là hoàng hậu Ubbarì của Đại vương. Nó bỏ Đại vương đi theo sau con sâu ăn phân làm chồng nó. Đại vương hãy nhìn xem.
 
 – Thưa Tôn giả, hoàng hậu Ubbarì sanh ra làm con sâu ăn phân ư? Trẫm không tin được chuyện ấy !
 
-– Thưa Ðại vương, tôi sẽ bảo nó nói lên.
+– Thưa Đại vương, tôi sẽ bảo nó nói lên.
 
 – Thưa Tôn giả, hãy bảo nó nói đi.
 
@@ -594,7 +594,7 @@ Tôi đi dạo quanh vườn.\
 Nay các khổ lạc mới\
 Làm mờ cảm giác cũ,\
 Vậy đối với sâu chồng,\
-Tôi yêu hơn Ðại vương!
+Tôi yêu hơn Đại vương!
 
 Nghe nói vậy, vua cảm thấy hối hận ngay tại chỗ, lập tức truyền lệnh đem xác hoàng hậu ra ngoài và gội đầu. Vua đảnh lễ Bồ-tát, rồi sau đó đi vào thành cưới một hoàng hậu khác và trị nước đúng Chánh pháp.
 

@@ -263,7 +263,7 @@ const sujato_tmc_vi = [
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-012-kinh-lohicca-lo-hi-gia"
         },
         "nextlink": {
-          "text": "DNC 14. KINH ÐẠI BỔN",
+          "text": "DNC 14. KINH ĐẠI BỔN",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-014-kinh-dai-bon"
         }
       }
@@ -273,7 +273,7 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "dnc-014-kinh-dai-bon",
       "data": {
-        "title": "DNC 14. KINH ÐẠI BỔN",
+        "title": "DNC 14. KINH ĐẠI BỔN",
         "left": "/kinhtruongbo/sujato-vi/dn-014-the-great-discourse-on-traces-left-behind.md",
         "right": "/kinhtruongbo/thichminhchau/dn-014-kinh-dai-bon.md",
         "leftTitle": "Bhikkhu Sujato (vi)",
@@ -284,7 +284,7 @@ const sujato_tmc_vi = [
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-013-kinh-tevijja-tam-minh"
         },
         "nextlink": {
-          "text": "DNC 15. KINH ÐẠI DUYÊN",
+          "text": "DNC 15. KINH ĐẠI DUYÊN",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-015-kinh-dai-duyen"
         }
       }
@@ -294,18 +294,18 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "dnc-015-kinh-dai-duyen",
       "data": {
-        "title": "DNC 15. KINH ÐẠI DUYÊN",
+        "title": "DNC 15. KINH ĐẠI DUYÊN",
         "left": "/kinhtruongbo/sujato-vi/dn-015-the-great-discourse-on-causation.md",
         "right": "/kinhtruongbo/thichminhchau/dn-015-kinh-dai-duyen.md",
         "leftTitle": "Bhikkhu Sujato (vi)",
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "DNC 14. KINH ÐẠI BỔN",
+          "text": "DNC 14. KINH ĐẠI BỔN",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-014-kinh-dai-bon"
         },
         "nextlink": {
-          "text": "DNC 16. KINH ÐẠI BÁT NIẾT BÀN",
+          "text": "DNC 16. KINH ĐẠI BÁT NIẾT BÀN",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-016-kinh-dai-bat-niet-ban"
         }
       }
@@ -315,18 +315,18 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "dnc-016-kinh-dai-bat-niet-ban",
       "data": {
-        "title": "DNC 16. KINH ÐẠI BÁT NIẾT BÀN",
+        "title": "DNC 16. KINH ĐẠI BÁT NIẾT BÀN",
         "left": "/kinhtruongbo/sujato-vi/dn-016-the-great-discourse-on-the-buddha-s-extinguishment.md",
         "right": "/kinhtruongbo/thichminhchau/dn-016-kinh-dai-bat-niet-ban.md",
         "leftTitle": "Bhikkhu Sujato (vi)",
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "DNC 15. KINH ÐẠI DUYÊN",
+          "text": "DNC 15. KINH ĐẠI DUYÊN",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-015-kinh-dai-duyen"
         },
         "nextlink": {
-          "text": "DNC 17. KINH ÐẠI THIỆN KIẾN VƯƠNG",
+          "text": "DNC 17. KINH ĐẠI THIỆN KIẾN VƯƠNG",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-017-kinh-dai-thien-kien-vuong"
         }
       }
@@ -336,14 +336,14 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "dnc-017-kinh-dai-thien-kien-vuong",
       "data": {
-        "title": "DNC 17. KINH ÐẠI THIỆN KIẾN VƯƠNG",
+        "title": "DNC 17. KINH ĐẠI THIỆN KIẾN VƯƠNG",
         "left": "/kinhtruongbo/sujato-vi/dn-017-king-mahasudassana.md",
         "right": "/kinhtruongbo/thichminhchau/dn-017-kinh-dai-thien-kien-vuong.md",
         "leftTitle": "Bhikkhu Sujato (vi)",
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "DNC 16. KINH ÐẠI BÁT NIẾT BÀN",
+          "text": "DNC 16. KINH ĐẠI BÁT NIẾT BÀN",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-016-kinh-dai-bat-niet-ban"
         },
         "nextlink": {
@@ -364,11 +364,11 @@ const sujato_tmc_vi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "DNC 17. KINH ÐẠI THIỆN KIẾN VƯƠNG",
+          "text": "DNC 17. KINH ĐẠI THIỆN KIẾN VƯƠNG",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-017-kinh-dai-thien-kien-vuong"
         },
         "nextlink": {
-          "text": "DNC 19. KINH ÐẠI ÐIỂN TÔN",
+          "text": "DNC 19. KINH ĐẠI ÐIỂN TÔN",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-019-kinh-dai-dien-ton"
         }
       }
@@ -378,7 +378,7 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "dnc-019-kinh-dai-dien-ton",
       "data": {
-        "title": "DNC 19. KINH ÐẠI ÐIỂN TÔN",
+        "title": "DNC 19. KINH ĐẠI ÐIỂN TÔN",
         "left": "/kinhtruongbo/sujato-vi/dn-019-the-great-steward.md",
         "right": "/kinhtruongbo/thichminhchau/dn-019-kinh-dai-dien-ton.md",
         "leftTitle": "Bhikkhu Sujato (vi)",
@@ -389,7 +389,7 @@ const sujato_tmc_vi = [
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-018-kinh-xa-ni-sa"
         },
         "nextlink": {
-          "text": "DNC 20. KINH ÐẠI HỘI",
+          "text": "DNC 20. KINH ĐẠI HỘI",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-020-kinh-dai-hoi"
         }
       }
@@ -399,14 +399,14 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "dnc-020-kinh-dai-hoi",
       "data": {
-        "title": "DNC 20. KINH ÐẠI HỘI",
+        "title": "DNC 20. KINH ĐẠI HỘI",
         "left": "/kinhtruongbo/sujato-vi/dn-020-the-great-congregation.md",
         "right": "/kinhtruongbo/thichminhchau/dn-020-kinh-dai-hoi.md",
         "leftTitle": "Bhikkhu Sujato (vi)",
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "DNC 19. KINH ÐẠI ÐIỂN TÔN",
+          "text": "DNC 19. KINH ĐẠI ÐIỂN TÔN",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-019-kinh-dai-dien-ton"
         },
         "nextlink": {
@@ -427,11 +427,11 @@ const sujato_tmc_vi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "DNC 20. KINH ÐẠI HỘI",
+          "text": "DNC 20. KINH ĐẠI HỘI",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-020-kinh-dai-hoi"
         },
         "nextlink": {
-          "text": "DNC 22. KINH ÐẠI NIỆM XỨ",
+          "text": "DNC 22. KINH ĐẠI NIỆM XỨ",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-022-kinh-dai-niem-xu"
         }
       }
@@ -441,7 +441,7 @@ const sujato_tmc_vi = [
     "params": {
       "slug": "dnc-022-kinh-dai-niem-xu",
       "data": {
-        "title": "DNC 22. KINH ÐẠI NIỆM XỨ",
+        "title": "DNC 22. KINH ĐẠI NIỆM XỨ",
         "left": "/kinhtruongbo/sujato-vi/dn-022-the-longer-discourse-on-mindfulness-meditation.md",
         "right": "/kinhtruongbo/thichminhchau/dn-022-kinh-dai-niem-xu.md",
         "leftTitle": "Bhikkhu Sujato (vi)",
@@ -469,7 +469,7 @@ const sujato_tmc_vi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "DNC 22. KINH ÐẠI NIỆM XỨ",
+          "text": "DNC 22. KINH ĐẠI NIỆM XỨ",
           "link": "/kinhtruongbo/c-sujato-tmc-vi/dnc-022-kinh-dai-niem-xu"
         },
         "nextlink": {

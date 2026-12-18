@@ -1,4 +1,4 @@
-# 14. KINH ÐẠI BỔN
+# 14. KINH ĐẠI BỔN
 **_(Mahàpadàna Sutta)_**
 
 **Tụng Phẩm I**
@@ -342,12 +342,12 @@ sanh khác sống ở đây”. Và mười ngàn thế giới chuyển động,
 quang vô lượng thần diệu ấy thắng xa oai lực của chư Thiên hiện ra ở thế giới. Pháp nhĩ là như vậy.
 
 <!--pg-->
-31\. Này các Tỷ-kheo, khi hoàng tử Vipassì sinh ra, vua Bandhumà được báo tin: “Ðại vương đã được
+31\. Này các Tỷ-kheo, khi hoàng tử Vipassì sinh ra, vua Bandhumà được báo tin: “Đại vương đã được
 sinh một hoàng tử”. Này các Tỷ-kheo, khi thấy hoàng tử xong, vua Bandhumà liền cho mời các vị Bàla-môn đoán tướng và nói: “Này các Hiền giả, hãy xem tướng cho Hoàng tử”. Này các Tỷ-kheo, khi
-xem tướng Hoàng tử Vipassì xong, các vị Bà-la-môn đoán tướng tâu với vua Bandhumà: “Ðại vương
-hãy hân hoan; Ðại vương đã sinh một bậc vĩ nhân! May mắn thay cho Ðại vương, đại hạnh thay cho Ðại
-vương đã được một Hoàng tử như vậy sanh trong gia đình. Tâu Ðại vương, Hoàng tử này có đầy đủ ba
-mươi hai tướng tốt của bậc Ðại nhân. Ai có đủ ba mươi hai tướng tốt này sẽ chọn hai con đường này
+xem tướng Hoàng tử Vipassì xong, các vị Bà-la-môn đoán tướng tâu với vua Bandhumà: “Đại vương
+hãy hân hoan; Đại vương đã sinh một bậc vĩ nhân! May mắn thay cho Đại vương, đại hạnh thay cho Đại
+vương đã được một Hoàng tử như vậy sanh trong gia đình. Tâu Đại vương, Hoàng tử này có đầy đủ ba
+mươi hai tướng tốt của bậc Đại nhân. Ai có đủ ba mươi hai tướng tốt này sẽ chọn hai con đường này
 thôi, không có con đường nào khác. Nếu sống tại gia đình, vị này sẽ trở thành vua Chuyển luân Thánh
 vương, dùng chánh pháp trị nước, bình định bốn phương, đem lại an toàn cho quốc độ, đầy đủ bảy món
 báu. Bảy món báu trở thành vật sở hữu của vị này, tức là xe báu, voi báu, ngựa báu, ngọc báu, nữ báu,
@@ -356,7 +356,7 @@ sĩ, chinh phục quân thù. Vị này chinh phục cõi đất này cho đến
 không dùng trượng, không dùng đao. Nếu vị này từ bỏ gia đình, xuất gia sống không gia đình, vị này sẽ
 thành bậc A-la-hán, Chánh Ðẳng Giác, vén lui màn vô minh che đời”.
 
-32\. “Ðại vương, ba mươi hai tướng tốt của bậc Ðại nhân là gì mà Hoàng tử nếu đầy đủ những tướng tốt
+32\. “Đại vương, ba mươi hai tướng tốt của bậc Đại nhân là gì mà Hoàng tử nếu đầy đủ những tướng tốt
 này sẽ chọn đi hai con đường, không có con đường nào khác. Nếu sống tại gia đình, vị này sẽ trở thành
 vua Chuyển luân Thánh vương dùng chánh pháp trị nước, bình định bốn phương, đem lại an toàn cho
 quốc lộ, đầy đủ bảy món báu. Bảy món báu trở thành vật sở hữu của vị này, tức là xe báu, voi báu, ngựa
@@ -365,75 +365,75 @@ những bậc anh hùng, lực sĩ, chinh phục quân thù. Vị này chinh ph�
 nước với chánh pháp, không dùng trượng, không dùng đao. Nếu vị này từ bỏ gia đình, xuất gia sống
 không gia đình, vị này sẽ thành bậc A-la-hán. Chánh Ðẳng Giác, vén lui màn vô minh che đời.
 
-“Ðại vương, Hoàng tử này có lòng bàn chân bằng phẳng, tướng này được xem là tướng tốt của bậc Ðại
+“Đại vương, Hoàng tử này có lòng bàn chân bằng phẳng, tướng này được xem là tướng tốt của bậc Đại
 nhân.
 
-“Ðại vương, dưới hai bàn chân của Hoàng tử này, có hiện ra hình bánh xe, với ngàn tăm xe, với trục xe,
-vành xe, với các bộ phận hoàn toàn đầy đủ, tướng này được xem là tướng của bậc Ðại nhân.
+“Đại vương, dưới hai bàn chân của Hoàng tử này, có hiện ra hình bánh xe, với ngàn tăm xe, với trục xe,
+vành xe, với các bộ phận hoàn toàn đầy đủ, tướng này được xem là tướng của bậc Đại nhân.
 
-“Ðại vương, Hoàng tử này có gót chân thon dài... (như trước)
+“Đại vương, Hoàng tử này có gót chân thon dài... (như trước)
 
-“Ðại vương, Hoàng tử này có ngón tay, ngón chân dài...
+“Đại vương, Hoàng tử này có ngón tay, ngón chân dài...
 
-“Ðại vương, Hoàng tử này có tay chân mềm mại...
+“Đại vương, Hoàng tử này có tay chân mềm mại...
 
-“Ðại vương, Hoàng tử này có tay chân có màn da lưới...
+“Đại vương, Hoàng tử này có tay chân có màn da lưới...
 
-“Ðại vương, Hoàng tử này có mắt cá tròn như con sò...
+“Đại vương, Hoàng tử này có mắt cá tròn như con sò...
 
-“Ðại vương, Hoàng tử này có ống chân như con dê rừng...
+“Đại vương, Hoàng tử này có ống chân như con dê rừng...
 
-“Ðại vương, Hoàng tử này đứng thẳng, không co lưng xuống có thể rờ từ đầu gối với hai bàn tay...
+“Đại vương, Hoàng tử này đứng thẳng, không co lưng xuống có thể rờ từ đầu gối với hai bàn tay...
 
-“Ðại vương, Hoàng tử này có tướng mã âm tàng...
+“Đại vương, Hoàng tử này có tướng mã âm tàng...
 
-“Ðại vương, Hoàng tử này có màu da như đồng, màu sắc như vàng...
+“Đại vương, Hoàng tử này có màu da như đồng, màu sắc như vàng...
 
-“Ðại vương, Hoàng tử này có da trơn mướt khiến bụi không thể bám dính vào...
+“Đại vương, Hoàng tử này có da trơn mướt khiến bụi không thể bám dính vào...
 
-“Ðại vương, Hoàng tử này có lông da mọc từ lông một, mỗi lỗ chân lông có một lông...
+“Đại vương, Hoàng tử này có lông da mọc từ lông một, mỗi lỗ chân lông có một lông...
 
-“Ðại vương, Hoàng tử này có lông mọc xoáy tròn thẳng lên, mỗi sợi lông đều vậy, màu xanh đậm như
+“Đại vương, Hoàng tử này có lông mọc xoáy tròn thẳng lên, mỗi sợi lông đều vậy, màu xanh đậm như
 thuốc bôi mắt, xoáy lên từng xoáy tròn nhỏ, và xoáy về hướng mặt...
 
-“Ðại vương, Hoàng tử này có thân hình cao thẳng...
+“Đại vương, Hoàng tử này có thân hình cao thẳng...
 
-“Ðại vương, Hoàng tử này có bảy chỗ tròn đầy...
+“Đại vương, Hoàng tử này có bảy chỗ tròn đầy...
 
-“Ðại vương, Hoàng tử này có nửa thân trước như con sư tử...
-“Ðại vương, Hoàng tử này không có lõm khuyết giữa hai vai...
+“Đại vương, Hoàng tử này có nửa thân trước như con sư tử...
+“Đại vương, Hoàng tử này không có lõm khuyết giữa hai vai...
 
-“Ðại vương, Hoàng tử này có thân thể cân đối như cây bàng (nigrodha: ni-câu-luật). Bề cao của thân
+“Đại vương, Hoàng tử này có thân thể cân đối như cây bàng (nigrodha: ni-câu-luật). Bề cao của thân
 ngang bằng bề dài của hai tay sải rộng, bề dài của hai tay sải rộng ngang bằng bề cao của thân...
 
-“Ðại vương, Hoàng tử này có bán thân trên vuông tròn...
+“Đại vương, Hoàng tử này có bán thân trên vuông tròn...
 
-“Ðại vương, Hoàng tử này có vị giác hết sức sắc bén...
+“Đại vương, Hoàng tử này có vị giác hết sức sắc bén...
 
-“Ðại vương, Hoàng tử này co quai hàm như con sư tử..
+“Đại vương, Hoàng tử này co quai hàm như con sư tử..
 
-“Ðại vương, Hoàng tử này có bốn mươi răng...
+“Đại vương, Hoàng tử này có bốn mươi răng...
 
-“Ðại vương, Hoàng tử này có răng đều đặn...
+“Đại vương, Hoàng tử này có răng đều đặn...
 
-“Ðại vương, Hoàng tử này có răng không khuyết hở...
+“Đại vương, Hoàng tử này có răng không khuyết hở...
 
-“Ðại vương, Hoàng tử này có răng cửa (thái xỉ) trơn láng...
+“Đại vương, Hoàng tử này có răng cửa (thái xỉ) trơn láng...
 
-“Ðại vương, Hoàng tử này có tướng lưỡi rộng dài...
+“Đại vương, Hoàng tử này có tướng lưỡi rộng dài...
 
-“Ðại vương, Hoàng tử này có giọng nói tuyệt diệu như tiếng chim ca-lăng-tần-già (Karavika)...
+“Đại vương, Hoàng tử này có giọng nói tuyệt diệu như tiếng chim ca-lăng-tần-già (Karavika)...
 
-“Ðại vương, Hoàng tử này có hai mắt màu xanh đậm...
+“Đại vương, Hoàng tử này có hai mắt màu xanh đậm...
 
-“Ðại vương, Hoàng tử này có lông mi con bò cái...
+“Đại vương, Hoàng tử này có lông mi con bò cái...
 
-“Ðại vương, Hoàng tử này giữa hai lông mày, có sợi lông trắng mọc lên, mịn màng như bông nhẹ...
+“Đại vương, Hoàng tử này giữa hai lông mày, có sợi lông trắng mọc lên, mịn màng như bông nhẹ...
 
-“Ðại vương, Hoàng tử này có nhục kế trên đầu, tướng này được xem là tướng tốt của bậc Ðại nhân...
+“Đại vương, Hoàng tử này có nhục kế trên đầu, tướng này được xem là tướng tốt của bậc Đại nhân...
 
 <!--pg-->
-33\. “Ðại vương, Hoàng tử có đầy đủ ba mươi hai tướng tốt của bậc Ðại nhân, với ba mươi hai tướng tốt
+33\. “Đại vương, Hoàng tử có đầy đủ ba mươi hai tướng tốt của bậc Đại nhân, với ba mươi hai tướng tốt
 này, Hoàng tử sẽ chọn đi hai con đường, không có con đường nào khác. Nếu sống tại gia đình, Hoàng tử
 sẽ trở thành vua Chuyển luân Thánh vương, đem lại an toàn cho quốc độ, đầy đủ bảy món báu. Bảy món
 báu trở thành sở hữu của Ngài, tức là xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu, và thứ bảy
@@ -501,7 +501,7 @@ sanh ra cũng phải già yếu như vậy!”.
 
 3\. Này các Tỷ-kheo, khi ấy vua Bandhumà cho gọi người đánh xe và hỏi: “Này khanh, Hoàng tử có vui
 vẻ không, tại vườn ngự uyển? “Này khanh, Hoàng tử có hoan hỷ không, tại vườn ngự uyển?”. - “Tâu
-Ðại vương, Hoàng tử không có vui vẻ tại vườn ngự uyển. Tâu Ðại vương, Hoàng tử không có hoan hỷ,
+Đại vương, Hoàng tử không có vui vẻ tại vườn ngự uyển. Tâu Đại vương, Hoàng tử không có hoan hỷ,
 tại vườn ngự uyển” - “Này khanh, khi đến vườn ngự uyển, Hoàng tử đã thấy gì?” - “Tâu đại vương,
 Hoàng tử trong khi đi đến vườn ngự uyển, thấy một người già nua, lưng còng như nóc nhà, chống gậy
 vừa đi vừa run rẩy, khổ não không còn đâu là tuổi trẻ. Thấy vậy, Hoàng tử hỏi con: “Này khanh, người
@@ -509,8 +509,8 @@ vừa đi vừa run rẩy, khổ não không còn đâu là tuổi trẻ. Thấy
 khác?” - “Tâu Hoàng tử, người ấy được gọi là vậy” - “Này khanh, sao người ấy được gọi là người già? “Tâu Hoàng tử, người ấy gọi là già, vì nay người ấy sống không bao lâu nữa”. - “Này khanh, vậy rồi Ta
 có phải bị già không, một người chưa qua tuổi già?” - “Tâu Hoàng tử, Hoàng tử và cả con nữa, chúng ta
 tất cả sẽ bị già nua, dầu chúng ta chưa qua tuổi già” - “Này khanh, thôi nay thăm vườn ngự uyển như
-vậy vừa rồi. Hãy cho đánh xe trở về cung”. - “Thưa vâng, Hoàng Tử!”. Tâu Ðại vương, con vâng lời
-Hoàng tử Vipassì, cho đánh xe trở về cung. Tâu Ðại vương, Hoàng tử trở về cung, đau khổ, sầu muộn và
+vậy vừa rồi. Hãy cho đánh xe trở về cung”. - “Thưa vâng, Hoàng Tử!”. Tâu Đại vương, con vâng lời
+Hoàng tử Vipassì, cho đánh xe trở về cung. Tâu Đại vương, Hoàng tử trở về cung, đau khổ, sầu muộn và
 suy nghĩ. “Sỉ nhục thay, cái gọi là sanh. Và ai sanh ra cũng phải già yếu như vậy”.
 
 <!--pg-->
@@ -539,9 +539,9 @@ hoàng tử Vipassì về trong cung, đau khổ, sầu muộn và suy nghĩ: �
 sanh ra, cũng phải già, cũng phải bệnh!”
 
 7\. Này các Tỷ-kheo, khi ấy vua Bandhumà cho gọi người đánh xe và hỏi: “Này khanh, Hoàng tử có vui
-vẻ không tại vườn ngự uyển? Hoàng tử có hoan hỷ không tại vườn ngự uyển?” - “Tâu Ðại vương,
-Hoàng tử không có vui vẻ tại vườn ngự uyển. Tâu Ðại vương, Hoàng tử không có hoan hỷ tại vườn ngự
-uyển” - “Này khanh, khi đi đến vườn ngự uyển, Hoàng tử đã thấy gì?” - “Tâu Ðại vương, Hoàng tử
+vẻ không tại vườn ngự uyển? Hoàng tử có hoan hỷ không tại vườn ngự uyển?” - “Tâu Đại vương,
+Hoàng tử không có vui vẻ tại vườn ngự uyển. Tâu Đại vương, Hoàng tử không có hoan hỷ tại vườn ngự
+uyển” - “Này khanh, khi đi đến vườn ngự uyển, Hoàng tử đã thấy gì?” - “Tâu Đại vương, Hoàng tử
 trong khi đến vườn ngự uyển thấy một người bệnh hoạn, khổ não, nguy kịch, bò lết trong tiểu tiện, đại
 tiện của mình, cần có người khác nâng đỡ, cần có người khác dìu dắt. Thấy vậy, Hoàng tử hỏi con: “Này
 khanh, người đó đã làm gì mà mắt của nó không giống mắt của người khác, giọng nói của nó không
@@ -550,7 +550,7 @@ Vậy: - “Này khanh, sao người ấy được gọi là một người bệ
 người bệnh, vì người ấy chưa khỏi căn bệnh của mình!” - “Này khanh, vậy rồi ta có bị bệnh không, môt
 người chưa bị bệnh?” - “Tâu Hoàng tử, Hoàng tử và cả con nữa, tất cả chúng ta sẽ bị bệnh tật, dầu chúng
 ta chưa bị bệnh tật”. - “Này khanh, thôi nay thăm vườn ngự uyển như vậy vừa rồi! Hãy cho đánh xe trở
-về cung”. - “Thưa vâng, Hoàng tử”. Con vâng theo lời Hoàng tử cho đánh xe trở về cung. Tâu Ðại
+về cung”. - “Thưa vâng, Hoàng tử”. Con vâng theo lời Hoàng tử cho đánh xe trở về cung. Tâu Đại
 vương, Hoàng tử về trong cung, đau khổ, sầu muộn và suy nghĩ: “Sỉ nhục thay, cái gọi là sanh! Và ai
 sanh ra, cũng phải già, cũng phải bệnh!”.
 
@@ -595,9 +595,9 @@ Vipassì về trong cung, đau khổ, sầu muộn và suy nghĩ: “Sỉ nhục
 phải già, cũng phải bệnh, cũng phải chết như vậy!”.
 
 11\. Này các Tỷ-kheo, khi ấy vua Bandhumà cho gọi người đánh xe và hỏi: “Này khanh, Hoàng tử có vui
-vẻ không, tại vườn ngự uyển? Hoàng tử có hoan hỷ không, tại vườn ngự uyển?”- “Tâu Ðại vương,
+vẻ không, tại vườn ngự uyển? Hoàng tử có hoan hỷ không, tại vườn ngự uyển?”- “Tâu Đại vương,
 Hoàng tử không có vui vẻ tại vườn ngự uyển. Hoàng tử không có hoan hỷ tại vườn ngự uyển”. - “Này
-khanh đi đến vườn ngự uyển, Hoàng tử đã thấy gì?” - “Tâu Ðại vương, Hoàng tử trong khi đang đi đến
+khanh đi đến vườn ngự uyển, Hoàng tử đã thấy gì?” - “Tâu Đại vương, Hoàng tử trong khi đang đi đến
 vườn ngự uyển, thấy một số đông người, mặc sắc phục khác nhau và đang dựng một dàn hỏa táng. Thấy
 vậy Hoàng tử hỏi con: “Này khanh, vì sao đám đông người ấy, mặc sắc phục khác nhau và đang dựng
 một dàn hỏa táng?” - “Tâu Hoàng tử, vì có một người mới mệnh chung”. - “Này khanh, vậy ngươi hãy
@@ -810,20 +810,20 @@ _Một pháp đi ngược dòng, vi diệu, thâm sâu, khó thấy, vi tế._
 
 Này các Tỷ-kheo, với những lời như vậy, suy tư trên vấn đề tâm của Thế Tôn Vipassì, bậc A-la-hán,
 Chánh Ðẳng Giác, hướng về vô vi, thụ động, không muốn thuyết pháp. Khi bấy giờ, một trong các vị
-Ðại Phạm thiên, khi biết được tư tưởng của Thế Tôn Vipassì, bậc A-la-hán, Chánh Ðẳng Giác, nhờ tư
+Đại Phạm thiên, khi biết được tư tưởng của Thế Tôn Vipassì, bậc A-la-hán, Chánh Ðẳng Giác, nhờ tư
 tưởng của mình, liền suy nghĩ: “Than ôi, thế giới sẽ bị tiêu diệt, thế giới sẽ bị hoại vong, nếu tâm của
 Thế Tôn Vipassì, bậc A-la-hán, Chánh Ðẳng Giác, hướng về vô vi, thụ động, không muốn thuyết pháp!”
 
-3\. Này các Tỷ-kheo, vị Ðại Phạm thiên ấy, như một nhà lực sĩ duỗi thẳng cánh tay đã co lại, hay co lại
+3\. Này các Tỷ-kheo, vị Đại Phạm thiên ấy, như một nhà lực sĩ duỗi thẳng cánh tay đã co lại, hay co lại
 cánh tay duỗi thẳng, cũng vậy vị ấy biến mất từ thế giới Phạm thiên và hiện ra trước mặt Thế Tôn
-Vipassì, bậc A-la-hán, Chánh Ðẳng Giác. Này các Tỷ-kheo, rồi vị Ðại Phạm thiên đắp thượng y trên
+Vipassì, bậc A-la-hán, Chánh Ðẳng Giác. Này các Tỷ-kheo, rồi vị Đại Phạm thiên đắp thượng y trên
 một bên vai, quỳ đầu gối bên phải trên mặt đất, chắp tay hướng về Thế Tôn Vipassì, bậc A-la-hán,
 Chánh Ðẳng Giác và bạch rằng: “Bạch Thế Tôn, hãy thuyết pháp! Bạch Thiện Thệ, hãy thuyết pháp! Có
 những chúng sanh ít bị bụi trần che phủ sẽ bị nguy hại nếu không được nghe chánh pháp. (Nếu được
 nghe), những vị này có thể thâm hiểu chánh pháp”.
 
 4\. Này các Tỷ-kheo, được nghe nói vậy, Thế Tôn Vipassì, bậc A-la-hán, Chánh Ðẳng Giác nói với vị
-Ðại Phạm thiên: “Này Phạm thiên, Ta đã suy nghĩ như sau: “Pháp này do Ta chứng được, thật là sâu kín,
+Đại Phạm thiên: “Này Phạm thiên, Ta đã suy nghĩ như sau: “Pháp này do Ta chứng được, thật là sâu kín,
 khó thấy, khó chứng, tịch tịnh, cao thượng, siêu lý luận, vi diệu, chỉ có người trí mới hiểu thấu. Còn
 quần chúng này thì ưa ái dục, khoái ái dục, ham thích ái dục. Ðối với quần chúng ưa ái dục, khoái ái
 dục, ham thích ái dục, thật khó mà thấy được định lý y tánh duyên khởi pháp; thật khó mà thấy được
@@ -840,9 +840,9 @@ _Một pháp đi ngược dòng, vi diệu, thâm sâu, khó thấy, vi tế._
 Này Phạm thiên, với những lời như vậy, suy tư trên vấn đề, tâm của Ta hướng về vô vi thụ động, không
 muốn thuyết pháp.
 
-5\. Này các Tỷ-kheo, lần thứ hai vị Ðại Phạm thiên ấy... (như trên)...
+5\. Này các Tỷ-kheo, lần thứ hai vị Đại Phạm thiên ấy... (như trên)...
 
-6\. Này các Tỷ-kheo, lần thứ ba, vị Ðại Phạm thiên ấy bạch Thế Tôn Vipassì, bậc A-la-hán, Chánh Ðẳng
+6\. Này các Tỷ-kheo, lần thứ ba, vị Đại Phạm thiên ấy bạch Thế Tôn Vipassì, bậc A-la-hán, Chánh Ðẳng
 Giác: “Bạch Thế Tôn, hãy thuyết pháp! Bạch Thiên Thệ, hãy thuyết pháp! Có những chúng sanh ít bị
 bụi trần che phủ sẽ bị nguy hại nếu không được nghe chánh pháp, những vị này có thể thâm hiểu chánh
 pháp!”
@@ -862,7 +862,7 @@ Chánh Ðẳng Giác, nhìn quanh thế giới với Phật nhãn. Ngài thấy 
 nhiễm nhiều bụi đời, có hạng lợi căn độn căn, có hạng tánh thuận tánh nghịch, có hạng dễ dạy khó dạy,
 một số ít thấy sự nguy hiểm phải tính sanh thế giới khác và sự nguy hiểm của những hành động lỗi lầm.
 
-7\. Rồi vị Ðại Phạm thiên, với tâm mình biết được tâm tư của Thế Tôn Vipassì, bậc A-la-hán, Chánh
+7\. Rồi vị Đại Phạm thiên, với tâm mình biết được tâm tư của Thế Tôn Vipassì, bậc A-la-hán, Chánh
 Ðẳng Giác, liền nói với Ngài, bài kệ sau đây:
 
 _Như con người đứng trên đỉnh núi nhìn quanh dân chúng phía dưới._\
@@ -873,7 +873,7 @@ _Vị trưởng đoàn lữ khách, đấng thoát ly mọi nợ nần!_\
 _Thế Tôn hãy đi khắp thế giới hoằng dương chánh pháp._\
 _Có người nhờ được nghe, sẽ thâm hiểu diệu nghĩa!_
 
-Này các Tỷ-kheo, rồi Thế Tôn Vipassì, bậc A-la-hán, Chánh Ðẳng Giác trả lời vị Ðại Phạm thiên với bài
+Này các Tỷ-kheo, rồi Thế Tôn Vipassì, bậc A-la-hán, Chánh Ðẳng Giác trả lời vị Đại Phạm thiên với bài
 kệ sau đây:
 
 _Cửa bất diệt đã được mở rộng,_
@@ -881,7 +881,7 @@ _Hỡi những ai được nghe, hãy từ bỏ tà kiến của mình._
 _Vì nghĩ đến mệt mỏi hoài công, này Phạm Thiên._
 _Ta không muốn giảng Chánh pháp vi diệu cho loài người!_
 
-Này các Tỷ-kheo, rồi vị Ðại Phạm thiên với ý nghĩ: “Ta đã là người mở đường cho Thế Tôn Vipassì,
+Này các Tỷ-kheo, rồi vị Đại Phạm thiên với ý nghĩ: “Ta đã là người mở đường cho Thế Tôn Vipassì,
 bậc A-la-hán, Chánh Ðẳng Giác thuyết pháp”, rồi đảnh lễ Thế Tôn, thân bên hữu hướng về Ngài và biến
 mất tại chỗ.
 
@@ -1017,10 +1017,10 @@ thuyết giảng chánh pháp, sơ thiện, trung thiện, hậu thiện, nghĩa
 chánh pháp sẽ bị nguy hại. (Nếu được nghe), sẽ thâm hiểu chánh pháp. Cứ sáu năm, hãy đến tại kinh đô
 Bandhumati để tụng đọc giới bổn”.
 
-23\. Này các Tỷ-kheo, một vị Ðại Phạm thiên khác, với tâm tư của mình biết được tâm tư của Thế Tôn
+23\. Này các Tỷ-kheo, một vị Đại Phạm thiên khác, với tâm tư của mình biết được tâm tư của Thế Tôn
 Vipassi, bậc A-la-hán, Chánh Ðẳng Giác. Như một vị lực sĩ duỗi cánh tay co lại hay co lại cánh tay đã
 duỗi ra, vị này biến mất ở cõi Phạm thiên và hiện ra trước mặt Thế Tôn Vipassi, bậc A-la-hán, Chánh
-Ðẳng Giác. Này các Tỷ kheo, lúc bấy giờ vị Ðại Phạm thiên, đắp thượng y trên một bên vai, chắp tay
+Ðẳng Giác. Này các Tỷ kheo, lúc bấy giờ vị Đại Phạm thiên, đắp thượng y trên một bên vai, chắp tay
 hướng đến Thế Tôn Vipassì, bậc A-la-hán, Chánh Ðẳng Giác và bạch Ngài: “Như vậy là phải, bạch Thế
 Tôn! Như vậy là phải, bạch Thiện Thệ! Bạch Thế Tôn, Thế Tôn hãy khuyến dạy đại chúng Tỷ-kheo
 khoảng sáu trăm tám mươi vạn vị ở kinh đô Bandhumati: “Này các Tỷ-kheo hãy đi cùng khắp, vì hạnh
@@ -1030,7 +1030,7 @@ chánh pháp, sơ thiện, trung thiện, hậu thiện, nghĩa văn đầy đ�
 hoàn toàn thanh tịnh. Có những chúng sanh ít nhiễm bụi đời, nếu không được nghe chánh pháp sẽ bị
 nguy hại. (Nếu được nghe), sẽ thâm hiểu chánh pháp”. Bạch Thế Tôn, chúng con sẽ làm như các vị Tỷ-kheo. Sau sáu năm, các vị này đến kinh đô Bandhumati để tụng đọc giới bổn”.
 
-Này các Tỷ-kheo, Ðại Phạm thiên thuyết như vậy. Sau khi nói xong, vị này đảnh lễ Thế Tôn Vipassi,
+Này các Tỷ-kheo, Đại Phạm thiên thuyết như vậy. Sau khi nói xong, vị này đảnh lễ Thế Tôn Vipassi,
 bậc A-la-hán, Chánh Ðẳng Giác, lưng bên hữu hướng về Ngài và biến mất tại chỗ.
 
 <!--pg-->
@@ -1047,9 +1047,9 @@ Có những chúng sanh ít nhiễm bụi đời, nếu không được nghe ch�
 nghe), sẽ thâm hiểu chánh pháp. Cứ sau sáu năm, hãy đến tại kinh đô Bandhumati để tụng đọc giới
 bổn”.
 
-25\. Này các Tỷ-kheo, một Ðại Phạm thiên khác với tâm tư của mình, biết được tâm tư của Ta. Như một
+25\. Này các Tỷ-kheo, một Đại Phạm thiên khác với tâm tư của mình, biết được tâm tư của Ta. Như một
 vị lực sĩ duỗi cánh tay đã co lại hay co lại cánh tay đã duỗi ra, vị này biến mất ở cõi Phạm thiên và hiện
-ra trước mắt Ta. Này các Tỷ-kheo, vị Ðại Phạm thiên, đắp thượng y trên một bên vai, chấp tay hướng
+ra trước mắt Ta. Này các Tỷ-kheo, vị Đại Phạm thiên, đắp thượng y trên một bên vai, chấp tay hướng
 đến Ta và bạch với ta: “Như vậy là phải, Bạch Thế Tôn! Như vậy là phải. Bạch Thiện Thệ! Bạch Thế
 Tôn! Thế Tôn hãy khuyến dạy đại chúng Tỷ-kheo khoảng sáu trăm tám mươi vạn vị ở kinh đô
 Bandhumatì: “Này các Tỷ-kheo, hãy đi cùng khắp, vì hạnh phúc cho đại chúng, vì an lạc cho đại chúng,
@@ -1058,7 +1058,7 @@ người cùng một chỗ. Này các Tỷ-kheo, hãy thuyết giảng chánh ph
 nghĩa lý đầy đủ, văn cú vẹn toàn. Hãy nêu rõ phạm hạnh hoàn toàn thanh tịnh. Có những chúng sanh ít
 nhiễm bụi đời, nếu không được nghe chánh pháp, sẽ bị nguy hại. (Nếu được nghe), sẽ thâm hiểu chánh
 pháp. Bạch Thế Tôn, chúng con sẽ làm như các Tỷ-kheo. Sau sáu năm các vị này sẽ đến kinh đô
-Bandhumatì để tụng đọc giới bổn”. Này các Tỷ-kheo, vị Ðại Phạm thiên thuyết như vậy. Sau khi nói
+Bandhumatì để tụng đọc giới bổn”. Này các Tỷ-kheo, vị Đại Phạm thiên thuyết như vậy. Sau khi nói
 xong, vị này đảnh lễ Ta, lưng bên hữu hướng về Ta và biến mất tại chỗ.
 
 26\. Này các Tỷ-kheo, Ta khuyến dạy các ngươi: “Này các Tỷ-kheo, hãy đi cùng khắp, vì hạnh phúc cho
@@ -1157,7 +1157,7 @@ Sudassà (Thiện Kiến thiên). Này các Tỷ-kheo, rồi Ta cùng với chư
 chư Thiên Sudassa đến chư Thiên Sudassi (Thiện Hiện thiên).
 
 Này các Tỷ-kheo, rồi Ta cùng với chư Thiên Avihà, chư Thiên Atappà, chư Thiên Sudassà và chư Thiên
-Sudassì đến chư Thiên Akanitthà (Sắc Cứu Kính thiên). Này các Tỷ-kheo, lại trong Ðại chúng chư
+Sudassì đến chư Thiên Akanitthà (Sắc Cứu Kính thiên). Này các Tỷ-kheo, lại trong Đại chúng chư
 Thiên ấy, một số vài ngàn chư Thiên đến chỗ Ta ở, đảnh lễ Ta và đứng một bên. Này các Tỷ-kheo, sau
 khi đứng một bên, chư Thiên ấy đã nói với Ta như sau: “Này Hiền giả, nay đã được chín mươi mốt kiếp,
 từ khi Thế Tôn Vipassì, bậc A-la-hán, Chánh Ðẳng Giác ra đời... (như đoạn kinh số 29)“.

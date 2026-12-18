@@ -8,7 +8,7 @@ tags:
  - Xứ (āyatana)
 ---
 
-# 15. KINH ÐẠI DUYÊN
+# 15. KINH ĐẠI DUYÊN
 **_(Mahànidàna Sutta)_**
 
 1\. **Như vậy tôi nghe.** Một thời, Thế Tôn trụ tại bộ lạc Kuru (Câu-lâu), ở ấp Kuru tên là

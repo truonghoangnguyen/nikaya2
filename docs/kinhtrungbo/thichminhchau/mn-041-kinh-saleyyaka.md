@@ -4,11 +4,11 @@
 
 Như vầy tôi nghe.
 
-Một thời Thế Tôn đang du hành trong nước Kosala (Kiều tất la) cùng với Ðại chúng Tỷ-kheo đi đến một
+Một thời Thế Tôn đang du hành trong nước Kosala (Kiều tất la) cùng với Đại chúng Tỷ-kheo đi đến một
 làng Bà-la-môn của dân chúng Kosala tên là Sala.
 
 Các gia chủ Bà-la-môn ở Sala nghe rằng: "Người ta nói Sa-môn Gotama, là Thích Tử, xuất gia từ gia tộc
-Sakya, đang du hành trong nước Kosala với Ðại chúng Tỷ-kheo, và đã đến Sa-la. Tiếng đồn tốt đẹp sau
+Sakya, đang du hành trong nước Kosala với Đại chúng Tỷ-kheo, và đã đến Sa-la. Tiếng đồn tốt đẹp sau
 đây được truyền đi về Tôn giả Gotama: "Ðây là Thế Tôn, bậc A-la-hán, Chánh Biến Tri, Minh Hạnh
 Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn.
 Với thắng trí, Ngài tự thân chứng ngộ thế giới này cùng với Thiên giới, Ma giới, Phạm thiên giới, cùng

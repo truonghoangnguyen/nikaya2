@@ -1,7 +1,7 @@
 ---
-title: Ngạ Quỷ Sự - Phẩm IV – Ðại Phẩm
+title: Ngạ Quỷ Sự - Phẩm IV – Đại Phẩm
 ---
-# Phẩm IV – Ðại Phẩm
+# Phẩm IV – Đại Phẩm
 
 ### **1. (36) Chuyện Vua Ambasakkhara (Ambasakkhara)**
 
@@ -379,7 +379,7 @@ Vua vừa nhìn tận mắt hoàn toàn.
 57. Vua bước lên và nói với thần:\
 ‘Từ nay ta cúng các Sa-môn,\
 Ta không có vật gì không cúng,\
-Ðại quỷ, ngài là bậc cứu nhân’.
+Đại quỷ, ngài là bậc cứu nhân’.
 
 Quỷ thần:
 
@@ -448,12 +448,12 @@ Nó đã bị ràng buộc tấm thân,\
 Nó chẳng biết đâu là sống chết,\
 Ta xin đại hội thả tù nhân!’.
 
-Ðại hội:
+Đại hội:
 
 69. ‘Mau thả luôn hai kẻ ấy ngay,\
 Nào ai từ chối việc như vầy?\
 Xin làm những việc ngài thông hiểu,\
-Ðại hội tuân theo ý chỉ này’.
+Đại hội tuân theo ý chỉ này’.
 
 70. Nơi kia, vua vội vã ra đi,\
 Phóng thích người trên cọc tức thì,\
@@ -881,7 +881,7 @@ Nhờ thần lực của vị quỷ nhân, nhà vua về kinh thành kịp ngày
 
 Trong khi đức Thế Tôn đang trú tại Veluvana (Trúc Lâm), một người đang chở mía, cầm một khúc mía, vừa đi vừa ăn. Các vần kệ này kể lại câu chuyện trên.
 
-Một hôm, Tôn giả Mahà-Moggallàna (Ðại Mục-kiền-liên) đang đi khất thực vào Vương Xá, gặp một ngạ quỷ thưa trình như sau:
+Một hôm, Tôn giả Mahà-Moggallàna (Đại Mục-kiền-liên) đang đi khất thực vào Vương Xá, gặp một ngạ quỷ thưa trình như sau:
 
 1. Một rừng mía lớn hiện bên mình,\
 Bát ngát, mùa phong phú tốt lành,\
@@ -950,7 +950,7 @@ Theo thời gian, ngạ quỷ được tái sanh giữa hội chúng cõi trời
 
 Bậc Ðạo Sư kể chuyện này trong khi đang trú tại Jevatana (Kỳ Viên)
 
-Tương truyền Ðại Vương nước Kosala (Kiều-tát-la) trị vì tại Sàvatthi (Xá-vệ) có hai vương tử khả ái đang độ hoa niên. Trong nỗi đam mê dục vọng của tuổi trẻ không được kềm chế, hai vị đã phạm tội tà dâm nên sau khi từ trần hai vị tái sanh làm ngạ quỷ bị đè bẹp trong một ống cống.
+Tương truyền Đại Vương nước Kosala (Kiều-tát-la) trị vì tại Sàvatthi (Xá-vệ) có hai vương tử khả ái đang độ hoa niên. Trong nỗi đam mê dục vọng của tuổi trẻ không được kềm chế, hai vị đã phạm tội tà dâm nên sau khi từ trần hai vị tái sanh làm ngạ quỷ bị đè bẹp trong một ống cống.
 
 Suốt đêm, ngạ quỷ thường than khóc với những tiếng kêu la khủng khiếp. Dân chúng nghe vậy rất kinh hãi.
 
@@ -1381,7 +1381,7 @@ Khi dân chúng nghe chuyện này, họ vô cùng kinh hoảng và sáng hôm s
 
 Bấy giờ đức Thế Tôn đang trú tại Jetavana (Kỳ Viên) ở Sàvatthi (Xá-vệ).
 
-Thời ấy, một hôm Ðại vương Pasenadi (Ba-tư-nặc) của nước Kosala (Kiều-tát-la) phục sức lộng lẫy ngự trên mình voi với vẻ oai nghi đầy quyền lực. Nhà vua thấy trên thượng lầu của một nhà kia có một nữ nhân đang nhìn xuống, trông diễm lệ như một Thiên nữ.
+Thời ấy, một hôm Đại vương Pasenadi (Ba-tư-nặc) của nước Kosala (Kiều-tát-la) phục sức lộng lẫy ngự trên mình voi với vẻ oai nghi đầy quyền lực. Nhà vua thấy trên thượng lầu của một nhà kia có một nữ nhân đang nhìn xuống, trông diễm lệ như một Thiên nữ.
 
 Lòng nhà vua đâm ra mê mẩn vì trí nhà vua vốn buông lung khó kiềm chế được. Vì thế nhà vua ra hiệu cho một người ngồi kế sau mình. Và mọi việc được thực hiện giống như trong Chuyện Ngạ Quỷ Ambasakkhara, nhưng có điểm khác biệt này.
 
@@ -1393,17 +1393,17 @@ Tương truyền đây là bốn vần đầu của bốn câu kệ do bốn con
 
 Nhà vua vô cùng kinh hãi, và rạng ngày hôm sau liền kể cho vị tế sư nghe sự việc đã xảy ra. Vị ấy đang mong kiếm một số lợi nhuận, bèn thưa:
 
-– Tâu Ðại vương, than ôi, một đại họa xảy ra. Xin Ðại vương cử hành tế lễ đầy đủ bốn phần.
+– Tâu Đại vương, than ôi, một đại họa xảy ra. Xin Đại vương cử hành tế lễ đầy đủ bốn phần.
 
 Nhà vua truyền lệnh thi hành việc này.
 
 Khi hoàng hậu Mallikà (Mạt-lợi) nghe chuyện, liền thưa với nhà vua:
 
-– Tâu Ðại vương, tại sao vì nghe lời của một Bà-la-môn, Ðại vương lại muốn làm một việc gây tổn thương và sát hại nhiều sanh vật như vậy? Nay Ðại vương nên tham kiến đức Thế Tôn là bậc Minh Hạnh vô song và khi Ngài giải thích ra sao thì Ðại vương phải làm theo như vậy.
+– Tâu Đại vương, tại sao vì nghe lời của một Bà-la-môn, Đại vương lại muốn làm một việc gây tổn thương và sát hại nhiều sanh vật như vậy? Nay Đại vương nên tham kiến đức Thế Tôn là bậc Minh Hạnh vô song và khi Ngài giải thích ra sao thì Đại vương phải làm theo như vậy.
 
-Sau đó vị Ðại vương đến tham kiến bậc Ðạo Sư và trình Ngài sự việc trên. Ðức Thế Tôn bảo:
+Sau đó vị Đại vương đến tham kiến bậc Ðạo Sư và trình Ngài sự việc trên. Ðức Thế Tôn bảo:
 
-– Thưa Ðại vương, Ðại vương sẽ không gặp nguy hiểm nào vì việc ấy cả.
+– Thưa Đại vương, Đại vương sẽ không gặp nguy hiểm nào vì việc ấy cả.
 
 Rồi Ngài kể chuyện ngay từ đầu về tiếng thét của những người tái sanh vào địa ngục Lohakumbhi (Chảo sắt). Sau đó Ngài đọc cho nhà vua nghe đầy đủ các vần kệ mà chúng đã bắt đầu thốt ra:
 

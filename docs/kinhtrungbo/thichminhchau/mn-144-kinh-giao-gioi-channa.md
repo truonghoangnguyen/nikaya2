@@ -7,7 +7,7 @@ Như vầy tôi nghe.
 Một thời Thế Tôn ở Rajagaha (Vương Xá), Veluvana (Trúc-lâm), tại chỗ nuôi dưỡng sóc
 (Kalandakanivapa).
 
-Lúc bấy giờ Tôn giả Sariputta (Xá lợi phất), Tôn giả Mahacunda (Ðại Chu-na) và Tôn giả Channa
+Lúc bấy giờ Tôn giả Sariputta (Xá lợi phất), Tôn giả Mahacunda (Đại Chu-na) và Tôn giả Channa
 (Xiển-đà) cùng trú ở Gijjhakuta (Linh Thứu). Lúc bấy giờ, Tôn giả Channa bị bệnh, đau khổ, bị trọng
 bệnh. Rồi Tôn giả Sariputta, vào buổi chiều từ Thiền tịnh độc cư đứng dậy, đi đến Tôn giả Mahacunda,
 sau khi đến, nói với Tôn giả Mahacunda:

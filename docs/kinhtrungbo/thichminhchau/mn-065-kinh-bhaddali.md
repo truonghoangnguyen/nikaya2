@@ -141,7 +141,7 @@ trạng thái hỷ lạc do định sanh, không tầm không tứ, nội tĩnh 
 Bhaddali, là vì vị ấy thực hành trọn vẹn học giới trong giáo pháp bậc Ðạo Sư. Và lại nữa này Bhaddali,
 Tỷ-kheo ly hỷ trú xả, chánh niệm tỉnh giác, thân cảm sự lạc thọ mà các bậc Thánh gọi là xả niệm lạc trú,
 chứng và trú Thiền thứ ba. Vì sao vậy? Sở dĩ như vậy, này Bhaddali, là vì vị ấy thực hành trọn vẹn học
-giới trong giáo pháp bậc Ðại Sư. Và lại nữa, này Bhaddali, Tỷ-kheo xả lạc, xả khổ, diệt hỷ ưu đã cảm
+giới trong giáo pháp bậc Đại Sư. Và lại nữa, này Bhaddali, Tỷ-kheo xả lạc, xả khổ, diệt hỷ ưu đã cảm
 thọ trước, chứng và trú Thiền thứ tư, không khổ, không lạc, xả niệm, thanh tịnh. Vì sao vậy? Sở dĩ như
 vậy, này Bhaddali, là vì vị ấy thực hành trọn vẹn học giới trong giáo pháp bậc Ðạo Sư.
 

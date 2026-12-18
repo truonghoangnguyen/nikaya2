@@ -41,14 +41,14 @@ và bảo:
 − Này khanh, khi nào khanh thấy Thiên luân báu có lặn xuống một ít, có rời khỏi vị trí cũ, thì báo cho Ta
 biết.
 
-− Tâu Ðại vương, xin vâng!
+− Tâu Đại vương, xin vâng!
 
 Này các Tỷ kheo người ấy vâng theo lời dạy vua Dalhanemi.
 
 Này các Tỷ kheo, sau nhiều năm, nhiều trăm năm, nhiều ngàn năm, người ấy thấy Thiên luân báu lặn
 xuống một ít, có rời khỏi vị trí cũ. Thấy vậy, người ấy liền đến vua Dalhanemi, khi đến xong, liền báo
 cho vua biết:
-− Ðại vương có biết chăng, xe báu cõi trời của Ngài đã lặn xuống một ít, đã rời khỏi vị trí cũ?
+− Đại vương có biết chăng, xe báu cõi trời của Ngài đã lặn xuống một ít, đã rời khỏi vị trí cũ?
 
 Này các Tỷ kheo, vua Dalhanemi liền cho mời thái tử và nói rằng:
 
@@ -65,12 +65,12 @@ sĩ xuất gia bảy ngày, xe báu cõi Trời liền biến mất.
 4\. Này các Tỷ kheo, một người khác đi đến vua Quán đảnh Sát đế lỵ, khi đến xong liền tâu vua Quán
 đảnh Sát đế lỵ:
 
-− Tâu Ðại vương, Ngài đã biết xe báu cõi Trời đa biến mất chưa?
+− Tâu Đại vương, Ngài đã biết xe báu cõi Trời đa biến mất chưa?
 
 Này các Tỷ kheo, khi vua Quán đảnh Sát đế lỵ nghe tin xe báu cõi Trời đã biến mất, liền không được
 vui, cảm thấy sầu muộn. Rồi vua ấy đến chỗ vua ẩn sĩ ở, khi đến xong, thưa với vua ẩn sĩ:
 
-− Ðại vương có biết chăng, xe báu cõi Trời đã biến mất?
+− Đại vương có biết chăng, xe báu cõi Trời đã biến mất?
 
 Này các Tỷ kheo, khi nghe nói vậy, vua ẩn sĩ nói với vua Quán đảnh Sát đế lỵ:
 
@@ -80,7 +80,7 @@ này sẽ xảy ra, khi con hành trì Thánh vương Chánh pháp vào ngày r�
 lên lầu cao, thì xe báu cõi Trời sẽ hiện ra đầy đủ ngàn tăm, vành xe, trục xe và đầy đủ các bộ phận.
 
 <!--pg-->
-5\. - Tâu Ðại vương, thế nào là Thánh vương Chánh pháp?
+5\. - Tâu Đại vương, thế nào là Thánh vương Chánh pháp?
 
 − Này thái tử thân yêu, con y cứ vào Pháp, kính trọng Pháp, cung kính Pháp, đảnh lễ Pháp, cúng dường
 Pháp, tôn trọng Pháp, tự con trở thành Pháp tràng, Pháp kỳ, xem Pháp là thầy, tự trở thành người bảo vệ
@@ -95,7 +95,7 @@ cho tôi lâu ngày?” Con hãy nghe họ và ngăn chận họ khỏi sự b�
 thiện. Này con thân yêu, như vậy là Thánh vương Chánh pháp.
 
 <!--pg-->
-− Thưa vâng, tâu Ðại vương!
+− Thưa vâng, tâu Đại vương!
 
 Này các Tỷ kheo, vua Quán đảnh Sát đế lỵ trả lời vua ẩn sĩ và thực hành Thánh vương Chánh pháp. Khi
 thực hành Thánh vương Chánh pháp vào ngày rằm bố-tát, vua gội đầu trai giới, đi lên lầu cao, thì xe báu
@@ -111,7 +111,7 @@ này các Tỷ kheo, chỗ nào xe báu ấy dừng lại, chỗ ấy Chuyển l
 loại chủng binh. Này các Tỷ kheo, các vị vua chư hầu ở hướng đông đều đến yết kiến Chuyển luân
 Thánh vương và nói:
 
-− Hãy đến đây, Ðại vương! Thiện lai. Ðại vương! Tất cả đều thuộc của Ðại vương! Ðại vương hãy
+− Hãy đến đây, Đại vương! Thiện lai. Đại vương! Tất cả đều thuộc của Đại vương! Đại vương hãy
 thuyết giảng!
 
 Chuyển luân Thánh vương bèn nói:
@@ -129,7 +129,7 @@ Và này các Tỷ kheo, chỗ nào xe báu ấy dừng lại, chỗ ấy Chuy�
 loại binh chủng. Này các Tỷ kheo, các vị vua chư hầu ở hướng Bắc đều đến yết kiến Chuyển luân Thánh
 vương và nói:
 
-− Hãy đến đây, Ðại vương! Thiện lai, Ðại vương! Tất cả đều thuộc của Ðại vương! Ðại vương hãy
+− Hãy đến đây, Đại vương! Thiện lai, Đại vương! Tất cả đều thuộc của Đại vương! Đại vương hãy
 thuyết giảng!
 
 Chuyển luân Thánh vương bèn nói:
@@ -153,7 +153,7 @@ một người và bảo:
 − Này Khanh, khi nào Khanh thấy xe báu cõi Trời có lặn xuống một ít, có rời khỏi vị trí cũ, thì báo cho
 ta biết.
 
-− Tâu Ðại vương, xin vâng!
+− Tâu Đại vương, xin vâng!
 
 Này các Tỷ kheo, người ấy vâng theo lời dạy Chuyển luân Thánh vương.
 
@@ -161,7 +161,7 @@ Này các Tỷ kheo, sau nhiều năm, nhiều trăm năm, nhiều ngàn năm, n
 xuống một ít, có rời khỏi vị trí cũ. Thấy vậy, người ấy liền đến Chuyển luân Thánh vương, khi đến xong
 liền báo cho vua biết:
 
-− Ðại vương có biết chăng, xe báu cõi Trời của Ngài đã lặn xuống một ít, đã rời khỏi vị trí cũ?
+− Đại vương có biết chăng, xe báu cõi Trời của Ngài đã lặn xuống một ít, đã rời khỏi vị trí cũ?
 
 Này các Tỷ kheo, Chuyển luân Thánh vương liền cho mời thái tử và nói rằng:
 
@@ -178,7 +178,7 @@ Này các Tỷ kheo, sau khi Chuyển luân Thánh vương xuất gia bảy ngà
 
 9\. Này các Tỷ kheo, một người khác đi đến vua Quán đảnh Sát đế lỵ, khi đến nơi liền tâu với vua:
 
-− Ðại vương có biết chăng, xe báu cõi Trời đã biến mất?
+− Đại vương có biết chăng, xe báu cõi Trời đã biến mất?
 
 Này các Tỷ kheo, khi vua Quán đảnh Sát đế lỵ nghe tin xe báu cõi Trời đã biến mất, liền không được vui
 vẻ và cảm thấy sầu muộn. Vua ấy không đến chỗ vua ẩn sĩ và hỏi về Thánh vương Chánh pháp. Vị ấy tự
@@ -188,11 +188,11 @@ thịnh như trong thời xưa, khi các vua chúa cai trị theo Thánh vương
 Này các Tỷ kheo, rồi các vị đại thần, cận thần, tài chánh quan, các cận vệ, các thủ môn quan, các vị sống
 bằng bùa chú tụ họp lại, cùng đến vua Quán đảnh Sát đế lỵ và nói:
 
-− Tâu Ðại vương, vì Ðại vương cai trị quốc gia theo ý Ðại vương, nên quốc gia không được hưng thịnh,
+− Tâu Đại vương, vì Đại vương cai trị quốc gia theo ý Đại vương, nên quốc gia không được hưng thịnh,
 như trong thời xưa, các vua chúa cai trị theo Thánh vương Chánh pháp. Nay có các vị đại thần, cận thần,
 tài chánh quan, các cận vệ, các thủ môn quan, các vị sống bằng bùa chú, chúng tôi và một số các vị khác
-thọ trì Thánh vương Chánh pháp. Tâu Ðại vương, nếu Ðại vương hỏi chúng tôi về Thánh vương Chánh
-pháp, được hỏi, chúng tôi sẽ trả lời cho Ðại vương rõ về pháp này.
+thọ trì Thánh vương Chánh pháp. Tâu Đại vương, nếu Đại vương hỏi chúng tôi về Thánh vương Chánh
+pháp, được hỏi, chúng tôi sẽ trả lời cho Đại vương rõ về pháp này.
 
 <!--pg-->
 10\. Này các Tỷ kheo, rồi vua Quán đảnh Sát đế lỵ cho mời họp các vị đại thần, cận thần, tài chánh quan,
@@ -201,18 +201,18 @@ vị này được hỏi, đã trả lời về Thánh vương Chánh pháp. Khi
 trì, ngăn chận, che chở, nhưng không cho người nghèo tiền của. Và vì vậy, nghèo đói được lan rộng. Vì
 nghèo đói được lan rộng, một người đã lấy vật không cho của những người khác, và hành động ấy được
 gọi là ăn trộm. Người ta bắt anh ta và dẫn đến trước vua Quán đảnh Sát đế lỵ và tâu vua:
-− Tâu Ðại vương, người này lấy vật không cho của những người khác, hành động này được gọi là ăn
+− Tâu Đại vương, người này lấy vật không cho của những người khác, hành động này được gọi là ăn
 trộm.
 
 Này các Tỷ kheo, khi nghe vậy vua Quán đảnh Sát đế lỵ nói với người ấy:
 
 − Này Ngươi, có phải Ngươi lấy vật không cho của những người khác, tức là ăn trộm?
 
-− Tâu Ðại vương, sự thật có vậy.
+− Tâu Đại vương, sự thật có vậy.
 
 − Sao lại làm vậy?
 
-− Tâu Ðại vương, con không có gì sống!
+− Tâu Đại vương, con không có gì sống!
 
 Này các Tỷ kheo, vua Quán đảnh Sát đế lỵ liền cho người ấy tiền của và nói:
 
@@ -222,22 +222,22 @@ hưởng lạc thọ hiện tại và sanh Thiên giới trong tương lai...
 
 Này các Tỷ kheo, người ấy vâng theo lời vua Quán đảnh Sát đế lỵ và tâu:
 
-− Thưa vâng, Ðại vương!
+− Thưa vâng, Đại vương!
 
 11\. Này các Tỷ kheo, rồi một người khác lấy của không cho của những người khác, tức là ăn trộm.
 Người ta bắt anh ta và dẫn đến trước mặt vua Quán đảnh Sát đế lỵ và tâu vua:
 
-− Tâu Ðại vương, người này lấy vật không cho của những người khác, tức là ăn trộm.
+− Tâu Đại vương, người này lấy vật không cho của những người khác, tức là ăn trộm.
 
 Này các Tỷ kheo, khi nghe vậy, vua Quán đảnh Sát đế lỵ nói với người ấy:
 
 − Này Ngươi, có phải Ngươi lấy của không cho của những người khác không, tức là ăn trộm?
 
-− Tâu Ðại vương, sự thật có vậy.
+− Tâu Đại vương, sự thật có vậy.
 
 − Sao lại làm vậy?
 
-− Tâu Ðại vương, con không có gì để sống!
+− Tâu Đại vương, con không có gì để sống!
 
 Này các Tỷ kheo, vua Quán đảnh Sát đế lỵ liền cho người ấy tiền của và nói:
 
@@ -247,7 +247,7 @@ kết quả là lạc thọ hiện tại và sanh thiên giới trong tương la
 
 Này các Tỷ kheo, người ấy vâng theo lời vua Quán đảnh Sát đế lỵ và tâu:
 
-− Thưa vâng, Ðại vương!
+− Thưa vâng, Đại vương!
 
 12\. Này các Tỷ kheo, nhiều người nghe: “Những ai lấy vật không cho của những người khác, tức là ăn
 trộm, vua cho những người ấy tiền của.” Nghe vậy, họ nghĩ: “Chúng ta hãy lấy vật không cho của những
@@ -256,17 +256,17 @@ người khác, tức là ăn trộm.”
 Này các Tỷ kheo, lại một người khác lấy vật không cho của những người khác, tức là ăn trộm. Người ta
 bắt anh ta và dẫn đến trước vua Quán đảnh Sát đế lỵ và tâu vua:
 
-− Tâu Ðại vương, người này lấy vật không cho của những người khác, tức là ăn trộm.
+− Tâu Đại vương, người này lấy vật không cho của những người khác, tức là ăn trộm.
 
 Này các Tỷ kheo, khi nghe nói vậy vua Quán đảnh Sát đến lỵ nói với người ấy:
 
 − Này Ngươi, có phải Ngươi lấy vật không cho của những người khác, tức là ăn trộm?
 
-− Tâu Ðại vương, sự thật có vậy?
+− Tâu Đại vương, sự thật có vậy?
 
 − Sao lại làm vậy?
 
-− Tâu Ðại vương, con không có gì để sống!
+− Tâu Đại vương, con không có gì để sống!
 
 Này các Tỷ kheo, vua Quán đảnh Sát đế lỵ suy nghĩ: “Nếu ai lấy vật không cho của những người khác
 tức là ăn trộm và ta cho họ tiền của, thì lấy vật không cho như vậy tăng trưởng. Nay ta phải ngăn chận
@@ -278,7 +278,7 @@ Này các Tỷ kheo, vua Quán đảnh Sát đế lỵ ra lệnh cho các ngư�
 tiếng trống khe khắt, từ đường này đến đường khác, từ ngã tư này đến ngã tư khác, dắt nó ra khỏi cửa
 phía Nam, ngăn chận triệt để người ấy, hình phạt thích đáng và chặt đầu nó.
 
-− Tâu Ðại vương, thưa vâng!
+− Tâu Đại vương, thưa vâng!
 
 Này các Tỷ kheo, các người ấy vâng theo lệnh của vua Quán đảnh Sát đế lỵ, lấy dây thật chắc cột tay ra
 đàng sau với gút thật chặt, cạo đầu anh ta, dắt anh ta đi với tiếng trống khe khắt, từ đường này đến
@@ -305,13 +305,13 @@ giảm thiểu, nên loài Người tuổi thọ đến tám vạn năm và con 
 Này các Tỷ kheo, khi loài Người thọ bốn vạn năm, một người khác lấy vật không cho tức là ăn trộm.
 Người ta bắt người này lại, dẫn đến trước vua Quán đảnh Sát đế lỵ và thưa:
 
-− Tâu Ðại vương, người này lất vật không cho của những người khác, tức là ăn trộm.
+− Tâu Đại vương, người này lất vật không cho của những người khác, tức là ăn trộm.
 
 Này các Tỷ kheo, khi nghe nói vậy, vua Quán đảnh Sát đế lỵ nói với người ấy:
 
 − Này Ngươi, có thật Ngươi lấy vật không cho của những người khác, tức là ăn trộm không?
 
-− Tâu Ðại vương, không!
+− Tâu Đại vương, không!
 
 Người ấy cố ý nói không thật.
 
@@ -324,7 +324,7 @@ Người tuổi thọ đến bốn vạn năm và con của họ thọ hai vạn
 Này các Tỷ kheo, khi loài Người tuôi thọ đến hai vạn năm, một người khác lấy vật không cho của những
 người khác, tức là ăn trộm. Một người khác báo với vua Quán đảnh Sát đế lỵ về người ấy:
 
-− Tâu Ðại vương, người này đã lấy vật không cho của những người khác, tức là ăn trộm.
+− Tâu Đại vương, người này đã lấy vật không cho của những người khác, tức là ăn trộm.
 
 Như vậy người ấy đã bị nói xấu.
 

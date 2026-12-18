@@ -32,7 +32,7 @@ const pali_tmc_vi = [
           "link": "/kinhtieubo/c-pali-tmc-vi/snp/chuong-1-pham-ran-uragavagga"
         },
         "nextlink": {
-          "text": "Chương Ba – Ðại Phẩm",
+          "text": "Chương Ba – Đại Phẩm",
           "link": "/kinhtieubo/c-pali-tmc-vi/snp/chuong-3-dai-pham"
         }
       }
@@ -42,7 +42,7 @@ const pali_tmc_vi = [
     "params": {
       "slug": "chuong-3-dai-pham",
       "data": {
-        "title": "Kinh Tập - Chương Ba – Ðại Phẩm",
+        "title": "Kinh Tập - Chương Ba – Đại Phẩm",
         "left": "/kinhtieubo/pali-vi/snp/vagga3-mahavagga.md",
         "right": "/kinhtieubo/thichminhchau/kn-020-tap-5-chuong-3-dai-pham.md",
         "leftTitle": "Pali (vi)",
@@ -70,7 +70,7 @@ const pali_tmc_vi = [
         "rightTitle": "HT Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "Chương Ba – Ðại Phẩm",
+          "text": "Chương Ba – Đại Phẩm",
           "link": "/kinhtieubo/c-pali-tmc-vi/snp/chuong-3-dai-pham"
         },
         "nextlink": {

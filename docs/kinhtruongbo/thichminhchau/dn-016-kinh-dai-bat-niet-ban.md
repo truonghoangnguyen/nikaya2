@@ -1,4 +1,4 @@
-# 16. KINH ÐẠI BÁT NIẾT BÀN
+# 16. KINH ĐẠI BÁT NIẾT BÀN
 **_(Mahàparinibbàna Sutta)_**
 
 ## **Tụng Phẩm I**
@@ -21,7 +21,7 @@ làm cỏ dân Vajjì; ta sẽ tiêu diệt dân Vajjì; ta sẽ làm cho dân V
 thế nào, hãy ghi nhớ kỹ và nói lại ta biết. Các bậc Thế Tôn không bao giờ nói lời hư vọng.
 
 <!--pg-->
-− Ðại vương, xin vâng!
+− Đại vương, xin vâng!
 
 3\. Bà-la-môn Vassakara, đại thần nước Magadha vâng theo lời dạy của Ajàtasattu Vedehiputta, vua
 nước Magadha cho thắng những cỗ xe thù thắng, tự mình cỡi lên một chiếc, cùng với các cỗ xe ấy đi ra
@@ -913,14 +913,14 @@ _Nội tâm chuyên nhất trú thiền định._\
 _Như tháo áo giáp đang mang mặc._
 
 <!--pg-->
-11\. Lúc bấy giờ, tôn giả Ananda suy nghĩ: “Thật là kỳ diệu! Thật là hy hữu! Ðại địa chấn động, đại địa
+11\. Lúc bấy giờ, tôn giả Ananda suy nghĩ: “Thật là kỳ diệu! Thật là hy hữu! Đại địa chấn động, đại địa
 rung động như vậy, ghê rợn, tóc lông dựng ngược và sấm trời vang dậy. Do nhân gì, do duyên gì, đại địa
 chấn động như vậy?”.
 
 12\. Rồi tôn giả Ananda đến tại chỗ Thế Tôn, đảnh lễ Ngài và ngồi xuống một bên. Khi ngồi xuống một
 bên, tôn giả Ananda bạch Thế Tôn:
 
-− Bạch Thế Tôn, thật là kỳ diệu! Bạch Thế Tôn thật là hy hữu! Ðại địa chấn động, đại địa rung động như
+− Bạch Thế Tôn, thật là kỳ diệu! Bạch Thế Tôn thật là hy hữu! Đại địa chấn động, đại địa rung động như
 vậy, ghê rợn, tóc lông dựng ngược và sấm trời vang dậy. Bạch Thế Tôn, do nhân gì, do duyên gì, đại địa
 chấn động như vậy?
 
@@ -1221,13 +1221,13 @@ Ananda, những gì Như Lai đã từ bỏ, dứt khoát, xả ly, phóng xả,
 Lai sẽ diệt độ”. Nói rằng Như Lai vì muốn sống mà phản lại lời tuyên bố trên thời thật không có sự trạng
 ấy.
 
-Này Ananda, chúng ta hãy đi đến giảng đường Kùtagàra tại rừng Ðại Lâm.
+Này Ananda, chúng ta hãy đi đến giảng đường Kùtagàra tại rừng Đại Lâm.
 
 − Xin vâng, bạch Thế Tôn!
 
 Tôn giả Ananda vâng lời Thế Tôn.
 
-49\. Rồi Thế Tôn cùng tôn giả Ananda đi đến giảng đường Kùtagàra vườn Ðại Lâm, khi đi đến, Thế Tôn
+49\. Rồi Thế Tôn cùng tôn giả Ananda đi đến giảng đường Kùtagàra vườn Đại Lâm, khi đi đến, Thế Tôn
 nói với tôn giả Ananda:
 
 − Này Ananda, hãy đi mời tất cả Tỷ-kheo sống ở gần Vesàli tụ họp tại giảng đường này.
@@ -1322,7 +1322,7 @@ Tôn giả Ananda vâng đáp Thế Tôn. Rồi Thế Tôn cùng với đại ch
 
 7\. Tại đây, Thế Tôn ở Bhoganagara tại đền Ananda, Ngài nói với các Tỷ-kheo:
 
-− Này các Tỷ-kheo, Ta sẽ giảng bốn Ðại giáo pháp, hãy nghe và suy nghiệm kỹ, Ta sẽ giảng.
+− Này các Tỷ-kheo, Ta sẽ giảng bốn Đại giáo pháp, hãy nghe và suy nghiệm kỹ, Ta sẽ giảng.
 
 − Xin vâng, bạch Thế Tôn!
 
@@ -1337,7 +1337,7 @@ không tương ứng với Luật thời các Ngươi có thể kết luận: �
 Thế Tôn, và Tỷ-kheo ấy đã thọ giáo sai lầm. Và này các Tỷ kheo, các Ngươi hãy từ bỏ chúng. Khi đem
 so sánh với Kinh, đem đối chiếu với Luật và nếu chúng phù hợp với Kinh, tương ứng với Luật, thời các
 Ngươi có thể kết luận: “Chắc chắn những lời này phải là lời dạy của Thế Tôn và Tỷ-kheo ấy đã thọ giáo
-chơn chánh”. Này các Tỷ-kheo, như vậy là Ðại giáo pháp thứ nhất, các Ngươi hãy thọ trì.
+chơn chánh”. Này các Tỷ-kheo, như vậy là Đại giáo pháp thứ nhất, các Ngươi hãy thọ trì.
 
 9\. Này các Tỷ-kheo, nếu có Tỷ-kheo nói: “Tại trú xứ kia, có Tăng chúng ở với các vị Thượng tọa, với
 các Thủ chúng. Tôi tự thân nghe từ miệng Tăng chúng, tự thân lãnh thọ, như vậy là Pháp, như vậy là
@@ -1348,7 +1348,7 @@ Kinh, không tương ứng với Luật thời các Ngươi có thể kết lu�
 là lời Thế Tôn, và Tỷ-kheo ấy đã thọ giáo sai lầm”. Và này các Tỷ-kheo, các Ngươi hãy từ bỏ chúng.
 Khi đem so sánh với Kinh, đem đối chiếu với Luật và nếu chúng phù hợp với Kinh, tương ứng với luật,
 thời các ngươi có thể kết luận: “Chắc chắn những lời này phải là lời dạy của Thế Tôn, và Tỷ-kheo ấy đã
-thọ giáo chơn chánh”. Này các Tỷ-kheo, như vậy là Ðại giáo pháp thứ hai, các Ngươi hãy thọ trì.
+thọ giáo chơn chánh”. Này các Tỷ-kheo, như vậy là Đại giáo pháp thứ hai, các Ngươi hãy thọ trì.
 
 10\. Này các Tỷ-kheo, có thể có vị Tỷ-kheo nói: “Tại trú xứ kia có nhiều Tỷ-kheo Thượng tọa ở, những
 vị này là bậc đa văn, gìn giữ truyền thống, trì pháp, trì luật, trì pháp yếu. Tôi tự thân nghe từ miệng
@@ -1359,7 +1359,7 @@ sánh với Kinh, đem đối chiếu với Luật. Khi đem so sánh với Kinh
 hợp với Kinh, không tương ứng với Luật, và nếu chúng phù hợp với Kinh, tương ứng với Luật, thời các
 Ngươi có thể kết luận: “Chắc chắn những lời này không phải là lời Thế Tôn và Tỷ-kheo ấy đã thọ giáo
 sai lầm”. Và, này các Tỷ-kheo, các Ngươi hãy từ bỏ chúng. Khi đem so sánh với Kinh, đem đối chiếu
-với Luật, thời các Ngươi có thể kết luận: “Chắc chắn những lời ấy phải là lời dạy của Thế Tôn và Tỷ-kheo ấy đã thọ giáo chơn chánh”. Này các Tỷ-kheo, như vậy là Ðại giáo pháp thứ ba, các Ngươi hãy thọ
+với Luật, thời các Ngươi có thể kết luận: “Chắc chắn những lời ấy phải là lời dạy của Thế Tôn và Tỷ-kheo ấy đã thọ giáo chơn chánh”. Này các Tỷ-kheo, như vậy là Đại giáo pháp thứ ba, các Ngươi hãy thọ
 trì.
 11\. Này các Tỷ-kheo, có thể có Tỷ-kheo nói: “Tại trú xứ kia, có một vị Thượng tọa, vị này là bậc đa
 văn, gìn giữ truyền thống, trì pháp, trì luật, trì pháp yếu. Tôi tự thân nghe từ Thượng tọa, tự thân lãnh
@@ -1371,9 +1371,9 @@ với Luật, thời các ngươi có thể kết luận: “Chắc chắn nhữ
 Tỷ-kheo ấy đã thọ giáo sai lầm”. Và này các Tỷ-kheo, các Ngươi hãy từ bỏ chúng. Khi đem so sánh với
 Kinh, đem đối chiếu với Luật, và nếu chúng phù hợp với Kinh, tương ứng với Luật, thời các ngươi có
 thể kết luận: “Chắc chắn những lời ấy phải là lời dạy của Thế Tôn và Tỷ-kheo ấy đã thọ giáo chơn
-chánh”. Này các Tỷ-kheo, như vậy là Ðại giáo pháp thứ tư, các Ngươi hãy thọ trì.
+chánh”. Này các Tỷ-kheo, như vậy là Đại giáo pháp thứ tư, các Ngươi hãy thọ trì.
 
-Này các Tỷ-kheo, bốn Ðại giáo pháp này, các Ngươi hãy thọ trì.
+Này các Tỷ-kheo, bốn Đại giáo pháp này, các Ngươi hãy thọ trì.
 
 <!--pg-->
 12\. Trong khi Thế Tôn ở tại Bhoganagara, pháp thoại này được giảng cho chúng Tỷ-kheo:
@@ -1613,7 +1613,7 @@ rồi lội qua bờ bên kia, đi đến rừng xoài và tại đây, nói v�
 − Này Cundaka, hãy xếp áo Sanghàti làm bốn cho Ta. Này Cundaka, Ta nay mệt mỏi, muốn nằm nghỉ.
 − Xin vâng, bạch Thế Tôn!
 
-Ðại đức Cundaka vâng lời Thế Tôn và xếp áo Sanghàti làm bốn.
+Đại đức Cundaka vâng lời Thế Tôn và xếp áo Sanghàti làm bốn.
 
 40\. Rồi Thế Tôn nằm xuống phía hông bên mặt như dáng điệu con sư tử, hai chân để trên nhau, chánh
 niệm, tỉnh giác, suy tư, với ý niệm ngồi dậy lại khi phải thời. Và đại đức Cundaka ngồi phía trước Thế
@@ -1635,7 +1635,7 @@ _Bậc Ðạo Sư đi trước,_\
 _Giữa Tăng chúng Tỷ-kheo,_\
 _Vừa đi vừa diễn giảng._\
 _Chánh pháp thật vi diệu._\
-_Rồi bậc Ðại Sĩ đến,_\
+_Rồi bậc Đại Sĩ đến,_\
 _Tại khu vực rừng xoài._\
 _Cho gọi vị Tỷ-kheo,_\
 _Tên họ Cundaka:_\
@@ -1728,14 +1728,14 @@ Người phải học tập như vậy.
 4\. Lúc bấy giờ, tôn giả Upavàna đứng trước mặt Thế Tôn và quạt Ngài. Thế Tôn liền quở trách tôn giả
 Upavàna: “Này Tỷ-kheo, hãy đứng một bên, chớ có đứng trước mặt Ta.”
 
-Tôn giả Ananda, liền tự suy nghĩ: “Ðại đức Upavàna này là thị giả sống gần và hầu cận Thế Tôn đã lâu
+Tôn giả Ananda, liền tự suy nghĩ: “Đại đức Upavàna này là thị giả sống gần và hầu cận Thế Tôn đã lâu
 ngày. Nay Thế Tôn trong giờ phút cuối cùng lại quở trách đại đức Upavàna: “Này Tỷ-kheo, hãy đứng
 một bên, chớ có đứng trước mặt Ta”. Do nhơn gì, do duyên gì, Thế Tôn quở trách đại đức Upavàna:
 “Này Tỷ-kheo, hãy đứng một bên, chớ có đứng trước mặt ta”?.
 
 5\. Rồi tôn giả Ananda bạch Thế Tôn:
 
--- Ðại đức Upavàna này là thị giả, sống gần và hầu cận Thế Tôn đã lâu ngày. Nay Thế Tôn trong giờ
+-- Đại đức Upavàna này là thị giả, sống gần và hầu cận Thế Tôn đã lâu ngày. Nay Thế Tôn trong giờ
 phút cuối cùng lại quở trách đại đức Upavàna: “Này Tỷ-kheo, hãy đứng một bên, chớ có đứng trước mặt
 Ta.” Do nhơn gì, do duyên gì, Thế Tôn quở trách đại đức Upavàna: “Này Tỷ-kheo hãy đứng một bên,
 chớ có đứng trước mặt Ta”?
@@ -1935,7 +1935,7 @@ tin tưởng Như Lai, các vị này sẽ cúng dường thân xá-lợi Như L
 -- Này Ananda, chớ có nói như vậy, này Ananda, chớ có nói đô thị này nhỏ bé, đô thị này hoang vu, đô
 thị này phụ thuộc.
 
-18\. Này Ananda, thuở xưa có vị vua tên là Mahasudassana (Ðại Thiên Kiến). Vị này là Chuyển luân
+18\. Này Ananda, thuở xưa có vị vua tên là Mahasudassana (Đại Thiên Kiến). Vị này là Chuyển luân
 vương, trị vì như pháp, là vị pháp vương, thống lãnh bốn thiên hạ, chinh phục hộ trì quốc dân, đầy đủ
 bảy báu. Này Ananda, đô thị Kusinàrà này là kinh đô của vua Mahasudassana, tên là Kusàvatì (Câu-xábà-đề), phía Ðông và phía Tây rộng đến mười hai do tuần, phía Bắc và phía Nam rộng đến bảy do tuần.
 
@@ -2093,7 +2093,7 @@ bao lâu, vị này chứng được mục đích tối cao mà con cháu các l
 không gia đình hướng đến. Ðó là vô thượng phạm hạnh ngay trong hiện tại, tự giác chứng và an trú.
 Sanh đã tận, phạm hạnh đã thành, những gì nên làm đã làm, sau đời này sẽ không có đời sống khác nữa.
 
-Và đại đức Subhadda trở thành một A-la-hán nữa. Ðại đức là vị đệ tử cuối cùng được Thế Tôn thế độ.
+Và đại đức Subhadda trở thành một A-la-hán nữa. Đại đức là vị đệ tử cuối cùng được Thế Tôn thế độ.
 
 <!--pg-->
 ## **Tụng Phẩm VI**
@@ -2108,7 +2108,7 @@ Ngươi.
 2\. Này Ananda, nay các vị Tỷ-kheo xưng hô với nhau là Hiền giả. Sau khi Ta diệt độ, chớ có xưng hô
 như vậy. Này Ananda, vị Tỷ-kheo niên lão hãy gọi vị Tỷ-kheo niên thiếu, hoặc bằng tên, hoặc bằng họ,
 hoặc bằng tiếng Hiền giả. Vị Tỷ-kheo niên thiếu, hãy gọi vị Tỷ-kheo niên lão là Thượng tọa (Bhante)
-hay Ðại đức.
+hay Đại đức.
 
 3\. Này Ananda, nếu chúng Tăng muốn, sau khi Ta diệt độ có thể hủy bỏ những học giới nhỏ nhặt chi
 tiết.
@@ -2187,7 +2187,7 @@ _Chúng sanh ở trên đời,_\
 _Từ bỏ thân ngũ uẩn_\
 _Bậc đạo sư cũng vậy,_\
 _Ðấng Tuyệt luân trên đời._\
-_Bậc Ðại hùng Giác ngộ_\
+_Bậc Đại hùng Giác ngộ_\
 _Như Lai đã diệt độ._
 
 Khi Thế Tôn diệt độ, Thiên chủ Sakka, cùng lúc Ngài diệt độ, thốt lên bài kệ này:
@@ -2364,7 +2364,7 @@ trú chánh niệm, tỉnh giác nhẫn nại suy tư: “Các hành là vô th�
 20\. Lúc bấy giờ, Subhadda được xuất gia khi đã lớn tuổi đang ngồi trong hội chúng này. Subhadda được
 xuất gia khi đã lớn tuổi nói với những Tỷ-kheo ấy:
 
-− Thôi các Hiền giả, chớ có sầu não, chớ có khóc than. Chúng ta đã được thoát khỏi hoàn toàn vị Ðại Sa môn ấy, chúng ta đã bị phiền nhiễu quấy rầy với những lời: “Làm như thế này không hợp với các Ngươi.
+− Thôi các Hiền giả, chớ có sầu não, chớ có khóc than. Chúng ta đã được thoát khỏi hoàn toàn vị Đại Sa môn ấy, chúng ta đã bị phiền nhiễu quấy rầy với những lời: “Làm như thế này không hợp với các Ngươi.
 Làm như thế này hợp với các Ngươi”. Nay những gì chúng ta muốn, chúng ta làm, những gì chúng ta
 không muốn, chúng ta không làm.
 
@@ -2466,7 +2466,7 @@ _Khi chia xá lợi bậc Thượng nhân._\
 _Chúng ta hãy đoàn kết nhất tâm,_\
 _Hoan hỷ chia xá lợi tám phần._\
 _Chúng ta hãy dựng tháp mọi phương,_\
-_Ðại chúng mười phương tin Pháp nhãn..._
+_Đại chúng mười phương tin Pháp nhãn..._
 
 − Này Tôn giả Bà-la-môn, Ngài hãy phân chia xá lợi ra tám phần đồng đều.
 

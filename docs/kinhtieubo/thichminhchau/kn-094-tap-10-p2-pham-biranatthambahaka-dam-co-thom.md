@@ -42,11 +42,11 @@ Bồ-tát đem cha đến một nghiã địa có đám cỏ thơm, cột từng
 
 – Ðây là vua, đây là phó vương, đây là tướng quân. Và rồi Bồ-tát nói:
 
-– Thưa cha thân, khi đi đến gặp vua, trước tiên cha nhớ nói: Ðại vương muôn năm, và đọc bài kệ này, rồi xin con bò.
+– Thưa cha thân, khi đi đến gặp vua, trước tiên cha nhớ nói: Đại vương muôn năm, và đọc bài kệ này, rồi xin con bò.
 
 Và Bồ-tát dạy cha học thuộc lòng bài kệ này:
 
-Thưa Ðại vương, thần có\
+Thưa Đại vương, thần có\
 Hai con bò cày ruộng,\
 Một con bị chết đi,\
 Thưa bậc Sát-đế-ly,\
@@ -60,25 +60,25 @@ Vị Bà-la-môn cần một năm để học thuộc lòng câu kệ này, rồ
 
 Vì vậy Bồ-tát đem theo quà tặng thích hợp, đưa cha đến yết kiến vua. Vị Bà-la-môn nói:
 
-– Ðại vương muôn năm!
+– Đại vương muôn năm!
 
 Và ông dâng vua tặng phẩm. Vua hỏi:
 
 – Này Somadatta, vị Bà-la-môn là gì đối với khanh?
 
-– Thưa Ðại vương đó là cha thần.
+– Thưa Đại vương đó là cha thần.
 
 – Ông đến đây có việc gì?
 
 Lúc bấy giờ vị Bà-la-môn đọc bài kệ để xin bò:
 
-Thưa Ðại vương, thần có Hai con bò cày ruộng, Một con bị chết đi. Thưa bậc Sát-đế-ly, Hãy lấy con bò kia!
+Thưa Đại vương, thần có Hai con bò cày ruộng, Một con bị chết đi. Thưa bậc Sát-đế-ly, Hãy lấy con bò kia!
 
 Vua biết vị Bà-la-môn nói sai, liền cười và nói:
 
 – Này Somadatta, hình như ở nhà khanh có nhiều bò lắm ư?
 
-– Tâu Ðại vương, nếu có vậy là do Ðại vương ban cho.
+– Tâu Đại vương, nếu có vậy là do Đại vương ban cho.
 
 Vua bằng lòng với câu trả lời Bồ tát, liền cho vị Bà-la-môn mười sáu con bò với các dây đai trang sức, một ngôi làng để ở và bảo đưa người cha về với nhiều nghi lễ long trọng. Vị Bà-la-môn leo lên cỗ xe do ngựa Sindh toàn trắng kéo đi về làng với một số tùy tùng đông đảo trong cảnh huy hoàng. Bồ tát ngồi trong xe cùng với cha và nói:
 
@@ -206,7 +206,7 @@ Rồi về sau ông mạng chung và đi theo nghiệp của mình.
 
 *Họ thỏa thuận yêu cầu các cận thần đem dâng vua một trăm ngàn đồng và thưa:*
 
-*– Thưa Ðại vương, chúng tôi muốn làm một tịnh thất ngoại đạo ở bên cạnh Kỳ Viên. Nếu các Tỷ-kheo nói với Ðại vương: Chúng tôi không cho phép làm, thì Ðại vương chớ trả lời họ.*
+*– Thưa Đại vương, chúng tôi muốn làm một tịnh thất ngoại đạo ở bên cạnh Kỳ Viên. Nếu các Tỷ-kheo nói với Đại vương: Chúng tôi không cho phép làm, thì Đại vương chớ trả lời họ.*
 
 *Vì tham của hối lộ, vua chấp thuận việc ấy.*
 
@@ -230,7 +230,7 @@ Rồi về sau ông mạng chung và đi theo nghiệp của mình.
 
 *Bậc Ðạo Sư bắt đầu thuyết giảng cho vua:*
 
-*– Thưa Ðại vương, các vua thuở trước đã nhận của hối lộ, do đó gây ra sự đấu tranh giữa các vị có giới đức, nên đã mất chủ quyền nước mình và gặp đại nạn.*
+*– Thưa Đại vương, các vua thuở trước đã nhận của hối lộ, do đó gây ra sự đấu tranh giữa các vị có giới đức, nên đã mất chủ quyền nước mình và gặp đại nạn.*
 
 *Nói vậy xong, theo lời yêu cầu của vua, bậc Ðạo Sư kể lại câu chuyện quá khứ.*
 
@@ -260,11 +260,11 @@ Và vì vấn đề gốc cây, cả hai hội chúng đi đến hoàng cung. Vu
 
 Với thiên nhãn họ nhìn xung quanh, thấy một hòm xe xứng đáng là sở hữu của một vị đại vương, liền mang xe báu ấy hối lộ cho nhà vua và thưa:
 
-– Thưa Ðại vương, hãy làm cho chúng tôi thành người chủ cái cây.
+– Thưa Đại vương, hãy làm cho chúng tôi thành người chủ cái cây.
 
 Nhà vua nhận hối lộ và quyết định cả hai hội chúng ở đây đều là chủ nhân. Nhóm đạo sĩ kia đem lại những bánh xe bằng bạc của chính hòm xe ấy, hối lộ vua và thưa:
 
-– Thưa Ðại vương, hãy làm chúng tôi trở thành người chủ độc nhất.
+– Thưa Đại vương, hãy làm chúng tôi trở thành người chủ độc nhất.
 
 Vua làm đúng như vậy. Sau đó hai hội chúng đạo sĩ suy nghĩ: “Chúng ta là những người đã đoạn tận dục về sở hữu và các dục gây phiền não, xuất gia tu hành, nay lại vì một gốc cây mà sanh ra đấu tranh, rồi đem của hối lộ. Ðây là việc không xứng đáng.”
 
@@ -287,7 +287,7 @@ Nói toàn lời chân thật.
 
 Khi bậc Ðạo sư thuyết Pháp thoại này xong, Ngài nói với đức vua:
 
-– Thưa Ðại vương, chớ để lòng dục ngự trị, làm cho hai hội chúng xuất gia đấu tranh với nhau là việc không nên.
+– Thưa Đại vương, chớ để lòng dục ngự trị, làm cho hai hội chúng xuất gia đấu tranh với nhau là việc không nên.
 
 \*
 
@@ -399,7 +399,7 @@ Vua đem theo Bồ tát, cùng với các đại thần vây quanh, đi đến c
 
 Bồ tát suy nghĩ: “Chờ đợi đã lâu, ta muốn giáo huấn vua và đang tìm một phương tiện. Nay thời cơ đã đến. Chắc con rùa này kết thân với những con thiên nga, được chúng đưa đi đến Tuyết Sơn. Chúng bảo rùa ngậm cây gậy và đưa nó đi giữa hư không, rồi có lẽ con rùa nghe lời ai đó nói, không thể giữ gìn cái miệng, nó muốn nói nên nhả cái gậy ra, liền rơi từ hư không xuống như vậy, và đi đến chỗ chết”. Và Bồ tát thưa với vua:
 
-– Thưa Ðại Vương, những ai lắm mồm miệng, nói không dừng nghỉ, đều phải gặp tai họa như vậy.
+– Thưa Đại Vương, những ai lắm mồm miệng, nói không dừng nghỉ, đều phải gặp tai họa như vậy.
 
 Rồi Bồ-tát đọc các bài kệ này:
 
@@ -420,7 +420,7 @@ Vua biết Bồ-tát kể chuyện này vì mình liền nói:
 
 Bồ-tát trình bày rõ ràng và trả lời:
 
-– Dù Ðại vương hay người khác, nếu nói quá lượng đều gặp nạn như vậy.
+– Dù Đại vương hay người khác, nếu nói quá lượng đều gặp nạn như vậy.
 
 Từ đấy trở đi, vua bỏ tánh nói nhiều và trở thành nguời ít nói.
 
@@ -759,13 +759,13 @@ Bồ-tát đưa người ấy đến pháp đường. Một số đông quần c
 
 – Tiếng ồn ào gì vậy?
 
-– Thưa Ðại vương, một vụ kiện xử sai đã được bậc trí Dhammaaddhaja xử lại đúng pháp, vì vậy đó là tiếng ồn ào do quần chúng hoan hô.
+– Thưa Đại vương, một vụ kiện xử sai đã được bậc trí Dhammaaddhaja xử lại đúng pháp, vì vậy đó là tiếng ồn ào do quần chúng hoan hô.
 
 Vua bằng lòng, bảo mời Bồ-tát đến và hỏi:
 
 – Thưa Sư trưởng, trẫm nghe nói Sư trưởng mới xử kiện?
 
-– Thưa Ðại vương, phải. Thần vừa xử xong một vụ kiện mà tướng quân Kàlaka đã xử sai.
+– Thưa Đại vương, phải. Thần vừa xử xong một vụ kiện mà tướng quân Kàlaka đã xử sai.
 
 Vua nói:
 
@@ -779,11 +779,11 @@ Vì vậy Bồ-tát nhận lời.
 
 Từ đấy trở đi Bồ-tát ngồi xử kiện, và xử cho người sở hữu chủ chính đáng được thắng kiện. Còn Kàlaka không được tiền hối lộ, lợi dưỡng bị hao hụt nên bắt đầu gièm pha Bồ-tát trước mặt vua. Ông ta tâu với vua:
 
-– Thưa Ðại vương, Dhammaddhaja muốn đoạt quốc độ của ngài.
+– Thưa Đại vương, Dhammaddhaja muốn đoạt quốc độ của ngài.
 
 Vua không tin và bảo ông ta đừng nói như vậy nữa. Kàlaka nói:
 
-– Nếu Ðại vương không tin thần, khi nào Dhammaddhaja đi đến hầu, Ðại vương hãy nhìn qua cửa sổ, rồi Ðại vương sẽ thấy Dhammaddhaja đã làm cho toàn thành phố nằm trong tay của ông ta.
+– Nếu Đại vương không tin thần, khi nào Dhammaddhaja đi đến hầu, Đại vương hãy nhìn qua cửa sổ, rồi Đại vương sẽ thấy Dhammaddhaja đã làm cho toàn thành phố nằm trong tay của ông ta.
 
 Vua thấy đám người được Bồ-tát xử kiện, tưởng rằng đấy là hội chúng của Bồ-tát. Vua sinh lòng nghi ngờ Bồ-tát và hỏi:
 
@@ -801,7 +801,7 @@ Vua thấy đám người được Bồ-tát xử kiện, tưởng rằng đấy
 
 – Nhưng việc gì không thể làm được?
 
-– Thưa Ðại vương, một khu vườn có đất tốt, được trồng cây và chăm sóc phải cần từ hai đến bốn năm mới sanh trái được. Ðại vương hãy cho gọi nó đến và bảo: “Ngày mai, trẫm muốn đến chơi tại một khu vườn. Hãy làm cho trẫm một khu vườn”. Nó sẽ không thể làm được. Chúng ta nhân tội ấy sẽ giết nó.
+– Thưa Đại vương, một khu vườn có đất tốt, được trồng cây và chăm sóc phải cần từ hai đến bốn năm mới sanh trái được. Đại vương hãy cho gọi nó đến và bảo: “Ngày mai, trẫm muốn đến chơi tại một khu vườn. Hãy làm cho trẫm một khu vườn”. Nó sẽ không thể làm được. Chúng ta nhân tội ấy sẽ giết nó.
 
 Vua mời Bồ-tát đến nói:
 
@@ -809,7 +809,7 @@ Vua mời Bồ-tát đến nói:
 
 Bồ-tát biết: “Có lẽ vì Kàlaka không nhận được tiền hối lộ, nên nó làm cho vua chống đối ta”. Bồ-tát nói với vua:
 
-– Thưa Ðại vương, thần biết thần sẽ lo việc ấy.
+– Thưa Đại vương, thần biết thần sẽ lo việc ấy.
 
 Rồi đi về nhà, sau bữa ăn, Bồ-tát nằm trên giường suy nghĩ.
 
@@ -831,13 +831,13 @@ Lúc ấy chiếc ngai của Ðế Thích (Thiên chủ Sakka) trở thành nón
 
 Ngày hôm sau, tận mắt thấy khu vườn, Bồ-tát đi bảo cho vua:
 
-– Thưa Ðại vương, khu vườn đã làm xong cho ngài, xin hãy đi đến tiêu khiển.
+– Thưa Đại vương, khu vườn đã làm xong cho ngài, xin hãy đi đến tiêu khiển.
 
 Vua đi đến, thấy khu vườn có thành bao vây, rộng mười tám khuỷu tay, có sắc đỏ, có các cửa và vọng lầu, được tô điểm với nhiều loại cây nặng trĩu hoa và trái! Vì vậy vua nói với Kàlaka:
 
 – Bậc hiền trí đã làm như lời ta nói. Nay chúng ta phải làm gì?
 
-– Thưa Ðại vương, nếu nó có thể làm một ngôi vườn trong đêm, thời sao nó không thể cướp đoạt vương quốc?
+– Thưa Đại vương, nếu nó có thể làm một ngôi vườn trong đêm, thời sao nó không thể cướp đoạt vương quốc?
 
 – Nay chúng ta phải làm cái gì?
 
@@ -857,7 +857,7 @@ Và vua cho gọi Bồ-tát đến và bảo:
 
 Bồ-tát thưa:
 
-– Tốt lắm, thưa Ðại vương, có thể thần sẽ làm được.
+– Tốt lắm, thưa Đại vương, có thể thần sẽ làm được.
 
 Rồi Ðế Thích làm một cái hồ tuyệt đẹp, có một trăm cái bến, có một ngàn khúc cong, trên che kín với sen năm sắc, giống như hồ trong vườn Nandana ở thiên giới.
 
@@ -869,7 +869,7 @@ Vua thấy cái hồ, lại bảo Kàlaka:
 
 – Nay chúng ta phải làm gì?
 
-– Thưa Ðại vương, hãy bảo nó làm một cái nhà tương xứng với khu vườn.
+– Thưa Đại vương, hãy bảo nó làm một cái nhà tương xứng với khu vườn.
 
 Vua bảo Bồ-tát:
 
@@ -881,7 +881,7 @@ Hôm sau, Bồ-tát tận mắt thấy ngôi nhà liền báo cho vua biết. Vu
 
 – Nay chúng ta phải làm gì?
 
-Thưa Ðại vương, hãy bảo nó làm một hòn ngọc tương xứng với ngôi nhà.
+Thưa Đại vương, hãy bảo nó làm một hòn ngọc tương xứng với ngôi nhà.
 
 Vua bảo Bồ-tát:
 
@@ -889,7 +889,7 @@ Vua bảo Bồ-tát:
 
 Rồi Ðế thích làm xong hòn ngọc. Hôm sau Bồ-tát tận mắt thấy hòn ngọc, liền trình vua. Vua hỏi Kàlaka nên làm gì, Kàlaka thưa:
 
-– Thưa Ðại vương, thần nghĩ có một vị thần nào đó đã làm theo ý muốn của Bà-la-môn Dhammaddhaja, nay hãy bảo nó làm một cái gì mà ngay các vị thần cũng không làm được. Các vị thần không thể làm được một con người đầy đủ bốn đức tánh. Do vậy, Ðại vương hãy bảo nó làm một con người giữ vườn đầy đủ bốn đức tính.
+– Thưa Đại vương, thần nghĩ có một vị thần nào đó đã làm theo ý muốn của Bà-la-môn Dhammaddhaja, nay hãy bảo nó làm một cái gì mà ngay các vị thần cũng không làm được. Các vị thần không thể làm được một con người đầy đủ bốn đức tánh. Do vậy, Đại vương hãy bảo nó làm một con người giữ vườn đầy đủ bốn đức tính.
 
 Vua bảo Bồ-tát:
 
@@ -951,13 +951,13 @@ Anh ta đáp:
 
 Bồ-tát liền cầm tay Chattapàni đi đến yến kiến vua và thưa:
 
-– Thưa Ðại vương, Chattapàni nầy có đủ bốn đức tánh. Nếu cần một người giữ vườn, Ðại vương hãy bảo người này giữ vườn.
+– Thưa Đại vương, Chattapàni nầy có đủ bốn đức tánh. Nếu cần một người giữ vườn, Đại vương hãy bảo người này giữ vườn.
 
 Vua hỏi Chattapàni:
 
 – Có thật là khanh đầy đủ bốn đức tánh?
 
-– Thưa vâng, tâu Ðại vương.
+– Thưa vâng, tâu Đại vương.
 
 – Khanh có bốn đức tánh nào?
 
@@ -977,7 +977,7 @@ Vua hỏi:
 
 – Thấy những duyên cớ gì, khanh không có ganh tỵ?
 
-– Thưa Ðại vương, hãy nghe đây.
+– Thưa Đại vương, hãy nghe đây.
 
 Chattapàni đọc bài kệ này, nói lên tính không ganh tỵ của mình:
 
@@ -994,7 +994,7 @@ Rồi vua hỏi Chattapàni:
 
 Chattapàni đọc bài kệ này:
 
-Kính thưa bậc Ðại vương,\
+Kính thưa bậc Đại vương,\
 Xưa tôi uống rượu say,\
 Tôi đã ăn cả thịt\
 Chính đứa con trai tôi,\
@@ -1007,7 +1007,7 @@ Rồi vua lại hỏi:
 
 Chattapàni nói lên duyên cớ ấy với một bài kệ này:
 
-Xưa tôi chính Ðại vương\
+Xưa tôi chính Đại vương\
 Tên Kì-ta-và-sa,\
 Con tôi đã làm vỡ\
 Bình bát Ðộc Giác Phật,\

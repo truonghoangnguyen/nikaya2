@@ -173,7 +173,7 @@ Khi thời tối hậu đến,\
 Hãy ôn hòa thân ái,\
 Hãy cung kính lẫn nhau.
 
-978. Ðại nạn ấy chưa đến,\
+978. Đại nạn ấy chưa đến,\
 Trước khi đại nạn đến,\
 Hãy ôn hòa thân ái,\
 Hãy cung kính lẫn nhau.
@@ -404,7 +404,7 @@ Như đất, nước và lửa,\
 Không tham không ghét bỏ.
 
 1015. Ðạt được tuệ tối thắng,\
-Ðại giác, đại Mâu-ni,\
+Đại giác, đại Mâu-ni,\
 Không chậm, tỏ chậm chạp\
 Thường sống thật thanh lương.
 
@@ -523,7 +523,7 @@ Chờ đợi thức tri pháp,\
 Nên thân cận vị ấy.
 
 1032. Nghe nhiều thọ trì pháp,\
-Hộ tạng Ðại ẩn sĩ,\
+Hộ tạng Đại ẩn sĩ,\
 Cặp mắt, toàn thế giới,\
 Hãy lễ vị nghe nhiều.
 
@@ -619,12 +619,12 @@ Bậc Giác ngộ Niết-bàn.
 Ba câu kệ tiếp, do các vị dự kỳ kiết tập thêm vào để tán thán Trưởng lão Ananda:
 
 1048. Nghe nhiều, thọ trì pháp,\
-Hộ tạng Ðại ẩn sĩ,\
+Hộ tạng Đại ẩn sĩ,\
 Cặp mắt toàn thế giới,\
 Anan nhập Niết-bàn.
 
 1049. Nghe nhiều, thọ trì pháp,\
-Hộ tạng Ðại ẩn sĩ,\
+Hộ tạng Đại ẩn sĩ,\
 Cặp mắt toàn thế giới\
 Ðoạn ám chỗ tối tăm.
 

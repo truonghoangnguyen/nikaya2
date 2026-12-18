@@ -28,8 +28,8 @@ thân ác hành... Sau khi thân hoại mạng chung, bị sanh vào cõi dữ, 
 Này các Tỷ-kheo, các người coi giữ Ðịa ngục, sau khi bắt giữ người ấy với nhiều cánh tay, dẫn người ấy
 đến trước vua Yama (và thưa):
 
--- "Tâu Ðại vương, người này không có từ tâm, không xứng là Sa-môn, không xứng là Bà-la-môn,
-không kính trọng các vị lớn tuổi trong gia đình. Ðại vương hãy trừng phạt nó !
+-- "Tâu Đại vương, người này không có từ tâm, không xứng là Sa-môn, không xứng là Bà-la-môn,
+không kính trọng các vị lớn tuổi trong gia đình. Đại vương hãy trừng phạt nó !
 
 Này các Tỷ-kheo, vua Yama, chất vấn người ấy, cật vấn, thẩm vấn người ấy về Thiên sứ thứ nhất: "Này
 người kia, Ngươi có thấy Thiên sứ thứ nhất đã hiện ra giữa loài Người không?"
@@ -149,12 +149,12 @@ khi thì chìm xuống đáy, khi thì trôi dạt ngang. Người ấy ở đâ
 khổ, khốc liệt. Nhưng người ấy không có thể mệnh chung cho đến khi ác nghiệp của người ấy chưa
 được tiêu trừ.
 
-Rồi này các Tỷ-kheo, những người giữ Ðịa ngục quăng vào Ðại địa ngục. Này các Tỷ-kheo, Ðại địa
+Rồi này các Tỷ-kheo, những người giữ Ðịa ngục quăng vào Đại địa ngục. Này các Tỷ-kheo, Đại địa
 ngục ấy có bốn góc, bốn cửa, chia thành phần bằng nhau, xung quanh có tường sắt mái sắt lợp lên trên.
 
 Nền Ðịa ngục bằng sắt nung đỏ, chảy đỏ rực, đứng thẳng, luôn có mặt, rộng một trăm do tuần.
 
-Này các Tỷ-kheo, từ tường phía Ðông của Ðại địa ngục ấy, những ngọn lửa bừng cháy lên được thổi tạt
+Này các Tỷ-kheo, từ tường phía Ðông của Đại địa ngục ấy, những ngọn lửa bừng cháy lên được thổi tạt
 đến tường phía Tây. Những ngọn lửa bừng cháy lên từ tường phía Tây được thổi tạt đến tường phía
 Ðông. Những ngọn lửa bừng cháy lên từ tường phía Bắc được thổi tạt đến tường phía Nam. Những ngọn
 lửa bừng cháy lên từ tường phía Nam được thổi tạt đến tường phía Bắc. Những ngọn lửa bừng cháy lên
@@ -162,7 +162,7 @@ từ phía Dưới, được thổi tạt lên phía Trên. Những ngọn lửa
 xuống phía Dưới. Người ấy ở đây cảm thọ những cảm giác đau đớn, thống khổ, khốc liệt. Nhưng người
 ấy không có thể mệnh chung cho đến khi ác nghiệp của người ấy chưa được tiêu trừ.
 
-Này các Tỷ-kheo, rồi có một thời rất lâu dài, khi cửa phía Ðông của Ðại địa ngục được mở ra. Người ấy
+Này các Tỷ-kheo, rồi có một thời rất lâu dài, khi cửa phía Ðông của Đại địa ngục được mở ra. Người ấy
 chạy vào đấy rất nhanh và mau lẹ. Khi người ấy chạy rất nhanh và mau lẹ, da ngoài bị cháy, da trong bị
 cháy, thịt bị cháy, dây gân bị cháy, xương bị khói xông đen. Sự trốn thoát của người ấy là như vậy. Này
 các Tỷ-kheo, dù cho người ấy có cố gắng rất nhiều, cửa vẫn đóng chống lại người ấy. Tại đây người ấy
@@ -180,30 +180,30 @@ trừ.
 Rồi này các Tỷ-kheo, có một thời rất lâu dài, khi cửa phía Ðông được mở ra, người ấy liền chạy vào đấy
 rất nhanh và mau lẹ... sự trốn thoát của người ấy là như vậy. Người ấy đi ra khỏi cửa Ðịa ngục ấy.
 
-Nhưng này các Tỷ-kheo, cận sát Ðại địa ngục là Ðại Phấn nị Ðịa ngục (Guthaniraya). Người ấy rơi vào
+Nhưng này các Tỷ-kheo, cận sát Đại địa ngục là Đại Phấn nị Ðịa ngục (Guthaniraya). Người ấy rơi vào
 Ðịa ngục này. Này các Tỷ-kheo, tại Phấn nị Ðịa ngục ấy, các chúng sanh với miệng như mũi kim cắt đứt
 da ngoài; sau khi cắt đứt da ngoài, chúng cắt đứt da trong; sau khi cắt dứt da trong, chúng cắt đứt thịt;
 sau khi cắt đứt thịt, chúng cắt đứt dây gân; sau khi cắt đứt dây gân, chúng cắt đứt xương; sau khi cắt đứt
 xương, chúng cắt đứt xương tủy. Ở đây, người ấy cảm thọ những cảm giác đau đớn, thống khổ, khốc
 liệt. Nhưng người ấy không có thể mệnh chung cho đến khi ác nghiệp của người ấy chưa được tiêu trừ.
 
-Nhưng này các Tỷ-kheo, cận sát Ðại địa ngục Phấn nị ấy là Ðại địa ngục Nhiệt khôi (Than hừng -
+Nhưng này các Tỷ-kheo, cận sát Đại địa ngục Phấn nị ấy là Đại địa ngục Nhiệt khôi (Than hừng -
 Kukkulaniraya). Người ấy rơi vào ở đấy. Ở đấy, người ấy cảm thọ những cảm giác đau đớn, thống khổ,
 khốc liệt. Nhưng người ấy không thể mệnh chung cho đến khi ác nghiệp của người ấy chưa được tiêu
 trừ.
 
-Nhưng này các Tỷ-kheo, cận sát Ðại địa ngục Nhiệt khôi là Ðại Châm thọ lâm (Sambalivanam) cao một
+Nhưng này các Tỷ-kheo, cận sát Đại địa ngục Nhiệt khôi là Đại Châm thọ lâm (Sambalivanam) cao một
 do tuần, với những gai nhọn dài mười sáu ngón tay, cháy đỏ, cháy thành ngọn, cháy đỏ rực. Họ bắt
 người ấy leo lên, leo xuống. Ở đấy người ấy cảm thọ những cảm giác đau đớn, thống khổ, khốc liệt.
 Nhưng người ấy không có thể mệnh chung cho đến khi ác nghiệp của người ấy chưa được tiêu trừ.
 
-Nhưng này các Tỷ-kheo, cận sát Châm thọ lâm là Ðại Kiếm diệp lâm (Rừng lá gươm - Asipattavanta).
+Nhưng này các Tỷ-kheo, cận sát Châm thọ lâm là Đại Kiếm diệp lâm (Rừng lá gươm - Asipattavanta).
 Người ấy vào trong ấy. Ở đấy, các lá cây, do gió lay động, cắt đứt tay của người ấy, cắt đứt chân, cắt đứt
 tay chân, cắt đứt tai, cắt đứt mũi, cắt đứt tai mũi. Ở đây, người ấy cảm thọ những cảm giác đau đớn,
 thống khổ, khốc liệt. Nhưng người ấy không có thể mạng chung cho đến khi ác nghiệp của người ấy
 chưa được tiêu trừ.
 
-Nhưng này các Tỷ-kheo, cận sát Kiếm diệp lâm là Ðại Khôi hà (Sông vôi - Kharodakanadi). Người ấy
+Nhưng này các Tỷ-kheo, cận sát Kiếm diệp lâm là Đại Khôi hà (Sông vôi - Kharodakanadi). Người ấy
 rơi vào trong ấy. Tại đấy người ấy bị trôi thuận theo dòng nước, người ấy bị trôi ngược lại dòng nước
 người ấy trôi thuận theo, ngược lại dòng nước. Tại đấy người ấy cảm thọ những cảm giác đau đớn,
 thống khổ, khốc liệt. Nhưng người ấy không có thể mệnh chung, cho đến khi ác nghiệp của người ấy
@@ -225,7 +225,7 @@ ruột lớn, ruột nhỏ (nước đồng sôi ấy) chảy ra ngoài từ ph�
 giác đau đớn, thống khổ, khốc liệt. Nhưng người ấy không có thể mạng chung cho đến khi ác nghiệp của
 người ấy chưa được tiêu trừ.
 
-Rồi này các Tỷ-kheo, các người coi giữ Ðịa ngục lại quăng người ấy vào Ðại địa ngục.
+Rồi này các Tỷ-kheo, các người coi giữ Ðịa ngục lại quăng người ấy vào Đại địa ngục.
 
 Một thời xưa lắm, này các Tỷ-kheo, vua Yama suy nghĩ như sau: "Những ai làm ác nghiệp ở đời, phải
 thọ lãnh những hình phạt sai khác như vậy. Mong rằng ta được làm người, và Như lai, bậc A-la-hán,

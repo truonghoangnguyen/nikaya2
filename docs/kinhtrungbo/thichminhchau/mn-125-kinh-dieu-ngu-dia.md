@@ -108,18 +108,18 @@ một cách tự nhiên, từ trước chưa từng được nghe, như Thế T�
 
 -- Ví như, này Aggivessana, một vị vua Sát-đế-lỵ đã quán đảnh bảo người nài voi: "Này Tượng sư, hãy
 cưỡi con vương tượng, đi vào rừng vó voi; khi Ông thấy con voi rừng, hãy cột nó lại vào cổ con vương
-tượng". -- "Thưa vâng, Ðại vương". Này Aggivessana, người tượng sư vâng theo lời vị vua Sát-đế-lỵ đã
+tượng". -- "Thưa vâng, Đại vương". Này Aggivessana, người tượng sư vâng theo lời vị vua Sát-đế-lỵ đã
 làm lễ quán đảnh, cỡi con vương tượng, vào trong rừng có voi, thấy con voi rừng, cột (con voi rừng ấy)
 vào cổ con vương tượng. Con vương tượng kéo nó ra chỗ ngoài trời. Cho đến như vậy, này
 Aggivessana, con voi rừng được đi đến chỗ ngoài trời. Nhưng này Aggivessana, con voi rừng còn có sự
 tham luyến tức là đối với rừng có voi.
 
-Người tượng sư tâu với vị vua Sát-đế-lỵ đã làm lễ quán đảnh về con voi rừng ấy. "Tâu Ðại vương, con
+Người tượng sư tâu với vị vua Sát-đế-lỵ đã làm lễ quán đảnh về con voi rừng ấy. "Tâu Đại vương, con
 voi rừng đã ra chỗ ngoài trời". Rồi vị vua Sát-đế-lỵ đã làm lễ quán đảnh bảo người điều phục voi: "Hãy
 đến, này người Ðiều phục voi, hãy điều phục con voi rừng này bằng cách điều phục nếp sống rừng của
 nó, bằng cách điều phục tâm tư rừng núi, bằng cách điều phục sự ưu tư, mệt nhọc, nhiệt não đối với
 rừng núi của nó bằng cách làm cho nó thích thú với thôn làng, và bằng cách làm cho nó quen thuộc với
-nếp sống loài người". -- "Thưa vâng, tâu Ðại vương". Này Aggivessana, người điều phục voi vâng theo
+nếp sống loài người". -- "Thưa vâng, tâu Đại vương". Này Aggivessana, người điều phục voi vâng theo
 lời vua Sát-đế-lỵ đã làm lễ quán đảnh, đóng một cọc trụ lớn vào đất, cột cổ con voi rừng, để điều phục
 nếp sống rừng của nó, để điều phục tâm tư rừng núi, để điều phục sự suy tư, mệt nhọc, nhiệt não của
 rừng núi, để làm cho nó thích thú với thôn làng và làm cho nó quen thuộc với nếp sống loài người.

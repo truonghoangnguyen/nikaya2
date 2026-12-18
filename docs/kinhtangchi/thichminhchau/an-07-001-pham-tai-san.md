@@ -217,7 +217,7 @@ _ức niệm lời Phật dạy._
 ### (VII) (7) Ugga
 
 
-1\. Bấy giờ Ugga, vị Ðại thần của vua đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một
+1\. Bấy giờ Ugga, vị Đại thần của vua đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một
 bên. Ngồi xuống một bên, Ugga, vị đại thần của vua, bạch Thế Tôn:
 
 − Thật vi diệu thay, bạch Thế Tôn! Thật hy hữu thay, bạch Thế Tôn! Giàu có đến như vậy, đại phú đến

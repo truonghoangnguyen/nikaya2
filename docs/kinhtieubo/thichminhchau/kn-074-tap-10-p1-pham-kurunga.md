@@ -92,7 +92,7 @@ Rồi ngài hướng tâm đến các Ba-la-mật, đặt hạnh từ bi lên h�
 
 Sau khi ra lệnh sát hại các con chó, vua ngồi một mình trong pháp đình. Bồ-tát đi đến đây, nhảy thẳng đến dưới chỗ ngồi của vua. Các người hầu cận của vua cố gắng hết sức đuổi ra, nhưng vua ngăn lại. Bồ-tát nghỉ một lát, từ dưới ghế đi ra, đảnh lễ vua rồi hỏi:
 
-– Có phải Ðại vương sai giết hại các loài chó?
+– Có phải Đại vương sai giết hại các loài chó?
 
 – Phải, chính ta.
 
@@ -104,7 +104,7 @@ Sau khi ra lệnh sát hại các con chó, vua ngồi một mình trong pháp �
 
 – Ta không biết.
 
-– Không biết những con chó nào đã ăn đồ da, lại ra lệnh giết, như vậy không phải lẽ, thưa Ðại Vương.
+– Không biết những con chó nào đã ăn đồ da, lại ra lệnh giết, như vậy không phải lẽ, thưa Đại Vương.
 
 – Vì các con chó đã ăn đồ da ở xe ta, nên ta ra lệnh tàn sát tất cả con chó thấy được.
 
@@ -112,11 +112,11 @@ Sau khi ra lệnh sát hại các con chó, vua ngồi một mình trong pháp �
 
 – Những con chó nòi giống tốt trong cung của ta được khỏi chết!
 
-– Tâu Ðại vương, vừa rồi ngài nói ra lệnh giết tất cả con chó mà họ thấy được vì chúng đã ăn dồ da ở xe của ngài. Nhưng nay ngài lại nói những con chó giống tốt trong cung của ngài được khỏi chết! Sự việc là vậy, ngài đã thực hành theo bốn sở hành vô lý: thiên vị, ghét bỏ, ngu si và sợ hãi. Hành động vô lý như vậy là không chính đáng, không phải là phép vua. Vì vua, trong khi xử kiện, cần phải giống như cán cân. Nay các con chó nòi giống tốt được khỏi chết, còn các con chó yếu đuối lại bị giết. Sự việc như vậy, thì đây không phải sự giết hại không thiên vị tất cả loài chó mà chỉ là sự giết hại các loài chó yếu đuối thôi!
+– Tâu Đại vương, vừa rồi ngài nói ra lệnh giết tất cả con chó mà họ thấy được vì chúng đã ăn dồ da ở xe của ngài. Nhưng nay ngài lại nói những con chó giống tốt trong cung của ngài được khỏi chết! Sự việc là vậy, ngài đã thực hành theo bốn sở hành vô lý: thiên vị, ghét bỏ, ngu si và sợ hãi. Hành động vô lý như vậy là không chính đáng, không phải là phép vua. Vì vua, trong khi xử kiện, cần phải giống như cán cân. Nay các con chó nòi giống tốt được khỏi chết, còn các con chó yếu đuối lại bị giết. Sự việc như vậy, thì đây không phải sự giết hại không thiên vị tất cả loài chó mà chỉ là sự giết hại các loài chó yếu đuối thôi!
 
-Nói xong, bậc Ðại Sĩ, với âm thanh dịu ngọt bảo vua:
+Nói xong, bậc Đại Sĩ, với âm thanh dịu ngọt bảo vua:
 
-– Tân Ðại vương, sở hành của ngài không phải là công lý.
+– Tân Đại vương, sở hành của ngài không phải là công lý.
 
 Rồi thuyết pháp cho vua, Bồ-tát đọc bài kệ này:
 
@@ -147,7 +147,7 @@ Nghe Bồ-tát nói, vua bèn hỏi:
 
 – Hãy cho gọi các con chó nòi giống tốt trong cung của ngài, cho đem một ít nước sữa và cỏ dabba đến đây.
 
-Vua làm theo lời yêu cầu. Rồi bậc Ðại Sĩ nói:
+Vua làm theo lời yêu cầu. Rồi bậc Đại Sĩ nói:
 
 – Hãy cho nghiền nát cỏ này trong nước sữa và cho những con chó ấy uống.
 
@@ -157,11 +157,11 @@ Vua làm theo như vậy. Khi đang uống, các con chó liền nôn ra những
 
 Vua reo mừng, liền tỏ lòng tôn kính Bồ-tát bằng cách dâng cúng cái lọng trắng. Nhưng Bồ-tát thuyết pháp cho vua với mười câu kệ về pháp hành trong Tiền thân Tesakuna (số 521), mở đầu với câu:
 
-– Hãy hành Chánh pháp! Thưa bậc Ðại vương thuộc dòng Sát-đế-lỵ, từ nay trở đi, Ðại vương chớ phóng dật!
+– Hãy hành Chánh pháp! Thưa bậc Đại vương thuộc dòng Sát-đế-lỵ, từ nay trở đi, Đại vương chớ phóng dật!
 
 Sau khi khuyên nhà vua giữ Năm giới, Bồ-tát trả lại vua cái lọng trắng.
 
-Nghe lời bậc Ðại Sĩ thuyết pháp, vua tha chết cho mọi loài chúng sanh, rồi ra lệnh cung cấp cho tất cả loài chó, bắt đầu từ Bồ-tát, cơm ăn thường xuyên giống như thức ăn của vua. Tuân theo lời Bồ-tát khuyến giáo cho đến trọn đời, vua làm các phước đức như bố thí v.v…, vì vậy sau khi mạng chung, vua sanh lên cõi trời. Lời “Khuyến giáo của con Chó” tồn tại đến mười ngàn năm. Còn Bồ-tát sống đến hết thọ mạng, rồi đi theo nghiệp của mình.
+Nghe lời bậc Đại Sĩ thuyết pháp, vua tha chết cho mọi loài chúng sanh, rồi ra lệnh cung cấp cho tất cả loài chó, bắt đầu từ Bồ-tát, cơm ăn thường xuyên giống như thức ăn của vua. Tuân theo lời Bồ-tát khuyến giáo cho đến trọn đời, vua làm các phước đức như bố thí v.v…, vì vậy sau khi mạng chung, vua sanh lên cõi trời. Lời “Khuyến giáo của con Chó” tồn tại đến mười ngàn năm. Còn Bồ-tát sống đến hết thọ mạng, rồi đi theo nghiệp của mình.
 
 \*
 
@@ -230,9 +230,9 @@ Thắng hơn con ngựa khác\
 Hỡi này người kỵ mã\
 Hãy nai nịt cho tôi
 
-Người kỵ mã đỡ con ngựa dậy, băng bó vết thương, khéo nai nịt áo giáp cho nó, rồi nhảy lên lưng ngựa ra trận đánh tan đội quân thứ bảy, bắt sống ông vua thứ bảy và dẫn vị ấy về đội quân của vua mình. Người kỵ mã dắt Bồ-tát đến cửa thành và vua đi ra để xem Bồ-tát. Bậc Ðại Sĩ nói với vua:
+Người kỵ mã đỡ con ngựa dậy, băng bó vết thương, khéo nai nịt áo giáp cho nó, rồi nhảy lên lưng ngựa ra trận đánh tan đội quân thứ bảy, bắt sống ông vua thứ bảy và dẫn vị ấy về đội quân của vua mình. Người kỵ mã dắt Bồ-tát đến cửa thành và vua đi ra để xem Bồ-tát. Bậc Đại Sĩ nói với vua:
 
-– Tâu Ðại Vương, chớ giết bảy ông vua ấy. Hãy bắt họ thề sẽ trung thành với ngài rồi thả họ ra. Hãy cho người kỵ mã thọ hưởng danh vọng xứng đáng với công lao. Thật không phải đạo nếu để một chiến sĩ đã bắt được bảy vị phải chịu thiệt thòi! Ðại vương hãy bố thí, hãy giữ giới, hãy trị vì quốc độ với Chánh pháp công bằng.
+– Tâu Đại Vương, chớ giết bảy ông vua ấy. Hãy bắt họ thề sẽ trung thành với ngài rồi thả họ ra. Hãy cho người kỵ mã thọ hưởng danh vọng xứng đáng với công lao. Thật không phải đạo nếu để một chiến sĩ đã bắt được bảy vị phải chịu thiệt thòi! Đại vương hãy bố thí, hãy giữ giới, hãy trị vì quốc độ với Chánh pháp công bằng.
 
 Khi Bồ-tát khuyến giáo vua như vậy xong, người ta cởi áo giáp cho Bồ-tát. Nhưng khi được cởi tung mảnh giáp, Bồ-tát mệnh chung. Vua lo việc hoả táng con ngựa rất trọng thể, cho người kỵ mã hưởng danh vọng lớn, và đòi bảy ông vua kia phải tự mình thề không còn phản bội gây chiến nữa, rồi đưa họ về nhà của họ. Vua trị vì quốc độ với chánh pháp và công lý, sau khi mạng chung, đi theo nghiệp của mình.
 
@@ -589,7 +589,7 @@ Sau khi kể lại pháp thoại này, và thuyết giảng Bốn Sự thật, b
 
 ---
 
-### 28. CHUYỆN CON BÒ ÐẠI HỶ (Tiền thân Nandivisàla) {#28}
+### 28. CHUYỆN CON BÒ ĐẠI HỶ (Tiền thân Nandivisàla) {#28}
 
 Chỉ nói lời từ hoà…,
 
@@ -601,7 +601,7 @@ Nói vậy xong, bậc Ðạo Sư kể câu chuyện quá khứ.
 
 \*
 
-Trong thời quá khứ, tại nước Gandhara, có vị vua trị vì ở Takkasila, và Bồ-tát sanh ra làm con bò được đặt tên là Nandivisàla (Ðại Hỷ). Một Bà-la-môn đi đến những người thường hay cúng dường bò, xin được con Nandivisala khi còn là con nghé. Người Bà-la-môn đối xử với nó như con ruột, thương mến cho nó aên ròng cơm cháo và nuôi dưỡng nó rất chu đáo. Khi lớn lên, Bồ-tát suy nghĩ: “Ta được người Bà-la-môn này nuôi dưỡng một cách khó nhọc. Trong toàn cõi Diêm-phủ-đề (Ấn Ðộ), không có một con bò nào khác có thể mang nặng như ta. Vậy ta hãy biểu lộ sức mạnh của ta và cho người Bà-la-môn tiền nuôi dưỡng”.
+Trong thời quá khứ, tại nước Gandhara, có vị vua trị vì ở Takkasila, và Bồ-tát sanh ra làm con bò được đặt tên là Nandivisàla (Đại Hỷ). Một Bà-la-môn đi đến những người thường hay cúng dường bò, xin được con Nandivisala khi còn là con nghé. Người Bà-la-môn đối xử với nó như con ruột, thương mến cho nó aên ròng cơm cháo và nuôi dưỡng nó rất chu đáo. Khi lớn lên, Bồ-tát suy nghĩ: “Ta được người Bà-la-môn này nuôi dưỡng một cách khó nhọc. Trong toàn cõi Diêm-phủ-đề (Ấn Ðộ), không có một con bò nào khác có thể mang nặng như ta. Vậy ta hãy biểu lộ sức mạnh của ta và cho người Bà-la-môn tiền nuôi dưỡng”.
 
 Một hôm, Bồ-tát nói với vị Bà-la-môn:
 

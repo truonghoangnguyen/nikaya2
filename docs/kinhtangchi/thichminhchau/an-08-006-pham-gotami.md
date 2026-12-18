@@ -36,9 +36,9 @@ mắt đầy mặt, khóc than, đảnh lễ Thế Tôn, thân bên hữu hướ
 4\. Rồi Thế Tôn, sau khi ở Kapilavatthu cho đến khi vừa ý, rồi ra đi đến Vesàli, tiếp tục bộ hành rồi đến
 Vesàli.
 
-Ở đấy, Thế Tôn ở Vesàli, tại Ðại Lâm, ở ngôi nhà có nóc nhọn. Rồi Mahàpajàpatì Gotamì, với tóc cạo
+Ở đấy, Thế Tôn ở Vesàli, tại Đại Lâm, ở ngôi nhà có nóc nhọn. Rồi Mahàpajàpatì Gotamì, với tóc cạo
 sạch, đắp áp cà-sa, cùng với nhiều nữ nhân Sàkya ra đi đến Vesàli, tiếp tục bộ hành và đến Vesàli, tại
-Ðại Lâm, ở ngôi nhà có nóc nhọn. Rồi Mahàpajàpatì Gotamì, với chân bị sưng, tay chân lấm bụi khổ
+Đại Lâm, ở ngôi nhà có nóc nhọn. Rồi Mahàpajàpatì Gotamì, với chân bị sưng, tay chân lấm bụi khổ
 đau, sầu muộn, nước mắt đầy mặt, khóc than, đứng ngoài cửa chính. Tôn giả Ananda thấy Mahàpajàpatì
 Gotamì với chân bị sưng, tay chân lấm bụi khổ đau, sầu muộn, nước mắt đầy mặt, khóc than, đứng ngoài
 cửa chính, thấy vậy liền nói với Mahàpajàpatì Gotamì:
@@ -149,7 +149,7 @@ tám pháp này, cho các Tỷ-kheo-ni cho đến trọn đời không vượt q
 <!--pg-->
 ### (II) (52) Ai Giáo Giới?
 
-1\. Một thời, Thế Tôn trú ở Vesàli, tại Ðại Lâm, ở ngôi nhà có nóc nhọn. Rồi Tôn giả Ananda đi đến Thế
+1\. Một thời, Thế Tôn trú ở Vesàli, tại Đại Lâm, ở ngôi nhà có nóc nhọn. Rồi Tôn giả Ananda đi đến Thế
 Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên.. Ngồi xuống một bên, Tôn giả Ananda bạch
 Thế Tôn:
 

@@ -35,7 +35,7 @@ Rồi nó dẫn người thợ săn đến đấy và nói:
 
 – Hãy bỏ rơm vào chỗ này, đốt lửa xông khói, đặt các con chó ở xung quanh. Ông hãy cầm một cái vồ lớn, đập các con cắc kè chạy ra, giết chúng và vun thành đống.
 
-Nói vậy xong, nó nghĩ: “Hôm nay, ta sẽ thấy kẻ thù đại bại bỏ chạy”, nghĩ vậy xong, nó đến nằm một chỗ và ngóc đầu lên. Người thợ săn xông khói rơm và khói bay vào trong hang. Các con cắc kè bị khói làm mù mắt, hoảng sợ, bò ra với ý định chạy trốn. Người thợ săn đập các con chạy ra và giết hết. Những con nào chạy thoát tay anh ta, thì các con chó chận bắt. Ðại nạn khởi lên cho các con cắc kè. Bồ-tát biết rằng do con kỳ nhông, nên sợ hãi đã khởi lên, Bồ-tát than:
+Nói vậy xong, nó nghĩ: “Hôm nay, ta sẽ thấy kẻ thù đại bại bỏ chạy”, nghĩ vậy xong, nó đến nằm một chỗ và ngóc đầu lên. Người thợ săn xông khói rơm và khói bay vào trong hang. Các con cắc kè bị khói làm mù mắt, hoảng sợ, bò ra với ý định chạy trốn. Người thợ săn đập các con chạy ra và giết hết. Những con nào chạy thoát tay anh ta, thì các con chó chận bắt. Đại nạn khởi lên cho các con cắc kè. Bồ-tát biết rằng do con kỳ nhông, nên sợ hãi đã khởi lên, Bồ-tát than:
 
 – Thật không nên giao du với loài ác độc. Do loài ác độc nên an lạc không có. Chính do một con kỳ nhông độc ác, các con cắc kè này bị hủy diệt.
 
@@ -244,7 +244,7 @@ Hiện nay không có nữa,\
 Ngài hãy vui chấp nhận\
 Chỉ bộ phận cái đuôi!
 
-Nói vậy xong, bậc Ðại Sĩ lấy nước dập tắt lửa, rồi xuất gia làm ẩn sĩ, chứng được các Thắng trí và các Thiền chứng, và đạt cứu cánh ở cõi Phạm Thiên.
+Nói vậy xong, bậc Đại Sĩ lấy nước dập tắt lửa, rồi xuất gia làm ẩn sĩ, chứng được các Thắng trí và các Thiền chứng, và đạt cứu cánh ở cõi Phạm Thiên.
 
 \*
 
@@ -533,7 +533,7 @@ Và bậc Ðạo Sư nhận diện tiền thân:
 
 Cây này chỉ một lá…,
 
-Câu chuyện này, khi trú tại ngôi nhà có nóc nhọn ở Ðại Lâm, gần Tỳ-xá-ly (Vesàli), bậc Ðạo Sư đã kể về một hoàng tử Licchavi độc ác ở Tỳ-xá-ly.
+Câu chuyện này, khi trú tại ngôi nhà có nóc nhọn ở Đại Lâm, gần Tỳ-xá-ly (Vesàli), bậc Ðạo Sư đã kể về một hoàng tử Licchavi độc ác ở Tỳ-xá-ly.
 
 Lúc ấy, thành Tỳ-xá-ly được ba bức thành vây quanh, cách nhau khoảng một phần tư dặm, có ba cửa với các tháp canh, được phồn thịnh phi thường. Tại đấy, luôn luôn có bảy ngàn bảy trăm lẻ bảy vị vua cai trị các vương quốc, với số phó vương tướng quân, chủ ngân hàng cũng tương đương như vậy. Trong các hoàng tử của các vua ấy, có một hoàng tử được mệnh danh là Hoàng Tử Ðộc ác Licchavi hay phẫn nộ, hung bạo, độc ác, luôn luôn nổi trận lôi đình dùng hình phạt, như một con rắn độc điên cuồng. Trước mặt hoàng tử khi phẫn nộ, không ai có thể nói hai ba lời. Ngay cả cha mẹ, bà con và bạn bè thân hữu, không ai có thể dạy chàng được. Rồi cha mẹ chàng suy nghĩ: “Ðứa trẻ này quá độc ác hung hãn. Ngoài bậc Chánh Ðẳng Giác, không một ai có thể nhiếp phục nó”. Rồi cha mẹ dẫn thái tử đến bậc Ðạo Sư đảnh lễ và thưa:
 
@@ -589,11 +589,11 @@ Vị đại thần đi đến, đảnh lễ Bồ-tát, và yêu cầu ngài vào
 
 – Thưa Tôn giả, Tôn giả ở đâu?
 
-– Thưa Ðại vương, chúng tôi ở Tuyết Sơn.
+– Thưa Đại vương, chúng tôi ở Tuyết Sơn.
 
 – Nay Tôn giả đi đâu?
 
-– Thưa Ðại vương, chúng tôi đang tìm một trú xứ thích hợp cho mùa mưa.
+– Thưa Đại vương, chúng tôi đang tìm một trú xứ thích hợp cho mùa mưa.
 
 – Thưa Tôn giả, hãy ở lại công viên của chúng tôi.
 

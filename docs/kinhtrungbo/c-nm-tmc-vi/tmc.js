@@ -221,7 +221,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-010-kinh-niem-xu"
         },
         "nextlink": {
-          "text": "MNC 12. ÐẠI KINH SƯ TỬ HỐNG",
+          "text": "MNC 12. ĐẠI KINH SƯ TỬ HỐNG",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-012-dai-kinh-su-tu-hong"
         }
       }
@@ -231,7 +231,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-012-dai-kinh-su-tu-hong",
       "data": {
-        "title": "MNC 12. ÐẠI KINH SƯ TỬ HỐNG",
+        "title": "MNC 12. ĐẠI KINH SƯ TỬ HỐNG",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-012-the-greater-discourse-on-the-lion-s-roar.md",
         "right": "/kinhtrungbo/thichminhchau/mn-012-dai-kinh-su-tu-hong.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -242,7 +242,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-011-tieu-kinh-su-tu-hong"
         },
         "nextlink": {
-          "text": "MNC 13. ÐẠI KINH KHỔ UẨN",
+          "text": "MNC 13. ĐẠI KINH KHỔ UẨN",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-013-dai-kinh-kho-uan"
         }
       }
@@ -252,14 +252,14 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-013-dai-kinh-kho-uan",
       "data": {
-        "title": "MNC 13. ÐẠI KINH KHỔ UẨN",
+        "title": "MNC 13. ĐẠI KINH KHỔ UẨN",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-013-the-greater-discourse-on-the-mass-of-suffering.md",
         "right": "/kinhtrungbo/thichminhchau/mn-013-dai-kinh-kho-uan.md",
         "leftTitle": "Nanamoli-Bodhi",
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 12. ÐẠI KINH SƯ TỬ HỐNG",
+          "text": "MNC 12. ĐẠI KINH SƯ TỬ HỐNG",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-012-dai-kinh-su-tu-hong"
         },
         "nextlink": {
@@ -280,7 +280,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 13. ÐẠI KINH KHỔ UẨN",
+          "text": "MNC 13. ĐẠI KINH KHỔ UẨN",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-013-dai-kinh-kho-uan"
         },
         "nextlink": {
@@ -557,7 +557,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-026-kinh-thanh-cau"
         },
         "nextlink": {
-          "text": "MNC 28. ÐẠI KINH DỤ DẤU CHÂN VOI",
+          "text": "MNC 28. ĐẠI KINH DỤ DẤU CHÂN VOI",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-028-dai-kinh-du-dau-chan-voi"
         }
       }
@@ -567,7 +567,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-028-dai-kinh-du-dau-chan-voi",
       "data": {
-        "title": "MNC 28. ÐẠI KINH DỤ DẤU CHÂN VOI",
+        "title": "MNC 28. ĐẠI KINH DỤ DẤU CHÂN VOI",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-028-the-greater-discourse-on-the-simile-of-the-elephant-s-footprint.md",
         "right": "/kinhtrungbo/thichminhchau/mn-028-dai-kinh-du-dau-chan-voi.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -578,7 +578,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-027-tieu-kinh-du-dau-chan-voi"
         },
         "nextlink": {
-          "text": "MNC 29. ÐẠI KINH THÍ DỤ LÕI CÂY",
+          "text": "MNC 29. ĐẠI KINH THÍ DỤ LÕI CÂY",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-029-dai-kinh-thi-du-loi-cay"
         }
       }
@@ -588,14 +588,14 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-029-dai-kinh-thi-du-loi-cay",
       "data": {
-        "title": "MNC 29. ÐẠI KINH THÍ DỤ LÕI CÂY",
+        "title": "MNC 29. ĐẠI KINH THÍ DỤ LÕI CÂY",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-029-the-greater-discourse-on-the-simile-of-the-heartwood.md",
         "right": "/kinhtrungbo/thichminhchau/mn-029-dai-kinh-thi-du-loi-cay.md",
         "leftTitle": "Nanamoli-Bodhi",
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 28. ÐẠI KINH DỤ DẤU CHÂN VOI",
+          "text": "MNC 28. ĐẠI KINH DỤ DẤU CHÂN VOI",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-028-dai-kinh-du-dau-chan-voi"
         },
         "nextlink": {
@@ -616,7 +616,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 29. ÐẠI KINH THÍ DỤ LÕI CÂY",
+          "text": "MNC 29. ĐẠI KINH THÍ DỤ LÕI CÂY",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-029-dai-kinh-thi-du-loi-cay"
         },
         "nextlink": {
@@ -641,7 +641,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-030-tieu-kinh-du-loi-cay"
         },
         "nextlink": {
-          "text": "MNC 32. ÐẠI KINH RỪNG SỪNG BÒ",
+          "text": "MNC 32. ĐẠI KINH RỪNG SỪNG BÒ",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-032-dai-kinh-rung-sung-bo"
         }
       }
@@ -651,7 +651,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-032-dai-kinh-rung-sung-bo",
       "data": {
-        "title": "MNC 32. ÐẠI KINH RỪNG SỪNG BÒ",
+        "title": "MNC 32. ĐẠI KINH RỪNG SỪNG BÒ",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-032-the-greater-discourse-in-gosinga.md",
         "right": "/kinhtrungbo/thichminhchau/mn-032-dai-kinh-rung-sung-bo.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -662,7 +662,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-031-tieu-kinh-rung-sung-bo"
         },
         "nextlink": {
-          "text": "MNC 33. ÐẠI KINH NGƯỜI CHĂN BÒ",
+          "text": "MNC 33. ĐẠI KINH NGƯỜI CHĂN BÒ",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-033-dai-kinh-nguoi-chan-bo"
         }
       }
@@ -672,14 +672,14 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-033-dai-kinh-nguoi-chan-bo",
       "data": {
-        "title": "MNC 33. ÐẠI KINH NGƯỜI CHĂN BÒ",
+        "title": "MNC 33. ĐẠI KINH NGƯỜI CHĂN BÒ",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-033-the-greater-discourse-on-the-cowherd.md",
         "right": "/kinhtrungbo/thichminhchau/mn-033-dai-kinh-nguoi-chan-bo.md",
         "leftTitle": "Nanamoli-Bodhi",
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 32. ÐẠI KINH RỪNG SỪNG BÒ",
+          "text": "MNC 32. ĐẠI KINH RỪNG SỪNG BÒ",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-032-dai-kinh-rung-sung-bo"
         },
         "nextlink": {
@@ -700,7 +700,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 33. ÐẠI KINH NGƯỜI CHĂN BÒ",
+          "text": "MNC 33. ĐẠI KINH NGƯỜI CHĂN BÒ",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-033-dai-kinh-nguoi-chan-bo"
         },
         "nextlink": {
@@ -725,7 +725,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-034-tieu-kinh-nguoi-chan-bo"
         },
         "nextlink": {
-          "text": "MNC 36. ÐẠI KINH SACCAKA",
+          "text": "MNC 36. ĐẠI KINH SACCAKA",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-036-dai-kinh-saccaka"
         }
       }
@@ -735,7 +735,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-036-dai-kinh-saccaka",
       "data": {
-        "title": "MNC 36. ÐẠI KINH SACCAKA",
+        "title": "MNC 36. ĐẠI KINH SACCAKA",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-036-the-greater-discourse-to-saccaka.md",
         "right": "/kinhtrungbo/thichminhchau/mn-036-dai-kinh-saccaka.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -763,11 +763,11 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 36. ÐẠI KINH SACCAKA",
+          "text": "MNC 36. ĐẠI KINH SACCAKA",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-036-dai-kinh-saccaka"
         },
         "nextlink": {
-          "text": "MNC 38. ÐẠI KINH ÐOẠN TẬN ÁI",
+          "text": "MNC 38. ĐẠI KINH ÐOẠN TẬN ÁI",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-038-dai-kinh-doan-tan-ai"
         }
       }
@@ -777,7 +777,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-038-dai-kinh-doan-tan-ai",
       "data": {
-        "title": "MNC 38. ÐẠI KINH ÐOẠN TẬN ÁI",
+        "title": "MNC 38. ĐẠI KINH ÐOẠN TẬN ÁI",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-038-the-greater-discourse-on-the-destruction-of-craving.md",
         "right": "/kinhtrungbo/thichminhchau/mn-038-dai-kinh-doan-tan-ai.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -788,7 +788,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-037-tieu-kinh-doan-tan-ai"
         },
         "nextlink": {
-          "text": "MNC 39. ÐẠI KINH XÓM NGỰA",
+          "text": "MNC 39. ĐẠI KINH XÓM NGỰA",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-039-dai-kinh-xom-ngua"
         }
       }
@@ -798,14 +798,14 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-039-dai-kinh-xom-ngua",
       "data": {
-        "title": "MNC 39. ÐẠI KINH XÓM NGỰA",
+        "title": "MNC 39. ĐẠI KINH XÓM NGỰA",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-039-the-greater-discourse-at-assapura.md",
         "right": "/kinhtrungbo/thichminhchau/mn-039-dai-kinh-xom-ngua.md",
         "leftTitle": "Nanamoli-Bodhi",
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 38. ÐẠI KINH ÐOẠN TẬN ÁI",
+          "text": "MNC 38. ĐẠI KINH ÐOẠN TẬN ÁI",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-038-dai-kinh-doan-tan-ai"
         },
         "nextlink": {
@@ -826,7 +826,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 39. ÐẠI KINH XÓM NGỰA",
+          "text": "MNC 39. ĐẠI KINH XÓM NGỰA",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-039-dai-kinh-xom-ngua"
         },
         "nextlink": {
@@ -872,7 +872,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-041-kinh-saleyyaka"
         },
         "nextlink": {
-          "text": "MNC 43. ÐẠI KINH PHƯƠNG QUẢNG",
+          "text": "MNC 43. ĐẠI KINH PHƯƠNG QUẢNG",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-043-dai-kinh-phuong-quang"
         }
       }
@@ -882,7 +882,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-043-dai-kinh-phuong-quang",
       "data": {
-        "title": "MNC 43. ÐẠI KINH PHƯƠNG QUẢNG",
+        "title": "MNC 43. ĐẠI KINH PHƯƠNG QUẢNG",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-043-the-greater-series-of-questions-and-answers.md",
         "right": "/kinhtrungbo/thichminhchau/mn-043-dai-kinh-phuong-quang.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -910,7 +910,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 43. ÐẠI KINH PHƯƠNG QUẢNG",
+          "text": "MNC 43. ĐẠI KINH PHƯƠNG QUẢNG",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-043-dai-kinh-phuong-quang"
         },
         "nextlink": {
@@ -935,7 +935,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-044-tieu-kinh-phuong-quang"
         },
         "nextlink": {
-          "text": "MNC 46. ÐẠI KINH PHÁP HÀNH",
+          "text": "MNC 46. ĐẠI KINH PHÁP HÀNH",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-046-dai-kinh-phap-hanh"
         }
       }
@@ -945,7 +945,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-046-dai-kinh-phap-hanh",
       "data": {
-        "title": "MNC 46. ÐẠI KINH PHÁP HÀNH",
+        "title": "MNC 46. ĐẠI KINH PHÁP HÀNH",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-046-the-greater-discourse-on-ways-of-undertaking-things.md",
         "right": "/kinhtrungbo/thichminhchau/mn-046-dai-kinh-phap-hanh.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -973,7 +973,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 46. ÐẠI KINH PHÁP HÀNH",
+          "text": "MNC 46. ĐẠI KINH PHÁP HÀNH",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-046-dai-kinh-phap-hanh"
         },
         "nextlink": {
@@ -1271,7 +1271,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-060-kinh-khong-gi-chuyen-huong"
         },
         "nextlink": {
-          "text": "MNC 62. ÐẠI KINH GIÁO GIỚI LA-HẦU-LA",
+          "text": "MNC 62. ĐẠI KINH GIÁO GIỚI LA-HẦU-LA",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-062-dai-kinh-giao-gioi-la-hau-la"
         }
       }
@@ -1281,7 +1281,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-062-dai-kinh-giao-gioi-la-hau-la",
       "data": {
-        "title": "MNC 62. ÐẠI KINH GIÁO GIỚI LA-HẦU-LA",
+        "title": "MNC 62. ĐẠI KINH GIÁO GIỚI LA-HẦU-LA",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-062-the-greater-discourse-of-advice-to-rahula.md",
         "right": "/kinhtrungbo/thichminhchau/mn-062-dai-kinh-giao-gioi-la-hau-la.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -1309,11 +1309,11 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 62. ÐẠI KINH GIÁO GIỚI LA-HẦU-LA",
+          "text": "MNC 62. ĐẠI KINH GIÁO GIỚI LA-HẦU-LA",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-062-dai-kinh-giao-gioi-la-hau-la"
         },
         "nextlink": {
-          "text": "MNC 64. ÐẠI KINH MÀLUNKYA",
+          "text": "MNC 64. ĐẠI KINH MÀLUNKYA",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-064-dai-kinh-malunkya"
         }
       }
@@ -1323,7 +1323,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-064-dai-kinh-malunkya",
       "data": {
-        "title": "MNC 64. ÐẠI KINH MÀLUNKYA",
+        "title": "MNC 64. ĐẠI KINH MÀLUNKYA",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-064-the-greater-discourse-to-malunkyaputta.md",
         "right": "/kinhtrungbo/thichminhchau/mn-064-dai-kinh-malunkya.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -1351,7 +1351,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 64. ÐẠI KINH MÀLUNKYA",
+          "text": "MNC 64. ĐẠI KINH MÀLUNKYA",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-064-dai-kinh-malunkya"
         },
         "nextlink": {
@@ -1502,7 +1502,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-071-kinh-day-vacchagotta-ve-tam-minh"
         },
         "nextlink": {
-          "text": "MNC 73. ÐẠI KINH VACCHAGHOTTA",
+          "text": "MNC 73. ĐẠI KINH VACCHAGHOTTA",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-073-dai-kinh-vacchaghotta"
         }
       }
@@ -1512,7 +1512,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-073-dai-kinh-vacchaghotta",
       "data": {
-        "title": "MNC 73. ÐẠI KINH VACCHAGHOTTA",
+        "title": "MNC 73. ĐẠI KINH VACCHAGHOTTA",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-073-the-greater-discourse-to-vacchagotta.md",
         "right": "/kinhtrungbo/thichminhchau/mn-073-dai-kinh-vacchaghotta.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -1540,7 +1540,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 73. ÐẠI KINH VACCHAGHOTTA",
+          "text": "MNC 73. ĐẠI KINH VACCHAGHOTTA",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-073-dai-kinh-vacchaghotta"
         },
         "nextlink": {
@@ -1586,7 +1586,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-075-kinh-magandiya"
         },
         "nextlink": {
-          "text": "MNC 77. ÐẠI KINH SAKULUDÀYI",
+          "text": "MNC 77. ĐẠI KINH SAKULUDÀYI",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-077-dai-kinh-sakuludayi"
         }
       }
@@ -1596,7 +1596,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-077-dai-kinh-sakuludayi",
       "data": {
-        "title": "MNC 77. ÐẠI KINH SAKULUDÀYI",
+        "title": "MNC 77. ĐẠI KINH SAKULUDÀYI",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-077-the-greater-discourse-to-sakuludayin.md",
         "right": "/kinhtrungbo/thichminhchau/mn-077-dai-kinh-sakuludayi.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -1624,7 +1624,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 77. ÐẠI KINH SAKULUDÀYI",
+          "text": "MNC 77. ĐẠI KINH SAKULUDÀYI",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-077-dai-kinh-sakuludayi"
         },
         "nextlink": {
@@ -2258,7 +2258,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-107-kinh-ganaka-moggallana"
         },
         "nextlink": {
-          "text": "MNC 109. ÐẠI KINH MÃN NGUYỆT",
+          "text": "MNC 109. ĐẠI KINH MÃN NGUYỆT",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-109-dai-kinh-man-nguyet"
         }
       }
@@ -2268,7 +2268,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-109-dai-kinh-man-nguyet",
       "data": {
-        "title": "MNC 109. ÐẠI KINH MÃN NGUYỆT",
+        "title": "MNC 109. ĐẠI KINH MÃN NGUYỆT",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-109-the-greater-discourse-on-the-full-moon-night.md",
         "right": "/kinhtrungbo/thichminhchau/mn-109-dai-kinh-man-nguyet.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -2296,7 +2296,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 109. ÐẠI KINH MÃN NGUYỆT",
+          "text": "MNC 109. ĐẠI KINH MÃN NGUYỆT",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-109-dai-kinh-man-nguyet"
         },
         "nextlink": {
@@ -2426,7 +2426,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-115-kinh-da-gioi"
         },
         "nextlink": {
-          "text": "MNC 117. ÐẠI KINH BỐN MƯƠI",
+          "text": "MNC 117. ĐẠI KINH BỐN MƯƠI",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-117-dai-kinh-bon-muoi"
         }
       }
@@ -2436,7 +2436,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-117-dai-kinh-bon-muoi",
       "data": {
-        "title": "MNC 117. ÐẠI KINH BỐN MƯƠI",
+        "title": "MNC 117. ĐẠI KINH BỐN MƯƠI",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-117-the-great-forty.md",
         "right": "/kinhtrungbo/thichminhchau/mn-117-dai-kinh-bon-muoi.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -2464,7 +2464,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 117. ÐẠI KINH BỐN MƯƠI",
+          "text": "MNC 117. ĐẠI KINH BỐN MƯƠI",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-117-dai-kinh-bon-muoi"
         },
         "nextlink": {
@@ -2531,7 +2531,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-120-kinh-hanh-sanh"
         },
         "nextlink": {
-          "text": "MNC 122. KINH ÐẠI THÔNG",
+          "text": "MNC 122. KINH ĐẠI THÔNG",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-122-kinh-dai-thong"
         }
       }
@@ -2541,7 +2541,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-122-kinh-dai-thong",
       "data": {
-        "title": "MNC 122. KINH ÐẠI THÔNG",
+        "title": "MNC 122. KINH ĐẠI THÔNG",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-122-the-greater-discourse-on-voidness.md",
         "right": "/kinhtrungbo/thichminhchau/mn-122-kinh-dai-thong.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -2569,7 +2569,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 122. KINH ÐẠI THÔNG",
+          "text": "MNC 122. KINH ĐẠI THÔNG",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-122-kinh-dai-thong"
         },
         "nextlink": {
@@ -2762,7 +2762,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-131-kinh-nhat-da-hien-gia"
         },
         "nextlink": {
-          "text": "MNC 133. KINH ÐẠI CA-CHIÊN-DIÊN NHẤT DẠ HIỀN GIẢ",
+          "text": "MNC 133. KINH ĐẠI CA-CHIÊN-DIÊN NHẤT DẠ HIỀN GIẢ",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-133-kinh-dai-ca-chien-dien-nhat-da-hien-gia"
         }
       }
@@ -2772,7 +2772,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-133-kinh-dai-ca-chien-dien-nhat-da-hien-gia",
       "data": {
-        "title": "MNC 133. KINH ÐẠI CA-CHIÊN-DIÊN NHẤT DẠ HIỀN GIẢ",
+        "title": "MNC 133. KINH ĐẠI CA-CHIÊN-DIÊN NHẤT DẠ HIỀN GIẢ",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-133-maha-kaccana-and-one-fortunate-attachment.md",
         "right": "/kinhtrungbo/thichminhchau/mn-133-kinh-dai-ca-chien-dien-nhat-da-hien-gia.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -2800,7 +2800,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 133. KINH ÐẠI CA-CHIÊN-DIÊN NHẤT DẠ HIỀN GIẢ",
+          "text": "MNC 133. KINH ĐẠI CA-CHIÊN-DIÊN NHẤT DẠ HIỀN GIẢ",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-133-kinh-dai-ca-chien-dien-nhat-da-hien-gia"
         },
         "nextlink": {
@@ -2825,7 +2825,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-134-kinh-lomasakangiya-nhat-da-hien-gia"
         },
         "nextlink": {
-          "text": "MNC 136. ÐẠI KINH NGHIỆP PHÂN BIỆT",
+          "text": "MNC 136. ĐẠI KINH NGHIỆP PHÂN BIỆT",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-136-dai-kinh-nghiep-phan-biet"
         }
       }
@@ -2835,7 +2835,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-136-dai-kinh-nghiep-phan-biet",
       "data": {
-        "title": "MNC 136. ÐẠI KINH NGHIỆP PHÂN BIỆT",
+        "title": "MNC 136. ĐẠI KINH NGHIỆP PHÂN BIỆT",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-136-the-greater-exposition-of-action.md",
         "right": "/kinhtrungbo/thichminhchau/mn-136-dai-kinh-nghiep-phan-biet.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -2863,7 +2863,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 136. ÐẠI KINH NGHIỆP PHÂN BIỆT",
+          "text": "MNC 136. ĐẠI KINH NGHIỆP PHÂN BIỆT",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-136-dai-kinh-nghiep-phan-biet"
         },
         "nextlink": {
@@ -3098,7 +3098,7 @@ const tmcmnvi = [
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-147-tieu-kinh-giao-gioi-la-hau-la"
         },
         "nextlink": {
-          "text": "MNC 149. ÐẠI KINH SÁU XỨ",
+          "text": "MNC 149. ĐẠI KINH SÁU XỨ",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-149-dai-kinh-sau-xu"
         }
       }
@@ -3108,7 +3108,7 @@ const tmcmnvi = [
     "params": {
       "slug": "mnc-149-dai-kinh-sau-xu",
       "data": {
-        "title": "MNC 149. ÐẠI KINH SÁU XỨ",
+        "title": "MNC 149. ĐẠI KINH SÁU XỨ",
         "left": "/kinhtrungbo/nanamoli-bodhi-vi/mn-149-the-great-sixfold-base.md",
         "right": "/kinhtrungbo/thichminhchau/mn-149-dai-kinh-sau-xu.md",
         "leftTitle": "Nanamoli-Bodhi",
@@ -3136,7 +3136,7 @@ const tmcmnvi = [
         "rightTitle": "Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "MNC 149. ÐẠI KINH SÁU XỨ",
+          "text": "MNC 149. ĐẠI KINH SÁU XỨ",
           "link": "/kinhtrungbo/c-nm-tmc-vi/mnc-149-dai-kinh-sau-xu"
         },
         "nextlink": {

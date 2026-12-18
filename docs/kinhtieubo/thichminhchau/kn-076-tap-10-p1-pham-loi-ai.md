@@ -35,7 +35,7 @@ Một hôm, Tướng quân Chánh pháp Xá-lợi-phất đang đi khất thực
 
 – Lành thay, Tôn giả hãy truyền giới xuất gia cho con.
 
-Trưởng lão cho nó ăn các món ăn loại cứng và loại mềm, dắt nó đến tinh xá, tự tay tắm rửa nó, truyền giới xuất gia cho nó làm Sa-di, và khi tuổi đầy đủ, liền trao Ðại giới cho nó. Khi nó trưởng thành, nó được gọi là Trưởng lão Losakatissa.
+Trưởng lão cho nó ăn các món ăn loại cứng và loại mềm, dắt nó đến tinh xá, tự tay tắm rửa nó, truyền giới xuất gia cho nó làm Sa-di, và khi tuổi đầy đủ, liền trao Đại giới cho nó. Khi nó trưởng thành, nó được gọi là Trưởng lão Losakatissa.
 
 Trưởng lão Losakatissa ít được phước đức, nên ít nhận được đồ cúng dường. Truyền thuyết nói, dầu có lễ bố thí to lớn không gì sánh được, bụng Trưởng lão cũng không no, mà chỉ được ăn vừa đủ để nuôi mạng sống. Một muỗng cháo đổ vào bát của Trưởng lão hình như làm tràn đầy nên đem cháo cho người sau. Khi cháo được đổ vào bình bát Trưởng lão, người ta nói cháo trong đĩa của người cúng như biến mất. Các đồ ăn cứng khác cũng như vậy.
 
@@ -801,7 +801,7 @@ Bồ-tát hội họp các đại thần, các Bà-la-môn, qúy tộc, gia ch�
 
 – Chúng thần lấy gì cúng dường thần cây?
 
-– Này các khanh, ta có nguyện với thần ấy như sau: Tất cả những ai trong quốc độ của tôi chấp nhận và thực hành năm ác giới như sát sanh… và mười hạnh bất thiện, tôi sẽ giết những người ấy, và với nội tạng, thịt và máu của chúng, tôi sẽ hiến vật cúng thần! Lời nguyện của ta là vậy. Các khanh hãy đánh trống bá cáo như sau: Ðại vương của chúng ta, khi còn làm phó vương, có phát nguyện: “Nếu ta đạt được quốc độ, những ai là kẻ theo ác giới trong nước ta, ta sẽ giết tất cả chúng làm vật hiến cúng thần! Vậy nay ta sẵn sàng bảo giết một ngàn người nào chấp nhận và thực hành năm ác giới và mười ác hạnh, cho lấy tim và thịt của chúng để làm vật hiến cúng thần. Như vậy, nay ta tuyên bố cho các thị dân được biết.”
+– Này các khanh, ta có nguyện với thần ấy như sau: Tất cả những ai trong quốc độ của tôi chấp nhận và thực hành năm ác giới như sát sanh… và mười hạnh bất thiện, tôi sẽ giết những người ấy, và với nội tạng, thịt và máu của chúng, tôi sẽ hiến vật cúng thần! Lời nguyện của ta là vậy. Các khanh hãy đánh trống bá cáo như sau: Đại vương của chúng ta, khi còn làm phó vương, có phát nguyện: “Nếu ta đạt được quốc độ, những ai là kẻ theo ác giới trong nước ta, ta sẽ giết tất cả chúng làm vật hiến cúng thần! Vậy nay ta sẵn sàng bảo giết một ngàn người nào chấp nhận và thực hành năm ác giới và mười ác hạnh, cho lấy tim và thịt của chúng để làm vật hiến cúng thần. Như vậy, nay ta tuyên bố cho các thị dân được biết.”
 
 Vua lại tuyên bố như sau:
 

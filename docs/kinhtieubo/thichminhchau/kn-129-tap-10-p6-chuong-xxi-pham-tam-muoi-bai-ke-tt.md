@@ -962,7 +962,7 @@ Họ tâu vua giống hệt cảm giác họ đã nhận được. Vì thế 
 
 Quần thần đáp:
 
-– Tâu Ðại vương, ở cung của Ðại vương.
+– Tâu Đại vương, ở cung của Đại vương.
 
 Thế rồi cử hành lễ quán đảnh, vua phong nàng làm chánh hậu và ban cho cha mẹ nàng quyền cao chức trọng. Từ đó về sau, vì say mê nàng, vua không bảo tiến hành điều tra về nàng, cũng chẳng ngó ngàng đến nữ nhân nào khác. Các vương phi kia tìm cách khám phá điều bí mật liên quan đến nàng.
 
@@ -972,11 +972,11 @@ Một hôm, nàng nằm mộng thấy điềm nàng làm chánh hậu của hai
 
 Bấy giờ bọn họ đã nhận hối lộ từ các vương phi kia, liền thưa:
 
-– Việc chánh hậu ngồi trên lưng voi toàn trắng là dấu hiệu Ðại vương băng hà, và việc lệnh bà sờ mặt trăng trong khi cỡi trên lưng voi là dấu hiệu bà đưa một vị địch vương đến chống Ðại vương.
+– Việc chánh hậu ngồi trên lưng voi toàn trắng là dấu hiệu Đại vương băng hà, và việc lệnh bà sờ mặt trăng trong khi cỡi trên lưng voi là dấu hiệu bà đưa một vị địch vương đến chống Đại vương.
 
 – Vậy phải làm gì bây giời? Vua hỏi.
 
-– Ðại vương không thể xử tử bà, nhưng Ðại vương phải đặt bà lên chiếc thuyền và đẩy xuống cho trôi sông.
+– Đại vương không thể xử tử bà, nhưng Đại vương phải đặt bà lên chiếc thuyền và đẩy xuống cho trôi sông.
 
 Ban đêm, vua sai đặt nàng lên thuyền cùng thức ăn, áo quần và đồ nữ trang rồi đẩy nàng trôi theo dòng. Trong khi nàng được dòng nước cuốn đi trên thuyền, nàng đến diện kiến vua Pàvàriya, lúc ấy đang du hí trong dòng nước.
 
@@ -1238,7 +1238,7 @@ Như vậy, Ànanda, vị thứu vương, dựa theo những sự việc do chí
 
 50. Bốn vật chẳng hề biết thỏa thuê,\
 Những lời ta nói, lắng tai nghe:\
-Ðại dương, đạo sĩ và vua chúa,\
+Đại dương, đạo sĩ và vua chúa,\
 Hỡi Ðiểu vương, và bọn nữ nhi.
 
 51. Mọi dòng trong đất gặp quê hương\
@@ -1295,7 +1295,7 @@ Vì bạc vàng, tham dục thỏa lòng,\
 Chúng đốt gã như nhiên liệu cháy\
 Ðược thả vào trong ngọn lửa hồng!
 
-Khi Nàrada đã nêu ra các tội lỗi của nữ nhân như vậy, bậc Ðại Sĩ một lần nữa dùng những thí dụ đặc biệt chứng minh các tính xấu của họ.
+Khi Nàrada đã nêu ra các tội lỗi của nữ nhân như vậy, bậc Đại Sĩ một lần nữa dùng những thí dụ đặc biệt chứng minh các tính xấu của họ.
 
 \*
 
@@ -1420,11 +1420,11 @@ Không duyên sinh, bất động, thâm sâu,\
 
 \*
 
-Như vậy bậc Ðại Sĩ chấm dứt Pháp thoại sau khi làm cho hội chúng đắc Ðại Niết-bàn bất diệt. Các loài yêu quỷ mãnh xà và đồng loại ở vùng Tuyết Sơn cùng các vị thần đứng trên không gian, đều reo mừng tán thán:
+Như vậy bậc Đại Sĩ chấm dứt Pháp thoại sau khi làm cho hội chúng đắc Đại Niết-bàn bất diệt. Các loài yêu quỷ mãnh xà và đồng loại ở vùng Tuyết Sơn cùng các vị thần đứng trên không gian, đều reo mừng tán thán:
 
 – Lành thay! Thật là khéo nói với đầy đủ vẻ nhiệm màu của một bậc Giác Ngộ!
 
-Ànanda, thứu vương, Nàrada, vị thần Ba-la-môn, Punnamukha, chim sơn ca chúa, và bậc Ðại Sĩ đều trở về trú xứ của mình. Song các vị kia thỉnh thoảng còn trở lại nhận lời chỉ giáo từ đôi bàn tay của bậc Ðại Sĩ và do tuân thủ giáo pháp của ngài nên được tái sinh vào cõi Thiên.
+Ànanda, thứu vương, Nàrada, vị thần Ba-la-môn, Punnamukha, chim sơn ca chúa, và bậc Đại Sĩ đều trở về trú xứ của mình. Song các vị kia thỉnh thoảng còn trở lại nhận lời chỉ giáo từ đôi bàn tay của bậc Đại Sĩ và do tuân thủ giáo pháp của ngài nên được tái sinh vào cõi Thiên.
 
 \*
 
@@ -1437,7 +1437,7 @@ Ku-nà-la hót chính là Ta.
 
 *Các vị phải hiểu Tiền thân này như vậy.*
 
-*Bấy giờ các Tỷ-kheo này, khi đến đây, đã đến bằng thần thông của bậc Ðạo Sư, còn khi về, lại về bằng chính uy lực thần thông của mình. Và ở trong Ðại Lâm, bậc Ðạo Sư đã trình bày cho các vi thấy phương tiện để đạt được chánh định, nên ngay hôm ấy các vị đắc quả A-la-hán. Có một số đông chư Thiên tụ họp nơi ấy nên đức Thế Tôn tuyên thuyết cho các vị nghe Kinh Ðại Hội (Mahàsamaya Sutta).*
+*Bấy giờ các Tỷ-kheo này, khi đến đây, đã đến bằng thần thông của bậc Ðạo Sư, còn khi về, lại về bằng chính uy lực thần thông của mình. Và ở trong Đại Lâm, bậc Ðạo Sư đã trình bày cho các vi thấy phương tiện để đạt được chánh định, nên ngay hôm ấy các vị đắc quả A-la-hán. Có một số đông chư Thiên tụ họp nơi ấy nên đức Thế Tôn tuyên thuyết cho các vị nghe Kinh Đại Hội (Mahàsamaya Sutta).*
 
 -ooOoo-
 
@@ -1447,7 +1447,7 @@ Ku-nà-la hót chính là Ta.
 
 *Cách vị ấy tái sinh và gia nhập Giáo hội phải được hiểu như đã được miêu tả đầy đủ trong kinh Angulimàla (Trung Bộ II).*
 
-*Bấy giờ từ khi nhờ phát nguyện một hành động nói lời Chân thật, ông cứu sống một người đàn bà sinh khó, rồi ông kiếm được thực phẩm cúng dường thật dễ dàng. Sau đó nhờ tu tập hạnh viễn ly, ông chứng đắc quả A-la-hán và được công nhận là một trong tám mươi Ðại Trưởng lão.*
+*Bấy giờ từ khi nhờ phát nguyện một hành động nói lời Chân thật, ông cứu sống một người đàn bà sinh khó, rồi ông kiếm được thực phẩm cúng dường thật dễ dàng. Sau đó nhờ tu tập hạnh viễn ly, ông chứng đắc quả A-la-hán và được công nhận là một trong tám mươi Đại Trưởng lão.*
 
 *Bấy giờ Tăng chúng bắt đầu nói về đề tài này, bảo nhau:*
 
@@ -1509,23 +1509,23 @@ Chúng bạn đều đồng ý tuân lời dặn ấy. Bồ-tát nhờ thần l
 
 Các vị ấy đều trở về xứ sở, và sau khi trình bày việc học hành của mình trước các phụ vương, các vị ấy lên nối ngôi trong vương quốc của mình. Rồi để thông báo việc này cùng việc tiếp tục tuân thủ lời dạy của ngài, các vị vua ấy gửi thư cùng tặng vật đến Sutasoma.
 
-Khi biết được tình hình mọi việc, bậc Ðại Sĩ liền trả lời các thư kia cùng dặn các vị giữ vững niềm tin. Một trong các vị ấy là vua Ba-la-nại, vốn chưa bao giờ ăn cơm mà không có thịt, vì thế, để giữ ngày trai giới quần hầu thường lấy thịt cất riêng một nơi.
+Khi biết được tình hình mọi việc, bậc Đại Sĩ liền trả lời các thư kia cùng dặn các vị giữ vững niềm tin. Một trong các vị ấy là vua Ba-la-nại, vốn chưa bao giờ ăn cơm mà không có thịt, vì thế, để giữ ngày trai giới quần hầu thường lấy thịt cất riêng một nơi.
 
 Bấy giờ, một hôm thịt được cất riêng như vậy, do người đầu bếp bất cẩn, bầy chó khéo nuôi của hoàng cung ăn hết. Người đầu bếp không tìm ra thịt vội cầm một nắm tiền đi quanh quẩn vẫn không mua được thịt gì cả, tự nhủ: “Nếu ta dọn cơm không có thịt, ta sẽ chết mất. Ta phải làm gì đây?” Nhưng lại nghĩ: “Còn có một cách”. Ðến chiều tối, y ra nghĩa địa phơi đầy xác chết, lấy một ít thịt đùi của một người mới chết, y nướng thịt thật chín và dọn lên làm thức ăn.
 
 Khi một lát thịt vừa chạm vào đầu lưỡi vua thì nó gây rung động khắp bảy ngàn dây thần kinh vị giác và tiếp tục tạo ra sự xáo trộn cả toàn thân. Tại sao vậy? Ðó là do trước kia, vua đã từng dùng thịt này rồi. Vì truyện kể rằng trong đời sống ngay trước đời này, vua đã là một quỷ Dạ-xoa (Yakkha) từng ăn nhiều thịt người nên nó hợp khẩu vị vua. Vua suy nghĩ: “Nếu ta giữ im lặng mà ăn thịt này, y sẽ không nói cho ta biết đó là thịt gì”. Vì thế, khi nhổ ra, vua để rơi một miếng thịt xuống đất. Người đầu bếp thưa:
 
-– Tâu Ðại vương, xin ngài dùng thịt này, không sao cả đâu.
+– Tâu Đại vương, xin ngài dùng thịt này, không sao cả đâu.
 
 Vua ra lệnh mọi quân hầu lui ra và bảo:
 
 – Trẫm biết rõ lắm nhưng đó là thịt gì?
 
-– Ðó là thứ thịt Ðại vương đã thưởng thức các lần trước.
+– Ðó là thứ thịt Đại vương đã thưởng thức các lần trước.
 
 – Chắc chắn các lần khác thịt không có mùi thơm này.
 
-– Tâu Ðại vương, hôm nay thịt được nấu kỹ lắm ạ.
+– Tâu Đại vương, hôm nay thịt được nấu kỹ lắm ạ.
 
 – Chắc chắn trước kia ngươi cũng nấu giống thế này chăng?
 
@@ -1537,7 +1537,7 @@ Thế là y cầu khẩn vua cam đoan không trừng phạt và kể đúng s
 
 – Ðừng nói gì việc ấy nữa. Ngươi sẽ phải ăn thịt nướng thường lệ và chỉ nấu thịt người cho trẫm.
 
-– Tâu Ðại vương, chắc chắn việc này khó lắm ạ.
+– Tâu Đại vương, chắc chắn việc này khó lắm ạ.
 
 – Ðừng sợ, chẳng có gì khó cả.
 
@@ -1583,7 +1583,7 @@ Dân chúng bảo nhau:
 
 Họ đến trình vị tướng ấy việc này và nói:
 
-– Xin Ðại tướng tìm cho ra tên cướp này.
+– Xin Đại tướng tìm cho ra tên cướp này.
 
 Vị ấy đáp:
 
@@ -1751,7 +1751,7 @@ Và họ ra đi về vùng Tuyết Sơn. Vì không thấy cậu bé trong hoa 
 
 Vua kể chuyện này như một cách tự chứng minh. Lúc ấy Kàlahatthi nghĩ thầm: “Ông vua này thật quá tham ăn của ngon vật lạ. Ta sẽ kể nhiều ví dụ khác nữa”, và nói:
 
-– Tâu Ðại vương, xin chừa món này đi.
+– Tâu Đại vương, xin chừa món này đi.
 
 – Không thể được. – Vua đáp.
 
@@ -1858,18 +1858,18 @@ Sau đó, đem cậu con ra tòa án, ông truất quyền thừa kế của c�
 
 Kàlahatthi kể chuyện này để làm bài học răn vua, và bảo:
 
-– Tâu Ðại vương, nếu ngài từ chối nghe lời chúng thần, thì họ sẽ sai người đuổi ngài ra khỏi quốc độ này.
+– Tâu Đại vương, nếu ngài từ chối nghe lời chúng thần, thì họ sẽ sai người đuổi ngài ra khỏi quốc độ này.
 
 Nói vậy xong, ông ngâm kệ:
 
-*17. Vậy lắng nghe này, tấu Ðại vương,\
+*17. Vậy lắng nghe này, tấu Đại vương,\
 Tuân theo lời dặn của ngu thần,\
 Nếu không sẽ giống chàng say rượu\
 Ngài bị đuổi ra khỏi thổ cương.*
 
 Ngay sau ví dụ được Kàlahatthi dẫn chứng như vậy vua cũng không thể từ bỏ thói quen của mình, và kể một chuyện khác để chứng minh:
 
-*18. Ðồ đệ của chư Ðại Thánh hiền,\
+*18. Ðồ đệ của chư Đại Thánh hiền,\
 Su-jà ta, cổ tích lưu truyền,\
 Nhịn luôn thực phẩm cùng đồ uống,\
 Vì đã đắm say một nữ tiên.*
@@ -1943,7 +1943,7 @@ Du hành qua giữa cõi không gian,\
 Thảy đều phải chết vì sinh sống\
 Bằng thực phẩm kia trái lẽ thường.*
 
-*22. Cũng vậy, xin ngài hỡi Ðại vương,\
+*22. Cũng vậy, xin ngài hỡi Đại vương,\
 Lắng nghe thần nói thật tinh tường;\
 Vì ăn thực phẩm này phi pháp\
 Dân sẽ đuổi ngài khỏi thổ cương.*
@@ -1968,23 +1968,23 @@ Trước hết, chúng ăn trứng, rồi đến lượt ngỗng con và kế 
 
 Vua nôn nóng kể thêm một chuyện chứng minh, nhưng đám thị dân đứng lên nói:
 
-– Thưa Ðại tướng, ngài đề nghị phải làm gì? Ngài sẽ tiến hành ra sao vì nay ngài đã bắt được tên ăn thịt người dã man ấy? Nếu y không từ bỏ việc ấy, hãy sai người đuổi y ra khỏi vương quốc này.
+– Thưa Đại tướng, ngài đề nghị phải làm gì? Ngài sẽ tiến hành ra sao vì nay ngài đã bắt được tên ăn thịt người dã man ấy? Nếu y không từ bỏ việc ấy, hãy sai người đuổi y ra khỏi vương quốc này.
 
 Và quần chúng không chịu để cho vua nói lời nào nữa. Khi nghe câu chuyện chung của quần chúng, vua kinh hoảng không nói gì thêm, và một lần nữa vị đại tướng hỏi vua:
 
-– Tâu Ðại vương, ngài có thể từ bỏ việc ấy chăng?
+– Tâu Đại vương, ngài có thể từ bỏ việc ấy chăng?
 
 – Không thể được. – Vua đáp.
 
 Thế rồi vị đại tướng sắp vào một phía tất cả hậu cung của vua, gồm các vương tử và công chúa trang sức thật lộng lẫy và nói:
 
-– Tâu Ðại vương, hãy ngắm vòng quyến thuộc, đám cận thận và cảnh huy hoàng vương giả của ngài, xin đừng để ngài phải tiêu tan tất cả, mà xin ngài hãy ngừng ăn thịt người.
+– Tâu Đại vương, hãy ngắm vòng quyến thuộc, đám cận thận và cảnh huy hoàng vương giả của ngài, xin đừng để ngài phải tiêu tan tất cả, mà xin ngài hãy ngừng ăn thịt người.
 
 Vua đáp:
 
 – Tất cả mọi thứ này không còn thân thiết với ta hơn món thịt người.
 
-– Vậy xin Ðại vương hãy ra đi khỏi kinh thành và quốc độ này.
+– Vậy xin Đại vương hãy ra đi khỏi kinh thành và quốc độ này.
 
 – Kàlahatthi, – vua đáp – ta không cần quốc độ, ta sẵn lòng ra đi nhưng hãy cho ta một ân huệ: hãy cho ta lấy thanh kiếm và người đầu bếp của ta.
 
@@ -1996,11 +1996,11 @@ Mỗi khi vua xông ra, hét lớn: “Ta đây là tên cướp ăn thịt ng
 
 Một hôm, vua không tìm ra người nào trong rừng cả khi về nhà, người đầu bếp hỏi:
 
-– Tâu Ðại vương, thế nào đây?
+– Tâu Đại vương, thế nào đây?
 
 Vua bảo y đặt nồi lên lò lửa.
 
-– Nhưng thịt đâu, tâu Ðại vương?
+– Nhưng thịt đâu, tâu Đại vương?
 
 – Ồ ta sẽ tìm ra thịt mà. – Vua đáp.
 
@@ -2058,7 +2058,7 @@ Nhưng kẻ ăn thịt người lại suy nghĩ: “Sutasoma là thầy giáo r
 
 Khi có ý định dâng lễ tế thần cây, y nhóm lửa và ngồi xuống mài cọc nhọn. Vị nữ thần cây suy nghĩ: “Y chuẩn bị dâng lễ tế đàn cho ta, nhưng không phải chính ta đã chữa lành vết thương của y. Nay y sắp làm một việc sát sinh trọng đại. Phải làm gì đây? Ta không đủ khả năng ngăn cản y”.
 
-Vì thế bà vội đi kể với Tứ Ðại Thiên vương về sự việc này và xin các vị ngăn cản y. Khi các vị đáp không thể làm việc ấy, bà đến yết kiến Sakka Thiên chủ, kể cho ngài toàn thể câu chuyện và xin ngài ngăn cản y. Ngài nói:
+Vì thế bà vội đi kể với Tứ Đại Thiên vương về sự việc này và xin các vị ngăn cản y. Khi các vị đáp không thể làm việc ấy, bà đến yết kiến Sakka Thiên chủ, kể cho ngài toàn thể câu chuyện và xin ngài ngăn cản y. Ngài nói:
 
 – Ta không thể làm việc ấy, nhưng ta sẽ chỉ cho ngươi một người có thể làm được.
 
@@ -2115,7 +2115,7 @@ Vào thời đức Phật Kassapa (Ca-diếp), y bắt đầu phân phát sữa
 
 Ngay lúc ấy, một Bà-la-môn tên Nanda đi từ Takkasilà, mang theo bốn vần kệ, mỗi vần đáng giá một trăm đồng tiền, vừa đến kinh thành sau cuộc hành trình, dài một trăm hai mươi dặm, và trú ngụ ở một vùng ngoại ô.
 
-Vừa rạng đông, vị ấy vào thành thấy vua đang ngự xa giá đi qua đông môn, liền giơ tay lên hô lớn: “Vạn tuế Ðại vương!” Bấy giờ vua bị viễn thị, trong khi đang cỡi voi, vua thấy cánh tay giơ lên của vị Bà-la-môn đang đứng trên một mô đất cao, liền tiến đến gần trên mình voi vừa ngâm kệ vừa hỏi như sau:
+Vừa rạng đông, vị ấy vào thành thấy vua đang ngự xa giá đi qua đông môn, liền giơ tay lên hô lớn: “Vạn tuế Đại vương!” Bấy giờ vua bị viễn thị, trong khi đang cỡi voi, vua thấy cánh tay giơ lên của vị Bà-la-môn đang đứng trên một mô đất cao, liền tiến đến gần trên mình voi vừa ngâm kệ vừa hỏi như sau:
 
 *26. Trẫm hỏi ngài sinh ở xứ nào,\
 Ðến đây, Ðạo sĩ hỡi, vì sao?\
@@ -2130,7 +2130,7 @@ Cao siêu huyền bí thảy am tường.*
 
 Vị ấy tiếp:
 
-– Tâu Ðại vương, bốn vần thi kệ này do đức Phật Kassapa dạy tiểu thần, mỗi vần đáng giá một trăm đồng tiền. Sau khi nghe xong, nếu Ðại vương muốn dâng tế lễ nước trái cây soma, tiểu thần sẽ đến chỉ dẫn Ðại vương.
+– Tâu Đại vương, bốn vần thi kệ này do đức Phật Kassapa dạy tiểu thần, mỗi vần đáng giá một trăm đồng tiền. Sau khi nghe xong, nếu Đại vương muốn dâng tế lễ nước trái cây soma, tiểu thần sẽ đến chỉ dẫn Đại vương.
 
 Vua vô cùng hân hoan phán:
 
@@ -2168,7 +2168,7 @@ Bậc Thánh xua tan nỗi khổ buồn.*
 *29. Có phải vợ con hoặc họ hàng,\
 Bản thân, kho thóc, bạc hay vàng,\
 Ðã làm lệ chảy, So-ma hỡi,\
-Ðại đế Ku-ru, đáp rõ ràng.*
+Đại đế Ku-ru, đáp rõ ràng.*
 
 *Sutasoma đáp:*
 
@@ -2195,7 +2195,7 @@ Hồi phục cho ngài phải đắm mê.\
 Vì lý do gì trên thế giới\
 Mà ngài trở lại với ta hề?*
 
-Khi nghe lời này, bậc Ðại Sĩ vẫn gan dạ như sư tử, đáp:
+Khi nghe lời này, bậc Đại Sĩ vẫn gan dạ như sư tử, đáp:
 
 *34. Vô tội, con người thích chết hơn\
 Sống mang đầy tội đáng khinh nhờn,\
@@ -2225,7 +2225,7 @@ Khi ngài trị nước với quyền oai,\
 Lời kia, ta phải bắt ngài giữ,\
 Danh dự cứu rồi, trở lại thôi.*
 
-Sau đó bậc Ðại Sĩ nói:
+Sau đó bậc Đại Sĩ nói:
 
 -Này Hiền hữu, xin chớ phật lòng. Sau khi ta đã nghe bốn vần kệ kia, mỗi vần đáng giá một trăm đồng tiền, và dâng lễ cúng dường vị Pháp sư xong, ta sẽ trở lại vào lúc rạng đông.
 
@@ -2246,17 +2246,17 @@ Ngài nói:
 
 Ðược thúc giục phải tin tưởng ngài, y đáp:
 
-– Thôi được, Ðại vương hãy ra đi, và nếu Ðại vương không trở lại thì sẽ không có tế lễ và thần cây cũng không chấp nhận lễ nếu không có Ðại vương. Vậy đừng làm trở ngại việc dâng lễ của ta.
+– Thôi được, Đại vương hãy ra đi, và nếu Đại vương không trở lại thì sẽ không có tế lễ và thần cây cũng không chấp nhận lễ nếu không có Đại vương. Vậy đừng làm trở ngại việc dâng lễ của ta.
 
-Rồi y để bậc Ðại Sĩ ra đi.
+Rồi y để bậc Đại Sĩ ra đi.
 
 Giống như mặt trăng thoát khỏi móng vuốt của thần Rahu (La-hầu) và với sức mạnh của một chú voi còn trẻ, ngài nhanh chân về đến kinh thành.
 
-Còn đám quân sĩ của ngài suy nghĩ: “Ðại vương Sutasoma là bậc hiền trí và là vị Pháp sư tuyệt hảo. Nếu Ngài có thể nói một hai lời với y, ngài sẽ cảm hóa y và trở về như con voi dũng mãnh thoát khỏi mồm sư tử”. Rồi họ lại nghĩ: “Dân chúng sẽ khiển trách chúng ta và nói: Sau khi bỏ mặc đức vua của các ông cho kẻ ăn thịt người, các ông còn trở lại với bọn này ư?”
+Còn đám quân sĩ của ngài suy nghĩ: “Đại vương Sutasoma là bậc hiền trí và là vị Pháp sư tuyệt hảo. Nếu Ngài có thể nói một hai lời với y, ngài sẽ cảm hóa y và trở về như con voi dũng mãnh thoát khỏi mồm sư tử”. Rồi họ lại nghĩ: “Dân chúng sẽ khiển trách chúng ta và nói: Sau khi bỏ mặc đức vua của các ông cho kẻ ăn thịt người, các ông còn trở lại với bọn này ư?”
 
 Vì thế họ cắm trại ngoài kinh thành và khi chợt thấy ngài từ xa đi đến, họ bước ra đón ngài,đảnh lễ ân cần và thưa:
 
-– Tâu Ðại vương, ngài không khiếp sợ kẻ ăn thịt người ấy ư?
+– Tâu Đại vương, ngài không khiếp sợ kẻ ăn thịt người ấy ư?
 
 Ngài đáp:
 
@@ -2287,7 +2287,7 @@ Lợi lạc chúng ta được hưởng phần”.*
 
 Khi Bồ-tát thỉnh cầu, vị Bà-la-môn liền rửa tay với nước hoa rồi rút ra một quyển sách đẹp từ túi xách, cầm sách cả hai tay và nói :
 
-– Tâu Ðại vương, xin hãy nghe bốn vần kệ của tiểu thần, mỗi vần đáng giá một trăm đồng tiền. Chúng đã được đức Phật Kassapa dạy cho tiểu thần. Chúng có đặc tính hủy diệt tham đắm, kiêu mạn và các ác hạnh tương tự, chúng tạo cho con người khả năng tiêu trừ dục vọng, an tịnh các căn, thậm chí đưa đến Niết-bàn có uy lực vĩnh cửu, đoạn diệt khát ái, chặt đứt vòng luân hồi và nhổ tận gốc chấp thủ.
+– Tâu Đại vương, xin hãy nghe bốn vần kệ của tiểu thần, mỗi vần đáng giá một trăm đồng tiền. Chúng đã được đức Phật Kassapa dạy cho tiểu thần. Chúng có đặc tính hủy diệt tham đắm, kiêu mạn và các ác hạnh tương tự, chúng tạo cho con người khả năng tiêu trừ dục vọng, an tịnh các căn, thậm chí đưa đến Niết-bàn có uy lực vĩnh cửu, đoạn diệt khát ái, chặt đứt vòng luân hồi và nhổ tận gốc chấp thủ.
 
 Cùng với những lời này, ông nhìn vào sách và ngâm các vần kệ sau:
 
@@ -2321,7 +2321,7 @@ Người hiền, kẻ ác dạy cho ta.*
 
 \*
 
-Như vậy vị Bà-la-môn đã dạy ngài bốn vần kệ, mỗi vần trị giá một trăm đồng, đúng như trước kia đã được đức Phật Kassapa thuyết giảng, rồi ông ngồi yên lặng. Bậc Ðại Sĩ rất hoan hỷ nghe kệ và bảo:
+Như vậy vị Bà-la-môn đã dạy ngài bốn vần kệ, mỗi vần trị giá một trăm đồng, đúng như trước kia đã được đức Phật Kassapa thuyết giảng, rồi ông ngồi yên lặng. Bậc Đại Sĩ rất hoan hỷ nghe kệ và bảo:
 
 – Chuyến đi của ta về đây không phải là không được phần thưởng xứng đáng.
 
@@ -2333,9 +2333,9 @@ Kế đó, khi xem xét trường hợp hưởng thọ tài sản, bắt đầ
 
 – Thưa Tôn sư, khi ngài dạy các vương tử khác những vần kệ này, ngài nhận được bao nhiêu?
 
--Tâu Ðại vương, mỗi vần một trăm đồng vậy chúng chỉ đáng giá một trăm thôi.
+-Tâu Đại vương, mỗi vần một trăm đồng vậy chúng chỉ đáng giá một trăm thôi.
 
-Bậc Ðại Sĩ bảo:
+Bậc Đại Sĩ bảo:
 
 – Thưa Tôn sư, ngài không biết tính chất vô giá của món hàng mà ngài đem bán đâu. Từ nay phải xem là chúng đáng giá một ngàn đồng tiền.
 
@@ -2352,9 +2352,9 @@ Sau đó ngài đưa vị ấy đến một cỗ xe êm ái và ra lệnh cho
 
 Rồi ngài bảo ông đi về. Lúc này có tiếng tung hô tán thán nổi lên cùng tiếng kêu lớn:
 
-– Hoan hô! Hoan hô! Ðại vương Sutasoma đã tôn vinh các vần kệ này rất trọng thể, khi nghĩ rằng mỗi vần kệ đáng giá một ngàn đồng tiền mà trước kia chỉ đáng giá một trăm.
+– Hoan hô! Hoan hô! Đại vương Sutasoma đã tôn vinh các vần kệ này rất trọng thể, khi nghĩ rằng mỗi vần kệ đáng giá một ngàn đồng tiền mà trước kia chỉ đáng giá một trăm.
 
-Song thân của vua nghe tiếng ồn, hỏi chuyện gì, và khi nghe sự thật của việc ấy, do lòng tham lam, hai vị nổi giận với bậc Ðại Sĩ. Còn ngài, sau khi cho vị Bà-la-môn ra về, liền đến thăm song thân và đảnh lễ hai vị. Sau đó, phụ vương bảo:
+Song thân của vua nghe tiếng ồn, hỏi chuyện gì, và khi nghe sự thật của việc ấy, do lòng tham lam, hai vị nổi giận với bậc Đại Sĩ. Còn ngài, sau khi cho vị Bà-la-môn ra về, liền đến thăm song thân và đảnh lễ hai vị. Sau đó, phụ vương bảo:
 
 – Này vương nhi, con đã thoát khỏi tay của kẻ được xem là tướp cướp hung bạo.
 
@@ -2369,7 +2369,7 @@ Hoặc đến một trăm, giá tận cùng,\
 Song hởi So-ma, nên tự chủ,\
 Một ngàn là giá kệ chưa từng!*
 
-Lúc ấy bậc Ðại Sĩ muốn thúc giục vua cha nhìn sự vật theo cách khác, liền nói:
+Lúc ấy bậc Đại Sĩ muốn thúc giục vua cha nhìn sự vật theo cách khác, liền nói:
 
 – Tâu phụ vương, chính là con không muốn tăng thêm tài sản, mà tăng thêm kiến thức thôi.
 
@@ -2418,7 +2418,7 @@ Lúc ấy phụ vương mẫu hậu ngài, mắt đẫm lệ, năn nỉ ngài:
 
 Rồi mười sáu ngàn cung nữ ca múa cùng đám cận thần than khóc:
 
-– Tâu Ðại vương, sao Ðại vương nở đến đó, bỏ chúng thần bơ vơ?
+– Tâu Đại vương, sao Đại vương nở đến đó, bỏ chúng thần bơ vơ?
 
 Và khắp kinh thành, không ai giữ được niềm xúc động, họ bảo nhau:
 
@@ -2456,9 +2456,9 @@ Vừa thấy ngài, kẻ ăn thịt người vui mừng trong lòng, liền h�
 
 – Này Hiền hữu, bạn đã đi làm được những gì bạn muốn rồi chứ?
 
-Bậc Ðại Sĩ đáp:
+Bậc Đại Sĩ đáp:
 
-– Thưa vâng, này Ðại vương, ta đã nghe những vầng kệ do đức Phật Kassapa dạy vị Bà-la-môn kia, ta đã tỏ lòng tôn kính trọng thể đối với vị Pháp Sư và vì thế ta đã trở lại sau khi làm xong việc ta cần làm.
+– Thưa vâng, này Đại vương, ta đã nghe những vầng kệ do đức Phật Kassapa dạy vị Bà-la-môn kia, ta đã tỏ lòng tôn kính trọng thể đối với vị Pháp Sư và vì thế ta đã trở lại sau khi làm xong việc ta cần làm.
 
 Ðể chứng minh điều này, ngài ngâm kệ:
 
@@ -2482,7 +2482,7 @@ Thịt quay than nóng thật ngon thay!\
 Các vần kệ giá trăm đồng chẵn\
 Ngài hãy mau lên, đọc kệ ngay!*
 
-Nghe vậy, bậc Ðại Sĩ suy nghĩ: “Kẻ ăn thịt người này là kẻ phạm tội ác. Ta sẽ khiển trách y đôi lời và làm y biết ô nhục vì những lời của ta”. Ngài liền bảo:
+Nghe vậy, bậc Đại Sĩ suy nghĩ: “Kẻ ăn thịt người này là kẻ phạm tội ác. Ta sẽ khiển trách y đôi lời và làm y biết ô nhục vì những lời của ta”. Ngài liền bảo:
 
 *55. Kẻ ăn đồng loại, bạo tàn thay,\
 Thèm thịt, đã rơi khỏi chiếc ngai,\
@@ -2494,7 +2494,7 @@ Bàn tay đã nhúng máu đầy tràn,\
 Lợi gì Thánh kiến này đem đến,\
 Phát xuất từ đâu lẽ Chánh Chân*
 
-Cho dù được nghe nói các lời này, kẻ ăn thịt người cũng không tức giận. Vì sao vậy? Ðó là do uy lực từ tâm của bậc Ðại Sĩ. Vì thế y nói:
+Cho dù được nghe nói các lời này, kẻ ăn thịt người cũng không tức giận. Vì sao vậy? Ðó là do uy lực từ tâm của bậc Đại Sĩ. Vì thế y nói:
 
 – Này Hiền hữu Sutasoma, chỉ một mình ta là bất chánh thôi sao?
 
@@ -2507,12 +2507,12 @@ Lấy thịt bà con để nấu ăn,\
 Khi chết, cả hai đồng tội lỗi,\
 Sao riêng ta bị trách cùng hung?*
 
-Nghe vậy, bậc Ðại Sĩ ngâm kệ này để phá tan tà kiến ấy:
+Nghe vậy, bậc Đại Sĩ ngâm kệ này để phá tan tà kiến ấy:
 
 *58. Trong ngũ thú, loài có móng, răng,\
 Khôn ngoan, vương tử cứ dùng ăn,\
 Còn ngài ăn thịt đà kiêng kỵ,\
-Này Ðại vương ôi, thật bạo hung!*
+Này Đại vương ôi, thật bạo hung!*
 
 Khi nghe lời khiển trách trên, y thấy không còn đường nào thoát được cả, liền cố tìm cánh che dấu tội lỗi của mình và ngâm kệ:
 
@@ -2521,7 +2521,7 @@ Về cung, đầy mộng ước xinh tươi,\
 Sao còn nộp mạng cho cừu địch,\
 Ngài chắc tinh thông đạo lý trời?*
 
-Lúc ấy, bậc Ðại Sĩ đáp:
+Lúc ấy, bậc Đại Sĩ đáp:
 
 – Này hiền hữu, một người như ta chắc hẳn phải thông thạo kiến thức truyền thống Khattiya (Sát-đế-lỵ: võ tướng, quý tộc). Ta hiểu rõ lắm chứ, nhưng ta không hướng dẫn hành động của ta theo đó.
 
@@ -2532,13 +2532,13 @@ Và ngài ngâm kệ:
 Ta vốn ghét căm truyền thống ấy,\
 Theo lời đã hứa, trở về đây.\
 Hãy làm tế lễ và ăn thịt\
-Ta trọn, Ðại vương khủng khiếp này*.
+Ta trọn, Đại vương khủng khiếp này*.
 
 Kẻ ăn thịt người hỏi:
 
 *61. Ðất rộng, cung đình, bò, ngựa, trâu,\
 Hương thơm, áo đẹp, lắm nàng hầu,\
-Ðại vương đầy đủ bao điều ấy,\
+Đại vương đầy đủ bao điều ấy,\
 Chánh pháp ngài tìm hạnh phúc đâu?*
 
 Bồ-tát đáp lại:
@@ -2550,7 +2550,7 @@ Niềm vui Chánh pháp ta tìm thấy:\
 Trong đạo Chánh chân và giải thoát\
 Tử sinh, bờ nọ đến an toàn.*
 
-Như vậy bậc Ðại Sĩ đã thuyết giảng cho kẻ ấy về hạnh phúc trong Chánh pháp. Lúc ấy kẻ ăn thịt người, nhìn vào mặt ngài sáng rực rỡ như đóa sen nở hay vầng trăng tròn đầy, lại suy nghĩ: “Vua Sutasoma này thấy ta đang sửa soạn một đống than hồng và mài nhọn cái xiêng nướng thịt, tuy nhiên không hề tỏ ra chút mảy may sợ hãi. Có thể đây là thần lực của các vần kệ đáng giá một trăm đồng kia hay là nó phát xuất từ một chân lý nào khác? Ta sẽ hỏi vị ấy”. Và y ngâm kệ theo hình thức câu hỏi:
+Như vậy bậc Đại Sĩ đã thuyết giảng cho kẻ ấy về hạnh phúc trong Chánh pháp. Lúc ấy kẻ ăn thịt người, nhìn vào mặt ngài sáng rực rỡ như đóa sen nở hay vầng trăng tròn đầy, lại suy nghĩ: “Vua Sutasoma này thấy ta đang sửa soạn một đống than hồng và mài nhọn cái xiêng nướng thịt, tuy nhiên không hề tỏ ra chút mảy may sợ hãi. Có thể đây là thần lực của các vần kệ đáng giá một trăm đồng kia hay là nó phát xuất từ một chân lý nào khác? Ta sẽ hỏi vị ấy”. Và y ngâm kệ theo hình thức câu hỏi:
 
 *63. Thoát kẻ bạo hung nuốt thịt người\
 Về cung, tràn mộng ước xin tươi,\
@@ -2559,7 +2559,7 @@ Vương tử chắc không sợ chết rồi,\
 Ðể giữ trọn lời ngài đã hứa,\
 Bỏ qua dục lạc ở trên đời.*
 
-Bậc Ðại Sĩ đáp lại:
+Bậc Đại Sĩ đáp lại:
 
 *64. Ta phát nguyện làm muôn ngàn công đức,\
 Lễ dồi dào được danh tiếng lừng vang,\
@@ -2607,22 +2607,22 @@ Và y ngâm kệ:
 Tan thành bảy mảnh ngay đầu nó,\
 Người chẳng dối lời, lại dám ăn!*
 
-Y nói với bậc Ðại Sĩ như vầy:
+Y nói với bậc Đại Sĩ như vầy:
 
 – Ta chắc bạn như thể là thứ thuốc độc chết người, ai dám ăn bạn chứ?
 
-Và nóng lòng muốn nghe các vần kệ, y van xin ngài ngâm kệ cho y. Nhưng khi muốn tỏ lòng cung kính cao trọng đối với đạo Thánh hiền, lời thỉnh cầu của y bị bậc Ðại Sĩ từ chối vì lý do rằng y không phải là kẻ xứng đáng nhận vần kệ đầy đạo đức vẹn toàn như vậy, y tự nhủ: “Khắp cõi Diêm-phù-đề (Ấn Ðộ) không có vị hiền nhân nào như thế này, vì khi vị ấy thoát được tay ta, vị ấy đi về nghe kệ, và sau khi bày tỏ lòng cung kính trọng thể đối với vị Pháp sư, vị ấy trở lại đây với dấu hiệu thần chết in trên trán. Các vần kệ này chắc hẳn có giá trị siêu phàm”. Lòng y vẫn tràn đầy ước vọng cung kính nghe kệ ấy, y van xin bậc Ðại Sĩ và ngâm kệ này:
+Và nóng lòng muốn nghe các vần kệ, y van xin ngài ngâm kệ cho y. Nhưng khi muốn tỏ lòng cung kính cao trọng đối với đạo Thánh hiền, lời thỉnh cầu của y bị bậc Đại Sĩ từ chối vì lý do rằng y không phải là kẻ xứng đáng nhận vần kệ đầy đạo đức vẹn toàn như vậy, y tự nhủ: “Khắp cõi Diêm-phù-đề (Ấn Ðộ) không có vị hiền nhân nào như thế này, vì khi vị ấy thoát được tay ta, vị ấy đi về nghe kệ, và sau khi bày tỏ lòng cung kính trọng thể đối với vị Pháp sư, vị ấy trở lại đây với dấu hiệu thần chết in trên trán. Các vần kệ này chắc hẳn có giá trị siêu phàm”. Lòng y vẫn tràn đầy ước vọng cung kính nghe kệ ấy, y van xin bậc Đại Sĩ và ngâm kệ này:
 
 *72. Những người nghe giáo lý như chân,\
 Thiện, ác sẽ mau chóng biệt phân,\
 Có lẽ nếu nghe vần kệ ấy,\
 Tâm ta sẽ hỷ lạc vô ngần*.
 
-Lúc ấy bậc Ðại Sĩ suy nghĩ: “Nay kẻ ăn thịt người mong muốn nghe kệ: ta sẽ ngâm kệ cho y”, và ngài nói:
+Lúc ấy bậc Đại Sĩ suy nghĩ: “Nay kẻ ăn thịt người mong muốn nghe kệ: ta sẽ ngâm kệ cho y”, và ngài nói:
 
 – Thôi được, này hiền hữu, hãy lắng nghe thật kỹ.
 
-Sau khi đã làm kia chú ý, ngài ngâm nga các vần kệ đúng như ngài đã được Bà-la-môn Nanda thuyết giáo, trong lúc chư Thiên thần ở sáu cõi trời Dục giới đều đồng thanh hô lớn và Thiên chúng đều hoan nghênh tán thán, bậc Ðại Sĩ thuyết Pháp cho kẻ ăn thịt người như vầy:
+Sau khi đã làm kia chú ý, ngài ngâm nga các vần kệ đúng như ngài đã được Bà-la-môn Nanda thuyết giáo, trong lúc chư Thiên thần ở sáu cõi trời Dục giới đều đồng thanh hô lớn và Thiên chúng đều hoan nghênh tán thán, bậc Đại Sĩ thuyết Pháp cho kẻ ăn thịt người như vầy:
 
 *73. Hãy hòa hợp với Thánh hiền nhân,\
 Này hỡi So-ma, chỉ một lần,\
@@ -2652,14 +2652,14 @@ Tầm mức ấy càng tỏa rộng ra\
 Là Ðạo lý về điều thiện, ác\
 Người hiền, kẻ ác dạy cho ta.*
 
-Nhờ các vần kệ được bậc Ðại Sĩ khéo ca tụng và cũng chính vì kẻ ăn thịt người có trí khôn ngoan, y nghĩ thầm: “Quả thật các vần kệ này là lời của đức Phật Toàn Tri kiến”. Và toàn thân y rúng động vì năm thứ hỷ lạc, y cảm thấy một niềm từ ái đối với Bồ-tát và nhìn ngài theo cách một người cha sẵn sàng ban chiếc lọng trắng của hoàng gia cho con mình. Rồi y lại nghĩ: “Ta không có tặng vật bằng vàng ròng để tặng Sutasoma, nhưng ta sẽ ban một điều ước cho mỗi vần kệ ấy”. Và y ngâm kệ:
+Nhờ các vần kệ được bậc Đại Sĩ khéo ca tụng và cũng chính vì kẻ ăn thịt người có trí khôn ngoan, y nghĩ thầm: “Quả thật các vần kệ này là lời của đức Phật Toàn Tri kiến”. Và toàn thân y rúng động vì năm thứ hỷ lạc, y cảm thấy một niềm từ ái đối với Bồ-tát và nhìn ngài theo cách một người cha sẵn sàng ban chiếc lọng trắng của hoàng gia cho con mình. Rồi y lại nghĩ: “Ta không có tặng vật bằng vàng ròng để tặng Sutasoma, nhưng ta sẽ ban một điều ước cho mỗi vần kệ ấy”. Và y ngâm kệ:
 
 *77. Ý nghĩa chứa chan, giọng sáng trong,\
 Lọt tai, vương tử, các chân ngôn,\
 Tâm ta hoan hỷ, ta thích thú,\
 Muốn tặng bạn hiền bốn đặc ân*.
 
-Lúc ấy bậc Ðại Sĩ lại quở trách y:
+Lúc ấy bậc Đại Sĩ lại quở trách y:
 
 – Này quả thật còn điều ước nào bạn muốn ban cho ta nữa ư?
 
@@ -2684,7 +2684,7 @@ Rồi lại nuốt lời hứa, giả nhân,\
 Bạo dạn chọn hồng ân, hỡi bạn,\
 Dù ta mất mạng, vẫn ban phần.*
 
-Lúc ấy bậc Ðại Sĩ suy nghĩ: “Kẻ này nói như một vị anh hùng và hứa làm những gì ta nói, ta sẽ nhận lời đề nghị của y. Nhưng nếu ta chọn ngay điều ước đầu tiên là y phải chừa ăn thịt người, chắc y sẽ đau lòng lắm. Vậy trước hết ta sẽ chọn ba điều ước khác, sau đó sẽ chọn điều này”, và ngài ngâm kệ:
+Lúc ấy bậc Đại Sĩ suy nghĩ: “Kẻ này nói như một vị anh hùng và hứa làm những gì ta nói, ta sẽ nhận lời đề nghị của y. Nhưng nếu ta chọn ngay điều ước đầu tiên là y phải chừa ăn thịt người, chắc y sẽ đau lòng lắm. Vậy trước hết ta sẽ chọn ba điều ước khác, sau đó sẽ chọn điều này”, và ngài ngâm kệ:
 
 *81. Ai kẻ sống cùng một Thánh nhân,\
 Thường xuyên đối diện với đồng tâm,\
@@ -2710,7 +2710,7 @@ Tiếp theo, Bồ-tát nói:*
 *83. Các vua bị bắt dưới tay ngài\
 Nhiều nước phong vương, quán đảnh rồi,\
 Những vị vua hùng trên cõi đất\
-Chớ nên ăn thịt, Ðại vương ôi!\
+Chớ nên ăn thịt, Đại vương ôi!\
 Ðây là điều kế ta cầu khẩn\
 Như một lời nguyền ước thứ hai*.
 
@@ -2723,18 +2723,18 @@ Ta sẽ không ăn thịt nữa mà.\
 Ước thứ hai này ta cũng tặng\
 Thể theo lời bạn nguyện cầu ta.*
 
-Như thể các vị vua ấy có nghe được những gì hai vị này nới chăng? Họ chẳng nghe được gì cả vì khi kẻ ăn thịt người châm lửa, và sợ khói lửa làm hại cây, y bước lùi một khoảng xa cây ấy. Bậc Ðại Sĩ đàm luận với y, ngồi ở khoảng giữa cây và đống lửa, cho nên các vua không nghe mọi chuyện hai vị nói, mà chỉ nghe một phần và an ủi lẫn nhau:
+Như thể các vị vua ấy có nghe được những gì hai vị này nới chăng? Họ chẳng nghe được gì cả vì khi kẻ ăn thịt người châm lửa, và sợ khói lửa làm hại cây, y bước lùi một khoảng xa cây ấy. Bậc Đại Sĩ đàm luận với y, ngồi ở khoảng giữa cây và đống lửa, cho nên các vua không nghe mọi chuyện hai vị nói, mà chỉ nghe một phần và an ủi lẫn nhau:
 
 – Thôi đừng sợ hãi, nay Sutasoma đang cải hóa kẻ ăn thịt người.
 
-Lúc ấy bậc Ðại Sĩ ngâm kệ:
+Lúc ấy bậc Đại Sĩ ngâm kệ:
 
 *85. Hơn trăm vua ấy bị ngài giam\
 Ðều bị trói tay, lại khóc than,\
 Xin trả mỗi người về cố quốc,\
 Ðệ tam ân huệ, ước ngài ban.*
 
-Như vậy trong khi chọn điều ước thứ ba, bậc Ðại Sĩ xin cho các vị vua được phục hồi quê quán, mỗi vị về vương quốc mình. Tại sao vậy? – Bởi vì kẻ ăn thịt người kia, giả sử không ăn thịt họ, nhưng vì sợ các vua thù oán y, sẽ giam cầm họ lại và bắt họ ở trong rừng hoặc giết họ rồi phơi thây, hoặc đem họ ra vùng biên địa bán làm nô lệ. Do đó ngài chọn điều ước cho các vua phục hồi cố quốc, và kẻ ăn thịt người ngâm kệ chấp thuận lời thỉnh cầu này:
+Như vậy trong khi chọn điều ước thứ ba, bậc Đại Sĩ xin cho các vị vua được phục hồi quê quán, mỗi vị về vương quốc mình. Tại sao vậy? – Bởi vì kẻ ăn thịt người kia, giả sử không ăn thịt họ, nhưng vì sợ các vua thù oán y, sẽ giam cầm họ lại và bắt họ ở trong rừng hoặc giết họ rồi phơi thây, hoặc đem họ ra vùng biên địa bán làm nô lệ. Do đó ngài chọn điều ước cho các vua phục hồi cố quốc, và kẻ ăn thịt người ngâm kệ chấp thuận lời thỉnh cầu này:
 
 *86. Hơn trăm vua ấy bị ta giam,\
 Ðều bị trói tay, lại khóc than,\
@@ -2759,7 +2759,7 @@ Nếu ta ẩn náu chốn rừng già,\
 Làm sao lạc thú ta kiêng kỵ,\
 Nguyện ước thứ tư, chọn lại mà!*
 
-Lúc ấy bậc Ðại Sĩ nói:
+Lúc ấy bậc Đại Sĩ nói:
 
 – Vì ngài thích thịt người nên ngài nói: “Ta không thể từ bỏ nó được”. Người nào làm ác chỉ vì thú vui thì thật là kẻ ngu si.
 
@@ -2772,12 +2772,12 @@ Cuộc sống tặng ban quý tuyệt vời\
 Lạc thú vị lai đời kế tiếp\
 Rồi ngài hưởng phước đức này thôi.*
 
-Khi những lời này được bậc Ðại Sĩ nói xong, kẻ ăn thịt người bị nỗi kinh hoàng trấn áp và suy nghĩ: “Ta không thể từ chối lời ước mà Sutasoma lựa chọn, cũng không thể chừa ăn thịt người. Vậy ta phải làm gì đây?”
+Khi những lời này được bậc Đại Sĩ nói xong, kẻ ăn thịt người bị nỗi kinh hoàng trấn áp và suy nghĩ: “Ta không thể từ chối lời ước mà Sutasoma lựa chọn, cũng không thể chừa ăn thịt người. Vậy ta phải làm gì đây?”
 
 Với đôi mắt đẫm lệ, y ngâm kệ này:
 
 *90. Ngài biết ta yêu thích thịt người,\
-Su-ta Ðại Sĩ, thế này thôi,\
+Su-ta Đại Sĩ, thế này thôi,\
 Ta không bỏ nó bao giờ nữa,\
 Suy nghĩ, chọn điều khác, bạn ôi!*
 
@@ -2800,7 +2800,7 @@ Ta đều từ bỏ cả song thân,\
 Ta vào rừng ở vì nhân ấy,\
 Lời bạn ước sao có thể ban?*
 
-Bậc Ðại Sĩ ngâm kệ đáp:
+Bậc Đại Sĩ ngâm kệ đáp:
 
 *94. Trí nhân không thể nói hai lời,\
 Ta biết thiện nhân đúng ước thôi:\
@@ -2816,7 +2816,7 @@ Tham lam, tà hạnh, tội muôn vàn,\
 Ta đều phạm, để ăn đồng loại,\
 Lời bạn ước, sao ta phải ban?*
 
-Bậc Ðại Sĩ lại nói:
+Bậc Đại Sĩ lại nói:
 
 *96. “Không ai đòi tự nguyện ban ân,\
 Rồi lấy lại lời, kẻ giả nhân,\
@@ -2835,7 +2835,7 @@ Sẽ bỏ tay chân cứu lấy thân,\
 Tài sản, tứ chi, thân sẽ mất,\
 Chỉ còn Chân lý khẩn cầu ân.*
 
-Như vậy bậc Ðại Sĩ dùng nhiều phương tiện an trú kẻ ăn thịt người vào Chánh pháp, và bây giờ ngài ngâm kệ để giải thích việc cần phải tôn trọng danh hiệu của ngài:
+Như vậy bậc Đại Sĩ dùng nhiều phương tiện an trú kẻ ăn thịt người vào Chánh pháp, và bây giờ ngài ngâm kệ để giải thích việc cần phải tôn trọng danh hiệu của ngài:
 
 *99. Miệng kẻ nào minh chứng Thật chân,\
 Ðoạn nghi nhờ các bậc hiền nhân,\
@@ -2857,29 +2857,29 @@ Vì duyên cớ ấy, ẩn rừng cây,\
 Nhưng nay bạn bảo ta làm vậy,\
 Ta tặng bạn – thầy ân huệ đây.*
 
-Lúc ấy bậc Ðại Sĩ nói:
+Lúc ấy bậc Đại Sĩ nói:
 
-– Này Hiền hữu, mong được như vậy. Ðối với người đã đứng vững vàng trong giới hạnh, thì ngay cái chết cũng là một ân huệ. Thưa Ðại vương, ta xin nhận đặc ân mà ngài đã ban ta. Ngay từ hôm nay, ngài được an trú trong con đường của một bậc Ðạo Sư hướng dẫn, và vì vậy, ta xin ngài một đặc ân này nữa: nếu ngài có lòng thương mến ta, xin ngài chấp nhận Ngũ giới.
+– Này Hiền hữu, mong được như vậy. Ðối với người đã đứng vững vàng trong giới hạnh, thì ngay cái chết cũng là một ân huệ. Thưa Đại vương, ta xin nhận đặc ân mà ngài đã ban ta. Ngay từ hôm nay, ngài được an trú trong con đường của một bậc Ðạo Sư hướng dẫn, và vì vậy, ta xin ngài một đặc ân này nữa: nếu ngài có lòng thương mến ta, xin ngài chấp nhận Ngũ giới.
 
 Y đáp:
 
 – Tốt lành thay, xin Hiền hữu dạy ta Ngũ giới.
 
-– Xin Ðại vương học Ngũ giới từ ta.
+– Xin Đại vương học Ngũ giới từ ta.
 
-Thế rồi y đảnh lễ bậc Ðại Sĩ với năm phần thân thể sát đất và ngồi xuống một bên, và bậc Ðại Sĩ an trú y vào Ngũ giới.
+Thế rồi y đảnh lễ bậc Đại Sĩ với năm phần thân thể sát đất và ngồi xuống một bên, và bậc Đại Sĩ an trú y vào Ngũ giới.
 
 Lúc ấy các địa thần tụ họp lại, bảo nhau:
 
-– Không ai từ các chúng sinh trong địa ngục Avìci (A-tỳ: Vô gián) đến chư Thiên tối cao trong các cõi Vô sắc mà vì lòng thương mến đối với bậc Ðại Sĩ, có thể làm cho kẻ ăn thịt người này từ bỏ việc sát nhân ấy. Ôi! Sutasoma đã thị hiện một phép thần thông vị diệu thay?
+– Không ai từ các chúng sinh trong địa ngục Avìci (A-tỳ: Vô gián) đến chư Thiên tối cao trong các cõi Vô sắc mà vì lòng thương mến đối với bậc Đại Sĩ, có thể làm cho kẻ ăn thịt người này từ bỏ việc sát nhân ấy. Ôi! Sutasoma đã thị hiện một phép thần thông vị diệu thay?
 
-Các vị hoan nghênh làm rừng cây vang dội với những tiếng reo hò lớn, và khi nghe huyên náo, Tứ Ðại Thiên vương cũng reo lớn như vậy toàn thế giới vang rền tiếng tán thán đến tận cõi Phạm thiên.
+Các vị hoan nghênh làm rừng cây vang dội với những tiếng reo hò lớn, và khi nghe huyên náo, Tứ Đại Thiên vương cũng reo lớn như vậy toàn thế giới vang rền tiếng tán thán đến tận cõi Phạm thiên.
 
 Các vị vua bị treo trên cành cây nghe tiếng náo động reo mừng của chư Thần, và nữ thần cây vẫn còn đứng ở nơi trú ẩn cũng thốt ra âm thanh hưởng ứng. Như vậy người ta nghe tiếng reo hò của các vị Thần, nhưng không thể thấy được hình dáng các vị.
 
 Khi nghe tiếng reo lớn hoan nghênh của chư Thần, các vị vua suy nghĩ: “Nhờ Sutasoma chúng ta được cứu mạng, Sutasoma đã thị hiện phép thần thông để giáo hóa kẻ ăn thịt người ấy”, và các vị cũng dâng lên lời tán tụng Bồ-tát.
 
-Còn kẻ ăn thịt người đứng sang một bên sau khi đảnh lễ dưới chân Bồ-tát. Bậc Ðại Sĩ bảo y:
+Còn kẻ ăn thịt người đứng sang một bên sau khi đảnh lễ dưới chân Bồ-tát. Bậc Đại Sĩ bảo y:
 
 – Này Hiền hữu, hãy thả các vương tử này.
 
@@ -2943,11 +2943,11 @@ Là một người cha đúng nghĩa mà.\
 Mong ước chúng ta như lũ trẻ\
 Thương yêu vua ấy thật sâu xa*.
 
-Như vậy bậc Ðại Sĩ đã đòi các vị ấy thề ước xong, ngài gọi kẻ ăn thịt người đến và bảo:
+Như vậy bậc Đại Sĩ đã đòi các vị ấy thề ước xong, ngài gọi kẻ ăn thịt người đến và bảo:
 
 – Hãy đến thả các vương tử này ra.
 
-Kẻ ăn thịt người cầm kiếm cắt dây trói một vua trong số đó. Vì vua này đã nhịn ăn suốt bảy ngày cùng chịu đau khổ đến điên cuồng, nên vừa được cắt dây thả ra, vị ấy ngã nhào xuống đất. Bậc Ðại Sĩ thấy vậy động lòng từ bi, liền nói:
+Kẻ ăn thịt người cầm kiếm cắt dây trói một vua trong số đó. Vì vua này đã nhịn ăn suốt bảy ngày cùng chịu đau khổ đến điên cuồng, nên vừa được cắt dây thả ra, vị ấy ngã nhào xuống đất. Bậc Đại Sĩ thấy vậy động lòng từ bi, liền nói:
 
 – Này Hiền hữu ăn thịt người, đừng cắt dây thả họ xuống như vậy.
 
@@ -2955,7 +2955,7 @@ Rồi ôm lấy một vị vua thật chặt trong đôi tay, ngài ôm sát v�
 
 – Bây giờ hãy cắt dây đi.
 
-Như vậy, kẻ ăn thịt người cắt dây trói họ với thanh kiếm và bậc Ðại Sĩ, nhờ có sức mạnh phi thường, liền ôm mỗi vị vua vào ngực, và đưa xuống nhẹ nhàng như thể đó là con mình, rồi đặt vị ấy nằm sát xuống đất. Cứ vậy ngài đặt tất cả các vị vua xuống đất và sau khi rửa các vết thương, ngài nhẹ nhàng kéo các dây trói khỏi tay họ, giống như thể sợi dây ở tai trẻ con, ngài chùi sạch máu đông, làm cho các vết thương không nhiễm độc. Rồi ngài bảo kẻ ăn thịt người:
+Như vậy, kẻ ăn thịt người cắt dây trói họ với thanh kiếm và bậc Đại Sĩ, nhờ có sức mạnh phi thường, liền ôm mỗi vị vua vào ngực, và đưa xuống nhẹ nhàng như thể đó là con mình, rồi đặt vị ấy nằm sát xuống đất. Cứ vậy ngài đặt tất cả các vị vua xuống đất và sau khi rửa các vết thương, ngài nhẹ nhàng kéo các dây trói khỏi tay họ, giống như thể sợi dây ở tai trẻ con, ngài chùi sạch máu đông, làm cho các vết thương không nhiễm độc. Rồi ngài bảo kẻ ăn thịt người:
 
 – Này Hiền hữu, hãy giã một ít vỏ cây kia trên hòn đá rồi mang đến cho ta.
 
@@ -2963,11 +2963,11 @@ Sau khi ngài bảo y đi tìm vỏ cây về, ngài thực hiện một lời 
 
 Kẻ ăn thịt người lấy một ít gạo đã chà vỏ, nấu thành một thứ thuốc phòng bệnh, rồi hai vị đưa cho một trăm lẻ một vương tử Sát-đế-lỵ uống như thuốc phòng bệnh, vì vậy mọi người đều hân hoan vừa lúc mặt trời lặn.
 
-Hôm sau, vào lúc rạng đông, giữa trưa và xế chiều, hai vị đều cho họ uống nước cháo, nhưng ngày thứ ba, hai vị cho họ ăn cháo gạo và cơm chín, cứ thế cho đến khi họ bình phục. Sau đó bậc Ðại Sĩ hỏi xem họ đủ mạnh hẳn đề về nhà chưa và khi họ đáp họ có thể lên đường, ngài bảo:
+Hôm sau, vào lúc rạng đông, giữa trưa và xế chiều, hai vị đều cho họ uống nước cháo, nhưng ngày thứ ba, hai vị cho họ ăn cháo gạo và cơm chín, cứ thế cho đến khi họ bình phục. Sau đó bậc Đại Sĩ hỏi xem họ đủ mạnh hẳn đề về nhà chưa và khi họ đáp họ có thể lên đường, ngài bảo:
 
 – Này, Hiền hữu ăn thịt người, chúng ta cùng đi về vương quốc của mình.
 
-Nhưng y vừa khóc, vừa quỳ xuống chân bậc Ðại Sĩ và kêu to:
+Nhưng y vừa khóc, vừa quỳ xuống chân bậc Đại Sĩ và kêu to:
 
 – Xin Hiền hữu đem các vua này ra đi, còn ta sẽ tiếp tục ở đây sống bằng củ quả rừng.
 
@@ -2981,7 +2981,7 @@ Kẻ ấy vừa khóc vừa nói:
 
 – Thôi bạn hãy ra đi.
 
-Bậc Ðại Sĩ vỗ lưng y và bảo:
+Bậc Đại Sĩ vỗ lưng y và bảo:
 
 – Này Hiền hữu, ta tên là Sutasoma: trước đây ta vừa cải hóa một người độc ác như bạn, và nếu bạn hỏi bạn sẽ phải kể chuyện gì ở Ba-la-nại, tại sao ta muốn an trú bạn ở đó, hoặc chia đôi vương quốc của ta, thì ta sẽ giao bạn một nửa đất nước ấy.
 
@@ -3036,11 +3036,11 @@ Ngựa, voi lũ lượt đứng từng bầy,\
 Sao ngài lại bỏ rơi tất cả,\
 Tìm thú rừng hoang cô độc vầy.*
 
-Bậc Ðại Sĩ suy nghĩ: “Có lẽ khi người này nhớ lại hương vị các món cao lương mà y đã thưởng thức ngày xưa, y sẽ mong muốn trở về với ta”. Vì thế ngài chiêu dụ y trước tiên bằng thức ăn, kế đó là lôi cuốn các sắc dục của y, thứ ba là ý nghĩ về sàng tọa, thứ tư là ca múa nhạc, thứ năm là gợi lại ngự viên và kinh thành.
+Bậc Đại Sĩ suy nghĩ: “Có lẽ khi người này nhớ lại hương vị các món cao lương mà y đã thưởng thức ngày xưa, y sẽ mong muốn trở về với ta”. Vì thế ngài chiêu dụ y trước tiên bằng thức ăn, kế đó là lôi cuốn các sắc dục của y, thứ ba là ý nghĩ về sàng tọa, thứ tư là ca múa nhạc, thứ năm là gợi lại ngự viên và kinh thành.
 
 Ngài làm cho kẻ ấy mê mẩn với những ý tưởng trên rồi nói:
 
-– Thưa Ðại vương, ta sẽ đi cùng ngài về Ba-la-nại và ổn định ngài tại đó xong, ta mới trở về vương quốc ta. Nhưng nếu chúng ta thất bại trong việc ổn định vương quốc Ba-la-nại, thì ta sẽ tặng bạn một nữa giang sơn của ta. Ngài còn làm gì với cuộc sống ở rừng nữa chứ” Chỉ cần làm theo lời ta dặn ngài là được.
+– Thưa Đại vương, ta sẽ đi cùng ngài về Ba-la-nại và ổn định ngài tại đó xong, ta mới trở về vương quốc ta. Nhưng nếu chúng ta thất bại trong việc ổn định vương quốc Ba-la-nại, thì ta sẽ tặng bạn một nữa giang sơn của ta. Ngài còn làm gì với cuộc sống ở rừng nữa chứ” Chỉ cần làm theo lời ta dặn ngài là được.
 
 Sau khi nghe lời ngài, kẻ ăn thịt người nôn nóng đi với ngài và suy nghĩ: “Sutasoma mong muốn ta an lạc quả thật là người đầy nhân từ. Trước tiên ngài đã an trú ta trong giới đức, nay lại bảo sẽ phục hồi vinh quang cũ cho ta và ngài có khả năng làm việc đó. Ta cần phải đi với ngài. Ta còn làm gì với rừng hoang nữa chứ?”
 
@@ -3061,7 +3061,7 @@ Kịp thời xuống địa ngục đày thân.
 114. Ví như trong nửa tháng trời quang,\
 Mặt nguyệt ngày thêm một sáng dần,\
 Cũng vậy, kết giao cùng bậc thiện,\
-Ðại vương ôi, sẽ chẳng suy tàn.
+Đại vương ôi, sẽ chẳng suy tàn.
 
 115. Như với bạn, ta được kết đôi,\
 Này Su-ta, phải biết ngay thôi:\
@@ -3076,28 +3076,28 @@ Là việc phù du, nước nổi mà.
 117. Song nước lụt tràn khắp hải dương\
 Thấy bền lâu ấy chuyện bình thường\
 Cũng như giao kết cùng người thiện,\
-Là chuyện lâu dài, hỡi Ðại vương.
+Là chuyện lâu dài, hỡi Đại vương.
 
 *118. Giao kết thiện nhân chẳng chóng qua,\
 Tình huynh đệ vững suốt đời ta,\
 Kết giao kẻ ác mau tàn lụi,\
 Kẻ ác thường đi lạc hướng tà.*
 
-Như vậy kẻ ăn thịt người ca tụng bậc Ðại Sĩ qua bảy vần kệ trên. Còn ngài đem kẻ ấy và các vua kia đi đến một làng biên địa. Khi thấy bậc Ðại Sĩ, quần chúng vào kinh thành thông báo việc ấy. Quần thần của vua đi cùng một đạo quân hộ tống bậc Ðại Sĩ và ngài cùng đoàn tùy tùng này vào vương quốc Ba-la-nại.
+Như vậy kẻ ăn thịt người ca tụng bậc Đại Sĩ qua bảy vần kệ trên. Còn ngài đem kẻ ấy và các vua kia đi đến một làng biên địa. Khi thấy bậc Đại Sĩ, quần chúng vào kinh thành thông báo việc ấy. Quần thần của vua đi cùng một đạo quân hộ tống bậc Đại Sĩ và ngài cùng đoàn tùy tùng này vào vương quốc Ba-la-nại.
 
 Trên đường đi, dân chúng mang quà đến tháp tùng ngài, thế rồi cả đám đại chúng theo ngàiđến Ba-la-nại.
 
 Thời ấy vương tử của kẻ ăn thịt người đang làm vua và Kàlahatthi vẫn là đại tướng quân, nên dân kinh thành đến trình vua việc này:
 
-– Tâu Ðại vương, nhiều người kể với chúng thần rằng vua Sutasoma đã giáo hóa kẻ ăn thịt người và đang đến đây với y, chúng thần không muốn cho phép y vào kinh thành đâu.
+– Tâu Đại vương, nhiều người kể với chúng thần rằng vua Sutasoma đã giáo hóa kẻ ăn thịt người và đang đến đây với y, chúng thần không muốn cho phép y vào kinh thành đâu.
 
-Họ vội vàng đóng cổng thành và đứng đó với binh khí trong tay. Khi thấy cổng thành đã đóng, bậc Ðại Sĩ để kẻ ăn thịt người và một trăm lẻ một vua kia ở lại rồi cùng với vài cận thần đi kêu lớn:
+Họ vội vàng đóng cổng thành và đứng đó với binh khí trong tay. Khi thấy cổng thành đã đóng, bậc Đại Sĩ để kẻ ăn thịt người và một trăm lẻ một vua kia ở lại rồi cùng với vài cận thần đi kêu lớn:
 
 – Ta là vua Sutasoma, hãy mở cổng ngay.
 
-Các tướng lãnh đi tâu trình vua và vua ra lệnh mở cổng thành lập tức để bậc Ðại Sĩ vào thành. Vua cùng vị đại tướng Kàlahatthi ra nghênh tiếp ngài và đưa ngài cùng lên thượng lầu của cung điện.
+Các tướng lãnh đi tâu trình vua và vua ra lệnh mở cổng thành lập tức để bậc Đại Sĩ vào thành. Vua cùng vị đại tướng Kàlahatthi ra nghênh tiếp ngài và đưa ngài cùng lên thượng lầu của cung điện.
 
-Bậc Ðại Sĩ an tọa trên ngai vàng, triệu tập bà chánh hậu của kẻ ăn thịt người cùng cả đám cận thần đến, rồi ngài bảo Kàlahatthi:
+Bậc Đại Sĩ an tọa trên ngai vàng, triệu tập bà chánh hậu của kẻ ăn thịt người cùng cả đám cận thần đến, rồi ngài bảo Kàlahatthi:
 
 – Này Kàlahatthi, tại sao khanh không cho vua ấy vào thành?
 
@@ -3151,23 +3151,23 @@ Ngài phất ngọn cờ Chánh pháp luôn.*
 
 Vua và vị đại tướng nghe ngài thuyết Chánh pháp đều rất hoan hỷ, liền nói:
 
-– Chúng ta hãy đi rước Ðại vương về đây.
+– Chúng ta hãy đi rước Đại vương về đây.
 
 Sau khi truyền đánh trống báo cáo khắp kinh thành, hai vị triệu tập dân chúng lại và bảo:
 
 – Ðừng sợ nữa, chúng ta nghe tin đức vua đã được an trú vào Chánh pháp. Chúng ta hãy đi đón ngài về đây.
 
-Thế rồi hai vị cùng quần chúng được bậc Ðại Sĩ dẫn đầu đi đảnh lễ vua kia. Họ đưa các thợ cạo đến và khi tóc râu được cạo sạch xong, vua ấy tắm rửa, mặc xiêm y sang trọng vào, họ đặt vua ngồi trên một đống bảo ngọc, làm lễ quán đảnh (rảy nước phong vương), rồi rước vua vào thành.
+Thế rồi hai vị cùng quần chúng được bậc Đại Sĩ dẫn đầu đi đảnh lễ vua kia. Họ đưa các thợ cạo đến và khi tóc râu được cạo sạch xong, vua ấy tắm rửa, mặc xiêm y sang trọng vào, họ đặt vua ngồi trên một đống bảo ngọc, làm lễ quán đảnh (rảy nước phong vương), rồi rước vua vào thành.
 
-Vị vua ăn thịt người làm lễ cung kính chào một trăm lẻ một vua Sát-đế-lỵ và bậc Ðại Sĩ. Khắp nước Diêm-phù-đề chấn động vì tin loan truyền rằng Sutasoma, chúa thượng của loài người,đã giáo hóa kẻ ăn thịt người kia và phục hồi vương vị cho y.
+Vị vua ăn thịt người làm lễ cung kính chào một trăm lẻ một vua Sát-đế-lỵ và bậc Đại Sĩ. Khắp nước Diêm-phù-đề chấn động vì tin loan truyền rằng Sutasoma, chúa thượng của loài người,đã giáo hóa kẻ ăn thịt người kia và phục hồi vương vị cho y.
 
-Còn dân chúng thành Indapatta dâng sớ cầu xin vua trở về. Bậc Ðại Sĩ ở lại đó đúng một tháng và thuyết giáo vua kia:
+Còn dân chúng thành Indapatta dâng sớ cầu xin vua trở về. Bậc Đại Sĩ ở lại đó đúng một tháng và thuyết giáo vua kia:
 
 – Này Hiền hữu, chúng ta sắp ra đi, hãy chăm lo tinh cần làm thiện pháp và truyền xây năm bố thí đường ở các cổng thành và tại cung vua, tuân hành Thập vương pháp (mười đức tính của vua hiền) và tránh xa ác đạo.
 
-Rồi tứ một trăm lẻ một kinh thành, các đạo quân đông đảo tụ tập lại, cùng với đoàn hộ tống này, ngài lên đường về Ba-la-nại. Vị vua ăn thịt người cũng tiễn đưa ngài đến nửa đường thì dừng lại. Bậc Ðại Sĩ tặng ngựa cho những ai không có ngựa để cỡi rồi cho phép tất cả ra đi. Họ trao đổi những lời từ giã thân tình với ngài và sau các nghi lễ ôm nhau thắm thiết, họ trở về xứ sở riêng của mỗi người.
+Rồi tứ một trăm lẻ một kinh thành, các đạo quân đông đảo tụ tập lại, cùng với đoàn hộ tống này, ngài lên đường về Ba-la-nại. Vị vua ăn thịt người cũng tiễn đưa ngài đến nửa đường thì dừng lại. Bậc Đại Sĩ tặng ngựa cho những ai không có ngựa để cỡi rồi cho phép tất cả ra đi. Họ trao đổi những lời từ giã thân tình với ngài và sau các nghi lễ ôm nhau thắm thiết, họ trở về xứ sở riêng của mỗi người.
 
-Bậc Ðại Sĩ cũng đến thành Indapatta trong cảnh uy nghi trọng thể, kinh thành ấy được dân chúng trang hoàng giống như kinh thành của chư Thiên. Sau khi cung kính đảnh lễ song thân, và bày tỏ nỗi hân hoan được gặp lại cha mẹ, ngài đi lên thượng lầu của hoàng cung.
+Bậc Đại Sĩ cũng đến thành Indapatta trong cảnh uy nghi trọng thể, kinh thành ấy được dân chúng trang hoàng giống như kinh thành của chư Thiên. Sau khi cung kính đảnh lễ song thân, và bày tỏ nỗi hân hoan được gặp lại cha mẹ, ngài đi lên thượng lầu của hoàng cung.
 
 Trong thời gian thực hành nền cai trị chân chánh tại vương quốc, tư tưởng này chợt nảy ra trong trí ngài: “Vị thần cây thật ích lợi cho ta; ta muốn vị ấy được cúng dường lễ vật”.
 
@@ -3177,7 +3177,7 @@ Và bắt đầu từ mút xa nhất của các cành cây, ngài bảo san b�
 
 Chính nhờ việc thiết lập ngôi làng trên địa điểm quỷ ăn thịt người được giáo hóa, vùng ấy trở thành thị trấn với tên là Kammàsadamma (Kiềm-ma-sắc-đàm: Nơi có quỷ ăn thịt người).
 
-Còn các vị vua kia tuân theo lời giáo huấn của bậc Ðại Sĩ, thực hành các thiện sự như bố thí và nhiều việc khác, nên về sau được lên thiên giới.
+Còn các vị vua kia tuân theo lời giáo huấn của bậc Đại Sĩ, thực hành các thiện sự như bố thí và nhiều việc khác, nên về sau được lên thiên giới.
 
 \*
 
@@ -3187,6 +3187,6 @@ Còn các vị vua kia tuân theo lời giáo huấn của bậc Ðại Sĩ, th�
 
 *Và Ngài nhận diện Tiền thân:*
 
-*– Thời ấy vị vua ăn thịt người là Angulimàla (Người đeo vòng ngón tay), đại tướng Kàlahatthi là Sàriputta (Xá-lợi-phất), Bà-la-môn Nanda là Ànanda (A-nan), thần cây là Kassapa (Ca-diếp), Sakka Thiên chủ là Anuruddha (A-na-luật-đà), quần thần của các vua là hội chúng của đức Phật, song thân của vua là các vị trong hoàng gia của Ðại vương, và vua Sutasoma trong chuyện chính là Ta.*
+*– Thời ấy vị vua ăn thịt người là Angulimàla (Người đeo vòng ngón tay), đại tướng Kàlahatthi là Sàriputta (Xá-lợi-phất), Bà-la-môn Nanda là Ànanda (A-nan), thần cây là Kassapa (Ca-diếp), Sakka Thiên chủ là Anuruddha (A-na-luật-đà), quần thần của các vua là hội chúng của đức Phật, song thân của vua là các vị trong hoàng gia của Đại vương, và vua Sutasoma trong chuyện chính là Ta.*
 
 -ooOoo-

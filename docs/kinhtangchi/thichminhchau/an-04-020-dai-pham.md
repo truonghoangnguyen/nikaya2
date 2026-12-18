@@ -1,4 +1,4 @@
-# XX. Ðại Phẩm
+# XX. Đại Phẩm
 
 ### (I) (191) Nghe Với Tai
 
@@ -520,7 +520,7 @@ con trọn đời quy ngưỡng!
 <!--pg-->
 ### (VI) (196) Sàlha
 
-1\. Một thời, Thế Tôn trú ở Vesàli (Tỳ-xá-ly) tại Ðại Lâm, trong ngôi nhà có nóc nhọn. Rồi Licchavì
+1\. Một thời, Thế Tôn trú ở Vesàli (Tỳ-xá-ly) tại Đại Lâm, trong ngôi nhà có nóc nhọn. Rồi Licchavì
 Sàlha và Licchavì Abhaya đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi
 xuống một bên, Licchavì Sàlha bạch Thế Tôn:
 

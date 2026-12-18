@@ -151,8 +151,8 @@ Bậc lãnh đạo nhiếp chúng,\
 Chiến thắng giới Trời, Người,\
 Bậc thấy khó cân lường.
 
-288. Ðại long tượng, đại hùng,\
-Ðại quang minh, vô lậu,\
+288. Đại long tượng, đại hùng,\
+Đại quang minh, vô lậu,\
 Mọi lậu hoặc đoạn tận,\
 Ðạo Sư, không sợ hãi.
 

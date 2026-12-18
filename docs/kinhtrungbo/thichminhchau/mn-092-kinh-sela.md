@@ -60,7 +60,7 @@ Các thân hữu, bà con huyết thống của bện tóc Keniya vâng đáp b�
 ngồi; còn bện tóc Keniya tự mình dựng lên một giàn hoa hình tròn (Mandalamala).
 
 Lúc bấy giờ Bà-la-môn Sela trú tại Apana, vị này tinh thông ba tập Veda, với tự vựng, lễ nghi, ngữ
-nguyên và thứ năm là các cổ truyện, thông hiểu từ ngữ và văn phạm, thâm hiểu Thuận thế luận và Ðại
+nguyên và thứ năm là các cổ truyện, thông hiểu từ ngữ và văn phạm, thâm hiểu Thuận thế luận và Đại
 nhân tướng. Vị này dạy chú thuật (manta) cho ba trăm thanh niên Bà-la-môn.
 
 Lúc bấy giờ bện tóc Keniya có lòng tín thành với Bà-la-môn Sela. Rồi Bà-la-môn Sela, với ba trăm
@@ -89,7 +89,7 @@ với chúng Tỷ-kheo.
 -- Tôn giả Sela, vâng tôi nói đức Phật.
 
 Rồi Tôn giả Bà-la-môn Sela suy nghĩ: "Chỉ một âm thanh đức Phật này cũng khó tìm được trong đời.
-Theo Thánh điển của chúng ta được truyền lại về ba mươi hai Ðại nhân tướng, những ai có ba mươi hai
+Theo Thánh điển của chúng ta được truyền lại về ba mươi hai Đại nhân tướng, những ai có ba mươi hai
 tướng ấy sẽ chọn một trong hai con đường, không có con đường nào khác: nếu là tại gia, sẽ thành vị
 Chuyển luân Thánh vương chinh phục mọi quốc độ, đầy đủ bảy món báu. Bảy món báu này là xe báu,
 voi báu, ngựa báu, châu báu, ngọc nữ báu, cư sĩ báu và thứ bảy là tướng quân báu. Và vị này có hơn một
@@ -112,21 +112,21 @@ Gotama, chư Tôn giả chớ ngắt lời ta. Chư Tôn giả hãy chờ ta nó
 
 Rồi Bà-la-môn Sela đi đến Thế Tôn, sau khi đến nói lên với Thế Tôn những lời chào đón hỏi thăm, sau
 khi nói lên những lời chào đón hỏi thăm thân hữu rồi ngồi xuống một bên. Ngồi xuống một bên, Bà-la-
-môn Sela tìm xem ba mươi hai Ðại nhân tướng trên thân Thế Tôn, Bà-la-môn Sela thấy phần lớn ba
-mươi hai Ðại nhân tướng trên thân Thế Tôn, trừ hai tướng. Ðối với hai Ðại nhân tướng ấy, nghi hoặc
+môn Sela tìm xem ba mươi hai Đại nhân tướng trên thân Thế Tôn, Bà-la-môn Sela thấy phần lớn ba
+mươi hai Đại nhân tướng trên thân Thế Tôn, trừ hai tướng. Ðối với hai Đại nhân tướng ấy, nghi hoặc
 sanh, do dự sanh, chưa được thỏa mãn, chưa được hài lòng, tức là tướng mã âm tàng và tướng lưỡi rộng
 dài.
 
-Rồi Thế Tôn suy nghĩ: "Bà-la-môn Sela này thấy trên thân Ta phần lớn ba mươi hai Ðại nhân tướng, trừ
-hai tướng, đối với hai Ðại nhân tướng ấy, nghi hoặc sanh, do dự sanh, chưa được thỏa mãn, chưa được
+Rồi Thế Tôn suy nghĩ: "Bà-la-môn Sela này thấy trên thân Ta phần lớn ba mươi hai Đại nhân tướng, trừ
+hai tướng, đối với hai Đại nhân tướng ấy, nghi hoặc sanh, do dự sanh, chưa được thỏa mãn, chưa được
 hài lòng, tức là tướng mã âm tàng và tướng lưỡi rộng dài".
 
 Thế Tôn liền dùng thần thông khiến Bà-la-môn Sela thấy được tướng mã âm tàng của Thế Tôn, và Thế
 Tôn le lưỡi, rờ đến, liếm đến hai lỗ tai; rờ đến, liếm đến hai lỗ mũi, và dùng lưỡi le khắp cả vùng trán.
 
-Rồi Bà-la-môn Sela suy nghĩ: "Sa-môn Gotama thành tựu ba mươi hai Ðại nhân tướng một cách đầy đủ,
+Rồi Bà-la-môn Sela suy nghĩ: "Sa-môn Gotama thành tựu ba mươi hai Đại nhân tướng một cách đầy đủ,
 không phải không đầy đủ, nhưng ta chưa biết vị ấy là Phật hay không phải Phật. Tuy vậy, ta có nghe các
-vị Bà-la-môn niên cao, lạp lớn, các bậc Tôn sư, Ðại Tôn sư, nói như sau: "Các Thế Tôn ấy, những bậc
+vị Bà-la-môn niên cao, lạp lớn, các bậc Tôn sư, Đại Tôn sư, nói như sau: "Các Thế Tôn ấy, những bậc
 A-la-hán, Chánh Ðẳng Giác, khi những lời tán thán của những bậc ấy được nói đến, các bậc ấy tự hiện
 hình ra". Vậy ta hãy trước mặt Thế Tôn tán thán những bài kệ xứng đáng". Rồi Bà-la-môn Sela, tán thán
 trước mặt Sa-môn Gotama những bài kệ xứng đáng như sau:
@@ -138,7 +138,7 @@ trước mặt Sa-môn Gotama những bài kệ xứng đáng như sau:
 *Ðối với người khéo sanh,*\
 *Những tướng tốt trang trọng,*\
 *Ðều có trên thân Ngài,*\
-*Tất cả Ðại nhân tướng.*\
+*Tất cả Đại nhân tướng.*\
 *Mắt sáng, mặt tròn đầy,*\
 *Cân đối, thẳng, hoàn mỹ,*\
 *Giữa chúng Sa-môn Tăng,*\
@@ -147,7 +147,7 @@ trước mặt Sa-môn Gotama những bài kệ xứng đáng như sau:
 *Da sáng như vàng chói,*\
 *Với hạnh Sa-môn, Ngài*\
 *Cần gì sắc tối thượng.*\
-*Ngài xứng bậc Ðại vương,*\
+*Ngài xứng bậc Đại vương,*\
 *Chuyển Luân, bậc Ðiều Ngự,*\
 *Chiến thắng khắp thiên hạ,*
 
@@ -277,7 +277,7 @@ và ngồi xuống một bên. Thế Tôn nói với bện tóc Keniya lời tù
 
 *Vua là bậc tối thượng,*\
 *Giữa thế giới loài Người,*\
-*Ðại dương là tối thượng,*\
+*Đại dương là tối thượng,*\
 *Giữa các loại sống ngòi.*\
 *Mặt trăng là tối thượng,*\
 *Giữa các vì sao sáng,*\
@@ -328,7 +328,7 @@ Thế Tôn và đọc lên Thế Tôn bài kệ sau đây:
 *Ðồng chắp tay đứng thẳng,*\
 *Ôi anh hùng chiến thắng,*\
 *Hãy duỗi chân bước tới.*\
-*Hãy để các Ðại nhân*\
+*Hãy để các Đại nhân*\
 *Ðảnh lễ bậc Ðạo Sư.*
 
 **-ooOoo-**

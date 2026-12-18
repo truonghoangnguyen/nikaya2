@@ -120,7 +120,7 @@ chứng đạt và an trú Vô sở hữu xứ... hay "... đã ra khỏi Vô s�
 tưởng xứ... hay "... đã ra khỏi Phi tưởng phi phi tưởng xứ".
 
 <!--pg-->
-### IX. Diệt Tận Ðịnh (Tạp 18, Ðại 2, 131) (S.iii,238)
+### IX. Diệt Tận Ðịnh (Tạp 18, Đại 2, 131) (S.iii,238)
 
 1-6. Một thời Tôn giả Sàriputta trú ở Sàvatthi...
 

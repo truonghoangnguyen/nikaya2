@@ -1,4 +1,4 @@
-# VII. Ðại Phẩm
+# VII. Đại Phẩm
 
 ### (I) (61) Xấu Hổ
 
@@ -100,7 +100,7 @@ Thiên ở Thiên giới Ba mươi ba, một số được sanh cọng trú vớ
 lại có một sanh thú giống như sanh thú của các đệ tử. Vậy ta hãy tu tập tối thượng từ bi”. Rồi này các
 Tỷ-kheo, bậc Ðạo sư Sunetta trong bảy năm tu tập từ tâm. Sau khi tu tập từ tâm bảy năm, trong bảy năm
 thành kiếp hoại kiếp, vị ấy không trở lui lại thế giới này. Trong kiếp thành của thế giới, này các Tỷ-kheo, vị ấy đi đến thế giới của Abhassara (Quang Âm thiên). Trong kiếp hoại của thế giới, vị ấy được
-sanh trong Phạm cung trống không. Tại đấy này các Tỷ-kheo, vị ấy là Phạm thiên, Ðại Phạm thiên, bậc
+sanh trong Phạm cung trống không. Tại đấy này các Tỷ-kheo, vị ấy là Phạm thiên, Đại Phạm thiên, bậc
 chiến thắng, bậc vô năng, bấc biến tri, bậc tự tại. Ba mươi sáu lần, này các Tỷ-kheo, vị ấy là Thiên chủ
 Sakka. Nhiều lần bảy lần, vị ấy là vị Chuyển luân Thánh vương theo Chánh pháp, là vị pháp vương, bậc
 chiến thắng bốn phương, đạt được sự thanh bình cho quốc độ, đầy đủ bảy món báu. Vị ấy có hơn một

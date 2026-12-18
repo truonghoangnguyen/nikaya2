@@ -1,12 +1,12 @@
-# MN 32. ÐẠI KINH RỪNG SỪNG BÒ
+# MN 32. ĐẠI KINH RỪNG SỪNG BÒ
 
 ***(Mahàgosinga Sutta)***
 
 Như vầy tôi nghe.
 
 Một thời Thế Tôn ở tại khu vườn trong rừng Gosinga có nhiều cây ta-la cùng với một số đông Thượng
-Tọa đệ tử nổi tiếng như Tôn giả Sariputta (Xá-lợi-phất) Tôn giả Maha Moggallana (Ðại Mục-kiền-liên),
-Tôn giả Maha Kassapa (Ðại Ca-diếp), Tôn giả Anuruddha (A-na-luật-đà), Tôn giả Revata (Ly-bà-đa),
+Tọa đệ tử nổi tiếng như Tôn giả Sariputta (Xá-lợi-phất) Tôn giả Maha Moggallana (Đại Mục-kiền-liên),
+Tôn giả Maha Kassapa (Đại Ca-diếp), Tôn giả Anuruddha (A-na-luật-đà), Tôn giả Revata (Ly-bà-đa),
 Tôn giả Ananda (A-nan) cùng với một số Thượng Tọa đệ tử nổi tiếng khác.
 
 Rồi Tôn giả Maha Moggallana vào buổi chiều, sau khi tham thiền đứng dậy, đi đến chỗ Tôn giả Maha

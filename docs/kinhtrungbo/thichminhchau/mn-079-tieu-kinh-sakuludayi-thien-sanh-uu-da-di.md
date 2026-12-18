@@ -21,7 +21,7 @@ Sakuludayi".
 
 Rồi Thế Tôn đi đến tinh xá du sĩ Khổng Tước Lâm. Lúc bấy giờ, du sĩ Sakuludayi đang ngồi với đại
 chúng du sĩ, đang lớn tiếng, cao tiếng, to tiếng bàn luận nhiều vấn đề phù phiếm, như bàn về vua, bàn về
-ăn trộm, bàn về Ðại thần, bàn về binh, bàn về sợ hãi, bàn về chiến đấu, bàn về đồ ăn, bàn về đồ uống,
+ăn trộm, bàn về Đại thần, bàn về binh, bàn về sợ hãi, bàn về chiến đấu, bàn về đồ ăn, bàn về đồ uống,
 bàn về y phục, bàn về giường nằm, bàn về vòng hoa, bàn về hương liệu, bàn về bà con, bàn về xe cộ,
 bàn về làng, bàn về thị trấn, bàn về quốc độ, bàn về phụ nữ, bàn về anh hùng, câu chuyện bên lề đường,
 câu chuyện tại chỗ lấy nước, câu chuyện về người đã chết, bàn việc tạp nhạp, bàn về thế giới, bàn về

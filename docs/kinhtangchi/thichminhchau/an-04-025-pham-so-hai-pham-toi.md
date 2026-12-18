@@ -48,8 +48,8 @@ Do thấy bốn lợi ích này, này Ananda, kẻ ác Tỷ-kheo thích thú v�
 1\. Này các Tỷ-kheo, có bốn sợ hãi phạm tội này. Thế nào là bốn?
 
 2\. Ví như, này các Tỷ-kheo, người ta bắt được một người ăn trộm, một người phạm tội, dắt đến cho nhà
-vua và thưa: “Thưa Ðại vương, đây là người ăn trộm, đây là người phạm tội. Ðại vương hãy gia phạt
-người ấy theo hình phạt nào Ðại vương muốn”. Vua ấy nói như sau: “Các ông hãy đem người này, lấy
+vua và thưa: “Thưa Đại vương, đây là người ăn trộm, đây là người phạm tội. Đại vương hãy gia phạt
+người ấy theo hình phạt nào Đại vương muốn”. Vua ấy nói như sau: “Các ông hãy đem người này, lấy
 dây thật chắc trói cánh tay người này thật chặt lại về phía sau. Cạo đầu người ấy đi, dắt người ấy đi xung
 quanh với một cái trống, có tiếng chát tai, đi từ đường này đến đường khác, từ ngã ba này đến ngã ba
 khác, dắt người ấy ra khỏi cửa thành phía Nam, và hãy chặt đầu người ấy tại thành phía nam”. Những

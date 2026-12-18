@@ -87,7 +87,7 @@ khuyên dạy như vậy, dần dần đạt đến sự đoạn diệt các l�
 
 <!--pg-->
 ### (III) (143) Tại Ðền Sàrandada
-1\. Một thời, Thế Tôn trú ở Vesàlì, tại Ðại Lâm, chỗ giảng đường có nóc nhọn. Rồi Thế Tôn vào buổi
+1\. Một thời, Thế Tôn trú ở Vesàlì, tại Đại Lâm, chỗ giảng đường có nóc nhọn. Rồi Thế Tôn vào buổi
 sáng đắp y, cầm y bát, đi vào Vesàlì để khất thực.
 
 Lúc bấy giờ, khoảng 500 người Licchavì đang ngồi tụ họp tài đền Sàrandada, và câu chuyện sau đây

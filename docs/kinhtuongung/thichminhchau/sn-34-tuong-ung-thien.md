@@ -1,7 +1,7 @@
 # SN 34. TƯƠNG ƯNG THIỀN
 
 <!--pg-->
-### I. Thiền Ðịnh Thiền Chứng (Tạp 31, Ðại 2,222c) (S,iii,263)
+### I. Thiền Ðịnh Thiền Chứng (Tạp 31, Đại 2,222c) (S,iii,263)
 1-2\. Nhân duyên ở Sàvatthi...
 
 3\. − Này các Tỷ-kheo, có bốn hạng người tu Thiền này. Thế nào là bốn?

@@ -209,7 +209,7 @@ An trú trong chánh niệm.
 
 **(CXXXII) Jotidàra (Thera. 20)** {#132}
 
-Trong thời đức Phật tại thế, ngài sanh làm con một Bà-la-môn giàu có, ở xứ Pàdiyattha, được đặt tên là Jotidàsa. Khi đến tuổi trưởng thành, một hôm, ngài thấy Tôn giả Ðại Ca-diếp (Mahà Kassapa) đi khất thực, ngài đón Tôn giả tại nhà và nghe Tôn giả thuyết pháp. Trên một ngọn đồi gần làng, ngài dựng lên một tinh xá lớn cho Tôn giả, cúng dường Tôn giả bốn vật dụng cần thiết. Bị xúc động với lời dạy của Tôn giả, ngài xuất gia và không bao lâu chứng được sáu thắng trí. Sau mười năm, ngài học ba Tạng, đặc biệt là Luật tạng, hầu hạ Tăng chúng và đi Sàvatthi cùng với một số đông Tỷ-kheo để yết kiến đức Phật. Trên đường đi, ngài đi đến vườn của một ẩn sĩ, thấy một Bà-la-môn hành trì khổ hạnh năm pháp ngài hỏi: ‘Này Bà-la-môn, sao Ông không đốt với một thứ lửa khác?’. Vị Bà-la-môn tức giận trả lời: ‘Này kẻ trọc đầu kia, ngọn lửa khác là gì?’. Trưởng lão trả lời:
+Trong thời đức Phật tại thế, ngài sanh làm con một Bà-la-môn giàu có, ở xứ Pàdiyattha, được đặt tên là Jotidàsa. Khi đến tuổi trưởng thành, một hôm, ngài thấy Tôn giả Đại Ca-diếp (Mahà Kassapa) đi khất thực, ngài đón Tôn giả tại nhà và nghe Tôn giả thuyết pháp. Trên một ngọn đồi gần làng, ngài dựng lên một tinh xá lớn cho Tôn giả, cúng dường Tôn giả bốn vật dụng cần thiết. Bị xúc động với lời dạy của Tôn giả, ngài xuất gia và không bao lâu chứng được sáu thắng trí. Sau mười năm, ngài học ba Tạng, đặc biệt là Luật tạng, hầu hạ Tăng chúng và đi Sàvatthi cùng với một số đông Tỷ-kheo để yết kiến đức Phật. Trên đường đi, ngài đi đến vườn của một ẩn sĩ, thấy một Bà-la-môn hành trì khổ hạnh năm pháp ngài hỏi: ‘Này Bà-la-môn, sao Ông không đốt với một thứ lửa khác?’. Vị Bà-la-môn tức giận trả lời: ‘Này kẻ trọc đầu kia, ngọn lửa khác là gì?’. Trưởng lão trả lời:
 
 Sân, tật đố, ác hạnh\
 Mạn, kiêu và tranh chấp,\
@@ -250,7 +250,7 @@ Nghe lời khuyên của ngài, người em xin phép vua nghỉ việc, xuất 
 
 **(CXXXIV) Somamitta (Thera. 20)** {#134}
 
-Trong thời đức Phật hiện tại, ngài sanh ở Benares trong một gia đình Bà-la-môn, được đặt tên là Somamitta. Ngài trở thành một vị thông hiểu ba tập Vệ-đà, và được Trưởng lão Vimala cảm hóa, ngài xuất gia, ngài sống gần gần vị Trưởng lão, làm trọn bổn phận của mình. Nhưng vị Trưởng lão trở thành biếng nhác và ham ngủ, Somamitta suy nghĩ: ‘Ai có thể có giới đức, sống gần một người biếng nhác?’. Rồi ngài đi đến Tôn giả Mahà Kassapa (Ðại Ca-diếp) nghe thuyết giảng, phát triển thiền quán, không bao lâu chứng quả A-la-hán. Rồi ngài chỉ trích Vimala với những câu kệ như sau:
+Trong thời đức Phật hiện tại, ngài sanh ở Benares trong một gia đình Bà-la-môn, được đặt tên là Somamitta. Ngài trở thành một vị thông hiểu ba tập Vệ-đà, và được Trưởng lão Vimala cảm hóa, ngài xuất gia, ngài sống gần gần vị Trưởng lão, làm trọn bổn phận của mình. Nhưng vị Trưởng lão trở thành biếng nhác và ham ngủ, Somamitta suy nghĩ: ‘Ai có thể có giới đức, sống gần một người biếng nhác?’. Rồi ngài đi đến Tôn giả Mahà Kassapa (Đại Ca-diếp) nghe thuyết giảng, phát triển thiền quán, không bao lâu chứng quả A-la-hán. Rồi ngài chỉ trích Vimala với những câu kệ như sau:
 
 147. Như leo trên ván nhỏ,\
 Giữa biển lớn bị chìm,\
@@ -431,7 +431,7 @@ Có đến năm trăm kiếp.
 
 **(CXLIV) Valliya (Thera. 22)** {#144}
 
-Trong thời đức Phật hiện tại, ngài sanh ở Vesàli, trong một gia đình Bà-la-môn, được đặt tên là Kanhamitta. Khi đến tuổi trưởng thành, ngài thấy uy nghi đức độ của đức Phật khi đức Phật đến Vesàli. Khởi lòng tin, ngài xuất gia với sự hướng dẫn của Tôn giả Mahà Kassapa (Ðại Ca-diếp). Với trí tuệ chậm chạp và mới bắt đầu tinh tấn, ngài phải dựa vào trí tuệ của các đồng Phạm hạnh đến nỗi ngài được gọi là Valliya (loài cây leo), vì loài cây này không thể tự lớn được, nếu không dựa vào một vật gì. Một hôm, ngài đi nghe Trưởng lão Venudatta giảng, ngài trở thành sáng suốt, trí tuệ chín muồi, ngài hỏi vị Thầy của ngài với những bài kệ:
+Trong thời đức Phật hiện tại, ngài sanh ở Vesàli, trong một gia đình Bà-la-môn, được đặt tên là Kanhamitta. Khi đến tuổi trưởng thành, ngài thấy uy nghi đức độ của đức Phật khi đức Phật đến Vesàli. Khởi lòng tin, ngài xuất gia với sự hướng dẫn của Tôn giả Mahà Kassapa (Đại Ca-diếp). Với trí tuệ chậm chạp và mới bắt đầu tinh tấn, ngài phải dựa vào trí tuệ của các đồng Phạm hạnh đến nỗi ngài được gọi là Valliya (loài cây leo), vì loài cây này không thể tự lớn được, nếu không dựa vào một vật gì. Một hôm, ngài đi nghe Trưởng lão Venudatta giảng, ngài trở thành sáng suốt, trí tuệ chín muồi, ngài hỏi vị Thầy của ngài với những bài kệ:
 
 167. Những bổn phận cần làm,\
 Với tinh cần tinh tấn,\
@@ -791,7 +791,7 @@ Bị đức Phật quở trách mạnh mẽ, ngài dao động mạnh, phát tri
 
 Trong thời đức Phật hiện tại, ngài sanh ở Ràjagaha (Vương Xá), mẹ ngài là con một vị chức sắc, mẹ ngài không được cha mẹ bằng lòng cho xuất gia khi còn là thiếu nữ, lập gia đình, được chồng bằng lòng cho xuất gia, nhưng bà không biết là đang có thai. Khi các Tỷ-kheo-ni thấy hiện trạng này, liền đến hỏi ý kiến Devadatta (Ðề-bà-đạt-đa), vị này cho mẹ ngài là Tỷ-kheo-ni bất chánh. Các Tỷ-kheo-ni tới hỏi ý kiến bậc Ðạo Sư, bậc Ðạo Sư giao việc này cho Tôn giả Upàli giải quyết. Upàli cho mời một số vị cư sĩ ở Sàvatthi, gồm có nữ cư sĩ Visàkhà, và giữa hội nghị, có sự có mặt của vua, Tôn giả Upàli tuyên bố vị Tỷ-kheo-ni đã có thai trước khi xuất gia, và bậc Ðạo Sư đã chấp nhận sự kiện này. Mẹ ngài nuôi dưỡng đứa con tại ngôi tịnh xá, đứa con như bức tượng bằng vàng, và vua nuôi dưỡng đứa trẻ và ngài được đưa đến cho bậc Ðạo Sư xuất gia. Vì ngài xuất gia khi còn thiếu niên, ngài được gọi là Kumàra-kassapa, dầu cho khi ngài đã lớn.
 
-Trong khi ngài tu tập thiền quán, học lời Phật dạy, ngài ở tại rừng Andha. Rồi một Thiên nhân, đã chứng quả Bất lai, đã được làm Ðại Phạm Thiên ở Tịnh Cư Thiên, muốn chỉ cho Kumàra-kassapa phương pháp chứng được đạo quả. Vị Thiên nhân đến tại rừng Andha và hỏi ngài mười lăm câu hỏi mà chỉ có bậc Ðạo Sư mới có thể trả lời. Ngài hỏi đức Phật các câu hỏi ấy và học thuộc lòng các câu đức Phật trả lời, phát triển quán, chứng quả A-la-hán.
+Trong khi ngài tu tập thiền quán, học lời Phật dạy, ngài ở tại rừng Andha. Rồi một Thiên nhân, đã chứng quả Bất lai, đã được làm Đại Phạm Thiên ở Tịnh Cư Thiên, muốn chỉ cho Kumàra-kassapa phương pháp chứng được đạo quả. Vị Thiên nhân đến tại rừng Andha và hỏi ngài mười lăm câu hỏi mà chỉ có bậc Ðạo Sư mới có thể trả lời. Ngài hỏi đức Phật các câu hỏi ấy và học thuộc lòng các câu đức Phật trả lời, phát triển quán, chứng quả A-la-hán.
 
 Ðược bậc Ðạo Sư ấn chứng cho là vị thuyết pháp lanh lợi đệ nhất, ngài nhớ lại quá trình tu hành của mình và dưới hình thức tán thán Ba ngôi báu, ngài nói lên chánh trí của mình:
 

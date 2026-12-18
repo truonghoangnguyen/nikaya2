@@ -202,7 +202,7 @@ Này Bhaggava, như vậy Sunakkhatta, thuộc bộ lạc Licchavi được Ta n
 này, như người phải rơi vào đọa xứ, địa ngục.
 
 <!--pg-->
-11\. Này Bhaggava, một thời, Ta trú tại Vesàli (Tỳ xá ly), rừng Ðại Lâm, ở Trùng Các giảng đường. Lúc
+11\. Này Bhaggava, một thời, Ta trú tại Vesàli (Tỳ xá ly), rừng Đại Lâm, ở Trùng Các giảng đường. Lúc
 bấy giờ, lõa thể Kandaramasuka ở tại Vesàli được sự cúng dường tối thượng, được xưng danh tối thượng
 tại làng Vajji. Vị này có phát nguyện tuân theo bảy giới hạnh: “Trọn đời, ta theo hạnh lõa thể, không
 mặc quần áo; trọn đời, ta sống phạm hạnh, không có hành dâm; trọn đời ta tự nuôi sống với rượu và thịt,
@@ -264,7 +264,7 @@ Này Bhaggava, như vậy Sunakkhtta, thuộc bộ lạc Licchavi được Ta n�
 người phải rơi vào đọa xứ địa ngục.
 
 <!--pg-->
-15\. Này Bhaggava, một thời Ta trú ở Vesàli, rừng Ðại Lâm, tại Trùng Các giảng đường. Lúc bấy giờ,
+15\. Này Bhaggava, một thời Ta trú ở Vesàli, rừng Đại Lâm, tại Trùng Các giảng đường. Lúc bấy giờ,
 lõa thể Patikaputta sống ở Vesàli, được cúng dường tối thượng, được danh xưng tối thượng ở làng Vajji.
 Trong các buổi họp ở Vesàli, ông ta thường tuyên bố như sau:
 
@@ -315,8 +315,8 @@ biết: “Lõa thể Pàtikaputta không có thể đến gặp mặt Thế Tô
 ở bộ lạc Licchavi tên là Ajita, khi mệnh chung vào ngày kia đã được sanh vào Tam thập tam thiên. Rồi
 vị ấy đến bạch với Ta: “Bạch Thế Tôn, lõa thể Pàtikaputta không có tàm quý! Bạch Thế Tôn, lõa thể
 Pàtikaputta không nói sự thật! Bạch Thế Tôn, lõa thể Pàtikaputta đã nói về con, ở giữa làng Vajji như
-sau: “Tướng quân ở bộ lạc Licchavi tên là Ajita sẽ thác sanh vào Ðại địa ngục,” Bạch Thế Tôn, con
-không thác sanh vào Ðại địa ngục, Bạch Thế Tôn, con được sanh vào cõi Tam thập tam thiên! Bạch Thế
+sau: “Tướng quân ở bộ lạc Licchavi tên là Ajita sẽ thác sanh vào Đại địa ngục,” Bạch Thế Tôn, con
+không thác sanh vào Đại địa ngục, Bạch Thế Tôn, con được sanh vào cõi Tam thập tam thiên! Bạch Thế
 Tôn, lõa thể Pàtikaputta không có tàm quý. Bạch Thế Tôn, lõa thể Pàtikaputta không nói sự thật! Bạch
 Thế Tôn, lõa thể Pàtikaputta không có thể đến gặp mặt Sa môn Gotama... đầu của ông ấy sẽ bị bể tan.”
 Này Sunakkhatta, như vậy chính tự tâm phán xét mà Ta biết về lõa thể Pàtikaputta. Lõa thể Pàtikaputta
@@ -548,7 +548,7 @@ Pàtikaputta rời khỏi chỗ ngồi, liền nói với ông ấy:
 
 _Ăn cóc, chuột kho thóc,_\
 _Ăn xác quăng nghĩa địa,_\
-_Sống Ðại lân, Không lâm,_\
+_Sống Đại lân, Không lâm,_\
 _Tự nghĩ là vua thú._\
 _Nó sủa tiếng chó rừng,_\
 _Loại chó rừng đê tiện._\
@@ -581,7 +581,7 @@ hỷ với bài thuyết pháp. Sau khi giảng dạy cho hội chúng ấy, khu
 hoan hỷ với bài thuyết pháp, Ta khiến cho họ giải thoát đại kiết sử, cứu vớt tám vạn bốn ngàn chúng
 sanh thoát khỏi đại đọa xứ, Ta nhập thiền quang giới tam muội, bay lên hư không cao đến bay cây ta-la,
 phóng hào quang cao đến hơn bảy cây ta-la, khiến cho cháy sáng, rực sáng và Ta hiện ra tại Trùng Các
-giảng đường ở Ðại Lâm. Này Bhaggava, rồi Sunakkhatta, thuộc bộ lạc Licchavi đến Ta, đảnh lễ Ta và
+giảng đường ở Đại Lâm. Này Bhaggava, rồi Sunakkhatta, thuộc bộ lạc Licchavi đến Ta, đảnh lễ Ta và
 ngồi xuống một bên. Sau khi ngồi xuống một bên, này Bhaggava, Ta nói với Sunakkhatta, thuộc bộ lạc
 Licchavi đang ngồi một bên:
 
@@ -640,13 +640,13 @@ thân Quang Âm thiên sanh qua Phạm cung trống không để làm bạn vớ
 này ở đây cũng có ý sanh, nuôi sống bằng hỷ, tự chiếu hào quang, phi hành trên hư không, sống trong sự
 quang vinh và sống như vậy trong một thời gian khá dài.
 
-16\. “Lúc bấy giờ, này các Hiền giả, vị hữu tình sanh qua đầu tiên nghĩ rằng: “Ta là Phạm thiên, Ðại
-Phạm thiên, Toàn năng, Tối thắng, Biến nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Ðại
+16\. “Lúc bấy giờ, này các Hiền giả, vị hữu tình sanh qua đầu tiên nghĩ rằng: “Ta là Phạm thiên, Đại
+Phạm thiên, Toàn năng, Tối thắng, Biến nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Đại
 tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ phụ các chúng sanh đã và sẽ sanh. Những loài hữu tình ấy
 do chính ta hóa sanh. Tại sao vậy? Vì chính do ta khởi niệm: Mong sao các loài hữu tình khác cũng đến
 tại chỗ này! Chính do sở nguyện của ta mà những loại hữu tình ấy đến tại chỗ này”. Các loài hữu tình
-đến sau cùng nghĩ như thế này: “Vị ấy là Phạm thiên, Ðại Phạm thiên, đấng Toàn năng, Tối thắng, Biến
-nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Ðại tôn, Chúa tể mọi định mạng, đấng Tự
+đến sau cùng nghĩ như thế này: “Vị ấy là Phạm thiên, Đại Phạm thiên, đấng Toàn năng, Tối thắng, Biến
+nhãn, Thượng tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Đại tôn, Chúa tể mọi định mạng, đấng Tự
 tại, Tổ phụ các chúng sanh đã và sẽ sanh. Chúng ta do vị Phạm thiên này hóa sanh. Vì chúng ta thấy vị
 này sanh trước ở đây rồi, còn chúng ta thì sanh sau”.
 
@@ -656,8 +656,8 @@ này sanh trước ở đây rồi, còn chúng ta thì sanh sau”.
 khi từ bỏ thân kia lại thác sanh đến cõi này. Khi đến cõi này, vị ấy xuất gia, từ bỏ gia đình, sống không
 gia đình. Sau khi xuất gia, từ bỏ gia đình, sống không gia đình, vị ấy nhờ nhất tâm, nhờ tinh tấn, nhờ cần
 mẫn, nhờ không phóng dật, nhờ chánh ức niệm, nên tâm nhập định. Khi tâm nhập định, vị ấy nhớ tới đời
-sống ấy. Vị ấy nói rằng: “Vị kia là Phạm thiên, Ðại Phạm thiên, đấng Toàn năng, Tối thắng, Biến nhãn,
-Thượng Tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Ðại tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ
+sống ấy. Vị ấy nói rằng: “Vị kia là Phạm thiên, Đại Phạm thiên, đấng Toàn năng, Tối thắng, Biến nhãn,
+Thượng Tôn, Thượng đế, Sáng tạo chủ, Hóa sanh chủ, Đại tôn, Chúa tể mọi định mạng, đấng Tự tại, Tổ
 phụ các chúng sanh đã và sẽ sanh. Chúng ta do vị Phạm thiên ấy hóa sanh. Vị ấy là thường hằng, kiên
 cố, thường trú, không biến chuyển, thường trú như vậy mãi mãi. Còn chúng ta do vị Phạm thiên ấy hóa
 sanh đến tại chỗ này. Chúng ta là vô thường, không kiên cố, yểu thọ, chịu sự biến dịch và thác sanh đến

@@ -4,7 +4,7 @@
 
 Như vầy tôi nghe.
 
-Một thời Thế Tôn ở Vesali (Tỳ-xá-ly) rừng Ðại Lâm, tại Kutagarasala (Trùng Các Giảng đường).
+Một thời Thế Tôn ở Vesali (Tỳ-xá-ly) rừng Đại Lâm, tại Kutagarasala (Trùng Các Giảng đường).
 
 Lúc bấy giờ, du sĩ ngoại đạo Vacchagotta ở tại Ekapundarika, vườn du sĩ ngoại đạo.
 

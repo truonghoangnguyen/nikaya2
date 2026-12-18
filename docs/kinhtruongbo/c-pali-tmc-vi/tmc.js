@@ -263,7 +263,7 @@ const pali_tmc_vi = [
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-012-kinh-lohicca-lo-hi-gia"
         },
         "nextlink": {
-          "text": "14. KINH ÐẠI BỔN",
+          "text": "14. KINH ĐẠI BỔN",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-014-kinh-dai-bon"
         }
       }
@@ -273,7 +273,7 @@ const pali_tmc_vi = [
     "params": {
       "slug": "dnc-014-kinh-dai-bon",
       "data": {
-        "title": "DNC 14. KINH ÐẠI BỔN",
+        "title": "DNC 14. KINH ĐẠI BỔN",
         "left": "/kinhtruongbo/pali-vi/dn-014-kinh-dai-ve-nguon-goc.md",
         "right": "/kinhtruongbo/thichminhchau/dn-014-kinh-dai-bon.md",
         "leftTitle": "Pali (vi)",
@@ -284,7 +284,7 @@ const pali_tmc_vi = [
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-013-kinh-tevijja-tam-minh"
         },
         "nextlink": {
-          "text": "15. KINH ÐẠI DUYÊN",
+          "text": "15. KINH ĐẠI DUYÊN",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-015-kinh-dai-duyen"
         }
       }
@@ -294,18 +294,18 @@ const pali_tmc_vi = [
     "params": {
       "slug": "dnc-015-kinh-dai-duyen",
       "data": {
-        "title": "DNC 15. KINH ÐẠI DUYÊN",
+        "title": "DNC 15. KINH ĐẠI DUYÊN",
         "left": "/kinhtruongbo/pali-vi/dn-015-kinh-dai-ve-quan-he-phu-thuoc.md",
         "right": "/kinhtruongbo/thichminhchau/dn-015-kinh-dai-duyen.md",
         "leftTitle": "Pali (vi)",
         "rightTitle": "HT Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "14. KINH ÐẠI BỔN",
+          "text": "14. KINH ĐẠI BỔN",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-014-kinh-dai-bon"
         },
         "nextlink": {
-          "text": "16. KINH ÐẠI BÁT NIẾT BÀN",
+          "text": "16. KINH ĐẠI BÁT NIẾT BÀN",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-016-kinh-dai-bat-niet-ban"
         }
       }
@@ -315,18 +315,18 @@ const pali_tmc_vi = [
     "params": {
       "slug": "dnc-016-kinh-dai-bat-niet-ban",
       "data": {
-        "title": "DNC 16. KINH ÐẠI BÁT NIẾT BÀN",
+        "title": "DNC 16. KINH ĐẠI BÁT NIẾT BÀN",
         "left": "/kinhtruongbo/pali-vi/dn-016-kinh-dai-ve-bat-niet-ban.md",
         "right": "/kinhtruongbo/thichminhchau/dn-016-kinh-dai-bat-niet-ban.md",
         "leftTitle": "Pali (vi)",
         "rightTitle": "HT Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "15. KINH ÐẠI DUYÊN",
+          "text": "15. KINH ĐẠI DUYÊN",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-015-kinh-dai-duyen"
         },
         "nextlink": {
-          "text": "17. KINH ÐẠI THIỆN KIẾN VƯƠNG",
+          "text": "17. KINH ĐẠI THIỆN KIẾN VƯƠNG",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-017-kinh-dai-thien-kien-vuong"
         }
       }
@@ -336,14 +336,14 @@ const pali_tmc_vi = [
     "params": {
       "slug": "dnc-017-kinh-dai-thien-kien-vuong",
       "data": {
-        "title": "DNC 17. KINH ÐẠI THIỆN KIẾN VƯƠNG",
+        "title": "DNC 17. KINH ĐẠI THIỆN KIẾN VƯƠNG",
         "left": "/kinhtruongbo/pali-vi/dn-017-kinh-ai-thien-kien-vuong.md",
         "right": "/kinhtruongbo/thichminhchau/dn-017-kinh-dai-thien-kien-vuong.md",
         "leftTitle": "Pali (vi)",
         "rightTitle": "HT Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "16. KINH ÐẠI BÁT NIẾT BÀN",
+          "text": "16. KINH ĐẠI BÁT NIẾT BÀN",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-016-kinh-dai-bat-niet-ban"
         },
         "nextlink": {
@@ -364,11 +364,11 @@ const pali_tmc_vi = [
         "rightTitle": "HT Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "17. KINH ÐẠI THIỆN KIẾN VƯƠNG",
+          "text": "17. KINH ĐẠI THIỆN KIẾN VƯƠNG",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-017-kinh-dai-thien-kien-vuong"
         },
         "nextlink": {
-          "text": "19. KINH ÐẠI ÐIỂN TÔN",
+          "text": "19. KINH ĐẠI ÐIỂN TÔN",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-019-kinh-dai-dien-ton"
         }
       }
@@ -378,7 +378,7 @@ const pali_tmc_vi = [
     "params": {
       "slug": "dnc-019-kinh-dai-dien-ton",
       "data": {
-        "title": "DNC 19. KINH ÐẠI ÐIỂN TÔN",
+        "title": "DNC 19. KINH ĐẠI ÐIỂN TÔN",
         "left": "/kinhtruongbo/pali-vi/dn-019-kinh-dai-ve-govinda.md",
         "right": "/kinhtruongbo/thichminhchau/dn-019-kinh-dai-dien-ton.md",
         "leftTitle": "Pali (vi)",
@@ -389,7 +389,7 @@ const pali_tmc_vi = [
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-018-kinh-xa-ni-sa"
         },
         "nextlink": {
-          "text": "20. KINH ÐẠI HỘI",
+          "text": "20. KINH ĐẠI HỘI",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-020-kinh-dai-hoi"
         }
       }
@@ -399,14 +399,14 @@ const pali_tmc_vi = [
     "params": {
       "slug": "dnc-020-kinh-dai-hoi",
       "data": {
-        "title": "DNC 20. KINH ÐẠI HỘI",
+        "title": "DNC 20. KINH ĐẠI HỘI",
         "left": "/kinhtruongbo/pali-vi/dn-020-kinh-ai-hoi.md",
         "right": "/kinhtruongbo/thichminhchau/dn-020-kinh-dai-hoi.md",
         "leftTitle": "Pali (vi)",
         "rightTitle": "HT Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "19. KINH ÐẠI ÐIỂN TÔN",
+          "text": "19. KINH ĐẠI ÐIỂN TÔN",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-019-kinh-dai-dien-ton"
         },
         "nextlink": {
@@ -427,11 +427,11 @@ const pali_tmc_vi = [
         "rightTitle": "HT Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "20. KINH ÐẠI HỘI",
+          "text": "20. KINH ĐẠI HỘI",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-020-kinh-dai-hoi"
         },
         "nextlink": {
-          "text": "22. KINH ÐẠI NIỆM XỨ",
+          "text": "22. KINH ĐẠI NIỆM XỨ",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-022-kinh-dai-niem-xu"
         }
       }
@@ -441,7 +441,7 @@ const pali_tmc_vi = [
     "params": {
       "slug": "dnc-022-kinh-dai-niem-xu",
       "data": {
-        "title": "DNC 22. KINH ÐẠI NIỆM XỨ",
+        "title": "DNC 22. KINH ĐẠI NIỆM XỨ",
         "left": "/kinhtruongbo/pali-vi/dn-022-kinh-dai-ve-bon-noi-chu-tam.md",
         "right": "/kinhtruongbo/thichminhchau/dn-022-kinh-dai-niem-xu.md",
         "leftTitle": "Pali (vi)",
@@ -469,7 +469,7 @@ const pali_tmc_vi = [
         "rightTitle": "HT Thích Minh Châu",
         "notePath": "",
         "backlink": {
-          "text": "22. KINH ÐẠI NIỆM XỨ",
+          "text": "22. KINH ĐẠI NIỆM XỨ",
           "link": "/kinhtruongbo/c-pali-tmc-vi/dnc-022-kinh-dai-niem-xu"
         },
         "nextlink": {

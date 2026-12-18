@@ -33,7 +33,7 @@ nội trần, không bị chấp thủ quấy rối, sẽ không có tập khở
 tương lai". Nay không biết ai có thể giải nghĩa một cách rộng rãi phần tổng thuyết này, phần này chỉ
 được Thế Tôn nói lên một cách vắn tắt, không được giải nghĩa một cách rộng rãi".
 
-Rồi các Tỷ-kheo ấy suy nghĩ như sau: "Tôn giả Mahakaccana (Ðại Ca-chiên-diên) này đã được Thế Tôn
+Rồi các Tỷ-kheo ấy suy nghĩ như sau: "Tôn giả Mahakaccana (Đại Ca-chiên-diên) này đã được Thế Tôn
 tán thán và được các vị đồng Phạm hạnh có trí kính trọng, Tôn giả Mahakaccana có thể giải nghĩa một
 cách rộng rãi tổng thuyết này, phần này chỉ được Thế Tôn nói lên một cách vắn tắt, không giải nghĩa
 một cách rộng rãi. Vậy chúng ta hãy đến Tôn giả Mahakaccana; sau khi đến, chúng ta hãy hỏi Tôn giả
@@ -207,7 +207,7 @@ thủ quấy rối, sẽ không có tập khởi, sanh khởi của khổ về s
 biết ai có thể giải nghĩa một cách rộng rãi tổng thuyết này, phần này chỉ được Thế Tôn đọc lên một cách
 vắn tắt, không được giải nghĩa một cách rộng rãi".
 
-Rồi bạch Thế Tôn, chúng con suy nghĩ như sau: "Tôn giả Mahakaccana (Ðại Ca-chiên-diên) này đã
+Rồi bạch Thế Tôn, chúng con suy nghĩ như sau: "Tôn giả Mahakaccana (Đại Ca-chiên-diên) này đã
 được Thế Tôn tán thán và được các vị đồng Phạm hạnh có trí kính trọng, Tôn giả Mahakaccana có thể
 giải nghĩa một cách rộng rãi tổng thuyết này, phần này chỉ được Thế Tôn nói lên một cách vắn tắt,
 không giải nghĩa một cách rộng rãi. Vậy chúng ta hãy đến Tôn giả Mahakaccana; sau khi đến, chúng ta

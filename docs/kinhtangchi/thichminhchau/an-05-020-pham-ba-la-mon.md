@@ -55,12 +55,12 @@ cuối cuộc đời.” Thưa Tôn giả Gotama, sự thể là như vậy; Tô
 sanh cả từ mẫu hệ và phụ hệ, huyết thống thanh tịnh cho đến bảy đời tổ phụ, không một vết nhơ nào,
 một dèm pha nào về vấn đề huyết thống thọ sanh; là nhà phúng tụng, nhà trì chú, thông hiểu ba tập Vedà
 với danh nghĩa, lễ nghi, ngữ nguyên, chú giải và lịch sử truyền thống là thứ năm, thông hiểu ngử pháp
-và văn phạm, biện tài về thuận thế (tự nhiên học) và tướng của vị Ðại nhân”. Thưa Tôn giả Gotama, nói
+và văn phạm, biện tài về thuận thế (tự nhiên học) và tướng của vị Đại nhân”. Thưa Tôn giả Gotama, nói
 về tôi, nói một cách chơn chánh là nói như vầy. Thưa Tôn giả Gotama, tôi là Bà-la-môn, thiện sanh cả từ
 mẫu hệ đến phụ hệ, huyết thống thanh tịnh cho đến bảy đời tổ phụ, không một vết nhơ nào, một dèm pha
 nào về vấn đề huyết thống thọ sanh; là nhà phúng tụng, nhà trì chú, thông hiểu ba tập Vedà với danh
 nghĩa, lễ nghi, ngữ nguyên, chú giải và lịch sử truyền thống là thứ năm, thông hiểu ngữ pháp và văn
-phạm, biện tài về thuận thế và tướng của vị Ðại nhân.
+phạm, biện tài về thuận thế và tướng của vị Đại nhân.
 
 − Này Dona, có phải các vị Bà-la-môn thời xưa, những vị ẩn sĩ giữa các Bà-la-môn, những tác giả các
 chú thuật, những nhà tụng tán các chú thuật đã hát, đã nói lên, đã sưu tầm những Thánh cú mà nay

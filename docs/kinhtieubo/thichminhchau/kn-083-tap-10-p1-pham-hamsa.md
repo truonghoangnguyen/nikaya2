@@ -314,7 +314,7 @@ Nhưng mẹ cô gái không thấy con mình, bắt buộc họ phải trả nà
 
 – Những người con trai các vị triệu phú có đem người nữ tỳ xinh đẹp giao cho ngươi không?
 
-– Thưa Ðại vương, có.
+– Thưa Đại vương, có.
 
 – Nay có đâu rồi?
 
@@ -322,7 +322,7 @@ Nhưng mẹ cô gái không thấy con mình, bắt buộc họ phải trả nà
 
 – Vậy nay ngươi có thể đem nó lại không?
 
-– Thưa Ðại vương, không được.
+– Thưa Đại vương, không được.
 
 Vua nói:
 
@@ -336,7 +336,7 @@ Một đám quần chúng để tay trên ngực, vừa đi theo sau, vừa than
 
 – Việc này là thế nào, thưa ông chủ? Sao ông chủ lại gặp một việc bất công như thế này?
 
-Người con trai triệu phú suy nghĩ: “Sự đau khổ này xảy ra vì ta sống trong gia đình. Nếu ta thoát luy được gia đình, ta sẽ xuất gia với bậc Ðại Gotama, Chánh Ðẳng giác.”
+Người con trai triệu phú suy nghĩ: “Sự đau khổ này xảy ra vì ta sống trong gia đình. Nếu ta thoát luy được gia đình, ta sẽ xuất gia với bậc Đại Gotama, Chánh Ðẳng giác.”
 
 Bấy giờ cô nữ tỳ xinh đẹp nghe tiếng đồn vang, liền hỏi dò sự việc. Khi được nghe câu chuyện ấy, nàng chạy ra thật mau và la to:
 
@@ -452,7 +452,7 @@ Thuở xưa, khi vua Brahmadatta trị vì Ba-la-nại, Bồ-tát lớn lên tro
 
 Hoàng hậu nói như sau.
 
-– Lời ước nguyện của thiếp không khó thực hiện. Từ nay trở đi Ðại vương không được nhìn một nữ nhân khác với con mắt luyến ái.
+– Lời ước nguyện của thiếp không khó thực hiện. Từ nay trở đi Đại vương không được nhìn một nữ nhân khác với con mắt luyến ái.
 
 Ban đầu, vua từ chối, nhưng sau, bị nàng bức bách nhiều lần, không thể bỏ qua lời của hoàng hậu, vua phải chấp nhận, và từ đấy trở đi, vua không bao giờ nhìn một nữ nhân nào trong số mười sáu ngàn vũ nữ.
 
@@ -462,11 +462,11 @@ Rồi một cuộc nổi loạn khởi lên ở biên địa. Quân lính ở bi
 
 Hoàng hậu nói.
 
-– Thưa Ðại vương, thiếp không thể ở lại đây.
+– Thưa Đại vương, thiếp không thể ở lại đây.
 
 Khi bị vua từ chối nhiều lần, hoàng hậu nói.
 
-– Vậy sau khi đi được mỗi dặm, Ðại vương hãy gửi một người về để hỏi thăm sức khoẻ của thiếp.
+– Vậy sau khi đi được mỗi dặm, Đại vương hãy gửi một người về để hỏi thăm sức khoẻ của thiếp.
 
 Nhà vua chấp nhận. Bồ-tát ở lại trong thành, còn vua ra đi với một đội quân lớn, cứ đi mỗi dặm, lại gửi một người về với trách nhiệm tin cho biết sức khoẻ của nhà vua và hỏi thăm hoàng hậu có được an lạc không. Khi có một người đàn ông đi về, nàng hỏi:
 
@@ -506,11 +506,11 @@ Trong lúc ấy Bồ-tát đi đón vua. Sau khi đi vòng quanh thành phố, v
 
 Hoàng hậu im lặng. Khi vua hỏi lần thứ ba, hoàng hậu nhìn vua và nói:
 
-– Thưa Ðại Vương, nay Ðại vương còn sống, nhưng nữ nhân như thiếp cần phải có một người chồng.
+– Thưa Đại Vương, nay Đại vương còn sống, nhưng nữ nhân như thiếp cần phải có một người chồng.
 
 – Ái khanh nói gì lạ vậy?
 
-– Ðại vương đặt địa vị cố vấn tế tự ở lại giữ thành, nó lấy cớ là sửa sang nội cung, đến đây, và vì thiếp không làm theo lời nó, nó đánh đập thiếp cho thoả mãn ý của nó rồi bỏ đi.
+– Đại vương đặt địa vị cố vấn tế tự ở lại giữ thành, nó lấy cớ là sửa sang nội cung, đến đây, và vì thiếp không làm theo lời nó, nó đánh đập thiếp cho thoả mãn ý của nó rồi bỏ đi.
 
 Vua đùng đùng nổi giận, như muối và đường bỏ vào lửa, vụt đi ra khỏi cung phòng. Vua cho gọi các người gác cửa, các lính bộ binh đến, bảo họ bắt Bồ-tát ngay, trói cánh tay ra sau lưng như người bị xử án chém, rồi dẫn ra khỏi thành, đến pháp trường xử trảm. Họ đi thật mau, trói cánh tay vị cố vấn tế tự ra sau lưng và cho đánh trống báo tin có hành quyết. Bồ-tát suy nghĩ: “Như vậy nhà vua đã bị hoàng hậu độc ác đầu độc trước rồi. Hôm nay, ta phải cứu ta khỏi tai ương này với sức của mình”. Vì thế, Bồ-tát nói với những người lính:
 
@@ -532,7 +532,7 @@ Vua cho gọi sáu mươi bốn người kia và hoàng hậu đến và hỏi h
 
 Như vậy, bằng nhiều cách, Bồ-tát làm cho vua hiểu rõ sự việc, cứu mạng sống sáu mươi bốn người ấy và bà hoàng hậu ngu si, và xin vua ban cho họ những trú xứ để ở. Sau khi tất cả mọi người được giải thoát và được cho chỗ ở, Bồ-tát đến vua và thưa:
 
-– Thưa Ðại vương, lời nói buộc tội không căn cứ của kẻ ngu si và đui mù làm cho các bậc hiền trí bị trói vào chỗ không xứng đáng, bị trói quặp cánh tay sau lưng; còn lời nói của bậc hiền trí là nguyên nhân khiến kẻ ngu si thoát khỏi bị trói tay sau lưng. Như vậy, lời kẻ ngu trói buộc một cách không thích đáng, còn lời nói bậc hiền trí thời giải thoát các trói buộc.
+– Thưa Đại vương, lời nói buộc tội không căn cứ của kẻ ngu si và đui mù làm cho các bậc hiền trí bị trói vào chỗ không xứng đáng, bị trói quặp cánh tay sau lưng; còn lời nói của bậc hiền trí là nguyên nhân khiến kẻ ngu si thoát khỏi bị trói tay sau lưng. Như vậy, lời kẻ ngu trói buộc một cách không thích đáng, còn lời nói bậc hiền trí thời giải thoát các trói buộc.
 
 Nói vậy xong, Bồ-tát đọc bài kệ này:
 
@@ -541,7 +541,7 @@ Chúng trói kẻ vô tội,\
 Chỗ nào bậc trí nói,\
 Cứu thoát kẻ bị trói.
 
-Như vậy, bậc Ðại Sĩ với bài kệ này, thuyết pháp cho vua và nói:
+Như vậy, bậc Đại Sĩ với bài kệ này, thuyết pháp cho vua và nói:
 
 – Tôi gặp sự đau khổ này là vì còn sống đời gia đình. Nay tôi không có công việc gì trong gia đình nữa. Hãy cho phép tôi được xuất gia.
 

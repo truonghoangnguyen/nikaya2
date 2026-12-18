@@ -236,7 +236,7 @@ hang Indasàla, đảnh lễ Thế Tôn và đứng một bên.
 hẹp được làm cho rộng rãi, trong hang tối tăm có hào quang chiếu sáng, đó là nhờ thần lực của chư
 Thiên. Rồi Thế Tôn nói với Thiên chủ Sakka:
 
-− Thật là hy hữu, Ðại đức Kosiya! Thật là kỳ diệu, Ðại đức Kosiya, tuy có nhiều trách nhiệm phải gánh
+− Thật là hy hữu, Đại đức Kosiya! Thật là kỳ diệu, Đại đức Kosiya, tuy có nhiều trách nhiệm phải gánh
 vác, có nhiều công tác phải làm, mà vẫn đến đây được!
 
 − Bạch Thế Tôn, đã từ lâu con muốn đến để yết kiến Thế Tôn, nhưng bị ngăn trở bởi các công việc này,
@@ -702,7 +702,7 @@ _Nay con sống vô úy,_\
 _Hầu hạ bậc Chánh Giác._\
 _Mũi tên độc tham ái,_\
 _Ðấng Chánh Giác nhổ lên,_\
-_Con đảnh lễ Ðại Hùng,_\
+_Con đảnh lễ Đại Hùng,_\
 _Bậc thân tộc mặt trời._\
 _Tôn giả như Phạm thiên,_\
 _Nay con đảnh lễ Ngài,_\

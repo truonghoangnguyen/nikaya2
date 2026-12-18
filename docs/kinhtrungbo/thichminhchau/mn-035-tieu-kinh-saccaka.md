@@ -4,7 +4,7 @@
 
 Như vầy tôi nghe.
 
-Một thời Thế Tôn ở tại Vesali, rừng Ðại Lâm, tại giảng đường Trùng Các.
+Một thời Thế Tôn ở tại Vesali, rừng Đại Lâm, tại giảng đường Trùng Các.
 
 Lúc bấy giờ Niganthaputta Saccaka ở tại Vesali tánh ưa luận chiến, biện luận thiện xảo, được số đông
 tôn kính. Vị này thường tuyên bố cho hội chúng ở Vesali: "Ta không thấy một Sa-môn hay một Bà-la-
@@ -58,7 +58,7 @@ Một số Licchavi lại nói như sau:
 -- Làm sao chỉ là Niganthaputta Saccaka lại có thể luận thắng Thế Tôn? Thế Tôn sẽ luận thắng
 Niganthaputta Saccaka.
 
-Rồi Niganthaputta Saccaka với khoảng năm trăm Licchavi vây quanh, cùng đi đến Ðại Lâm, giảng
+Rồi Niganthaputta Saccaka với khoảng năm trăm Licchavi vây quanh, cùng đi đến Đại Lâm, giảng
 đường Trùng Các.
 
 Lúc bấy giờ một số đông các Tỷ-kheo đang đi qua lại giữa trời. Niganthaputta Saccaka đến các Tỷ-kheo,
@@ -66,10 +66,10 @@ sau khi đến, liền nói với các vị ấy:
 
 -- Chư Tôn giả, nay Tôn giả Gotama ở đâu? Chúng tôi muốn yết kiến Tôn giả Gotama.
 
--- Này Aggivessana, Thế Tôn sau khi đi sâu vào rừng Ðại Lâm, đang ngồi dưới một gốc cây để nghỉ
+-- Này Aggivessana, Thế Tôn sau khi đi sâu vào rừng Đại Lâm, đang ngồi dưới một gốc cây để nghỉ
 trưa.
 
-Rồi Niganthaputta Saccaka cùng với đại chúng Licchavi, sau khi đi sâu vào rừng Ðại Lâm, đến tại chỗ
+Rồi Niganthaputta Saccaka cùng với đại chúng Licchavi, sau khi đi sâu vào rừng Đại Lâm, đến tại chỗ
 Thế Tôn. Sau khi đến Niganthaputta Saccaka nói lên với Thế Tôn những lời chúc tụng, hỏi thăm xã giao
 rồi ngồi xuống một bên. Một số Licchavi đảnh lễ Thế Tôn rồi ngồi xuống một bên; một số Licchavi nói
 lên với Thế Tôn những lời chúc tụng, hỏi thăm xã giao rồi ngồi xuống một bên; một số Licchavi chấp

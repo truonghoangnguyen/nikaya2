@@ -28,7 +28,7 @@ title: Chuyện Tiền Thân Phần III
 
 \*
 
-Ngày xưa, khi vua Brahmadatta trị vì xứ Ba-la-nại, Bồ-tát sinh ra là một con bò đực, tên là Ðại hồng mao, có một con bò em nó là Tiểu hồng mao. Cả hai con đều làm việc cho một gia đình kia.
+Ngày xưa, khi vua Brahmadatta trị vì xứ Ba-la-nại, Bồ-tát sinh ra là một con bò đực, tên là Đại hồng mao, có một con bò em nó là Tiểu hồng mao. Cả hai con đều làm việc cho một gia đình kia.
 
 Trong gia đình này có một cô gái dậy thì, được một gia đình kia hỏi xin cưới. Gia đình cô gái có một con heo tên là Sàlùka hay Liên căn đang được nuôi mập tròn để làm tiệc trong ngày đám cưới. Con heo thường nằm ngủ trong chuồng.
 
@@ -36,11 +36,11 @@ Một hôm Tiểu hồng mao bảo anh:
 
 – Này anh, chúng ta làm việc cho gia đình này, giúp họ sinh sống. Thế mà họ chỉ cho chúng ta ăn cỏ và rơm; trong khi ấy, họ lại cho con heo kia ăn bột gạo với sữa, còn cho nó ngủ trong chuồng. Thử hỏi nó làm gì cho họ chứ?
 
-Ðại hồng mao bảo em:
+Đại hồng mao bảo em:
 
 – Này em, chớ thèm thứ bột gạo pha sữa ấy của con heo. Người ta muốn làm thịt con heo nhân ngày đám cưới của tiểu thư nhà ta đấy. Hãy chờ vài ngày nữa, em sẽ thấy nó bị lôi ra khỏi chuồng, bị giết chết, bị xẻ ra từng miếng và bị khách khứa ăn thịt cho mà coi.
 
-Nói xong, Ðại hồng mao sáng tác hai bài kệ đầu:
+Nói xong, Đại hồng mao sáng tác hai bài kệ đầu:
 
 *Chớ ganh với món Liên căn,\
 Ðồ ăn của nó là phần tử vong,\
@@ -69,7 +69,7 @@ Khi kể xong Pháp thoại này, bậc Ðạo Sư tuyên thuyết Tứ Ðế v�
 
 Bậc Ðạo Sư nhận diện Tiền thân:
 
-– Bấy giờ cô gái mập mạp kia vẫn là một trong cả hai chuyện. Tỷ-kheo bị ái nhiễm kia là Sàlùka, Ànanda là Tiểu hồng mao, còn chính ta là Ðại hồng mao.
+– Bấy giờ cô gái mập mạp kia vẫn là một trong cả hai chuyện. Tỷ-kheo bị ái nhiễm kia là Sàlùka, Ànanda là Tiểu hồng mao, còn chính ta là Đại hồng mao.
 
 -ooOoo-
 
@@ -263,11 +263,11 @@ Sáng mai, vua cho gọi các vị Bà-la-môn của ngài và hỏi họ:
 
 – Quí vị có xem thiên văn không?
 
-– Thưa Ðại vương, có.
+– Thưa Đại vương, có.
 
 – May hay rủi thế?
 
-– Thưa Ðại vương, may.
+– Thưa Đại vương, may.
 
 – Không có mây mờ hay nguyệt thực chứ?
 
@@ -281,11 +281,11 @@ Thế là họ kiếm đem về vị giáo sĩ già kia. Bấy giờ vua hỏi �
 
 – Thưa thầy, đêm hôm qua thầy có xem thiên văn không?
 
-– Vâng, tâu Ðại Vương, thần có xem.
+– Vâng, tâu Đại Vương, thần có xem.
 
 – Có mây mờ hay nguyệt thực nào không?
 
-– Thưa Ðại vương có. Ðêm hôm qua, ngài rơi vào tay những kẻ nghịch và một lúc sau ngài thoát ra được.
+– Thưa Đại vương có. Ðêm hôm qua, ngài rơi vào tay những kẻ nghịch và một lúc sau ngài thoát ra được.
 
 Nhà vua phán:
 
@@ -315,7 +315,7 @@ Rồi đến cô tớ gái (tên là Punnà):
 
 Còn thầy Bà-la-môn ước được hưởng hoa lợi của một ngôi làng. Thế rồi, ông trở lại chầu nhà vua. Ngài muốn biết vợ ông có được hỏi ý kiến không, ông đáp:
 
-– Tâu Ðại vương, có. Nhưng mọi người được hỏi ý đều không ai đồng ý với nhau.
+– Tâu Đại vương, có. Nhưng mọi người được hỏi ý đều không ai đồng ý với nhau.
 
 Rồi ông đọc hai bài kệ sau:
 
@@ -385,7 +385,7 @@ Cõi trời, kẻ ấy được phần tái sinh.*
 
 Sau khi thuyết giảng về cái đẹp của đức hạnh bằng ba bài kệ trên, giáo sĩ Bà-la-môn ấy nói tiếp:
 
-– Tâu Ðại vương, gia đình tôi đã hiến dâng cho ngài bao nhiêu thứ: tài sản của cha tôi, của mẹ tôi và cả những gì mà tôi đã có: điều ấy chẳng bao giờ dứt. Còn tôi đây, tôi đã lấy mấy đồng tiền kia trong kho báu chỉ để thử nghiệm giá trị của riêng tôi. Bây giờ tôi thấy rằng thọ sanh dòng dõi, huyết thống và gia đình chẳng có giá trị gì trên đời này và chỉ có đức hạnh là tốt nhất. Tôi muốn sống đời Phạm hạnh, xin ngài cho phép tôi được như vậy!
+– Tâu Đại vương, gia đình tôi đã hiến dâng cho ngài bao nhiêu thứ: tài sản của cha tôi, của mẹ tôi và cả những gì mà tôi đã có: điều ấy chẳng bao giờ dứt. Còn tôi đây, tôi đã lấy mấy đồng tiền kia trong kho báu chỉ để thử nghiệm giá trị của riêng tôi. Bây giờ tôi thấy rằng thọ sanh dòng dõi, huyết thống và gia đình chẳng có giá trị gì trên đời này và chỉ có đức hạnh là tốt nhất. Tôi muốn sống đời Phạm hạnh, xin ngài cho phép tôi được như vậy!
 
 Giáo sĩ cứ năn nỉ mãi, cuối cùng vua đành chấp thuận. Thế là ông lìa bỏ thế gian lui vào dãy Hy-mã-lạp Sơn (Tuyết Sơn) để sống Phạm hạnh, tu tập các Thắng trí và các Thiền chứng cho đến khi tái sanh vào cõi Phạm thiên.
 
@@ -470,7 +470,7 @@ Với Trí tuệ Toàn hảo, bậc Ðạo Sư đọc các bài kệ trên, rồ
 
 \*
 
-Ngày xưa, khi vua Brahmadatta trị vì xứ Ba-la-nại, Bồ-tát sinh ra là một con Quạ, lớn lên trở thành vị lãnh đạo của tám mươi ngàn con quạ, tức là Vua Quạ (Ô vương), tên Supatta hay Hoàng Dực (Cánh vàng). Vợ chánh của vua Quạ tên là Suphassã hay Nhu Hòa; vị Ðại tướng là Sumukho, Mỹ Chủy (Mỏ đẹp). Vua Quạ sống với đàn tám mươi ngàn con gần Ba-la-nại.
+Ngày xưa, khi vua Brahmadatta trị vì xứ Ba-la-nại, Bồ-tát sinh ra là một con Quạ, lớn lên trở thành vị lãnh đạo của tám mươi ngàn con quạ, tức là Vua Quạ (Ô vương), tên Supatta hay Hoàng Dực (Cánh vàng). Vợ chánh của vua Quạ tên là Suphassã hay Nhu Hòa; vị Đại tướng là Sumukho, Mỹ Chủy (Mỏ đẹp). Vua Quạ sống với đàn tám mươi ngàn con gần Ba-la-nại.
 
 Một hôm, vua Quạ và vợ đi kiếm ăn bay qua bếp của nhà vua. Người đầu bếp của vua vừa làm xong một số đĩa thức ăn gồm đủ các loại cá. Ông chưa đậy các đĩa vì muốn để như thế một lát cho nguội. Ô hoàng hậu ngửi thấy mùi thơm của thức ăn và khao khát được một miếng. Nhưng hôm đó nàng chẳng nói gì.
 
@@ -516,18 +516,18 @@ Người hầu mang bữa ăn kia đem con quạ đến trình vua.
 
 Quạ trả lời:
 
-– Tâu Ðại vương! Vua của tôi sống gần Ba-la-nại, tôi là chánh tướng quân của ngài. Vợ ngài (tên Nhu Hòa) quá khao khát muốn nếm thử đồ ăn của Ðại vương. Vua của tôi nói cho tôi biết bà ấy đang thèm muốn thứ gì và liền đó tôi quyết hy sinh đời mình. Giờ đây, tôi đã gởi thức ăn về cho hoàng hậu rồi, nguyện ước của tôi đã trọn. Ðó là lý do khiến tôi đã hành động như thế.
+– Tâu Đại vương! Vua của tôi sống gần Ba-la-nại, tôi là chánh tướng quân của ngài. Vợ ngài (tên Nhu Hòa) quá khao khát muốn nếm thử đồ ăn của Đại vương. Vua của tôi nói cho tôi biết bà ấy đang thèm muốn thứ gì và liền đó tôi quyết hy sinh đời mình. Giờ đây, tôi đã gởi thức ăn về cho hoàng hậu rồi, nguyện ước của tôi đã trọn. Ðó là lý do khiến tôi đã hành động như thế.
 
 Về để giải thích sự việc đó, nó đọc ba bài kệ sau đây:
 
 *Ở nơi đây, thành Ba-la-nại,\
-Tâu Ðại vương, có vị Quạ Vua,\
+Tâu Đại vương, có vị Quạ Vua,\
 Tên Hoàng Dực, với đàn kia,\
 Tám mươi ngàn quạ đều là thần dân.*
 
 *Nhu Hoàng hậu muôn phần mơ ước:\
 Bà khát khao có được bữa cơm,\
-Cá kia riêng của Ðại vương\
+Cá kia riêng của Đại vương\
 Bắt tươi nấu chín vừa mang lên bàn.*
 
 *Xin xem tôi như hàng sứ giả,\
@@ -926,7 +926,7 @@ Khi kể xong Pháp thoại này, Ngài tuyên thuyết Tứ Ðế và nhận di
 
 *Chuyện này do bậc Ðạo Sư kể tại KỳViên về tình bạn xưa cũ.*
 
-*Các tình tiết giống như trong bộ Luật tạng (Vinaya Ðại phẩm) đây chỉ là phần trích.*
+*Các tình tiết giống như trong bộ Luật tạng (Vinaya Đại phẩm) đây chỉ là phần trích.*
 
 *Tôn giả Upasena bấy giờ tu được hai năm, dẫn theo một Tỷ-kheo cùng trong tinh xá, mới tu được một năm, đến tham bái bậc Ðạo Sư. Người ấy bị bậc Ðạo Sư quở trách rồi lui về. Sau đó, ông đạt Thiền quán đắc Thánh quả, với hạnh tri túc và các đức tính khác và đã thực hiện Mười ba pháp tu tập của một Sa-môn, ông dạy chúng cho các bằng hữu. Khi Thế Tôn an cư ba tháng, ông cùng các Tỷ-kheo đồng trú bị đức Phật quở trách trước tiên vì nói sai và làm không đúng, nhưng lần sau được bậc Ðạo Sư khen với những lời này:*
 

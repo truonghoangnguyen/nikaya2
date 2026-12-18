@@ -1,4 +1,4 @@
-# 22. KINH ÐẠI NIỆM XỨ
+# 22. KINH ĐẠI NIỆM XỨ
 _**(Mahàsatipatthana Sutta)**_
 
 Tôi nghe như vậy.

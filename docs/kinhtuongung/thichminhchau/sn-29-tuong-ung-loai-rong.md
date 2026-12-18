@@ -1,7 +1,7 @@
 # SN 29. TƯƠNG ƯNG LOÀI RỒNG
 
 <!--pg-->
-### I. Chủng Loại (Tạp 19, Ðại 2, 646a) (S.iii,240)
+### I. Chủng Loại (Tạp 19, Đại 2, 646a) (S.iii,240)
 
 1-2. Nhân duyên ở Sàvatthi...
 

@@ -1,12 +1,12 @@
 # SN 21. TƯƠNG ƯNG TỶ KHEO
 
 <!--pg-->
-### I. Kolita (Tạp, Ðại 2, 132a) (S.ii,273)
+### I. Kolita (Tạp, Đại 2, 132a) (S.ii,273)
 Như vầy tôi nghe.
 
 Một thời Thế Tôn ở Sàvatthi, Jetavana, tại vườn ông Anàthapindika.
 
-2\. Tại đấy, Tôn giả Mahà Moggallàna (Ðại Mục-kiền-liên) gọi các Tỷ-kheo:
+2\. Tại đấy, Tôn giả Mahà Moggallàna (Đại Mục-kiền-liên) gọi các Tỷ-kheo:
 
 − Này các Hiền giả Tỷ-kheo.
 
@@ -63,7 +63,7 @@ thể khởi lên nơi ta, sầu bi khổ ưu não".
 giả sầu, bi, khổ, ưu, não.
 
 5\. − Bậc Ðạo Sư, này Hiền giả Ananda, khi bị biến hoại, trạng thái đổi khác, không có thể khởi lên nơi
-ta sầu bi khổ ưu não. Nhưng ta có thể suy nghĩ: "Mong rằng bậc Ðại Thế Lực, bậc Ðạo Sư có đại thần
+ta sầu bi khổ ưu não. Nhưng ta có thể suy nghĩ: "Mong rằng bậc Đại Thế Lực, bậc Ðạo Sư có đại thần
 thông, có đại uy lực chớ có biến diệt! Nếu bậc Thế Tôn ấy an trú lâu dài, thời như vậy thật là hạnh phúc
 cho quần sanh, thật là an lạc cho quần sanh, vì lòng từ mẫn cho đời, vì lợi ích, vì hạnh phúc, vì an lạc
 cho chư Thiên và loài Người".
@@ -75,7 +75,7 @@ lâu ngày.
 không khởi lên sầu, bi, khổ, ưu, não.
 
 <!--pg-->
-### III. Cái Ghè (Tạp 18-14 Tịch Diệt, Ðại 2, 132c) (S.ii,275)
+### III. Cái Ghè (Tạp 18-14 Tịch Diệt, Đại 2, 132c) (S.ii,275)
 
 1\. Như vầy tôi nghe.
 
@@ -144,7 +144,7 @@ _Cũng là bậc tối thượng._
 khéo thuyết.
 
 <!--pg-->
-### IV. Tân Tỷ Kheo (Ðại 2, 277c, 376a) (S.ii,277)
+### IV. Tân Tỷ Kheo (Đại 2, 277c, 376a) (S.ii,277)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -201,7 +201,7 @@ _Chiến thắng ma quân xong,_\
 _Thọ trì thân tối hậu._
 
 <!--pg-->
-### V. Thiện Sanh (Tạp, Ðại 2, 276a, 374a) (S.ii,278)
+### V. Thiện Sanh (Tạp, Đại 2, 276a, 374a) (S.ii,278)
 
 1\. Trú ở Sàvatthi.
 
@@ -224,7 +224,7 @@ _Chiến thắng ma quân xong,_\
 _Thọ trì thân tối hậu._
 
 <!--pg-->
-### VI. Bhaddi (Tạp 38.2, Ố Sắc, Ðại 2, 276a, 374a) (S.ii,279)
+### VI. Bhaddi (Tạp 38.2, Ố Sắc, Đại 2, 276a, 374a) (S.ii,279)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -256,11 +256,11 @@ _Ở đấy vị ấy lớn,_
 _Không như thân kẻ ngu._
 
 <!--pg-->
-### VII. Visàkha (Tạp, 38.8, Ban Xà Văn, Ðại 2, 277b,377c) (S.ii,280)
+### VII. Visàkha (Tạp, 38.8, Ban Xà Văn, Đại 2, 277b,377c) (S.ii,280)
 
 1\. Như vầy tôi nghe.
 
-Một thời Thế Tôn ở Vesàli (Tỳ-xá-ly), tại Mahàvana (Ðại Lâm) chỗ Trùng Các giảng đường.
+Một thời Thế Tôn ở Vesàli (Tỳ-xá-ly), tại Mahàvana (Đại Lâm) chỗ Trùng Các giảng đường.
 
 2\. Lúc bấy giờ Tôn giả Visàkha, thuộc dòng họ Pancàla, trong giảng đường đang thuyết pháp thoại cho
 các Tỷ-kheo, khích lệ làm cho phấn khởi, làm cho hoan hỷ, với những lời lễ độ, thân hữu, không phun
@@ -304,7 +304,7 @@ _Lá cờ bậc Hiền Thánh,_\
 _Chính là lời Chánh pháp._
 
 <!--pg-->
-### VIII. Nanda (Ðại, 2, 277a, 375a) (S.ii,281)
+### VIII. Nanda (Đại, 2, 277a, 375a) (S.ii,281)
 
 1\. Trú ở Sàvatthi.
 
@@ -332,7 +332,7 @@ _Không mong chờ dục vọng._
 phấn tảo, không mong đợi các dục vọng.
 
 <!--pg-->
-### IX. Tissa (Tạp 38.7, Oa? Sư, Ðại 2,277b, 375b. (S.ii,281)
+### IX. Tissa (Tạp 38.7, Oa? Sư, Đại 2,277b, 375b. (S.ii,281)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -365,7 +365,7 @@ _Hỡi Tissa, hãy sống,_\
 _Sống đời sống Phạm hạnh._
 
 <!--pg-->
-### X. Tên Trưởng Lão (Tạp 38.19, Trưởng Lão, Ðại 2, 278a, 376b) (S.ii,282)
+### X. Tên Trưởng Lão (Tạp 38.19, Trưởng Lão, Đại 2, 278a, 376b) (S.ii,282)
 
 1\. Một thời, Thế Tôn trú ở Ràjagaha (Vương Xá), Veluvana (Trúc Lâm), tại chỗ nuôi dưỡng các con
 sóc.

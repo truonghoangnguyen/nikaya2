@@ -9,7 +9,7 @@ Một thời Thế Tôn du hành ở Videha, cùng với đại chúng Tỷ-kheo
 Lúc bấy giờ, Bà-la-môn Brahmayu trú tại Mithila (Di-tát-la) già yếu, niên cao, lạp lớn, đã đến tuổi
 trưởng thượng, đã gần mãn cuộc đời, tuổi đã đến một trăm hai mươi, một vị đọc tụng Thánh điển, chấp
 trì chú thuật, tinh thông ba tập Veda, với tự vựng, lễ nghi, ngữ nguyên và thứ năm là các cổ truyện,
-thông hiểu từ ngữ và văn phạm, thâm hiểu Thuận thế luận và Ðại nhân tướng.
+thông hiểu từ ngữ và văn phạm, thâm hiểu Thuận thế luận và Đại nhân tướng.
 
 Bà-la-môn Brahmayu có nghe: "Sa-môn Gotama là Thích tử, xuất gia từ dòng họ Sakya (Thích-ca) đang
 du hành ở Videha, cùng với đại chúng Tỷ-kheo khoảng năm trăm vị". Tiếng đồn tốt đẹp sau đây được
@@ -22,7 +22,7 @@ hoàn toàn đầy đủ, trong sạch. Tốt đẹp thay sự chiêm ngưỡng 
 
 Lúc bấy giờ đệ tử của Bà-la-môn Brahmayu là thanh niên Uttara, một vị đọc tụng Thánh điển, chấp trì
 chú thuật, tinh thông ba tập Veda, với tự vựng, lễ nghi, ngữ nguyên và thứ năm là các cổ truyện, thông
-hiểu từ ngữ và văn phạm, thâm hiểu Thuận thế luận và Ðại nhân tướng. Rồi Bà-la-môn Brahmayu bảo
+hiểu từ ngữ và văn phạm, thâm hiểu Thuận thế luận và Đại nhân tướng. Rồi Bà-la-môn Brahmayu bảo
 thanh niên Uttara:
 
 -- Này Uttara thân mến, Sa-môn Gotama này là Thích tử, xuất gia từ dòng họ Sakya (Thích-ca) đang du
@@ -34,7 +34,7 @@ này, hay là không phải như thế này. Chính nhờ Ông mà chúng ta s�
 -- Thưa Tôn giả, làm sao tôi biết Tôn giả Gotama có phải là Tôn giả Gotama như tiếng đã đồn, hay là
 không phải, hay là Tôn giả Gotama như thế này, hay là không phải như thế này?
 
--- Này Uttara thân mến, theo Thánh điển của chúng ta được truyền lại về ba mươi hai Ðại nhân tướng,
+-- Này Uttara thân mến, theo Thánh điển của chúng ta được truyền lại về ba mươi hai Đại nhân tướng,
 những ai có ba mươi hai tướng ấy sẽ chọn một trong hai con đường, không có con đường nào khác: nếu
 là tại gia, sẽ thành vị Chuyển luân Thánh vương chinh phục mọi quốc độ, đầy đủ bảy món báu. Bảy món
 báu này là xe báu, voi báu, ngựa báu, châu báu, ngọc nữ báu, cư sĩ báu và thứ bảy là tướng quân báu. Và
@@ -51,19 +51,19 @@ giữ thân hướng về phía hữu, rồi ra đi du hành đến Thế Tôn �
 sau khi đến, nói lên những lời chào đón hỏi thăm với Thế Tôn, sau khi nói lên những lời chào đón hỏi
 
 thăm thân hữu, liền ngồi xuống một bên. Ngồi xuống một bên, thanh niên Uttara tìm xem ba mươi hai
-Ðại nhân tướng trên thân Thế Tôn. Thanh niên Uttara thấy trên thân Thế Tôn phần lớn ba mươi hai Ðại
-nhân tướng, trừ hai tướng. Ðối với hai Ðại nhân tướng ấy, nghi hoặc sanh, do dự sanh, chưa được thỏa
+Đại nhân tướng trên thân Thế Tôn. Thanh niên Uttara thấy trên thân Thế Tôn phần lớn ba mươi hai Đại
+nhân tướng, trừ hai tướng. Ðối với hai Đại nhân tướng ấy, nghi hoặc sanh, do dự sanh, chưa được thỏa
 mãn, chưa được hài lòng, tức là tướng mã âm tàng và tướng lưỡi rộng dài.
 
-Rồi Thế Tôn nghĩ rằng: "Thanh niên Uttara này thấy ở nơi Ta phần lớn ba mươi hai Ðại nhân tướng, trừ
-hai tướng. Ðối với hai Ðại nhân tướng ấy, nghi hoặc sanh, do dự sanh, chưa được thỏa mãn, chưa được
+Rồi Thế Tôn nghĩ rằng: "Thanh niên Uttara này thấy ở nơi Ta phần lớn ba mươi hai Đại nhân tướng, trừ
+hai tướng. Ðối với hai Đại nhân tướng ấy, nghi hoặc sanh, do dự sanh, chưa được thỏa mãn, chưa được
 hài lòng, tức là tướng mã âm tàng và tướng lưỡi rộng dài".
 
 Thế Tôn liền dùng thần thông khiến thanh niên Uttara thấy được tướng mã âm tàng của Thế Tôn. Và
 Thế Tôn le lưỡi, rờ đến, liếm đến hai lỗ tai; rờ đến, liếm đến hai lỗ mũi, và dùng lưỡi che khắp cả vùng
 trán.
 
-Rồi thanh niên Uttara suy nghĩ: "Sa-môn Gotama có đầy đủ ba mươi hai Ðại nhân tướng. Vậy ta hãy
+Rồi thanh niên Uttara suy nghĩ: "Sa-môn Gotama có đầy đủ ba mươi hai Đại nhân tướng. Vậy ta hãy
 theo sát Sa-môn Gotama để dò xem các uy nghi (của Ngài)". Rồi thanh niên Uttara trong bảy tháng theo
 sát Thế Tôn như bóng không bao giờ rời hình.
 
@@ -75,8 +75,8 @@ la-môn Brahmayu nói với thanh niên Uttara đang ngồi một bên:
 Tôn giả Gotama là như vậy, không phải khác ?
 
 -- Tiếng đồn về Tôn giả Gotama là đúng như vậy, không phải khác, Tôn giả Gotama là như vậy, không
-phải khác. Và Tôn giả Gotama ấy có đầy đủ ba mươi hai Ðại nhân tướng. Tôn giả Gotama có lòng bàn
-chân bằng phẳng. Ðây là Ðại nhân tướng của Ðại nhân Tôn giả Gotama. Dưới hai bàn chân Tôn giả
+phải khác. Và Tôn giả Gotama ấy có đầy đủ ba mươi hai Đại nhân tướng. Tôn giả Gotama có lòng bàn
+chân bằng phẳng. Ðây là Đại nhân tướng của Đại nhân Tôn giả Gotama. Dưới hai bàn chân Tôn giả
 Gotama, có hiện ra hình bánh xe, với ngàn tăm xe, với trục xe vành xe, với các bộ phận hoàn toàn đầy
 đủ. Tôn giả Gotama có gót chân thon dài. Tôn giả Gotama có ngón tay, ngón chân dài. Tôn giả Gotama
 có tay chân mềm mại. Tôn giả Gotama tay chân có màn da lưới. Tôn giả Gotama có mắt cá tròn như con
@@ -94,8 +94,8 @@ Tôn giả Gotama có bốn mươi răng. Tôn giả Gotama có răng đều đ�
 khuyết hở. Tôn giả Gotama có răng cửa trơn láng. Tôn giả Gotama có tướng lưỡi rộng dài. Tôn giả
 Gotama có giọng nói tuyệt diệu như tiếng chim ca-lăng- tần-già (karavika). Tôn giả Gotama có hai mắt
 màu xanh đậm. Tôn giả Gotama có lông mi con bò cái. Tôn giả Gotama, giữa hai lông mày, có sợi lông
-trắng mọc lên mịn màng như bông nhẹ. Tôn giả Gotama có nhục kế trên đầu. Ðây là Ðại nhân tướng của
-Ðại nhân Tôn giả Gotama.
+trắng mọc lên mịn màng như bông nhẹ. Tôn giả Gotama có nhục kế trên đầu. Ðây là Đại nhân tướng của
+Đại nhân Tôn giả Gotama.
 
 Khi Tôn giả Gotama đi, Ngài bước chân mặt trước, không đặt chân xuống quá xa, không rút chân lên
 quá gần, không bước quá mau, không bước quá chậm, khi đi đầu gối không va chạm đầu gối, khi đi mắt
@@ -209,7 +209,7 @@ thăm Tôn giả Gotama có ít bệnh, ít não, khinh an, có mạnh khỏe, l
 Gotama, Bà-la-môn Brahmayu già yếu, niên cao, lạp lớn, đã đến tuổi trưởng thượng, đã gần mãn cuộc
 đời, tuổi đã đến một trăm hai mươi, một vị đọc tụng Thánh điển, chấp trì chú thuật, tinh thông ba tập
 Veda, với tự vựng, lễ nghi, ngữ nguyên và thứ năm là các cổ truyện, thông hiểu từ ngữ và văn phạm,
-thâm hiểu Thuận thế luận và Ðại nhân tướng. Thưa Tôn giả, đối với các Bà-la-môn, Gia chủ sống tại
+thâm hiểu Thuận thế luận và Đại nhân tướng. Thưa Tôn giả, đối với các Bà-la-môn, Gia chủ sống tại
 Mithila, Bà-la-môn Brahmayu được xem là tối thượng về phương diện tài sản, Bà-la-môn Brahmayu
 được xem là tối thượng về phương diện chú thuật (manta), Bà-la-môn Brahmayu được xem là tối thượng
 về phương diện tuổi tác và danh vọng. Vị ấy muốn yết kiến Tôn giả Gotama".
@@ -221,7 +221,7 @@ hỏi thăm Thế Tôn, sau khi nói lên những lời chào đón hỏi thăm 
 bên, thanh niên ấy bạch Thế Tôn:
 
 -- Thưa Tôn giả Gotama, Bà-la-môn Brahmayu hỏi thăm Tôn giả Gotama có ít bệnh, ít não, khinh an, có
-mạnh khỏe, lạc trú: "Thưa Tôn giả Gotama, Bà-la-môn Brahmayu già yếu... và Ðại nhân tướng. Thưa
+mạnh khỏe, lạc trú: "Thưa Tôn giả Gotama, Bà-la-môn Brahmayu già yếu... và Đại nhân tướng. Thưa
 Tôn giả, đối với các Bà-la-môn, Gia chủ sống ở Mithila, Bà-la-môn Brahmayu được xem là tối thượng
 về phương diện tài sản, Bà-la-môn Brahmayu được xem là tối thượng về phương diện chú thuật (manta),
 Bà-la-môn Brahmayu được xem là tối thượng về phương diện tuổi tác và danh vọng. Vị ấy muốn yết
@@ -241,13 +241,13 @@ nói với hội chúng ấy:
 
 Rồi Bà-la-môn Brahmayu đi đến Thế Tôn, sau khi đến, nói lên những lời chào đón hỏi thăm Thế Tôn,
 sau khi nói lên những lời chào đón hỏi thăm thân hữu rồi ngồi xuống một bên. Ngồi xuống một bên, Bà-
-la-môn Brahmayu tìm xem ba mươi hai Ðại nhân tướng trên thân Thế Tôn. Bà-la-môn Brahmayu thấy
-phần lớn ba mươi hai Ðại nhân tướng trên thân Thế Tôn, trừ hai tướng, đối với hai Ðại nhân tướng ấy,
+la-môn Brahmayu tìm xem ba mươi hai Đại nhân tướng trên thân Thế Tôn. Bà-la-môn Brahmayu thấy
+phần lớn ba mươi hai Đại nhân tướng trên thân Thế Tôn, trừ hai tướng, đối với hai Đại nhân tướng ấy,
 nghi hoặc sanh, do dự sanh, chưa được thỏa mãn, chưa được hài lòng, tức là tướng mã âm tàng và tướng
 lưỡi rộng dài. Rồi Bà-la-môn Brahmayu nói với Thế Tôn những bài kệ sau đây:
 
 *Tôn giả Gotama!*
-*Ba hai Ðại nhân tướng,*
+*Ba hai Đại nhân tướng,*
 *Con được nghe nói đến,*
 *Hai tướng con không thấy*
 *Trên thân của Tôn giả,*
@@ -260,22 +260,22 @@ lưỡi rộng dài. Rồi Bà-la-môn Brahmayu nói với Thế Tôn những b�
 *Hay lưỡi Ngài rộng dài?*
 *Ðể con như thật biết.*
 *Hãy đưa lưỡi Ngài ra,*
-*Mong bậc Ðại Tiên Nhân,*
+*Mong bậc Đại Tiên Nhân,*
 *Trừ nghi cho chúng con,*
 *Vì an lạc hiện tại,*
 *Vì hạnh phúc tương lai,*
 *Chúng con xin được phép,*
 *Hỏi điều muốn được biết.*
 
-Rồi Thế Tôn suy nghĩ: "Bà-la-môn Brahmayu này thấy trên thân Ta phần lớn ba mươi hai Ðại nhân
-tướng, trừ hai tướng, đối với hai Ðại nhân tướng ấy, nghi hoặc sanh, do dự sanh, chưa được thỏa mãn,
+Rồi Thế Tôn suy nghĩ: "Bà-la-môn Brahmayu này thấy trên thân Ta phần lớn ba mươi hai Đại nhân
+tướng, trừ hai tướng, đối với hai Đại nhân tướng ấy, nghi hoặc sanh, do dự sanh, chưa được thỏa mãn,
 chưa được hài lòng, tức là mã tướng âm tàng và tướng lưỡi rộng dài". Thế Tôn liền dùng thần thông
 khiến Bà-la-môn Brahmayu thấy được tướng mã âm tàng của Thế Tôn, và Thế Tôn le lưỡi, rờ đến, liếm
 đến hai lỗ tai; rờ đến liếm đến hai lỗ mũi, và dùng lưỡi che khắp cả vùng trán.
 
 Rồi Thế Tôn trả lời Bà-la-môn Brahmayu với bài kệ:
 
-*Ba hai Ðại nhân tướng,*
+*Ba hai Đại nhân tướng,*
 *Ông đã được nghe đến,*
 *Ðều có trên thân Ta,*
 *Hiền giả, chớ có nghi !*

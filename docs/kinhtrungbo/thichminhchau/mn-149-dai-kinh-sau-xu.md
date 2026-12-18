@@ -1,4 +1,4 @@
-# MN 149. ÐẠI KINH SÁU XỨ
+# MN 149. ĐẠI KINH SÁU XỨ
 
 ***(Mahàsalàyatanika Sutta)***
 
@@ -10,7 +10,7 @@ Một thời Thế Tôn ở Savatthi (Xá-vệ), Jetavana (Kỳ-đà Lâm), tạ
 Tại đấy, Thế Tôn gọi các Tỷ-kheo: "Này các Tỷ-kheo", -- "Thưa vâng, bạch Thế Tôn". Các Tỷ-kheo ấy
 vâng đáp Thế Tôn. Thế Tôn nói như sau:
 
-Này các Tỷ-kheo, Ta sẽ giảng Ðại Kinh Sáu Xứ. Hãy nghe và suy nghiệm kỹ, Ta sẽ giảng.
+Này các Tỷ-kheo, Ta sẽ giảng Đại Kinh Sáu Xứ. Hãy nghe và suy nghiệm kỹ, Ta sẽ giảng.
 
 -- Thưa vâng, bạch Thế Tôn.
 

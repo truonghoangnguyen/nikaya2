@@ -3,7 +3,7 @@ tags:
  - nơi ở của Cái biết (thức trú/viññāṇaṭṭhiti)
 ---
 
-# V. Phẩm Ðại Tế Ðàn
+# V. Phẩm Đại Tế Ðàn
 
 ### (I) (41) Thức Trú
 
@@ -481,17 +481,17 @@ hạng người bố thí như vậy, được quả lớn, được lợi ích 
 
 Một thời, Tôn giả Sàriputta và Tôn giả Mahàmoggallàna đang du hành ở Dakkhinàgiri, cùng với đại
 chúng Tỷ-kheo. Lúc bấy giờ, nữ cư sĩ Velukantakì, mẹ của Nanda thức dậy trước khi mặt trời mọc, và
-đọc lớn tiếng bài “Pàràyana” (Con đường đưa đến bờ bên kia). Lúc bấy giờ, Ðại vương Vessavana (Tỳsa-môn) đang đi từ phương Bắc đến phương Nam vì một vài công việc. Ðại vương Vessavana nghe nữ
+đọc lớn tiếng bài “Pàràyana” (Con đường đưa đến bờ bên kia). Lúc bấy giờ, Đại vương Vessavana (Tỳsa-môn) đang đi từ phương Bắc đến phương Nam vì một vài công việc. Đại vương Vessavana nghe nữ
 cư sĩ Velukantakì, mẹ của Nanda, sau khi lớn tiếng đọc xong bài Pàràyana, liền đứng lại, chờ đợi cho
 bài được đọc xong. Và nữ cư sĩ, mẹ của Nanda, sau khi lớn tiếng đọc xong bài Pàràyana, liền im lặng.
-Rồi Ðại vương Vessavana biết được nữ cư sĩ, mẹ của Nanda đã đọc xong bài kệ, liền hết sức hoan hỷ và
+Rồi Đại vương Vessavana biết được nữ cư sĩ, mẹ của Nanda đã đọc xong bài kệ, liền hết sức hoan hỷ và
 nói:
 
 − Lành thay, này Chị! Lành thay, này Chị!
 
 − Ngài là ai, hỏi vị có bộ mặt hiền?
 
-− Này Chị, ta là anh của Chị, Ðại vương Vessavana!
+− Này Chị, ta là anh của Chị, Đại vương Vessavana!
 
 − Lành thay, hỏi vị có bộ mặt hiền! Hãy lấy pháp môn được tôi nói đến hôm qua, làm quà tặng đón
 khách cho Ngài.
@@ -522,13 +522,13 @@ cư sĩ, mẹ của Nanda đang ngồi một bên:
 − Này Mẹ của Nanda, ai bảo cho Bà biết chúng Tỷ-kheo sẽ đi tới nhà?
 
 − Ở đây, thưa Tôn giả, con thức dậy trước khi trời sáng, đọc lớn tiếng bài kệ Pàràyana rồi im lặng. Rồi
-thưa Tôn giả, Ðại vương Vessavana sau khi biết được con đã đọc xong, liền hết sức hoan hỷ và nói:
+thưa Tôn giả, Đại vương Vessavana sau khi biết được con đã đọc xong, liền hết sức hoan hỷ và nói:
 
 − “Lành thay, này Chị! Lành thay, này Chị!”
 
 − “Ngài là ai, hởi vị có bộ mặt hiền?”
 
-− “Này Chị, ta là anh của Chị, Ðại vương Vessavana!”
+− “Này Chị, ta là anh của Chị, Đại vương Vessavana!”
 
 − “Lành thay, hởi vị có bộ mặt hiền! Hãy lấy pháp môn được tôi nói đến hôm qua, làm quà tặng đón
 khách cho Ngài.”

@@ -163,7 +163,7 @@ cách rộng rãi. Vậy chúng ta hãy đi đến Tôn giả Aụnanda và hỏ
 của chúng được Tôn giả Ananda khéo phân tích với những lý do như thế này, với những chữ như thế
 này, với những chữ như thế này, với những câu văn như thế này.
 
-9\. Lành thay, lành thay, này các Tỷ-kheo, Hiền trí là Hiền giả Ananda! Ðại tuệ là Hiền giả Ananda! Này
+9\. Lành thay, lành thay, này các Tỷ-kheo, Hiền trí là Hiền giả Ananda! Đại tuệ là Hiền giả Ananda! Này
 các Tỷ-kheo, nếu các Thầy đến hỏi Ta về ý nghĩa này, Ta cũng trả lời như vậy, như đã được Ananda trả
 lời. Ðây là ý nghĩa của lời ấy, hãy như vậy thọ trì.
 

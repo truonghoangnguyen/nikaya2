@@ -37,7 +37,7 @@ Chúng sanh đi thiện thú*.
 
 Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:
 
-Này các Tỷ-kheo, chớ có sợ hãi các công đức. Này các Tỷ-kheo, công đức là đồng nghĩa với an lạc, cái gì khả lạc, khả hỷ, khả ái, khả ý, tức là công đức. Này các Tỷ-kheo, Ta thắng tri thọ hưởng quả dị thục, khả lạc, khả hỷ, khả ái, khả ý trong một thời gian dài của các công đức đã làm trong một thời gian dài. Sau khi tu tập từ tâm trong bảy năm, Ta đã không trở lui lại đời này trong bảy tăng kiếp và hoại kiếp. Trong thời kỳ kiếp tăng, Ta là chư Thiên Quang Âm; Trong thời kỳ kiếp giảm, Ta sanh trong lâu đài trống không ở Phạm Thiên. Tại đấy Ta là Phạm Thiên, Ðại Phạm Thiên bậc chinh phục, bậc không bị ai chinh phục, bậc nhìn thấy tất cả, bậc có quyền lực. Này các Tỷ-kheo, ba mươi sáu lần Ta đã là Thiên chủ Ðế Thích. Nhiều trăm lần, Ta đã làm vua, vị vua Chuyển Luân, trị vì đúng pháp, bậc Pháp vương, bậc chiến thắng bốn phương, bậc đã đạt được sự an ổn trong quốc độ, bậc đầy đủ bảy báu. Còn nói gì khi Ta là vị vua ở địa phương. Này các Tỷ-kheo, Ta suy nghĩ như sau: “Quả này là do nghiệp nào Ta đã làm, là quả dị thục của nghiệp nào mà nay, Ta được đại thần lực như vậy, đại uy lực như vậy?”. Rồi này các Tỷ-kheo, Ta suy nghĩ như sau: “Ðây là quả ba nghiệp Ta đã làm, là quả dị thục của ba nghiệp, do vậy Ta nay đựơc đại thần lực như vậy, đại uy lực như vậy. Tức là bố thí, nhiếp phục, chế ngự”.
+Này các Tỷ-kheo, chớ có sợ hãi các công đức. Này các Tỷ-kheo, công đức là đồng nghĩa với an lạc, cái gì khả lạc, khả hỷ, khả ái, khả ý, tức là công đức. Này các Tỷ-kheo, Ta thắng tri thọ hưởng quả dị thục, khả lạc, khả hỷ, khả ái, khả ý trong một thời gian dài của các công đức đã làm trong một thời gian dài. Sau khi tu tập từ tâm trong bảy năm, Ta đã không trở lui lại đời này trong bảy tăng kiếp và hoại kiếp. Trong thời kỳ kiếp tăng, Ta là chư Thiên Quang Âm; Trong thời kỳ kiếp giảm, Ta sanh trong lâu đài trống không ở Phạm Thiên. Tại đấy Ta là Phạm Thiên, Đại Phạm Thiên bậc chinh phục, bậc không bị ai chinh phục, bậc nhìn thấy tất cả, bậc có quyền lực. Này các Tỷ-kheo, ba mươi sáu lần Ta đã là Thiên chủ Ðế Thích. Nhiều trăm lần, Ta đã làm vua, vị vua Chuyển Luân, trị vì đúng pháp, bậc Pháp vương, bậc chiến thắng bốn phương, bậc đã đạt được sự an ổn trong quốc độ, bậc đầy đủ bảy báu. Còn nói gì khi Ta là vị vua ở địa phương. Này các Tỷ-kheo, Ta suy nghĩ như sau: “Quả này là do nghiệp nào Ta đã làm, là quả dị thục của nghiệp nào mà nay, Ta được đại thần lực như vậy, đại uy lực như vậy?”. Rồi này các Tỷ-kheo, Ta suy nghĩ như sau: “Ðây là quả ba nghiệp Ta đã làm, là quả dị thục của ba nghiệp, do vậy Ta nay đựơc đại thần lực như vậy, đại uy lực như vậy. Tức là bố thí, nhiếp phục, chế ngự”.
 
 Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.
 
@@ -93,7 +93,7 @@ Thế Tôn đã nói lên ý nghĩa này. Ở đây điều này được nói �
 *Chồng chất như xương người,\
 Chỉ sống có một kiếp,\
 Chất đống bằng hòn núi,\
-Bậc Ðại sĩ nói vậy,\
+Bậc Đại sĩ nói vậy,\
 Ðống xương ấy được nói,\
 Lớn như Vepulla,\
 Phía Bắc núi Linh Thứu,\
@@ -138,7 +138,7 @@ Thế Tôn đã nói lên ý nghĩa này. Ở đấy, điều này được nói
 
 *Nếu các hàng chúng sanh,\
 Có thể biết như vậy,\
-Như bậc Ðại ẩn sĩ,\
+Như bậc Đại ẩn sĩ,\
 Ðã nói, tuyên bố lên,\
 Qua dị thục lớn thay,\
 Của san sẻ bố thí!\

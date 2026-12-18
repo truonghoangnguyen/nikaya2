@@ -26,7 +26,7 @@ Ngày xưa, khi vua Brahmadatta trị vì xứ Bala-nại, Bồ-tát sinh ra t�
 
 Một hôm, tên cướp ấy bẻ khóa vào nhà một phú thương nọ và mang đi bao nhiêu của cải. Dân chúng trong thành đến kêu với vua:
 
-– Tâu Ðại vương, có một tên cướp táo tợn đang vơ vét cả thành phố, xin ngài hãy sai bắt nó.
+– Tâu Đại vương, có một tên cướp táo tợn đang vơ vét cả thành phố, xin ngài hãy sai bắt nó.
 
 Vua ra lệnh cho quan tổng trấn bắt tên cướp. Trong đêm tối, quan tổng trấn bố trí người ở các nơi và bắt được tên cướp đang mang tiền bạc trong mình rồi mang y đến trước vua. Vua ra lệnh chém đầu. Quan tổng trấn trói quặt hai cánh tay tên cướp ra đằng sau, cột vào cổ y một vòng hoa kanavera đỏ, rắc bụi gạch đá trên đầu y, lấy roi da quất vào y và đưa đi khắp công viên rồi dẫn y tới nơi hành quyết giữa những hồi trống vang động. Mọi người bảo:
 
@@ -190,7 +190,7 @@ Thì hành vi sẽ chẳng tội tình.\
 Kẻ nào thụ động phần mình,\
 Thoát bao tội lỗi trở thành thong dong.*
 
-Bậc Ðại sĩ an ủi con chim Ða đa như vậy. Và nhờ ngài con chim ấy không còn bị ray rứt ân hận nữa. Thế rồi, người bẫy chim thức dậy, chào Bồ-tát và xách lồng ra đi.
+Bậc Đại sĩ an ủi con chim Ða đa như vậy. Và nhờ ngài con chim ấy không còn bị ray rứt ân hận nữa. Thế rồi, người bẫy chim thức dậy, chào Bồ-tát và xách lồng ra đi.
 
 \*
 
@@ -318,7 +318,7 @@ Cùng hàng vương giả kết đôi bạn lòng.*
 
 Bồ-tát ca ngợi hoàng hậu như thế và bảo:
 
-– Tâu Ðại vương, lệnh bà này lúc ngài đang gặp nghịch cảnh, đã sống cùng ngài, chia xẻ cùng ngài bao sầu khổ trong rừng. Ngài nên làm vinh dự cho lệnh bà.
+– Tâu Đại vương, lệnh bà này lúc ngài đang gặp nghịch cảnh, đã sống cùng ngài, chia xẻ cùng ngài bao sầu khổ trong rừng. Ngài nên làm vinh dự cho lệnh bà.
 
 Khi nghe Bồ-tát nói, vua liền nhớ đến những đức hạnh của hoàng hậu và bảo:
 
@@ -342,7 +342,7 @@ Rồi bậc Ðạo Sư nhận diện tiền thân:
 
 ***Khỉ ạ, chân tay mặt mũi ngươi …,***
 
-*Chuyện này do bậc Ðạo Sư kể khi Ngài trú tại Kỳ Viên, về một chú tiểu đốt túp lều lá của trưởng lão Mahàkassapa (Ðại Ca-diếp).*
+*Chuyện này do bậc Ðạo Sư kể khi Ngài trú tại Kỳ Viên, về một chú tiểu đốt túp lều lá của trưởng lão Mahàkassapa (Đại Ca-diếp).*
 
 *Nhân duyên đưa đến câu chuyện vốn từ Vương Xá. Bấy giờ, Trưởng lão ấy sống trong một túp lều ở gần Vương Xá. Có hai chú tiểu lo giúp việc cho Tôn giả, một chú rất được việc, còn chú tiểu kia có tánh hạnh xấu. Bất cứ việc gì chú kia làm, chú này làm như thể do chính chú làm vậy. Chẳng hạn như khi chú kia lấy nước cho Trưởng lão súc miệng, thì chú này lại đến gặp trưởng lão và thưa:*
 
@@ -386,7 +386,7 @@ Rồi bậc Ðạo Sư nhận diện tiền thân:
 
 *Thế là chú ấy cứ mãi nuôi lòng thù hận Trưởng lão, chú nghĩ: “Hôm qua chỉ do một chút nước, ông ấy mắng xối vào mình, còn bây giờ tức giận vì ta đã ăn một nắm cơm ở nhà thủ hộ của ông, ông ta gây sự với ta nữa, ta sẽ tìm cách cư xử xứng hợp với ông ấy”.*
 
-*Ngày hôm sau, khi Trưởng lão vào thành phố khất thực, chú ta lấy búa đập vỡ hết các bình bát để đựng thức ăn và châm lửa đốt túp lều lá rồi phóng chạy đi. Lúc còn sống, chú trở thành kẻ cùng khổ đói khát giữa đời này và tàn tạ dần cho đến khi chết chú bị sinh vào Ðại địa ngục A-tỳ (Avici). Mọi người đều biết đến hành vi xấu xa của chú.*
+*Ngày hôm sau, khi Trưởng lão vào thành phố khất thực, chú ta lấy búa đập vỡ hết các bình bát để đựng thức ăn và châm lửa đốt túp lều lá rồi phóng chạy đi. Lúc còn sống, chú trở thành kẻ cùng khổ đói khát giữa đời này và tàn tạ dần cho đến khi chết chú bị sinh vào Đại địa ngục A-tỳ (Avici). Mọi người đều biết đến hành vi xấu xa của chú.*
 
 *Một hôm vài Tỷ-kheo từ Vương Xá đến Xá Vệ. Sau khi cất bình bát và áo ngoài vào trong phòng chung, họ đến đảnh lễ bậc Ðạo Sư và ngồi xuống.*
 
@@ -396,7 +396,7 @@ Rồi bậc Ðạo Sư nhận diện tiền thân:
 
 *– Thế ai là Pháp sư ở đó? – Ngài hỏi.*
 
-*– Bạch Thế Tôn , Tôn giả Mahàkassapa (Ðại Ca-diếp).*
+*– Bạch Thế Tôn , Tôn giả Mahàkassapa (Đại Ca-diếp).*
 
 *– Này các Tỷ-kheo, Kassapa có được an lành không? Ngài hỏi.*
 
@@ -641,13 +641,13 @@ Ngài ở mãi trong ngôi nhà vua và khi mùa mưa chấm dứt, muốn trở
 
 Một hôm, ngài đến vườn cây và thấy vua đang ngồi đó, ngài chào vua và định hỏi xin vua giày và dù. Nhưng ngài lại nghĩ: “Khi một người xin người khác và nói: Hãy cho tôi thứ ấy, thứ ấy…., thì người ấy muốn khóc lên được và khi người kia từ chối và nói: Tôi không có thứ ấy …, thì phần mình cũng muốn khóc lên được”. Và để cho mọi người khỏi phải thấy ngài hoặc vua khóc, ngài nghĩ: “Cả hai chúng ta sẽ yên ổn khóc ở một nơi kín đáo”. Vì thế ngài nói:
 
-– Tâu Ðại vương, tôi muốn nói chuyện riêng với ngài.
+– Tâu Đại vương, tôi muốn nói chuyện riêng với ngài.
 
 Các cận thần của vua nghe thế liền bỏ đi. Nhưng Bồ-tát lại nghĩ: “Nếu vua từ chối lời thỉnh cầu của ta thì tình bạn giữa vua và ta sẽ chấm dứt. Vậy ta không nên hỏi xin vua thứ gì cả”.
 
 Hôm ấy, vì không dám nêu vấn đề, ngài bảo:
 
-– Tâu Ðại vương, xin ngài hãy đi, để tôi xem lại chuyện này đã.
+– Tâu Đại vương, xin ngài hãy đi, để tôi xem lại chuyện này đã.
 
 Hôm khác, khi vua vào vườn cây, cũng như trước, Bồ-tát nói thế này rồi thế kia và không thể bày tỏ lời thỉnh cầu của mình được. Và cứ thế, mười hai năm trôi qua.
 
@@ -657,24 +657,24 @@ Thế là vua vào vườn cây, chào Bồ-tát và ngồi xuống, Bồ-tát x
 
 – Ðã mười hai năm nay, ngài cứ xin nói chuyện riêng với ta, thế mà khi có cơ hội thuận tiện, ngài lại không thể thốt lên được một lời, ta thuận cho ngài mọi thứ, từ vương quốc của ta trở xuống. Ngài chớ có e ngại, cứ hỏi xin thứ gì mà ngài thích đi!
 
-– Tâu Ðại vương, – Bồ-tát nói – Ngài có vui lòng cho tôi cái mà tôi thích chăng?
+– Tâu Đại vương, – Bồ-tát nói – Ngài có vui lòng cho tôi cái mà tôi thích chăng?
 
 – Vâng thưa Tôn giả, vui lòng.
 
-– Tâu Ðại vương, khi tôi lên đường ra đi, tôi cần có một đôi giày đế đơn và một cái dù lá.
+– Tâu Đại vương, khi tôi lên đường ra đi, tôi cần có một đôi giày đế đơn và một cái dù lá.
 
 – Ngài ơi, thế mà suốt mười hai năm qua, ngài đã không thể nào hỏi xin một điều quá nhỏ nhặt như thế được ư?
 
-– Tâu Ðại vương, thế đấy ạ.
+– Tâu Đại vương, thế đấy ạ.
 
 – Tại sao ngài lại làm như thế chứ?
 
-– Tâu Ðại vương, khi một người bảo: “Hãy cho tôi thứ ấy …,” người ấy phải rơi nước mắt và kẻ từ chối: “Tôi khômg có thứ ấy” thì về phần mình, kẻ ấy cũng phải khóc. Nếu khi tôi xin mà ngài từ chối, tôi sợ rằng người ta có thể thấy chúng ta hoà lẫn nước mắt. Ðó là lý do khiến tôi xin được kín đáo hỏi.
+– Tâu Đại vương, khi một người bảo: “Hãy cho tôi thứ ấy …,” người ấy phải rơi nước mắt và kẻ từ chối: “Tôi khômg có thứ ấy” thì về phần mình, kẻ ấy cũng phải khóc. Nếu khi tôi xin mà ngài từ chối, tôi sợ rằng người ta có thể thấy chúng ta hoà lẫn nước mắt. Ðó là lý do khiến tôi xin được kín đáo hỏi.
 
 Thế rồi ngài mở đầu bằng cách đọc ba bài kệ:
 
 *Như thế này đúng là tính chất,\
-Của lời xin, kính bạch Ðại vương,\
+Của lời xin, kính bạch Đại vương,\
 Nó luôn luôn vẫn sẽ mang\
 Hoặc lời từ chối, hoặc phần tặng trao.*
 
@@ -697,7 +697,7 @@ Phần ta xúc cảm rộng lòng phát ban.*
 
 Nhưng Bồ-tát bảo:
 
-– Tâu Ðại vương, tôi không muốn những thú vui vật chất. Hãy cho tôi thứ tôi xin mà thôi.
+– Tâu Đại vương, tôi không muốn những thú vui vật chất. Hãy cho tôi thứ tôi xin mà thôi.
 
 Rồi ngài mang đôi giày đế đơn, cầm chiếc dù lá và khích lệ vua nhiệt tâm trong đạo, giữ giới luật và tuân hành ngày trai tịnh. Thế rồi dù vua nài nỉ ngài ở lại, ngài vẫn ra đi vào dãy Tuyết Sơn, ởđây ngài phát huy các Thắng trí và các Thiền chứng, sau đó tái sinh vào cõi Phạm thiên.
 

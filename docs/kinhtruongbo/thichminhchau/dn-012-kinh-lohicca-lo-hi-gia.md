@@ -173,11 +173,11 @@ Này Lohicca, ở đời có một vị đạo sư không chứng mục đích c
 bỏ gia đình, sống không gia đình hướng đến. Không chứng được mục đích Sa-môn quả, vị này thuyết
 pháp cho các đệ tử: “Như thế này là lợi ích cho các người! Như thế này là hạnh phúc cho các người!”
 Những đệ tử này không nghe lời dạy của vị ấy, không để tai ghi nhận, không trú tâm phát xuất từ hiểu
-biết và sống trái ngược với giáo pháp của vị bổn sư. Ðạo sư như vậy cần phải được khiển trách: “Ðại
-đức không chứng mục đích Sa-môn quả mà Ðại đức xuất gia, từ bỏ gia đình, sống không gia đình hướng
-đến. Không chứng được mục đích Sa-môn quả ấy, Ðại đức thuyết pháp cho các đệ tử: “Như thế này là
+biết và sống trái ngược với giáo pháp của vị bổn sư. Ðạo sư như vậy cần phải được khiển trách: “Đại
+đức không chứng mục đích Sa-môn quả mà Đại đức xuất gia, từ bỏ gia đình, sống không gia đình hướng
+đến. Không chứng được mục đích Sa-môn quả ấy, Đại đức thuyết pháp cho các đệ tử: “Như thế này là
 lợi ích cho các người. Như thế này là hạnh phúc cho các người”. Những đệ tử này không nghe lời dạy
-của Ðại đức, không để tai ghi nhận, không trú tâm phát xuất từ hiểu biết và sống trái ngược với giáo
+của Đại đức, không để tai ghi nhận, không trú tâm phát xuất từ hiểu biết và sống trái ngược với giáo
 pháp của vị bổn sư. Như người tán tỉnh cô gái muốn xa mình, hay ôm hôn cô gái muốn né mặt mình, ta
 nói cử chỉ ấy là ác pháp, tham pháp vì có ai lại làm giúp cho ai được?”
 
@@ -188,10 +188,10 @@ trích của vị này chơn chánh, hợp pháp, không lỗi lầm.
 gia, từ bỏ gia đình, sống không gia đình hướng đến. Không chứng được mục đích Sa-môn quả ấy, vị này
 thuyết pháp cho các đệ tử: “Như thế này là lợi ích cho các người! Như thế này là hạnh phúc cho các
 người!”. Những đệ tử này nghe lời dạy của vị ấy, lóng tai ghi nhận và trú tâm phát xuất từ hiểu biết,
-nhưng sống trái ngược với giáo pháp của vị bổn sư. Ðạo sư như vậy cần phải được khiển trách; Ðại đức
-không chứng mục đích Sa-môn quả mà Ðại đức xuất gia, từ bỏ gia đình, sống không gia đình hướng
-đến. Không chứng được mục đích Sa-môn quả ấy, Ðại đức thuyết pháp cho các đệ tử: “Như thế này là
-lợi ích cho các người! Như thế này là hạnh phúc cho các người”. Những đệ tử này nghe lời dạy của Ðại
+nhưng sống trái ngược với giáo pháp của vị bổn sư. Ðạo sư như vậy cần phải được khiển trách; Đại đức
+không chứng mục đích Sa-môn quả mà Đại đức xuất gia, từ bỏ gia đình, sống không gia đình hướng
+đến. Không chứng được mục đích Sa-môn quả ấy, Đại đức thuyết pháp cho các đệ tử: “Như thế này là
+lợi ích cho các người! Như thế này là hạnh phúc cho các người”. Những đệ tử này nghe lời dạy của Đại
 đức, lóng tai ghi nhận, trú tâm phát xuất từ hiểu biết, nhưng sống trái ngược với giáo pháp của vị bổn sư.
 Như người bỏ ruộng dưa của mình mà nghĩ đến việc nhỏ cỏ cho ruộng của người. Ta nói cử chỉ ấy là ác
 pháp, tham pháp vì có ai lại làm giúp cho ai được?” Này Lohicca, như vậy là hạng đạo sư thứ hai đáng
@@ -202,10 +202,10 @@ gia, từ bỏ gia đình, sống không gia đình hướng đến. Không ch�
 thuyết pháp cho các đệ tử: “Như thế này là lợi ích cho các người! Như thế này là hạnh phúc cho các
 người”. Những đệ tử này không nghe lời dạy của vị ấy, không lóng tai nghi nhận, không trú tâm xuất
 phát từ hiểu biết, sống trái ngược với giáo pháp của vị bổn sư. Ðạo sư như vậy cần phải được khiển
-trách: “Ðại đức không chứng được mục đích Sa-môn quả mà Ðại đức xuất gia, từ bỏ gia đình, sống
-không gia đình, hướng đến. Không chứng được mục đích Sa-môn quả ấy, Ðại đức thuyết pháp cho các
+trách: “Đại đức không chứng được mục đích Sa-môn quả mà Đại đức xuất gia, từ bỏ gia đình, sống
+không gia đình, hướng đến. Không chứng được mục đích Sa-môn quả ấy, Đại đức thuyết pháp cho các
 đệ tử: “Như thế này là lợi ích cho các ngươi! Như thế này là hạnh phúc cho các ngươi!” Những đệ tử
-này nghe lời dạy của Ðại đức, lóng tai ghi nhận, trú tâm phát xuất từ hiểu biết, sống trái ngược với giáo
+này nghe lời dạy của Đại đức, lóng tai ghi nhận, trú tâm phát xuất từ hiểu biết, sống trái ngược với giáo
 pháp của vị bổn sư. Như người cắt sợi dây cũ trói buộc, lại tự làm một sợi mới khác né mặt mình, ta nói
 cử chỉ ấy là ác pháp, tham pháp vì có ai lại làm giúp cho ai được?”
 

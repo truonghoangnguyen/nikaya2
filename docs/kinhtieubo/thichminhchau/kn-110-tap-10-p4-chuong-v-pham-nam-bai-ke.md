@@ -45,7 +45,7 @@ Mặt trời vội lặn bên bầu trời xa,\
 Luật đời là đổi thay mà,\
 Khổ đau không thể làm ta bận lòng.*
 
-Thế rồi bậc Ðại Sĩ giảng bài Chân lý cho ông vua cướp nước kia nghe và đem đức hạnh của mình ra thử thách, ngài đọc các kệ sau:
+Thế rồi bậc Đại Sĩ giảng bài Chân lý cho ông vua cướp nước kia nghe và đem đức hạnh của mình ra thử thách, ngài đọc các kệ sau:
 
 *Ghét thường nhân tham dục\
 Vẫn theo thói biếng lười.\
@@ -208,7 +208,7 @@ Vua đem đại quân tiến ra, bao vây kinh đô của một vua kia rồi b�
 
 – Chúng ta đã đến đây cùng với đạo quân gồm các vua bị bắt và chúng ta vẫn không thể chiếm được Takkasilà. Bây giờ phải làm sao?
 
-– Tâu Ðại vương – Giáo sĩ trả lời- Hãy móc mắt một ngàn vua kia, mổ bụng họ ra và lấy thịt họ cùng với năm món thơm ngon làm lễ cúng dâng vị thần cây đa này. Hãy đào một cái rãnh quanh cây và đổ máu cho ngập tới khoảng một tấc. Và như thế chẳng bao lâu chiến thắng sẽ về ta.
+– Tâu Đại vương – Giáo sĩ trả lời- Hãy móc mắt một ngàn vua kia, mổ bụng họ ra và lấy thịt họ cùng với năm món thơm ngon làm lễ cúng dâng vị thần cây đa này. Hãy đào một cái rãnh quanh cây và đổ máu cho ngập tới khoảng một tấc. Và như thế chẳng bao lâu chiến thắng sẽ về ta.
 
 Vua sẵn sàng chấp thuận. Vua giấu kín các võ sĩ khỏe mạnh đằng sau bức màn rồi cho họ gọi riêng từng ông vua kia. Các võ sĩ dùng hai cánh tay siết từng người cho đến khi họ ngất đi rồi vua sai móc mắt họ. Sau khi họ chết, vua cho mang xác ra ném ngoài sông Hằng. Thế rồi vua tổ chức tế lễ như đã nói trên, sau đó, sai đánh trống và mang quân ra trận.
 
@@ -629,7 +629,7 @@ Bậc Ðạo Sư chấm dứt bài giảng và nhận diện Tiền thân:
 
 Ngày xưa khi vua Brahmadatta đang trị vì ở Ba-la-nại, Bồ-tát sinh làm một con Voi. Khi lớn lên ngài là một con vật chững chạc đàng hoàng. Ngài trở thành chúa của một đàn mười tám ngàn con và sống trong dãy Tuyết Sơn.
 
-Bấy giờ có một con chim Cút đẻ trứng trong vùng đất sinh sống của đàn voi. Khi trứng nở, bầy chim con phá vỏ trứng ra ngoài. Trước khi bầy chim mạnh cánh và đang lúc chưa thể bay được, bậc Ðại Sĩ cùng với đàn tám chục ngàn con voi đi đây đó kiếm ăn, đã đến chỗ ấy. Khi trông thấy đàn voi, chim Cút tự nghĩ: “Vị vương tượng này sẽ dẫm chết các con thơ của ta. Ờ! ta sẽ cầu xin ông ta che chở và bảo vệ cho tổ của ta”. Thế rồi nó nhấc đôi cánh lên, đứng trước ngài và đọc bài kệ đầu:
+Bấy giờ có một con chim Cút đẻ trứng trong vùng đất sinh sống của đàn voi. Khi trứng nở, bầy chim con phá vỏ trứng ra ngoài. Trước khi bầy chim mạnh cánh và đang lúc chưa thể bay được, bậc Đại Sĩ cùng với đàn tám chục ngàn con voi đi đây đó kiếm ăn, đã đến chỗ ấy. Khi trông thấy đàn voi, chim Cút tự nghĩ: “Vị vương tượng này sẽ dẫm chết các con thơ của ta. Ờ! ta sẽ cầu xin ông ta che chở và bảo vệ cho tổ của ta”. Thế rồi nó nhấc đôi cánh lên, đứng trước ngài và đọc bài kệ đầu:
 
 *Hỡi Voi tuổi sáu mươi,\
 Chúa rừng của đồng loài,\
@@ -638,7 +638,7 @@ Còn ngài lãnh đạo bầy,\
 Cánh nâng, tôi kính cẩn\
 Xin tha lũ con này.*
 
-Bậc Ðại Sĩ bảo:
+Bậc Đại Sĩ bảo:
 
 – Này Cút, chớ lo sợ. Ta sẽ che chở cho các con thơ của ngươi.
 
@@ -718,7 +718,7 @@ Sau khi đọc bài kệ phát xuất từ Trí Tuệ toàn hảo, bậc Ðạo 
 
 ### 358. Chuyện Tiểu Vương Hộ Pháp (Tiền thân Culladhammapàla) {#358}
 
-***Hoàng hậu hèn của Ðại Pa-tà-pa…,***
+***Hoàng hậu hèn của Đại Pa-tà-pa…,***
 
 *Chuyện này do bậc Ðạo Sư kể khi Ngài trú tại Trúc lâm về cách Ðề-bà-đạt-đa mưu toan giết Bồ-tát.*
 
@@ -742,7 +742,7 @@ Khi ngài lên bảy tháng, mẹ ngài tắm ngài trong nước thơm, mặc q
 
 Vì thế, ông quay trở về, ngồi trên ngai và gọi viên quan hành hình đến trình diện cùng với mọi dụng cụ hành sự. Người ấy mặc áo vàng mang tràng hoa đỏ sẫm, vai vác rìu, tay cầm một cái thớt và một cái chậu đến đứng trước vua, chào vua và nói:
 
-– Tâu Ðại vương, ngài cần gì ạ?
+– Tâu Đại vương, ngài cần gì ạ?
 
 Vua phán:
 
@@ -750,7 +750,7 @@ Vua phán:
 
 Hoàng hậu biết rằng vua đã giận dữ bỏ đi nên bà đã đặt Bồ-tát vào lòng và ngồi khóc. Viên quan hành hình đến và tống một đấm vào lưng bà, giật Bồ-tát ra khỏi tay bà rồi mang đến cho vua và thưa:
 
-– Tâu Ðại vương, ngài cần gì nữa?
+– Tâu Đại vương, ngài cần gì nữa?
 
 Vua sai mang một tấm ván đến đặt trước mặt ông và nói:
 
@@ -758,7 +758,7 @@ Vua sai mang một tấm ván đến đặt trước mặt ông và nói:
 
 Người ấy làm theo lời vua. Nhưng hoàng hậu đã đến đứng ngay sau con mình và khóc. Viên quan hành hình lại nói:
 
-– Tâu Ðại vương, ngài cần gì nữa ạ?
+– Tâu Đại vương, ngài cần gì nữa ạ?
 
 Vua bảo:
 
@@ -766,13 +766,13 @@ Vua bảo:
 
 Hoàng hậu thưa:
 
-– Ðại vương, con trai tôi chỉ là một đứa bé lên bảy tháng. Nó có biết gì đâu! Lỗi không phải là của nó. Nếu có lỗi nào thì đấy là lỗi của tôi. Do đó ngài hãy sai chặt tay tôi đi!
+– Đại vương, con trai tôi chỉ là một đứa bé lên bảy tháng. Nó có biết gì đâu! Lỗi không phải là của nó. Nếu có lỗi nào thì đấy là lỗi của tôi. Do đó ngài hãy sai chặt tay tôi đi!
 
 Rồi để cho rõ nghĩa, bà đọc bài kệ đầu:
 
-*Hoàng hậu hèn của Ðại Pa-tà-pa\
+*Hoàng hậu hèn của Đại Pa-tà-pa\
 Chính là tôi, tội này riêng phải gánh.\
-Ðại vương, hãy thả Dham-ma-pà-la,\
+Đại vương, hãy thả Dham-ma-pà-la,\
 Và hãy chặt tay tôi, người bất hạnh.*
 
 Vua nhìn viên quan hành hình, y hỏi:
@@ -785,7 +785,7 @@ Vua phán:
 
 Lúc ấy viên quan hành hình lấy cái rìu sắt chặt đứt hai bàn tay như những búp măng của Bồ-tát. Khi đôi tay bị chặt đứt, hài nhi vẫn không khóc, không than mà chỉ chịu đựng với lòng kham nhẫn, nhân từ. Nhưng hoàng hậu Candà lượm các đầu ngón tay của con đặt vào lòng, máu vấy khắp, bà than khóc thảm thiết. Viên quan hành hình lại hỏi:
 
-– Tâu Ðại vương, ngài cần gì?
+– Tâu Đại vương, ngài cần gì?
 
 Vua đáp:
 
@@ -793,47 +793,47 @@ Vua đáp:
 
 Nghe thế, Candà đọc đoạn thơ thứ hai:
 
-*Hoàng hậu hèn của Ðại Pa-tà-pa\
+*Hoàng hậu hèn của Đại Pa-tà-pa\
 Chính là tôi, tội này riêng phải gánh.\
-Ðại vương, hãy thả Dham-ma-pa-la,\
+Đại vương, hãy thả Dham-ma-pa-la,\
 Và hãy chặt chân tôi, người bất hạnh.*
 
 Nhưng vua ra hiệu cho viên quan hành hình và ông chặt cả hai chân Bồ-tát. Hoàng hậu Candà lượm hai bàn chân con đặt vào lòng máu me vấy khắp, bà than khóc và nói:
 
-– Tâu Ðại vương Mahàpatàpa, mẹ phải chăm nuôi con. Tôi sẽ làm việc để kiếm tiền chăm nuôi nó. Xin ngài giao nó cho tôi.
+– Tâu Đại vương Mahàpatàpa, mẹ phải chăm nuôi con. Tôi sẽ làm việc để kiếm tiền chăm nuôi nó. Xin ngài giao nó cho tôi.
 
 Viên quan hành hình nói:
 
-– Tâu Ðại vương, ngài đã thỏa ý chưa? Công việc của tôi thế là xong chưa?
+– Tâu Đại vương, ngài đã thỏa ý chưa? Công việc của tôi thế là xong chưa?
 
 Vua bảo:
 
 – Chưa đâu!
 
-– Tâu Ðại vương, thế ngài cần gì nữa?
+– Tâu Đại vương, thế ngài cần gì nữa?
 
 – Chặt đầu nó đi. Vua bảo.
 
 Candà lại đọc bài kệ thứ ba:
 
-*Hoàng hậu hèn của Ðại Pa-tà-pa,\
+*Hoàng hậu hèn của Đại Pa-tà-pa,\
 Chính là tôi, tội này riêng phải gánh.\
-Ðại vương, hãy thả Dham-ma-pà-la,\
+Đại vương, hãy thả Dham-ma-pà-la,\
 Và hãy chặt đầu tôi, người bất hạnh.*
 
 Nói xong, hoàng hậu đưa đầu mình ra. Viên quan hành hình lại bảo:
 
-– Tâu Ðại vương, ngài cần gì?
+– Tâu Đại vương, ngài cần gì?
 
 – Chặt đầu đứa bé đi! Vua phán.
 
 Thế rồi người ấy chặt đầu Bồ-tát và hỏi:
 
-– Tâu Ðại vương, ngài đã thỏa ý chưa?
+– Tâu Đại vương, ngài đã thỏa ý chưa?
 
 – Chưa. Vua bảo.
 
-– Thưa Ðại vương, còn phải làm gì nữa?
+– Thưa Đại vương, còn phải làm gì nữa?
 
 Vua nói:
 
@@ -965,7 +965,7 @@ Thế rồi Nai cái bảo:
 
 – Chàng ơi, đừng sợ. Em sẽ hết sức van xin người thợ săn và sẽ hy sinh mạng sống của em và để xin đổi mạng cho chàng.
 
-Vừa an ủi bậc Ðại sĩ, vợ ngài vẫn tiếp tục ôm lấy Bồ-tát mình đang rớm máu. Nhưng người thợ săn tay cầm gươm và lao đã đến gần, giống như một ngọn lửa hủy diệt vào lúc mở đầu một chu kỳ. Khi thấy người ấy, Nai cái bảo:
+Vừa an ủi bậc Đại sĩ, vợ ngài vẫn tiếp tục ôm lấy Bồ-tát mình đang rớm máu. Nhưng người thợ săn tay cầm gươm và lao đã đến gần, giống như một ngọn lửa hủy diệt vào lúc mở đầu một chu kỳ. Khi thấy người ấy, Nai cái bảo:
 
 – Chàng ơi, người thợ săn đã đến. Em sẽ đem hết khả năng để cứu chàng. Chàng chớ sợ.
 
@@ -1121,7 +1121,7 @@ Sau khi chấm dứt bài giảng, bậc Ðạo Sư tuyên thuyết Tứ Ðế. 
 
 ***Có phải chăng Su-dà-tha nói…,***
 
-*Câu chuyện này do bậc Ðạo Sư kể khi Ngài trú tại Kỳ Viên về hai vị Ðại đệ tử.*
+*Câu chuyện này do bậc Ðạo Sư kể khi Ngài trú tại Kỳ Viên về hai vị Đại đệ tử.*
 
 *Một lần nọ, hai vị Chánh Trưởng lão quyết định suốt trong mùa mưa sẽ chuyên tâm độc cư. Vì vậy họ từ biệt bậc Ðạo Sư rời Tăng chúng, đi khỏi Kỳ Viên, tự tay mang theo y, bát và đến sống trong một khu rừng gần một làng ở biên địa.*
 
@@ -1131,7 +1131,7 @@ Sau khi chấm dứt bài giảng, bậc Ðạo Sư tuyên thuyết Tứ Ðế. 
 
 *Thế là anh ta đến gần Trưởng lão Sàriputta (Xá-lợi-phất) và bảo:*
 
-*– Thưa Tôn giả, có thể có sự cãi cọ nào giữa ngài và Ðại Trưởng lão Moggallàna (Mục-kiền-liên) không?*
+*– Thưa Tôn giả, có thể có sự cãi cọ nào giữa ngài và Đại Trưởng lão Moggallàna (Mục-kiền-liên) không?*
 
 *– Vì sao ông bảo thế? Trưởng lão hỏi.*
 
@@ -1141,7 +1141,7 @@ Sau khi chấm dứt bài giảng, bậc Ðạo Sư tuyên thuyết Tứ Ðế. 
 
 *– Ði đi, ông bạn.*
 
-*Một hôm khác người ấy lại đến gần Ðại Trưởng lão Mục-kiền-liên và cũng bảo như thế. Vị này cũng mỉm cười và nói:*
+*Một hôm khác người ấy lại đến gần Đại Trưởng lão Mục-kiền-liên và cũng bảo như thế. Vị này cũng mỉm cười và nói:*
 
 *– Ði đi, ông bạn!*
 
@@ -1248,7 +1248,7 @@ Sau khi chấm dứt bài dạy, bậc Ðạo Sư nhận diện Tiền thân:
 
 *– Này Bà-la-môn có thật thế không? Vua hỏi.*
 
-*– Tâu Ðại vương, tôi không có thói ăn trộm của ngài – Ông ta bảo,- Nhưng tôi nghi ngờ không biết đức hạnh và kiến thức bên nào quan trọng hơn, và khi thử nghiệm xem trong hai thứ đó, thứ nào là quan trọng hơn, tôi đã ba lần rút lấy một đồng tiền và thế rồi tôi bị bắt và mang đến trước ngài. Giờ đây tôi biết được rằng đức hạnh có hiệu năng lớn hơn là kiến thức. Tôi không còn muốn sống đời cư sĩ nữa, tôi sẽ trở thành một ẩn sĩ.*
+*– Tâu Đại vương, tôi không có thói ăn trộm của ngài – Ông ta bảo,- Nhưng tôi nghi ngờ không biết đức hạnh và kiến thức bên nào quan trọng hơn, và khi thử nghiệm xem trong hai thứ đó, thứ nào là quan trọng hơn, tôi đã ba lần rút lấy một đồng tiền và thế rồi tôi bị bắt và mang đến trước ngài. Giờ đây tôi biết được rằng đức hạnh có hiệu năng lớn hơn là kiến thức. Tôi không còn muốn sống đời cư sĩ nữa, tôi sẽ trở thành một ẩn sĩ.*
 
 *Khi được vua cho phép, chẳng cần phải nhìn tới cả nhà cửa, ông đi thẳng đến Kỳ Viên và xin quy y bậc Ðạo Sư. Bậc Ðạo Sư truyền cho ông giới Sa-di và cả giới Tỷ-kheo. Ðược vào Giáo đoàn không bao lâu, ông đạt tuệ giác và đắc quả vị cao nhất. Sự việc này được bàn luận trong Phápđường rằng Bà-la-môn nọ sau khi chứng nghiệm được năng lực của đức hạnh, đã thọ giới xuất gia và đạt tuệ giác đắc Thánh quả như thế nào.*
 
@@ -1291,7 +1291,7 @@ Thân tình, chẳng đáng đâu!\
 Chỉ riêng thuần đức hạnh\
 Ðem phước lạc mai sau.*
 
-Bậc Ðại Sĩ ca ngợi đức hạnh như thế, và sau khi được vua ưng thuận, ngay ngày hôm ấy, ngài đi vào vùng Tuyết-Sơn và sống đời Phạm hạnh của một nhà ẩn tu. Ngài phát triển các Thắng trí và các Thiền chứng rồi được sinh vào cõi Phạm Thiên.
+Bậc Đại Sĩ ca ngợi đức hạnh như thế, và sau khi được vua ưng thuận, ngay ngày hôm ấy, ngài đi vào vùng Tuyết-Sơn và sống đời Phạm hạnh của một nhà ẩn tu. Ngài phát triển các Thắng trí và các Thiền chứng rồi được sinh vào cõi Phạm Thiên.
 
 \*
 
@@ -1345,7 +1345,7 @@ Uống vào những ngụm lẽ Chân ngọt ngào.\
 Riêng người ấy biết làm sao\
 Thoát dây buộc tội, thoát bao khổ phiền.*
 
-Như vậy bậc Ðại Sĩ chán ngán tiếp giao với bạn bè xấu, do sức mạnh của độc cư, ngài đã đưa giáo lý của Ngài lên đến tột đỉnh và dẫn con người đến Niết – bàn vĩnh cửu.
+Như vậy bậc Đại Sĩ chán ngán tiếp giao với bạn bè xấu, do sức mạnh của độc cư, ngài đã đưa giáo lý của Ngài lên đến tột đỉnh và dẫn con người đến Niết – bàn vĩnh cửu.
 
 \*
 
@@ -1798,7 +1798,7 @@ Xóa căm hờn chính là bởi yêu thương,\
 
 Sau những lời ấy, Bồ-tát bảo:
 
-– Thưa Ðại vương, tôi sẽ chẳng làm hại ngài đâu. Ngài cứ giết tôi đi.
+– Thưa Đại vương, tôi sẽ chẳng làm hại ngài đâu. Ngài cứ giết tôi đi.
 
 Rồi ngài đặt cây gươm của mình vào trong tay vua ấy. Vua cũng bảo:
 

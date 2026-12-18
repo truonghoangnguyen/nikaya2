@@ -132,7 +132,7 @@ Tôn giả Vangìsa được sự đồng ý của Thế Tôn, bèn hỏi nàng 
 
 1. Ngự trên thiên tượng thật huy hoàng,\
 Bao phủ toàn châu báu ngọc vàng,\
-Ðại tượng oai hùng kim võng phủ,\
+Đại tượng oai hùng kim võng phủ,\
 Cân đai đẹp lộng lẫy muôn phần,\
 Hỡi nàng Thiên nữ đầy trân bảo,\
 Ðã đến đây qua giữa cõi không.
@@ -234,7 +234,7 @@ Bấy giờ, đức Thế Tôn trú tại Andhakavinda. Thời ấy một cơn b
 
 – Bạch Thế Tôn, con sẽ làm như vậy.
 
-Tôn giả hứa xong, cầm bình bát do Tứ Ðại Thiên vương tặng, đến đứng trước cửa nhà vị y sĩ cận sự của Tôn giả.
+Tôn giả hứa xong, cầm bình bát do Tứ Đại Thiên vương tặng, đến đứng trước cửa nhà vị y sĩ cận sự của Tôn giả.
 
 Bà vợ của y sĩ thấy Tôn giả, liền đảnh lễ, cầm bình bát và bảo vị Trưởng lão:
 
@@ -752,7 +752,7 @@ Dung quang tỏa sáng khắp mười phương.
 
 ### **9. (47) Chuyện thứ chín – Lâu Ðài Hoàng Kim (Pìta-Vimàna)**
 
-Sau khi đức Thế Tôn diệt độ, và khi Ðại vương Ajàtasattu (A-xà-thế) đã dựng đại Tháp ở Ràjagaha để thờ phần xá-lợi của đức Thế Tôn và cử hành lễ cúng dường xong, một tín nữ đem bốn đóa hoa leo kosàtakì đến dâng bảo Tháp, bất kể các mối hiểm nguy dọc đường.
+Sau khi đức Thế Tôn diệt độ, và khi Đại vương Ajàtasattu (A-xà-thế) đã dựng đại Tháp ở Ràjagaha để thờ phần xá-lợi của đức Thế Tôn và cử hành lễ cúng dường xong, một tín nữ đem bốn đóa hoa leo kosàtakì đến dâng bảo Tháp, bất kể các mối hiểm nguy dọc đường.
 
 Ngay lúc ấy, một con bò cái cùng với một con bê con hung hăng xông tới tấn công bà bằng đôi sừng, giết bà tại chỗ. Bà được tái sanh vào cõi trời Ba mươi ba, xuất hiện ngay khi Sakka Thiên chủ đang ngự trên thiên xa đến du ngoạn vườn thiên lạc, ngài bèn ngâm kệ hỏi:
 
@@ -822,7 +822,7 @@ Là vì lợi ích của muôn loài,\
 Sau khi phục vụ người hành thiện,\
 Bố thí đi lên đến cõi trời.
 
-Khi đã nói xong lời này, Sakka Thiên chủ liền rời Hỷ lạc Viên và đến đảnh lễ cúng dường bảo tháp Cùlàmani suốt bảy ngày. Một thời gian sau, khi Tôn giả Nàrada du hành lên thiên giới, Thiên chủ ngâm kệ trình bày sự kiện trên với Tôn giả. Vị Trưởng lão thuật lại với chư vị kết tập Kinh điển nên chư vị này đưa chuyện ấy vào Ðại Tạng Kinh.
+Khi đã nói xong lời này, Sakka Thiên chủ liền rời Hỷ lạc Viên và đến đảnh lễ cúng dường bảo tháp Cùlàmani suốt bảy ngày. Một thời gian sau, khi Tôn giả Nàrada du hành lên thiên giới, Thiên chủ ngâm kệ trình bày sự kiện trên với Tôn giả. Vị Trưởng lão thuật lại với chư vị kết tập Kinh điển nên chư vị này đưa chuyện ấy vào Đại Tạng Kinh.
 
 ---
 
@@ -905,7 +905,7 @@ Khi cô bé lớn dần, nàng dâu lại đối xử tàn tệ hơn nữa (tụ
 
 Ðể đề phòng việc cô chủ kéo tóc mình mỗi khi đánh đập, cô bé nữ tỳ đến tiệm cắt tóc nhờ cạo trọc đầu. Sau đó cô chủ đang cơn giận dữ bảo rằng cô bé kia chẳng có thể thoát khỏi tay mình bằng cách cạo đầu, liền buộc một sợi dây quanh cổ cô bé và kéo cô ngã xuống, rồi lại không chịu để cô bé tháo dây ra, từ đó cô bé có tên Rajjumàlà: Vòng dây đeo cổ.
 
-Bấy giờ một ngày kia, bậc Ðạo Sư vừa xuất định Ðại bi, thấy Rajjumàlà có đầy đủ khả năng đạt quả Dự Lưu, bèn đến ngồi dưới một gốc cây tỏa hào quang rực rỡ.
+Bấy giờ một ngày kia, bậc Ðạo Sư vừa xuất định Đại bi, thấy Rajjumàlà có đầy đủ khả năng đạt quả Dự Lưu, bèn đến ngồi dưới một gốc cây tỏa hào quang rực rỡ.
 
 Lúc ấy cô bé Rajjumàlà khốn khổ kia chỉ muốn chết, cầm chiếc ghè đi ra đường giả vờ lấy nước và tìm một cây để treo cổ. Khi thấy đức Phật, với tâm hướng về Ngài, cô suy nghĩ: ‘Ví thử đức Thế Tôn thuyết pháp cho những người như ta thì sao? Ta có thể được giải thoát khỏi cuộc đời khốn cùng này’.
 
@@ -1071,7 +1071,7 @@ Không phải để dành cho những ai\
 Chẳng tạo tác nên nhiều phước nghiệp,\
 Mà dành riêng biệt để cho người\
 Ðã hoàn thành được nhiều công đức,\
-Là Ðại Lâm viên của cõi trời\
+Là Đại Lâm viên của cõi trời\
 Tam thập tam thiên đầy lạc thú,\
 Không gì phiền não, mãi vui chơi.
 

@@ -102,7 +102,7 @@ Họ liền gỡ hoa ra nhưng không được vì hoa đã gắn chặt như 
 
 – Bà-la-môn ác hạnh kia sắp chết, ta nên làm gì đây?
 
-– Tâu Ðại vương – các quan đáp – chúng ta hãy tổ chức một lễ hội. Các Thiên Thần sẽ trở lại.
+– Tâu Đại vương – các quan đáp – chúng ta hãy tổ chức một lễ hội. Các Thiên Thần sẽ trở lại.
 
 Vua liền tổ chức một lễ hội và các Thiên Tử ấy trở lại và làm ngập tràn thành phố với hương thơm của các bông hoa kia, họ đứng tại chỗ cũ trong sân chầu. Dân chúng tụ tập và mang Bà-la-môn ác hạnh kia, đặt nằm sấp xuống trước các Thiên thần. Ông ta van xin các Thần:
 
@@ -212,7 +212,7 @@ Và Bậc Ðạo Sư nhận diện Tiền thân:
 
 Câu chuyện này sẽ được kể trong số 443. Tiền thân Cullabodhi ở Chương Mười. Sau đây chỉ là phần tóm tắt của câu chuyện.
 
-Ngày xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-tát sinh ra trong một gia đình Bà-la-môn. Khi lớn lên, ngài theo đuổi tất cả các môn học nghệ tại Takkasilà rồi trở về với cha mẹ ngài. Ở Tiền thân này, bậc Ðại Sĩ trở thành môn đồ của đạo Thánh hiền. Cha mẹ ngài bảo ngài là họ sẽ tìm cho ngài một người vợ. Bồ-tát nói:
+Ngày xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ-tát sinh ra trong một gia đình Bà-la-môn. Khi lớn lên, ngài theo đuổi tất cả các môn học nghệ tại Takkasilà rồi trở về với cha mẹ ngài. Ở Tiền thân này, bậc Đại Sĩ trở thành môn đồ của đạo Thánh hiền. Cha mẹ ngài bảo ngài là họ sẽ tìm cho ngài một người vợ. Bồ-tát nói:
 
 – Con không muốn sống đời có vợ con. Khi cha mẹ qua đời, con sẽ sống đời của một nhà tu khổ hạnh.
 
@@ -292,7 +292,7 @@ Mất bạn bè chẳng tránh được ra.\
 Hãy yêu mọi thứ còn kia,\
 Chớ buồn khi chúng phải lià xa ta.*
 
-Bậc Ðại Sĩ thuyết giảng Chánh pháp qua các bài kệ này sẽ giải thích sự vô thường của vạn vật. Mọi người hoàn tất lễ tang cho vị nữ tu ấy. Còn Bồ-tát quay về dãy Tuyết Sơn, đạt tuệ giác cao hơn do Thiền định, rồi ngài tái sanh cõi Phạm thiên.
+Bậc Đại Sĩ thuyết giảng Chánh pháp qua các bài kệ này sẽ giải thích sự vô thường của vạn vật. Mọi người hoàn tất lễ tang cho vị nữ tu ấy. Còn Bồ-tát quay về dãy Tuyết Sơn, đạt tuệ giác cao hơn do Thiền định, rồi ngài tái sanh cõi Phạm thiên.
 
 \*
 
@@ -306,7 +306,7 @@ Khi bậc Ðạo Sư chấm dứt Pháp thoại, Ngài tuyên thuyết Tứ Ð�
 
 ***Ta từng hưởng lắm thức ăn …,***
 
-*Chuyện này do bậc Ðại Sư kể khi Ngài trú lại Trúc Lâm về việc Ðề-bà-đạt-đa mất các lợi dưỡng và danh vọng.*
+*Chuyện này do bậc Đại Sư kể khi Ngài trú lại Trúc Lâm về việc Ðề-bà-đạt-đa mất các lợi dưỡng và danh vọng.*
 
 *Khi Ðề-bà-đạt-đa đã nuôi lòng hiềm thù đức Phật một cách phi pháp và sai một xạ thủ giết Ngài, tội lỗi của ông ai ai cũng biết qua việc ông thả con voi Nàlàgiri (để làm hại đức Phật). Thế rồi mọi người lấy mất trú xứ và các khẩu phần của ông và vua chẳng đoái hoài đến ông nữa. Khi đã mất nguồn lợi dưỡng và danh vọng, ông ta đi khắp nơi sống bằng cách xin các nhà quyền quí.*
 
@@ -372,7 +372,7 @@ Khi thuyết giảng xong, bậc Ðạo Sư nhận diện Tiền thân:
 
 ***Quyền lực trên đời khó sánh tày …,***
 
-*Chuyện này do bậc Ðại Sư kể khi Ngài trú tại Kỳ Viên về một Bà-la-môn từng thử thách đức hạnh của mình.*
+*Chuyện này do bậc Đại Sư kể khi Ngài trú tại Kỳ Viên về một Bà-la-môn từng thử thách đức hạnh của mình.*
 
 *Hai câu chuyện tương tự đã được kể trước đây (số 86 và 290). Ở đây, Bồ-tát là vị giáo sĩ hoàng gia của vua Ba-la-nại.*
 
@@ -444,7 +444,7 @@ Một hôm vào trong vườn cây và ngồi trên một phiến đá dành ch
 
 Bồ-tát nghĩ: “Ta đang tìm việc tốt để giảng cho vua một bài học, và nay ta đã được dịp ấy rồi”. Vì vậy ngài nói:
 
-– Tâu Ðại vương, những hạng lắm lời, nói quá nhiều không đúng lúc, đều phải gặp như thế. Tâu Ðại vương, chim cu nhỏ bé này được quạ nuôi nấng, khi còn chưa đủ lông cánh, nó đã thốt lên một tiếng kêu quá sớm. Thế là quạ biết rằng đấy không phải là con của nó liền mổ chết và ném nó ra khỏi tổ. Tất cả những ai nói không đúng lúc và nói nhiều quá, dù cho đó là người hay vật đều phải chịu đau khổ như thế cả.
+– Tâu Đại vương, những hạng lắm lời, nói quá nhiều không đúng lúc, đều phải gặp như thế. Tâu Đại vương, chim cu nhỏ bé này được quạ nuôi nấng, khi còn chưa đủ lông cánh, nó đã thốt lên một tiếng kêu quá sớm. Thế là quạ biết rằng đấy không phải là con của nó liền mổ chết và ném nó ra khỏi tổ. Tất cả những ai nói không đúng lúc và nói nhiều quá, dù cho đó là người hay vật đều phải chịu đau khổ như thế cả.
 
 Rồi ngài đọc bài kệ sau:
 
@@ -472,7 +472,7 @@ Sau khi thuyết giảng xong, bậc Ðạo Sư nhận diện Tiền thân:
 
 ***Hại người lại tỏ mình bị hại …,***
 
-*Chuyện này do bậc Ðại Sư kể khi Ngài trú tại Kỳ Viên về vị giáo sĩ của vua Kosala.*
+*Chuyện này do bậc Đại Sư kể khi Ngài trú tại Kỳ Viên về vị giáo sĩ của vua Kosala.*
 
 *Tương truyền khi vị giáo sĩ đang đánh xe đến một ngôi làng thuộc địa phận của ông bỗng gặp phải một đoàn xe trên một con đường hẹp. Ông la lên:*
 
@@ -496,7 +496,7 @@ Rồi vua ra lệnh thâu hết tài sản của họ.
 
 Bấy giờ, Bồ-tát nói với vua:
 
-– Tâu Ðại vương, ngài không tra xét sự việc mà lại phán rằng họ phải bị tịch thu hết của cải. Nhưng có nhiều người sau khi tự làm tổn thương mình lại tuyên bố rằng họ bị người khác làm tổn thương. Do đó, người nào thi hành luật pháp mà không xét vụ án thì thật là sai lắm. Vị ấy không nên hành động cho đến khi nghe hết mọi sự.
+– Tâu Đại vương, ngài không tra xét sự việc mà lại phán rằng họ phải bị tịch thu hết của cải. Nhưng có nhiều người sau khi tự làm tổn thương mình lại tuyên bố rằng họ bị người khác làm tổn thương. Do đó, người nào thi hành luật pháp mà không xét vụ án thì thật là sai lắm. Vị ấy không nên hành động cho đến khi nghe hết mọi sự.
 
 Rồi ngài đọc các bài kệ sau đây:
 
@@ -529,7 +529,7 @@ Bậc Ðạo Sư chấm dứt thuyết giảng và nhận diện Tiền thân:
 
 ***Ngài cho tôi biết rõ ra…,***
 
-*Chuyện này do bậc Ðại Sư kể khi Ngài trú tại Kỳ Viên về một người chủ đất nọ. Câu chuyện khởi đầu đã được kể đầy đủ trước đây (số 328). Nhưng ở đây, khi hai vợ chồng đi đòi nợ trở về, trênđường họ gặp một số người đi săn, những người này cho họ một con tắc kè quay và bảo cả hai hãy ăn món ấy. Người chồng bảo vợ đi kiếm nước, rồi anh ta ăn hết cả con tắc kè. Khi vợ trở lại, anh ta nói:*
+*Chuyện này do bậc Đại Sư kể khi Ngài trú tại Kỳ Viên về một người chủ đất nọ. Câu chuyện khởi đầu đã được kể đầy đủ trước đây (số 328). Nhưng ở đây, khi hai vợ chồng đi đòi nợ trở về, trênđường họ gặp một số người đi săn, những người này cho họ một con tắc kè quay và bảo cả hai hãy ăn món ấy. Người chồng bảo vợ đi kiếm nước, rồi anh ta ăn hết cả con tắc kè. Khi vợ trở lại, anh ta nói:*
 
 *– Này em, con tắc kè đã chạy mất rồi!*
 
@@ -633,7 +633,7 @@ Và bậc Ðaọ Sư nhận diện Tiền thân:
 
 *Chuyện này do bậc Ðạo Sư kể khi Ngài trú tại Kỳ Viên về việc khuyến dụ một ông vua. Câu chuyện khởi đầu sẽ được kể đây đủ trong số 521. Tiền thân Tesakuna. Nhưng ở đây, bậc Ðạo Sư dạy:*
 
-*– Tâu Ðại Vương, các vị vua ngày xưa, khi được nghe những lời dạy của bậc hiền trí, đã trị vì rất công chính và đã đạt đến cõi trời.*
+*– Tâu Đại Vương, các vị vua ngày xưa, khi được nghe những lời dạy của bậc hiền trí, đã trị vì rất công chính và đã đạt đến cõi trời.*
 
 *Rồi theo yêu cầu của vua, Ngài kể một câu chuyện đời xưa.*
 
@@ -645,7 +645,7 @@ Lúc bấy giờ, vua rất mong muốn tìm ra các khuyết điểm của mì
 
 Rồi ngài giả trang đi khắp nước nhưng cũng không tìm được ai nói tới khuyết điểm, chỉ nghe nói tới công hạnh của ngài. Vua lại nghĩ: “Ở vùng Tuyết Sơn thì sao?” Thế là vua vào rừng và lang thang đây đó cho đến khi gặp nơi ẩn dật của Bồ-tát. Nơi đây vua chào Bồ-tát, thân mật hỏi han ngài và ngồi xuống một bên. Bấy giờ Bồ-tát đang ăn mấy trái sung chín mà ngài đã mang từ trong rừng về. Sung ngon và ngọt như đường mịn. Bồ-tát nói với vua:
 
-– Thưa Ðại vương, ngài hãy dùng trái sung này và uống một ít nước.
+– Thưa Đại vương, ngài hãy dùng trái sung này và uống một ít nước.
 
 Vua theo lời, rồi hỏi Bồ-tát:
 
@@ -653,11 +653,11 @@ Vua theo lời, rồi hỏi Bồ-tát:
 
 Bồ-tát đáp:
 
--Thưa Ðại vương, vua hiện nay trị vì công chính, vì vậy trái sung này ngọt như thế đấy.
+-Thưa Đại vương, vua hiện nay trị vì công chính, vì vậy trái sung này ngọt như thế đấy.
 
 – Thưa Tôn giả, thế thì trong một đời vua bất chính, sung sẽ mất vị ngọt của nó chăng?
 
-– Thưa Ðại vương, đúng thế. Trong các thời vua bất chính thì dầu, mật, đường v.v… ngay cả rễ cây, trái rừng cũng đều mất đi vị ngon ngọt của chúng. Chẳng những thế mà, toàn cả vương quốcđều trở nên dở dang, vô vị; nhưng khi những nhà lãnh đạo công chính thì những thứ này trở nên ngon ngọt thơm tho, và toàn thể vương quốc đầy vẻ thanh tao, và hương ngào ngạt.
+– Thưa Đại vương, đúng thế. Trong các thời vua bất chính thì dầu, mật, đường v.v… ngay cả rễ cây, trái rừng cũng đều mất đi vị ngon ngọt của chúng. Chẳng những thế mà, toàn cả vương quốcđều trở nên dở dang, vô vị; nhưng khi những nhà lãnh đạo công chính thì những thứ này trở nên ngon ngọt thơm tho, và toàn thể vương quốc đầy vẻ thanh tao, và hương ngào ngạt.
 
 Vua nói:
 
@@ -671,7 +671,7 @@ Rồi chẳng để cho Bồ-tát biết rằng mình là vua, ngài chào Bồ
 
 Bồ-tát nói:
 
-– Thưa Ðại vương, hẳn vua là kẻ bất chính, vì khi các người lãnh đạo bất chính thì mọi vật, khởiđầu từ các trái cây trong rừng, mất hết vị ngọt ngào thơm ngon của chúng.
+– Thưa Đại vương, hẳn vua là kẻ bất chính, vì khi các người lãnh đạo bất chính thì mọi vật, khởiđầu từ các trái cây trong rừng, mất hết vị ngọt ngào thơm ngon của chúng.
 
 Rồi ngài đọc bài kệ sau:
 

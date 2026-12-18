@@ -37,11 +37,11 @@ Bồ-tát nói:
 
 Rồi Bồ-tát đi đến yết kiến vua và thưa:
 
-– Thưa Ðại vương, đệ tử của thần muốn phục vụ ngài.
+– Thưa Đại vương, đệ tử của thần muốn phục vụ ngài.
 
 – Tốt lắm, hãy để nó phục vụ trẫm.
 
-– Nhưng Ðại Vương có biết tiền lương là bao nhiêu?
+– Nhưng Đại Vương có biết tiền lương là bao nhiêu?
 
 – Ðệ tử của khanh sẽ không nhận được tiền lương như khanh. Nếu khanh nhận được một trăm, nó sẽ nhận năm mươi. Nếu khanh nhận được hai, nó sẽ nhận một!
 
@@ -73,7 +73,7 @@ Vị sư trưởng suy nghĩ: “Ðệ tử của ta qua huyênh hoang tự mãn
 
 Sư trưởng chọn một con voi và trong một đêm, vị ấy dạy nó làm mọi việc trái ngược. Sư trưởng dạy nó đi lui trong khi bảo nó đi tới, và dạy nó đi tới trong khi bảo nó đi lui; dạy nó nằm khi bảo nó đứng dậy; dạy nó đứng khi bảo nó nằm; dạy nó thả rơi khi bảo nó nhặt lên; và dạy nó nhặt lên khi bảo nó thả xuống.
 
-Ngày hôm sau, sư trưởng leo lên con voi ấy đi đến sân của hoàng cung. Người đệ tử cũng cưỡi một con voi thật đẹp. Một đám đông người tụ họp tại đó. Cả hai đều trổ tài nghệ giống nhau. Rồi Bồ-tát bảo con voi của mình làm việc trái ngược với mệnh lệnh. Khi bảo nó đi tới, nó lại đi lui. Khi bảo nó đứng, nó lại nằm. Khi bảo nó nằm, nó lại đứng dậy. Khi bảo nó nhặt lên, nó thả rơi. Khi bảo nó thả rơi, nó lại nhặt lên. Ðại chúng la ó lên:
+Ngày hôm sau, sư trưởng leo lên con voi ấy đi đến sân của hoàng cung. Người đệ tử cũng cưỡi một con voi thật đẹp. Một đám đông người tụ họp tại đó. Cả hai đều trổ tài nghệ giống nhau. Rồi Bồ-tát bảo con voi của mình làm việc trái ngược với mệnh lệnh. Khi bảo nó đi tới, nó lại đi lui. Khi bảo nó đứng, nó lại nằm. Khi bảo nó nằm, nó lại đứng dậy. Khi bảo nó nhặt lên, nó thả rơi. Khi bảo nó thả rơi, nó lại nhặt lên. Đại chúng la ó lên:
 
 – Kẻ đệ tử độc ác kia, chớ đối địch với sư trưởng của ngươi. Ngươi không biết lượng sức mình, khi ngươi nghĩ: “Ta biết trổ tài như sư trưởng”.
 
@@ -270,11 +270,11 @@ Như con các sấu ấy\
 
 *Câu chuyện này, bậc Ðạo Sư kể trong khi trú tại Kỳ Viên về một thiếu nữ.*
 
-*Ở Xá-vệ, trong gia đình một người hầu hạ hai vị Ðại đệ tử của bậc Ðạo Sư, có một thiếu nữ tuyệt sắc. Khi nàng lớn lên, nàng được gả cho một gia đình tương xứng. Nhưng người chồng không nghĩ gì đến nàng, thường tham đắm vui chơi các chỗ khác. Nàng không để ý đến sự vô lễ của chồng đối với mình, đã mời hai vị Ðại đệ tử đến để cúng dường bố thí, nghe pháp và chứng quả Dự lưu. Từ đấy trở đi nàng sống an lạc trong đạo và quả. Về sau nàng nghĩ: “Chồng ta không cần ta, ta không có việc gì phải sống trong gia đình, vậy ta sẽ xuất gia”. Vì vậy, nàng báo tin cho cha mẹ rồi xuất gia và chứng quả A-la-hán.*
+*Ở Xá-vệ, trong gia đình một người hầu hạ hai vị Đại đệ tử của bậc Ðạo Sư, có một thiếu nữ tuyệt sắc. Khi nàng lớn lên, nàng được gả cho một gia đình tương xứng. Nhưng người chồng không nghĩ gì đến nàng, thường tham đắm vui chơi các chỗ khác. Nàng không để ý đến sự vô lễ của chồng đối với mình, đã mời hai vị Đại đệ tử đến để cúng dường bố thí, nghe pháp và chứng quả Dự lưu. Từ đấy trở đi nàng sống an lạc trong đạo và quả. Về sau nàng nghĩ: “Chồng ta không cần ta, ta không có việc gì phải sống trong gia đình, vậy ta sẽ xuất gia”. Vì vậy, nàng báo tin cho cha mẹ rồi xuất gia và chứng quả A-la-hán.*
 
 *Việc làm của nàng được các Tỷ-kheo biết đến. Một hôm, tại Chánh pháp đường, các Tỷ-kheo bắt đầu nói chuyện này:*
 
-*– Thưa các Hiền giả, người con gái của gia đình ấy cố gắng đi tìm mục đích tối thượng. Biết được người chồng không kể gì đến mình, nàng cúng dường hai vị Ðại đệ tử, rồi nghe pháp với hai vị ấy và được an trú trong quả Dự lưu. Sau đó nàng xin phép mẹ cha, xuất gia và chứng quả A-la-hán. Như vậy, này các Hiền giả, thiếu nữ ấy đã đạt mục đích đối thượng.*
+*– Thưa các Hiền giả, người con gái của gia đình ấy cố gắng đi tìm mục đích tối thượng. Biết được người chồng không kể gì đến mình, nàng cúng dường hai vị Đại đệ tử, rồi nghe pháp với hai vị ấy và được an trú trong quả Dự lưu. Sau đó nàng xin phép mẹ cha, xuất gia và chứng quả A-la-hán. Như vậy, này các Hiền giả, thiếu nữ ấy đã đạt mục đích đối thượng.*
 
 *Trong lúc ấy, bậc Ðạo Sư đến và hỏi:*
 
@@ -400,7 +400,7 @@ Làm sao chế ngự được,\
 Vậy ai nay còn muốn\
 Sống ở trong gia đình?
 
-Với những lời này bậc Ðại sĩ nới lên những khuyết điểm của đời sống gia đình, rồi đi đến hoa viên như cũ.
+Với những lời này bậc Đại sĩ nới lên những khuyết điểm của đời sống gia đình, rồi đi đến hoa viên như cũ.
 
 \*
 
@@ -639,7 +639,7 @@ Khi Bồ-tát phân xử vụ kiện này, đàn cá thấy chỗ yếu của co
 
 \*
 
-Thuở xưa, tại Ba-la-nại, vua Mahàpingala (Ðại hoàng nhãn) trị vì phi pháp và bất công, làm các nghiệp ác theo ý muốn của mình. Vua dùng hình phạt thuế má, còng chân, bức hiếp quần chúng như nghiền mía trong máy ép. Vua cay nghiệp, độc ác, hung bạo, không có một chút tình thương đối với kẻ khác. Ở nhà, vua cư xử hà khắc, nghịch ý đối với vợ, con trai, con gái, đại thần, Bà-la-môn, gia chủ v.v… Vua như là hột bụi đời vào mắt, như viên sạn trong vắt cơm, như mũi dao đâm vào gót chân.
+Thuở xưa, tại Ba-la-nại, vua Mahàpingala (Đại hoàng nhãn) trị vì phi pháp và bất công, làm các nghiệp ác theo ý muốn của mình. Vua dùng hình phạt thuế má, còng chân, bức hiếp quần chúng như nghiền mía trong máy ép. Vua cay nghiệp, độc ác, hung bạo, không có một chút tình thương đối với kẻ khác. Ở nhà, vua cư xử hà khắc, nghịch ý đối với vợ, con trai, con gái, đại thần, Bà-la-môn, gia chủ v.v… Vua như là hột bụi đời vào mắt, như viên sạn trong vắt cơm, như mũi dao đâm vào gót chân.
 
 Lúc bấy giờ, Bồ-tát sanh ra làm hoàng tử của vua Mahàpingala. Suốt một thời gian dài, vua Mahàpingala trị vì rồi mệnh chung. Khi ấy dân chúng toàn thành Ba-la-nại hân hoan vui sướng, cười thật lớn, thiêu đốt thi hài vua với ngàn xe củi, và dập tắt lửa với hàng ngàn ghè nước.
 

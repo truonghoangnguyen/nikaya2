@@ -168,7 +168,7 @@ thuyết, là tuệ bậc Hữu học được Thế Tôn thuyết, là tuệ b�
 <!--pg-->
 ### 74.- Vị Lõa Thể
 
-1\. Một thời, Tôn giả Ananda trú tại Vesàli, rừng Ðại Lâm, trong ngôi giảng đường có góc nhọn. Rồi
+1\. Một thời, Tôn giả Ananda trú tại Vesàli, rừng Đại Lâm, trong ngôi giảng đường có góc nhọn. Rồi
 Abhaya người Licchavi và Panditakumàrako người Licchiva, đi đến Tôn giả Ananda, sau khi đến, đảnh
 lễ Tôn giả Ananda rồi ngồi xuống một bên. Ngồi xuống một bên, Abhaya người Licchiva thưa với Tôn
 giả Ananda:
@@ -403,15 +403,15 @@ một ngàn núi Sineru (Tu-di), một ngàn Jambudìta (Diêm-phù-đề), mộ
 hóa châu), một ngàn Uttarakurù (Bắc-cu-vô châu), một ngàn Pubbavidehà (Ðông thắng thần châu), bốn
 ngàn biển lớn, bốn ngàn đại vương, 1000 cõi trời Bốn thiên vương, 1000 cõi trời ba mươi ba, 1000 Dạma thiên, 1000 Tusità (Ðâu-suất thiên), 1000 Hóa Lạc thiên, 1000 Tha Hóa Tự tại thiên, 1000 Phạm
 Thiên. Này Ananda, đây gọi là một tiểu thiên thế giới. Này Ananda, cho đến 1000 lần một tiểu thiên thế
-giới, được gọi là, này Ananda, ba Ðại thiên thế giới. Này Ananda, Như Lai có thể làm cho tiếng mình
-nghe xa cho đến ba ngàn Ðại thiên thế giới hay xa hơn nữa nếu muốn.
+giới, được gọi là, này Ananda, ba Đại thiên thế giới. Này Ananda, Như Lai có thể làm cho tiếng mình
+nghe xa cho đến ba ngàn Đại thiên thế giới hay xa hơn nữa nếu muốn.
 
-4\. - Làm sao, bạch Thế Tôn, Thế Tôn có thể làm cho tiếng mình nghe xa cho đến ba ngàn Ðại thiên thế
+4\. - Làm sao, bạch Thế Tôn, Thế Tôn có thể làm cho tiếng mình nghe xa cho đến ba ngàn Đại thiên thế
 giới hay xa hơn nữa nếu muốn?
 
-− Ở đây, này Ananda, Như Lai chiếu ánh sáng cho đến ba ngàn Ðại thiên thế giới, cho đến khi các chúng
+− Ở đây, này Ananda, Như Lai chiếu ánh sáng cho đến ba ngàn Đại thiên thế giới, cho đến khi các chúng
 sanh nhận thức được ánh sáng ấy. Rồi Thế Tôn phát âm và làm cho tiếng mình được nghe. Như vậy, này
-Ananda, Như Lai làm cho tiếng mình nghe xa cho đến ba ngàn Ðại thiên thế giới hay xa hơn nữa nếu
+Ananda, Như Lai làm cho tiếng mình nghe xa cho đến ba ngàn Đại thiên thế giới hay xa hơn nữa nếu
 muốn.
 
 5\. Khi được nói như vậy, Tôn giả Ananda nói với Tôn giả Udàyi:

@@ -3231,7 +3231,7 @@ Ananda về ý nghĩa này.
 15\. Bạch Thế Tôn, với những lý do này, với những câu này, với những chữ này, ý nghĩa được Tôn giả
 Ananda giải thích cho chúng con...
 
-− Hiền trí, này các Tỷ-kheo, là Ananda. Ðại tuệ, này các Tỷ-kheo, là Ananda! Này các Tỷ-kheo, nếu các
+− Hiền trí, này các Tỷ-kheo, là Ananda. Đại tuệ, này các Tỷ-kheo, là Ananda! Này các Tỷ-kheo, nếu các
 Ông có hỏi Ta về ý nghĩa này, Ta cũng trả lời như vậy, như Ananda đã trả lời. Ðây là ý nghĩa của lời nói
 ấy. Hãy thọ trì như vậy.
 
@@ -3316,7 +3316,7 @@ Vậy chúng ta hãy đi đến Tôn giả Ananda; sau khi đến, hãy hỏi T�
 về ý nghĩa này. Bạch Thế Tôn, Tôn giả Ananda với những lý do này, với những câu này, với những chữ
 này, đã phân tích ý nghĩa.
 
-− Hiền trí, này các Tỷ-kheo, là Ananda! Ðại tuệ, này các Tỷ-kheo, là Ananda! Này các Tỷ-kheo, nếu các
+− Hiền trí, này các Tỷ-kheo, là Ananda! Đại tuệ, này các Tỷ-kheo, là Ananda! Này các Tỷ-kheo, nếu các
 Ông hỏi Ta về ý nghĩa này, Ta cũng sẽ trả lời như vậy, như Ananda đã trả lời. Ðây là ý nghĩa của lời nói
 ấy, hãy như vậy thọ trì.
 
@@ -3561,7 +3561,7 @@ dẫn. Này các Tỷ-kheo, đây được gọi là các pháp bị kiết sử
 
 ### 124. I. Vesàli (S.iv,109)
 
-1\. Một thời Thế Tôn ở tại Vesàli, rừng Ðại Lâm, tại Trùng Các giảng đường.
+1\. Một thời Thế Tôn ở tại Vesàli, rừng Đại Lâm, tại Trùng Các giảng đường.
 
 2\. Rồi gia chủ Ugga, người Vesàli, đi đến Thế Tôn...
 
@@ -3635,10 +3635,10 @@ bên.
 Phạm hạnh hoàn toàn thanh tịnh cho đến trọn đời, và sống toàn thời gian một cách hoàn mãn (addhànam
 apàdenti)?
 
-4\. − Thưa Ðại vương, Thế Tôn, bậc Tri giả, Kiến giả, bậc A-la-hán. Chánh Ðẳng Giác đã nói như sau:
+4\. − Thưa Đại vương, Thế Tôn, bậc Tri giả, Kiến giả, bậc A-la-hán. Chánh Ðẳng Giác đã nói như sau:
 "Hãy đến, này các Tỷ-kheo, đối với những người chỉ là mẹ, hãy an trú tâm người mẹ. Ðối với những
 người chỉ là chị, hãy an trú tâm người chị. Ðối với người chỉ là con gái, hãy an trú tâm người con gái.
-Thưa Ðại Vương, đây là nhân, đây là duyên, do vậy các Tỷ-kheo trẻ tuổi này, còn non trẻ, tóc đen
+Thưa Đại Vương, đây là nhân, đây là duyên, do vậy các Tỷ-kheo trẻ tuổi này, còn non trẻ, tóc đen
 nhánh, đầy đủ với tuổi trẻ hiền thiện, trong lúc tuổi còn thanh xuân lại không tham nhiễm dục vọng, thực
 hành Phạm hạnh hoàn toàn thanh tịnh cho đến trọn đời, và sống toàn thời gian một cách hoàn mãn.
 
@@ -3647,11 +3647,11 @@ lên. Ðối với những người chỉ là chị, tham pháp khởi lên. Ð�
 khởi lên. Này Bhàradvàja, có một nhân khác, có một duyên khác, do vậy các Tỷ-kheo trẻ tuổi này... một
 cách hoàn mãn?
 
-6\. − Thưa Ðại vương, Thế Tôn, bậc Tri giả, Kiến giả, bậc A-la-hán, Chánh Ðẳng Giác đã nói như sau:
+6\. − Thưa Đại vương, Thế Tôn, bậc Tri giả, Kiến giả, bậc A-la-hán, Chánh Ðẳng Giác đã nói như sau:
 "Hãy đến, này các Tỷ-kheo, hãy quán sát thân này dưới từ bàn chân trở lên, trên từ đảnh tóc trở xuống,
 bao bọc bởi da và chứa đầy bất tịnh sai biệt. Trong thân này, đây là tóc, lông, móng, răng, da, thịt, gân,
 xương, tủy, thận, tim, gan, hoành cách mô, lá lách, phổi, ruột, bao tử, phân, mật, đàm, mủ, máu, mồ hôi,
-mỡ, nước mắt, mỡ da, nước miếng, nước mủ, nước ở khớp xương, nước tiểu. Thưa Ðại vương, đây là
+mỡ, nước mắt, mỡ da, nước miếng, nước mủ, nước ở khớp xương, nước tiểu. Thưa Đại vương, đây là
 nhân, đây là duyên, do vậy các Tỷ-kheo trẻ tuổi này... sống toàn thời gian một cách hoàn mãn.
 
 7\. − Này Bhàradvàja, đối với những Tỷ-kheo nào, thân có tu tập, giới có tu tập, tâm có tu tập, tuệ có tu
@@ -3661,14 +3661,14 @@ này Bhàradvàja, có người nghĩ rằng: "Chúng ta sẽ tác ý bất tị
 Bhàradvàja, có nhân nào khác, duyên nào khác, do vậy các Tỷ-kheo trẻ tuổi này... sống toàn thời gian
 một cách hoàn mãn?
 
-8\. − Thưa Ðại vương, Thế Tôn, bậc Tri giả, Kiến giả, bậc A-la-hán, Chánh Ðẳng Giác đã nói như sau:
+8\. − Thưa Đại vương, Thế Tôn, bậc Tri giả, Kiến giả, bậc A-la-hán, Chánh Ðẳng Giác đã nói như sau:
 "Hãy đến, này các Tỷ-kheo, hãy sống hộ trì các căn. Sau khi mắt thấy sắc, chớ có nắm giữ tướng chung,
 chớ có nắm giữ tướng riêng. Những nguyên nhân gì, vì đó nhãn căn không được chế ngự, khiến tham ái,
 ưu bi, các ác bất thiện pháp khởi lên; hãy thực hành chế ngự nguyên nhân ấy, hãy hộ trì nhãn căn, thực
 hành hộ trì nhãn căn. Khi tai nghe tiếng... khi mũi ngửi hương... khi lưỡi nếm vị... khi thân cảm xúc...
 khi ý nhận thức các pháp, chớ có nắm giữ tướng chung, chớ có nắm giữ tướng riêng. Những nguyên
 nhân gì, vì đó ý căn không được chế ngự, khiến tham ái, ưu bi, các ác bất thiện pháp khởi lên; hãy thực
-hành chế ngự nguyên nhân ấy, hãy hộ trì ý căn, thực hành hộ trì ý căn. Thưa Ðại vương, đây là nhân,
+hành chế ngự nguyên nhân ấy, hãy hộ trì ý căn, thực hành hộ trì ý căn. Thưa Đại vương, đây là nhân,
 đây là duyên, do vậy những Tỷ-kheo trẻ tuổi này... sống toàn thời gian một cách hoàn mãn.
 
 9\. − Thật vi diệu thay, thưa Tôn giả Bhàradvàja! Thật hy hữu thay, thưa Tôn giả Bhàradvàja, là lời khéo

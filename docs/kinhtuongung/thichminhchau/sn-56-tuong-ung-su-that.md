@@ -1051,7 +1051,7 @@ thoát khỏi đau khổ.
 
 1\. ...
 
-2\. − Này các Tỷ-kheo, có một địa ngục tên là Ðại nhiệt não, tại đấy con mắt thấy sắc gì, chỉ thấy bất khả
+2\. − Này các Tỷ-kheo, có một địa ngục tên là Đại nhiệt não, tại đấy con mắt thấy sắc gì, chỉ thấy bất khả
 lạc sắc, không phải khả lạc sắc, chỉ thấy bất khả hỷ sắc, không phải khả hỷ sắc, chỉ thấy bất khả ý sắc,
 không phải khả ý sắc. Tai có nghe tiếng gì... mũi có ngửi hương gì... lưỡi có nếm vị gì... thân có cảm xúc
 gì... ý có nhận thức pháp gì, chỉ nhận thức bất khả lạc pháp, không phải khả lạc pháp, chỉ nhận thức bất
@@ -1095,7 +1095,7 @@ làm để rõ biết: "Ðây là Con Ðường đưa đến Khổ diệt".
 <!--pg-->
 ### 45. V. Chiggala (1) (Lỗ khóa hay sợi lông) (S.v,453)
 
-1\. Một thời, Thế Tôn trú ở Vesàli, Ðại Lâm, tại Trùng các giảng đường.
+1\. Một thời, Thế Tôn trú ở Vesàli, Đại Lâm, tại Trùng các giảng đường.
 
 2\. Rồi Tôn giả Ananda, vào buổi sáng, đắp y, cầm y bát vào thành Vesàli để khất thực.
 

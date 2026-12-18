@@ -1,8 +1,8 @@
 ---
-title: Kinh Tập Suttanipāta - Chương Ba – Ðại Phẩm
+title: Kinh Tập Suttanipāta - Chương Ba – Đại Phẩm
 ---
 
-# Chương Ba – Ðại Phẩm
+# Chương Ba – Đại Phẩm
 
 <!--pg-->
 ### **(I) Kinh Xuất Gia (Sn 72)** {#1_}
@@ -66,7 +66,7 @@ Các sứ giả ngồi chờ,\
 Còn một vị đi về,\
 Kể lại chuyện vua hay.
 
-416. Ðại vương, Tỷ-kheo ấy, {#416}\
+416. Đại vương, Tỷ-kheo ấy, {#416}\
 Phía đông Pandava,\
 Ngồi như cọp, bò chúa,\
 Như sư tử trong hang.
@@ -610,7 +610,7 @@ Hỡi này Bà-la-môn,\
 
 481. Ông cần phải cúng dường, {#481}\
 Ðồ ăn, đồ uống khác,\
-Bậc Ðại sĩ toàn vẹn,\
+Bậc Đại sĩ toàn vẹn,\
 Ðoạn tận các lậu hoặc,\
 Ðã đoạn tận trao hối,\
 Không còn bị dao động,\

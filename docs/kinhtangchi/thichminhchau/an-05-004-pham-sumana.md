@@ -211,9 +211,9 @@ _Sẽ được sanh tại chỗ,_\
 _Các chư thiên khả ái._
 
 <!--pg-->
-### (IV) (34) Ðại Tướng Sìha
+### (IV) (34) Đại Tướng Sìha
 
-1\. Một thời, Thế Tôn ở Vesàlì, tại Ðại Lâm ở giảng đường có nóc nhọn. Rồi tướng quân Sìha đi đến thế
+1\. Một thời, Thế Tôn ở Vesàlì, tại Đại Lâm ở giảng đường có nóc nhọn. Rồi tướng quân Sìha đi đến thế
 Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, tướng quân Sìha bạch
 Thế Tôn:
 

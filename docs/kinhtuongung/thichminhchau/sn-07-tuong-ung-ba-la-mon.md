@@ -371,7 +371,7 @@ _Chư Phật đã loại bỏ,_\
 _Tụng hát các kệ chú,_\
 _Chân thật niệm Chánh pháp,_\
 _Sở hành là như vậy._\
-_Bậc Ðại Sĩ vẹn toàn,_\
+_Bậc Đại Sĩ vẹn toàn,_\
 _Cúng dường phải khác biệt,_\
 _Ðoạn tận các lậu hoặc,_\
 _Dao động được lắng dịu._\
@@ -457,7 +457,7 @@ _Tụng hát các kệ chú,_\
 _Chân thật niệm Chánh pháp,_\
 _Sở hành là như vậy._
 
-_Bậc Ðại Sĩ vẹn toàn,_\
+_Bậc Đại Sĩ vẹn toàn,_\
 _Cúng dường phải khác biệt._\
 _Ðoạn tận các lậu hoặc,_\
 _Trạo hối được lắng dịu,_\
@@ -705,7 +705,7 @@ _Chư Phật đã loại bỏ,_\
 _Tụng hát các kệ chú,_\
 _Chơn thật đối với Pháp,_\
 _Sở hành là như vậy._\
-_Bậc Ðại Sĩ vẹn toàn,_\
+_Bậc Đại Sĩ vẹn toàn,_\
 _Cúng dường phải khác biệt,_\
 _Ðoạn tận các lậu hoặc,_\
 _Trạo hối được lắng dịu,_\
@@ -808,7 +808,7 @@ _Ông đến để xin gì?_
 _Bậc La-hán, Thiện Thệ,_\
 _Hiện bị bịnh phong khí,_\
 _Nếu đây có nước nóng,_\
-_Hãy dâng bậc Ðại Thánh!_\
+_Hãy dâng bậc Đại Thánh!_\
 _Xứng đáng được cúng dường,_\
 _Ngài đã được cúng dường._\
 _Xứng đáng được tôn kính,_\
@@ -855,7 +855,7 @@ _Cung kính phải như vậy._
 mạng chung, con xin trọn đời quy ngưỡng!
 
 <!--pg-->
-### IV. Mahàsàla: Ðại phú giả hay y choàng thô .
+### IV. Mahàsàla: Đại phú giả hay y choàng thô .
 
 1\. Nhân duyên ở Sàvatthi.
 

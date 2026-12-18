@@ -188,8 +188,8 @@ Về nếp sống Phạm hạnh,\
 Một nếp sống đưa đến\
 Thể nhập vào Niết-bàn,\
 Ðường này là con đường\
-Ðược các bậc Ðại nhân,\
-Ðược các Ðại ẩn sĩ,\
+Ðược các bậc Đại nhân,\
+Ðược các Đại ẩn sĩ,\
 Noi theo và thực hiện,\
 Và những ai dấn bước,\
 Chính trên con đường ấy,\
@@ -217,8 +217,8 @@ Về nếp sống Phạm hạnh,\
 Một nếp sống đưa đến,\
 Thể nhập vào Niết-bàn,\
 Ðường này là con đường\
-Ðược các bậc Ðại nhân,\
-Ðược các Ðại ẩn sĩ\
+Ðược các bậc Đại nhân,\
+Ðược các Đại ẩn sĩ\
 Noi theo và thực hiện,\
 Và những ai dấn bước,\
 Chính trên con đường ấy,\

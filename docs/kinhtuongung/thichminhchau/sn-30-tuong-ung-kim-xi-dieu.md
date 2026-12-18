@@ -9,7 +9,7 @@ trứng sanh, loại Kim xí điểu từ thai sanh, loại Kim xí điểu từ
 Này các Tỷ-kheo, đây là bốn loại Kim xí điểu.
 
 <!--pg-->
-### II. Mang Ði (Tăng 19, Ðại 2, 646a) (S.iii,247)
+### II. Mang Ði (Tăng 19, Đại 2, 646a) (S.iii,247)
 
 1-2. Nhân duyên ở Sàvatthi...
 

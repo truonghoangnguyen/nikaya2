@@ -62,7 +62,7 @@ Rồi bậc Ðạo Sư nhận diện Tiền thân:
 
 ---
 
-### 92. CHUYỆN ÐẠI BẢO VẬT (Tiền thân Mahàsàra) {#92}
+### 92. CHUYỆN ĐẠI BẢO VẬT (Tiền thân Mahàsàra) {#92}
 
 Chiến trận cần anh hùng… ,
 
@@ -76,11 +76,11 @@ Vua nói:
 
 – Tốt lắm, chúng ta sẽ nghe pháp từ bậc Ðạo Sư.
 
-Rồi vua ngự lên cỗ xe có trang hoàng đẹp đẽ, đi đến công viên và yết kiến bậc Ðạo Sư. Lúc bấy giờ, Chattapani, một nam cư sĩ đã chứng quả Bất lai, đang ngồi nghe pháp từ bậc Ðại Sư. Khi thấy nam cư sĩ ấy, vua ngần ngại, đứng một lát, suy nghĩ: “Nếu là người độc ác, người này đã không ngồi nghe pháp từ bậc Ðạo Sư. Vì không phải là người độc ác, nên nó mới làm như vậy”.
+Rồi vua ngự lên cỗ xe có trang hoàng đẹp đẽ, đi đến công viên và yết kiến bậc Ðạo Sư. Lúc bấy giờ, Chattapani, một nam cư sĩ đã chứng quả Bất lai, đang ngồi nghe pháp từ bậc Đại Sư. Khi thấy nam cư sĩ ấy, vua ngần ngại, đứng một lát, suy nghĩ: “Nếu là người độc ác, người này đã không ngồi nghe pháp từ bậc Ðạo Sư. Vì không phải là người độc ác, nên nó mới làm như vậy”.
 
 Nghĩ xong, nhà vua đi đến gần bậc Ðạo Sư, đảnh lễ rồi ngồi xuống một bên. Nam cư sĩ, vì sự kính trọng đối với đức Phật, không đứng dậy hay đảnh lễ vua. Vua không hoan hỉ với vị ấy. Biết được nhà vua không hoan hỉ đối với nam cư sĩ ấy, bậc Ðạo Sư nói lên công đức của vị ấy:
 
-– Thưa Ðại Vương, nam cư sĩ này nghe nhiều kinh tạng đã được trao truyền và đã xa lìa các dục.
+– Thưa Đại Vương, nam cư sĩ này nghe nhiều kinh tạng đã được trao truyền và đã xa lìa các dục.
 
 Vua nghĩ: “Chắc chắn người này không thể là người tầm thường, vì bậc Ðạo Sư tán thán công đức”. Vua hỏi:
 
@@ -122,27 +122,27 @@ Trưởng lão nói an ủi họ:
 
 Rồi Trưởng lão đi đến gặp nhà vua, ngồi trên ghế đã soạn sẵn, và hỏi:
 
-– Thưa Ðại Vương, tôi nghe nói Ðại Vương mất viên ngọc phải không?
+– Thưa Đại Vương, tôi nghe nói Đại Vương mất viên ngọc phải không?
 
 – Thưa Tôn giả sau khi bắt tất cả mọi người ở trong cung, và làm phiền nhiễu chúng, tôi vẫn chưa có thể tìm được.
 
-– Thưa Ðại Vương, không cần phiền nhiều đông người, vẫn có phương cách tìm ra viên ngọc.
+– Thưa Đại Vương, không cần phiền nhiều đông người, vẫn có phương cách tìm ra viên ngọc.
 
 – Cách thức nào vậy, thưa Tôn giả?
 
-– Thưa Ðại vương, bằng cách cho một nắm rơm.
+– Thưa Đại vương, bằng cách cho một nắm rơm.
 
 – Cho nắm rơn để làm gì vậy, thưa Tôn giả?
 
-– Thưa Ðại Vương, với những ai bị ngài nghi ngờ, hãy họp họ lại, cho mỗi người một nắm rơm hay cục đất sét và nói: “Ngày mai, vào sáng sớm, hãy đem cái này và đặt tại chỗ ấy. Người nào lấy viên ngọc sẽ đặt nó trong nắm rơm hay cục đất sét mang lại. Nếu ngày đầu họ mang lại thì rất tốt. Nếu không, ngày thứ hai, ngày thứ ba, họ cũng phải mang lại. Như vậy, đại chúng không bị phiền nhiễu, và ngài có thể lấy lại được viên ngọc”.
+– Thưa Đại Vương, với những ai bị ngài nghi ngờ, hãy họp họ lại, cho mỗi người một nắm rơm hay cục đất sét và nói: “Ngày mai, vào sáng sớm, hãy đem cái này và đặt tại chỗ ấy. Người nào lấy viên ngọc sẽ đặt nó trong nắm rơm hay cục đất sét mang lại. Nếu ngày đầu họ mang lại thì rất tốt. Nếu không, ngày thứ hai, ngày thứ ba, họ cũng phải mang lại. Như vậy, đại chúng không bị phiền nhiễu, và ngài có thể lấy lại được viên ngọc”.
 
 Nói vậy xong, Trưởng lão ra về. Vua làm theo lời dặn, nhưng ba ngày qua, không ai đem lại viên ngọc. Trưởng lão đến vào ngày thứ ba và hỏi:
 
-– Thưa Ðại Vương, viên ngọc đã được đem lại chưa?
+– Thưa Đại Vương, viên ngọc đã được đem lại chưa?
 
 – Thưa Tôn giả, chưa.
 
-– Vậy Ðại Vương, trong sân lớn, tại một chỗ kín hãy cho đặt một cái ghè nước lớn, đổ đầy nước, treo xung quanh một cái màn. Rồi ra lệnh cho mọi người lui tới trong nội cung, đàn ông và cả đàn bà, phải cởi áo ngoài, lần lượt đi vào trong màn một mình, rửa tay rồi đi ra.
+– Vậy Đại Vương, trong sân lớn, tại một chỗ kín hãy cho đặt một cái ghè nước lớn, đổ đầy nước, treo xung quanh một cái màn. Rồi ra lệnh cho mọi người lui tới trong nội cung, đàn ông và cả đàn bà, phải cởi áo ngoài, lần lượt đi vào trong màn một mình, rửa tay rồi đi ra.
 
 Trưởng lão nói phương tiện này xong rồi ra đi. Nhà vua làm như lời dặn. Kẻ ăn cắp hòn ngọc suy nghĩ: “Vị Chưởng khố Chánh pháp đã nắm lấy vấn đề này, nếu không tìm ra được viên ngọc sẽ không bỏ cuộc. Nay đã đến lúc cần phải đem trả lại viên ngọc”. Nghĩ vậy, nó giấu viên ngọc trong người, đi vào trong tấm màn, bỏ rơi ngọc vào ghè nước rồi đi ra. Khi tất cả mọi người đã đi xong, người ta đổ nước và tìm được viên ngọc. Vua nói:
 
@@ -212,7 +212,7 @@ Lúc ấy Bồ-tát suy nghĩ: “Ðồ trang sức này bị mất ở trong c�
 
 Nghĩ vậy, Bồ-tát đi đến yết kiến vua và thưa:
 
-– Thưa Ðại Vương, hãy giao những người ăn trộm cho chúng tôi. Chúng tôi sẽ tìm kiếm ai đã làm việc này.
+– Thưa Đại Vương, hãy giao những người ăn trộm cho chúng tôi. Chúng tôi sẽ tìm kiếm ai đã làm việc này.
 
 Vua chấp thuận, giao những người ăn trộm cho Bồ-tát. Bồ-tát cho gọi những người làm công và bảo:
 
@@ -256,7 +256,7 @@ Con khỉ cái kia, không dằn nổi lòng ganh tỵ, liền nói:
 
 Rồi nó lấy dây chuyền ngọc mang vào. Các người đứng rình thấy vậy liền tìm cách làm cho nó cởi bỏ đồ trang sức ra, rồi mang về cho Bồ-tát. Cầm lấy đồ trang sức ấy, Bồ-tát đem dâng vua và thưa:
 
-– Thưa Ðại Vương, năm người ấy không phải là ăn trộm. Chính con khỉ cái trong vườn đã lấy đồ trang sức này.
+– Thưa Đại Vương, năm người ấy không phải là ăn trộm. Chính con khỉ cái trong vườn đã lấy đồ trang sức này.
 
 Vua nói:
 
@@ -371,7 +371,7 @@ Sau khi kể pháp thoại này, bậc Ðạo Sư nhận diện Tiền thân:
 
 ---
 
-### 95. CHUYỆN VUA ÐẠI THIỆN KIẾN (Tiền thân Mahàsudassana) {#95}
+### 95. CHUYỆN VUA ĐẠI THIỆN KIẾN (Tiền thân Mahàsudassana) {#95}
 
 Các hành là vô thường…,
 
@@ -391,11 +391,11 @@ Nói vậy xong, theo lời yêu cầu của Trưởng lão, bậc Ðạo Sư k�
 
 \*
 
-Lúc ấy, hoàng hậu Subhaddà (Thiện tường) thấy vua Ðại thiện kiến từ lâu đài Chánh pháp (Dhamma) đi xuống không xa bao nhiêu, rồi nằm về phía hông bên phải, trên long sàng được sửa soạn cho ngài, tại rừng Sàla làm bằng bảy báu từ đó ngài không dậy nữa. Thấy vậy, bà nói:
+Lúc ấy, hoàng hậu Subhaddà (Thiện tường) thấy vua Đại thiện kiến từ lâu đài Chánh pháp (Dhamma) đi xuống không xa bao nhiêu, rồi nằm về phía hông bên phải, trên long sàng được sửa soạn cho ngài, tại rừng Sàla làm bằng bảy báu từ đó ngài không dậy nữa. Thấy vậy, bà nói:
 
-– Thưa Thiên tử, tám mươi bốn ngàn thành phố, đứng đầu là kinh đô Kusàvatì thuộc quyền của Ðại vương, hãy hướng ý muốn về chúng.
+– Thưa Thiên tử, tám mươi bốn ngàn thành phố, đứng đầu là kinh đô Kusàvatì thuộc quyền của Đại vương, hãy hướng ý muốn về chúng.
 
-Nghe vậy, vua Ðại thiện kiến nói với hoàng hậu:
+Nghe vậy, vua Đại thiện kiến nói với hoàng hậu:
 
 – Hoàng hậu chớ nói vậy! Hoàng hậu nên khuyến khích ta: Hãy hướng tâm đến chỗ này, chớ mong chờ các chỗ khác.
 
@@ -422,7 +422,7 @@ Bản tánh chúng sanh diệt,\
 Chúng sanh, rồi chúng diệt,\
 Nhiếp chúng là an lạc.
 
-Như vậy, vua Ðại thiện kiến lấy đại Niết-bàn bất tử là đỉnh thuyết pháp cao nhất, rồi khuyến giáo đại chúng còn lại:
+Như vậy, vua Đại thiện kiến lấy đại Niết-bàn bất tử là đỉnh thuyết pháp cao nhất, rồi khuyến giáo đại chúng còn lại:
 
 – Hãy bố thí, trì giới và hành trì trai giới.
 
@@ -432,7 +432,7 @@ Khuyến cáo xong, cuối cùng, ngài tái sanh ở thiên giới.
 
 Sau khi kể pháp thoại này, bậc Ðạo Sư nhận diện Tiền thân:
 
-– Lúc bấy giờ, hoàng hậu Subhaddà là mẹ La-hầu-la, hoàng tử là La-hầu-la,hội chúng còn lại là hội chúng đức Phật, và vua Ðại thiện kiến là Ta vậy.
+– Lúc bấy giờ, hoàng hậu Subhaddà là mẹ La-hầu-la, hoàng tử là La-hầu-la,hội chúng còn lại là hội chúng đức Phật, và vua Đại thiện kiến là Ta vậy.
 
 ---
 
@@ -538,11 +538,11 @@ Nữ Dạ-xoa nói:
 
 Người ấy báo cáo lại cho vua lời nói của hai người. Vua nói cái gì không có chủ đều thuộc quyền của vua. Vua truyền gọi nữ Dạ-xoa lại, cho nó ngồi trên lưng một con voi, đi vòng xung quanh thành rồi trở về cung điện và cho nó ở một nội cung của hoàng hậu. Sau khi vua tắm rửa, vào buổi chiều ăn xong rồi lên long sàng. Nữ Dạ-xoa ấy tự ăn đồ ăn thích hợp cho mình, sửa soạn trang điểm, và nằm với vua trên long sàng. Ðêm đã qua, sau khi vua hưởng lạc, đang nằm ngủ, nữ dạ-xoa xoay mình qua một bên hông rồi khóc. Vua hỏi vì sao nàng khóc. Nữ Dạ-xoa trả lời:
 
-– Thưa Ðại Vương, thiếp được Ðại Vương gặp ở giữa đường và đem về cung, nhưng cung của Ðại vương có nhiều tỳ thiếp. Sống ở đây, giữa thù địch, thiếp cảm thấy như bị nắm đầu dìm xuống, bị choáng váng khi họ hỏi: Cha mẹ nàng là ai? Dòng họ hay thọ sanh nàng là gì? Nàng chỉ là người được nhặt về giữa đường! Nếu Ðại vương cho thiếp quyền uy và thế lực trên cả vương quốc thì không ai có thể làm thiếp tức giận với câu nói như vậy nữa!
+– Thưa Đại Vương, thiếp được Đại Vương gặp ở giữa đường và đem về cung, nhưng cung của Đại vương có nhiều tỳ thiếp. Sống ở đây, giữa thù địch, thiếp cảm thấy như bị nắm đầu dìm xuống, bị choáng váng khi họ hỏi: Cha mẹ nàng là ai? Dòng họ hay thọ sanh nàng là gì? Nàng chỉ là người được nhặt về giữa đường! Nếu Đại vương cho thiếp quyền uy và thế lực trên cả vương quốc thì không ai có thể làm thiếp tức giận với câu nói như vậy nữa!
 
 – Này hiền thê, ta không có quyền đối với những ai ở trong vương quốc này. Ta không phải là chúa tể hay chủ nhân của họ. Những ai làm vua tức giận hay làm điều gì sai quấy, khi ấy ta mới là chủ của họ. Vì lý do này, ta không thể cho hiền thê quyền uy và thế lực trên cả vương quốc.
 
-– Vậy thưa Ðại vương, nếu Ðại vương không thể cho thiếp thế lực trên cả nước hay trên toàn thành, ít nhất hãy cho thiếp thế lực trên những người ở trong nội cung, để thiếp có thể ngự trị những ai sống trong hoàng cung.
+– Vậy thưa Đại vương, nếu Đại vương không thể cho thiếp thế lực trên cả nước hay trên toàn thành, ít nhất hãy cho thiếp thế lực trên những người ở trong nội cung, để thiếp có thể ngự trị những ai sống trong hoàng cung.
 
 Vua quá đắm say bởi thiên xúc nên không thể từ chối lời nói của nữ Dạ-xoa, bèn chấp thuận.
 
@@ -696,23 +696,23 @@ Theo lời yêu cầu của người đi buôn hiền trí, bậc Ðạo Sư k�
 
 \*
 
-Thuở xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ tát sanh ra trong một gia đình thương gia, đến ngày đặt tên, được đặt tên là Pandita (bậc hiền trí). Khi đến tuổi trưởng thành, Bồ tát cùng chung vốn với một người đi buôn khác. Người ấy tên là Ðại hiền trí. Họ chở hàng hóa trên năm trăm cỗ xe, đi khắp quốc độ, buôn bán hàng hóa, lấy được tiền lời rồi đi về Ba-la-nại. Ðến thời chia hàng hóa, Ðại hiền trí nói:
+Thuở xưa, khi vua Brahmadatta trị vì ở Ba-la-nại, Bồ tát sanh ra trong một gia đình thương gia, đến ngày đặt tên, được đặt tên là Pandita (bậc hiền trí). Khi đến tuổi trưởng thành, Bồ tát cùng chung vốn với một người đi buôn khác. Người ấy tên là Đại hiền trí. Họ chở hàng hóa trên năm trăm cỗ xe, đi khắp quốc độ, buôn bán hàng hóa, lấy được tiền lời rồi đi về Ba-la-nại. Ðến thời chia hàng hóa, Đại hiền trí nói:
 
 – Tôi phải lấy hai phần.
 
 – Vì sao vậy?
 
-– Bạn là Hiền trí, tôi là đại hiền trí, Hiền trí xứng đáng được một phần, Ðại hiền trí xứng đáng được hai phần.
+– Bạn là Hiền trí, tôi là đại hiền trí, Hiền trí xứng đáng được một phần, Đại hiền trí xứng đáng được hai phần.
 
 – Hai chúng ta bỏ chung về tiền vốn, về bò xe… đều bằng nhau. Sao bạn lại được hai phần?
 
-– Vì ta là Ðại hiền trí.
+– Vì ta là Đại hiền trí.
 
-Như vậy, lời qua tiếng lại tăng thêm đi đến cãi lộn nhau. Ðại hiền trí nghĩa ra một kế, bảo cha mình trốn vào trong một bọng cây và nói:
+Như vậy, lời qua tiếng lại tăng thêm đi đến cãi lộn nhau. Đại hiền trí nghĩa ra một kế, bảo cha mình trốn vào trong một bọng cây và nói:
 
-– Khi nào hai chúng tôi đến, cha hãy nói: Ðại hiền trí xứng đáng được hai phần.
+– Khi nào hai chúng tôi đến, cha hãy nói: Đại hiền trí xứng đáng được hai phần.
 
-Rồi Ðại hiền trí đi đến Bồ tát và nói:
+Rồi Đại hiền trí đi đến Bồ tát và nói:
 
 – Này bạn, tôi có xứng đáng được hai phần hay không, vị thần của cây này biết, chúng ta đến hỏi thần ấy.
 
@@ -724,17 +724,17 @@ Người cha giả thần đổi giọng nói:
 
 – Vậy hãy nói lên.
 
-– Thưa ngài, người này là Hiền trí, tôi là Ðại hiền trí, chúng tôi cùng nhau buôn bán. Ở đây cần phân chia lợi tức như thế nào?
+– Thưa ngài, người này là Hiền trí, tôi là Đại hiền trí, chúng tôi cùng nhau buôn bán. Ở đây cần phân chia lợi tức như thế nào?
 
-– Hiền trí nên được một phần, còn Ðại hiền trí nên được hai phần.
+– Hiền trí nên được một phần, còn Đại hiền trí nên được hai phần.
 
-Bồ tát nghe lời phán quyết tranh chấp như vậy, quyết tìm xem đó có phải thần cây hay không, bèn đem rơm đến, bỏ đầy vào lỗ cây, rồi đốt lửa. Cha của Ðại hiền trí, thân bị đốt bởi ngọn lửa đang cháy, liền leo lên, vịn vào cành cây.
+Bồ tát nghe lời phán quyết tranh chấp như vậy, quyết tìm xem đó có phải thần cây hay không, bèn đem rơm đến, bỏ đầy vào lỗ cây, rồi đốt lửa. Cha của Đại hiền trí, thân bị đốt bởi ngọn lửa đang cháy, liền leo lên, vịn vào cành cây.
 
 Vừa rơi xuống đất, ông vừa nói lên bài kệ:
 
 Lành thay, vị Hiền trí!\
-Tên Ðại hiền không lành,\
-Vì con Ðại hiền trí,\
+Tên Đại hiền không lành,\
+Vì con Đại hiền trí,\
 Ta gần bị chết thiêu!
 
 Sau đó cả hai chia đồng đều, lấy nửa phần bằng nhau… rồi về sau, khi mệnh chung, họ đi theo nghiệp của mình.
@@ -812,13 +812,13 @@ Khóc than một trăn năm,\
 Không bằng một người trí\
 Hiểu nghĩa lời được nói.
 
-Như vậy, bậc Ðại Sĩ đứng giữa hư không, thuyết pháp, làm cho hội chúng các tu khổ hạnh tỉnh ngộ rồi đi về Phạm thiên giới. Các tu khổ hạnh ấy trở thành có trí và sau khi mệnh chung cũng đều được tái sanh về cõi Phạm thiên.
+Như vậy, bậc Đại Sĩ đứng giữa hư không, thuyết pháp, làm cho hội chúng các tu khổ hạnh tỉnh ngộ rồi đi về Phạm thiên giới. Các tu khổ hạnh ấy trở thành có trí và sau khi mệnh chung cũng đều được tái sanh về cõi Phạm thiên.
 
 \*
 
 Sau khi kể pháp thoại này, bậc Ðạo Sư nhận diện Tiền thân:
 
-– Lúc bấy giờ, vị đệ tử đầu tay là Xá-lợi-phất, còn Ðại Phạm thiên là Ta vậy.
+– Lúc bấy giờ, vị đệ tử đầu tay là Xá-lợi-phất, còn Đại Phạm thiên là Ta vậy.
 
 ---
 
@@ -826,7 +826,7 @@ Sau khi kể pháp thoại này, bậc Ðạo Sư nhận diện Tiền thân:
 
 Chính đắng, không phải ngọt…,
 
-Câu chuyện này, khi ở tại rừng Kundadhàno gần thành Kundiya, bậc Ðạo Sư đã kể về nữ cư sĩ Suppavàsà, con gái vua Koliya. Lúc bấy giờ, nữ cư sĩ ấy mang thai đã bảy năm chịu đau đớn khi sanh đến bảy ngày, cảm thọ rất khốc liệt. Dầu bị khổ đau khốc liệt, nàng vẫn chịu đựng với ba tư niệm này: “Chánh Ðẳng Giác là bậc Thế Tôn, Ngài thuyết pháp để đoạn trừ đau khổ như vậy. Tăng chúng, đệ tử của Thế Tôn, khéo hành trì để đoạn trừ đau khổ như vậy. Ðại an lạc là Niết bàn, tại đấy, đau khổ không có mặt”.
+Câu chuyện này, khi ở tại rừng Kundadhàno gần thành Kundiya, bậc Ðạo Sư đã kể về nữ cư sĩ Suppavàsà, con gái vua Koliya. Lúc bấy giờ, nữ cư sĩ ấy mang thai đã bảy năm chịu đau đớn khi sanh đến bảy ngày, cảm thọ rất khốc liệt. Dầu bị khổ đau khốc liệt, nàng vẫn chịu đựng với ba tư niệm này: “Chánh Ðẳng Giác là bậc Thế Tôn, Ngài thuyết pháp để đoạn trừ đau khổ như vậy. Tăng chúng, đệ tử của Thế Tôn, khéo hành trì để đoạn trừ đau khổ như vậy. Đại an lạc là Niết bàn, tại đấy, đau khổ không có mặt”.
 
 Ngài cho gọi chồng lại, bảo chồng đến yết kiến bậc Ðạo Sư, trình Ngài biết tình trạng của nàng và những lời đảnh lễ của nàng.
 
@@ -836,7 +836,7 @@ Sau khi nghe những lời đảnh lễ, bậc Ðạo Sư liền chú nguyện: 
 
 Và tâm tư ông hết sức khâm phục đại thần lực vi diệu của Như lai. Sau khi sanh con, Suppavàsa muốn cúng dường trong bảy ngày cho chúng Tăng với đức Phật là vị cầm đầu, liền bảo chồng đi mời.
 
-Lúc bấy giờ, đức Phật và Tăng chúng đã được một tín chủ của Ðại Mục-kiền-liên mời cúng dường trong bảy ngày. Bậc Ðạo Sư muốn tạo cơ hội cho Suppavàsà cúng dường, liền cử người đến bậc Trưởng lão, tin cho Trưởng lão biết là Ngài đã nhận sự cúng dường của Suppavàsà trong bảy ngày với chúng Tỷ-kheo.
+Lúc bấy giờ, đức Phật và Tăng chúng đã được một tín chủ của Đại Mục-kiền-liên mời cúng dường trong bảy ngày. Bậc Ðạo Sư muốn tạo cơ hội cho Suppavàsà cúng dường, liền cử người đến bậc Trưởng lão, tin cho Trưởng lão biết là Ngài đã nhận sự cúng dường của Suppavàsà trong bảy ngày với chúng Tỷ-kheo.
 
 Ðến ngày thứ bảy, Suppavàsà mặc aó đẹp cho đứa con tên là Sivali, bảo con đảnh lễ bậc Ðạo Sư và chúng Tỷ-kheo tăng. Tuần tự thứ lớp, đứa con được đưa đến Trưởng lão Xá-lợi-phất. Trưởng lão thân mật đón tiếp đứa trẻ và hỏi:
 

@@ -154,7 +154,7 @@ ngưỡng.
 <!--pg-->
 ### (II) (12) Tướng Quân Sìha
 
-1\. Một thời, Thế Tôn trú ở Vesàli (Tỳ-xá-ly), tại Mahàvana (Ðại Lâm), ở Kùtàgàrasàla (ngôi nhà có nóc
+1\. Một thời, Thế Tôn trú ở Vesàli (Tỳ-xá-ly), tại Mahàvana (Đại Lâm), ở Kùtàgàrasàla (ngôi nhà có nóc
 nhọn). Lúc bấy giờ rất nhiều vị Licchavi là các bậc có danh tiếng, có danh tiếng, ngồi tụ họp ở hội
 trường, dùng nhiều phương tiện tán thán Phật, tán thán pháp, tán thán chúng Tăng.
 

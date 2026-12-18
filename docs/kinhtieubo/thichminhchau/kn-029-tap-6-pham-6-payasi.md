@@ -60,7 +60,7 @@ Vì thế y đem xoài cúng dường Tôn giả và trình việc ấy lên nh�
 
 Vị trưởng lão đem xoài dâng đức Thế Tôn, Ngài chia đều cho các Trưởng lão Sàriputta, Mahà Moggallàna, và Mahà-Kassapa. Nhà vua nghe vậy rất hài lòng vì sự can đảm của người làm vườn, liền ban cho y một ngôi làng, y phục, tư trang, và bảo y san sẻ công đức ấy cho vua. Y đáp:
 
-– Tâu Ðại vương, hạ thần xin san sẻ. Xin Ðại vương hãy chọn lợi lạc gì tùy ý.
+– Tâu Đại vương, hạ thần xin san sẻ. Xin Đại vương hãy chọn lợi lạc gì tùy ý.
 
 Khi từ trần, người làm vườn được tái sanh vào cõi trời Ba mươi ba trong một Lâu đài bằng vàng rộng dài mười sáu dặm.
 
@@ -249,7 +249,7 @@ Dung quang tỏa sáng khắp mười phương.
 
 ### **8. (72) Chuyện thứ tám – Lâu Ðài Của Vị Thiên Tử Ðeo Vòng Tai (Kundalì-Vimàna)**
 
-Bấy giờ, đức Thế Tôn trú tại Sàvatthi, ở Kỳ Viên. Thời ấy, hai vị Ðại đệ tử cùng hội chúng du hành giữa dân chúng Kàsi vừa đến một tinh xá kia lúc trời tối.
+Bấy giờ, đức Thế Tôn trú tại Sàvatthi, ở Kỳ Viên. Thời ấy, hai vị Đại đệ tử cùng hội chúng du hành giữa dân chúng Kàsi vừa đến một tinh xá kia lúc trời tối.
 
 Một đệ tử tại gia liền đến rửa chân chư vị và xoa dầu thơm cho chư vị, rồi thỉnh chư vị thọ thực hôm sau. Vị ấy chuẩn bị một buổi cúng dường thịnh soạn. Sau khi nói lời tùy hỷ công đức, chư Trưởng lão lại lên đường. Còn vị ấy về sau từ trần, được tái sanh vào cõi trời Ba mươi ba trong một Lâu đài bằng vàng dài mười hai dặm.
 
@@ -309,7 +309,7 @@ bằng: Thấy nhiều ngài hảo tướng Sa-môn.
 
 Sau khi đức Thế Tôn diệt độ, và Hội đồng kết tập Kinh điển tiến hành, Tôn giả Kummàra-Kassapa (Cưu-ma-la Ca-diếp) đã đến thành phố Setavyà với nhiều Tỷ-kheo và trú tại vườn Simsapà. Lúc ấy quốc vương Pàyàsi (Tệ Túc) nghe tin này, liền viếng thăm và chào mừng Tôn giả. Trong khi bàn luận về các quan điểm tà kiến của vua, vị Trưởng lão thuyết giảng cho vua tin có đời sau như được kể trong kinh Pàyàsi (Trường Bộ số 23).
 
-Khi từ giã, vua Pàyàsi đem các tặng vật cúng dường. Nhưng vì vua tặng thực phẩm kém cỏi và y phục thô sơ không thích hợp, vốn chưa quen việc ấy trước kia, sau khi từ trần, vua cộng trú với Thiên chúng ở cõi thấp cùng Tứ Ðại Thiên vương.
+Khi từ giã, vua Pàyàsi đem các tặng vật cúng dường. Nhưng vì vua tặng thực phẩm kém cỏi và y phục thô sơ không thích hợp, vốn chưa quen việc ấy trước kia, sau khi từ trần, vua cộng trú với Thiên chúng ở cõi thấp cùng Tứ Đại Thiên vương.
 
 Còn thanh niên Bà-la-môn Uttara phụ tá vua trong việc cúng dường, lại bố thí hào phóng và đầy lòng kính trọng, nên tái sanh vào cõi trời Ba mươi ba trong một Lâu đài mười hai dặm. Ðể tỏ lòng biết ơn, vị ấy xuất hiện cùng Lâu đài trước Trưởng lão Kummàra Kassapa và đảnh lễ Tôn giả. Trưởng lão hỏi vị ấy:
 

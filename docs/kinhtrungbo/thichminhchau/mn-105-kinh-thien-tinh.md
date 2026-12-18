@@ -4,7 +4,7 @@
 
 Như vầy tôi nghe.
 
-Một thời Thế Tôn trú tại Vesali (Tỳ-xá-ly), ở Ðại Lâm, tại Trùng Các giảng đường (Kutagarasala).
+Một thời Thế Tôn trú tại Vesali (Tỳ-xá-ly), ở Đại Lâm, tại Trùng Các giảng đường (Kutagarasala).
 
 Lúc bấy giờ nhiều Tỷ-kheo, trước mặt Thế Tôn tuyên bố đã chứng trí giác: "Chúng tôi biết rằng sanh đã
 tận, Phạm hạnh đã thành, những điều nên làm đã làm, không còn trở lại trạng thái này nữa".

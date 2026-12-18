@@ -2,9 +2,9 @@
 **_(Mahàli Sutta)_**
 
 1\. Như vậy tôi nghe. Một thời đức Thế Tôn trú tại Vesali (Tỳ-xá-ly) ở giảng đường Trùng Các, rừng
-Ðại Lâm. Lúc bấy giờ, một số đông sứ giả Bà-la-môn nước Kosala (Câu-tất-la) và nước Magadha (Makiệt-đà), đang ở tại Vesali vì một vài công việc. Những vị sứ giả ấy được nghe như sau: “Này các Tôn
+Đại Lâm. Lúc bấy giờ, một số đông sứ giả Bà-la-môn nước Kosala (Câu-tất-la) và nước Magadha (Makiệt-đà), đang ở tại Vesali vì một vài công việc. Những vị sứ giả ấy được nghe như sau: “Này các Tôn
 giả, Sa-môn Gotama là Thích tử, xuất gia từ dòng họ Thích-ca hiện nay đang trú tại Vesali, ở giảng
-đường Trùng Các, rừng Ðại Lâm. Tiếng đồn tốt đẹp sau đây được truyền đi về Sa-môn Gotama: “Ngài
+đường Trùng Các, rừng Đại Lâm. Tiếng đồn tốt đẹp sau đây được truyền đi về Sa-môn Gotama: “Ngài
 là bậc Thế Tôn, A-la-hán, Chánh Ðẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ,
 Ðiều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Ngài đã tự chứng ngộ thế giới này với Thiên
 giới, Ma giới, Phạm thiên giới, với các chúng Sa-môn, Bà-la-môn, chư Thiên và loài Người, tự chứng
@@ -12,7 +12,7 @@ ngộ rồi hiển thị cho mọi loài được biết. Ngài thuyết pháp s
 văn, trình bày phạm hạnh hoàn toàn đầy đủ thanh tịnh”. Nếu được yết kiến một vị A-la-hán như vậy thì
 rất quý”.
 
-2\. Những vị sứ giả Bà-la-môn ở Kosala và ở Magadha ấy đi đến giảng đường tại rừng Ðại Lâm. Lúc bấy
+2\. Những vị sứ giả Bà-la-môn ở Kosala và ở Magadha ấy đi đến giảng đường tại rừng Đại Lâm. Lúc bấy
 giờ, đại đức Nàgita là thị giả đức Thế Tôn. Những vị sứ giả Bà-la-môn ở Kosala và ở Magadha ấy đi đến
 chỗ đại đức Nàgita ở và thưa:
 
@@ -24,7 +24,7 @@ Gotama, chúng tôi mới đi”.
 
 <!--pg-->
 3\. Otthadda (Môi thỏ) người Licchavi cùng với một số đông dân chúng Licchavi cũng đi đến Trùng Các
-giảng đường, rừng Ðại Lâm gặp đại đức Nàgita, đảnh lễ vị này rồi đứng một bên. Otthadda người
+giảng đường, rừng Đại Lâm gặp đại đức Nàgita, đảnh lễ vị này rồi đứng một bên. Otthadda người
 Licchavi thưa với đại đức Nàgita:
 
 − Hiện nay đức Thế Tôn, A-la-hán, Chánh Ðẳng Giác ở tại đâu, chúng con muốn yết kiến đức Thế Tôn,
@@ -39,13 +39,13 @@ Otthadda người Licchavi liền ngồi xuống một bên tại chỗ ấy và
 4\. Khi ấy Sa-di Sìha đến đại đức Nàgita, đảnh lễ đại đức và đứng một bên. Sau khi đứng một bên, Sa-di
 Sìha nói với đại đức Nàgita:
 
-− Bạch Ðại đức Kassapa (Ca-diếp) một số đông sứ giả Bà-La-môn ở Kosala và Magadha đã đến đây để
+− Bạch Đại đức Kassapa (Ca-diếp) một số đông sứ giả Bà-La-môn ở Kosala và Magadha đã đến đây để
 yết kiến đức Thế Tôn; Otthada người Licchavi cũng đến đây với số đông dân chúng Licchavi để yết kiến
-đức Thế Tôn. Ðại đức Kassapa, lành thay, nếu những vị này được yết kiến đức Thế Tôn.
+đức Thế Tôn. Đại đức Kassapa, lành thay, nếu những vị này được yết kiến đức Thế Tôn.
 
 − Vậy Sìha hãy thưa với đức Thế Tôn.
 
-− Thưa vâng, bạch Ðại đức!
+− Thưa vâng, bạch Đại đức!
 
 Sa-di Sìha vâng theo lời dạy của đại đức Nàgita, đến tại chỗ đức Thế Tôn, đảnh lễ Ngài rồi đứng một
 bên. Sa-di Sìha sau khi đứng một bên liền bạch đức Thế Tôn:
@@ -67,7 +67,7 @@ thân hữu và xã giao với Thế Tôn rồi ngồi xuống một bên. Ottha
 dân Licchavi cũng đến tại chỗ đức Phật, đảnh lễ Ngài và ngồi xuống một bên. Sau khi ngồi xuống một
 bên, Otthadda người Licchavi thưa với Thế Tôn:
 
-− Bạch Ðại đức, hai ba ngày về trước, Sunakkhatta, dòng họ Licchavi đến chỗ con ở và nói với con:
+− Bạch Đại đức, hai ba ngày về trước, Sunakkhatta, dòng họ Licchavi đến chỗ con ở và nói với con:
 “Này Mahàli, từ khi tôi sống gần đức Phật, không lâu quá ba năm, tôi được thấy những thiên sắc mỹ
 diệu, thích thú, phấn khởi nhưng không được nghe các thiên âm mỹ diệu, thích thú, phấn khởi”. Bạch
 Thế Tôn, những thiên âm mà Sunakkhatta dòng họ Licchavi không nghe, những thiên âm mỹ diệu, thích

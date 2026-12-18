@@ -278,7 +278,7 @@ Sàriputta và nói với Tôn giả Sàriputta:
 _Trí tuệ thâm, trí giải,_\
 _Thiện xảo đạo, phi đạo,_\
 _Ngài Sàriputta,_\
-_Là bậc Ðại trí tuệ._\
+_Là bậc Đại trí tuệ._\
 _Chính Ngài đang thuyết pháp,_\
 _Cho các vị Tỷ-kheo._\
 _Ngài giảng cách tóm tắt,_\
@@ -316,7 +316,7 @@ biết; con đường chưa được thuyết giảng, Thế Tôn thuyết giả
 Và bạch Thế Tôn, con xin mời Thế Tôn nói lên, Thế Tôn có điều gì chỉ trích con hay không, về thân hay
 về lời nói?
 
-6\. − Này Sàriputta, Ta không có gì chỉ trích Ông về thân, hay về lời nói. Này Sàriputta, Ông là bậc Ðại
+6\. − Này Sàriputta, Ta không có gì chỉ trích Ông về thân, hay về lời nói. Này Sàriputta, Ông là bậc Đại
 trí. Này Sàriputta, Ông là bậc Quảng trí. Này Sàriputta, Ông là bậc Tốc trí. Này Sàriputta, Ông là bậc
 Tiệp trí. Này Sàriputta, Ông là bậc Nhuệ trí. Này Sàriputta, Ông là bậc Thể nhập trí. Này Sàriputta, ví
 như trưởng tử, con vua Chuyển luân vương, chơn chánh vận chuyển bánh xe đã được vua cha vận
@@ -347,7 +347,7 @@ _Năm trăm Tỷ-kheo họp,_\
 _Bậc Thánh cắt kiết phược,_\
 _Vô phiền, đoạn tái sanh._\
 _Như vua Chuyển luân vương,_\
-_Ðại thần hầu xung quanh,_\
+_Đại thần hầu xung quanh,_\
 _Du hành khắp bốn phương,_\
 _Ðất này đến hải biên._\
 _Như vậy, các đệ tử,_\
@@ -406,7 +406,7 @@ _Ngài trở thành mây lớn,_\
 _Mưa móc ban đệ tử._\
 _Con từ nghỉ trưa đến,_\
 _Muốn yết kiến Ðạo Sư._\
-_Ôi bậc Ðại Anh hùng!_\
+_Ôi bậc Đại Anh hùng!_\
 _Con là đệ tử Ngài,_
 
 _Con tên Vangìsa,_\
@@ -490,7 +490,7 @@ _Thực hành lời Sư dạy._\
 _Ðệ tử chứng được gì,_\
 _Tất cả Ngài chứng được,_\
 _Nhờ tu học tinh tấn,_\
-_Ðại uy lực Ba minh,_\
+_Đại uy lực Ba minh,_\
 _Thiện xảo tâm tư người._\
 _Phật tử Kondanna,_\
 _Ðảnh lễ chân Ðạo Sư._
@@ -525,7 +525,7 @@ _Những vị đoạn tử thần,_\
 _Các đệ tử hầu hạ,_\
 _Bậc Thánh giả, Mâu-ni,_\
 _Ðã vượt qua đau khổ._\
-_Ðại thần lực Mục-liên,_\
+_Đại thần lực Mục-liên,_\
 _Quán tâm các vị ấy,_\
 _Biết họ được giải thoát,_\
 _Không còn có sanh y._\
@@ -563,7 +563,7 @@ _Chói sáng như mặt trời,_\
 _Thanh tịnh, không cấu uế._\
 _Cũng vậy Ngài thật là_
 
-_Ðại Mâu-ni Hiền Thánh,_\
+_Đại Mâu-ni Hiền Thánh,_\
 _Danh xưng Ngài sáng chói,_\
 _Vượt qua mọi thế giới._
 

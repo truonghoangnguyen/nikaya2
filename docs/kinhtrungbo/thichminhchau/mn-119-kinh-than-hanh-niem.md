@@ -29,6 +29,7 @@ chuyện này của chúng con chưa bàn xong thời Thế Tôn đến.
 -- Và này các Tỷ-kheo, thân hành niệm tu tập như thế nào, làm cho sung mãn như thế nào, có quả lớn,
 có công đức lớn?
 
+<!--pg-->
 ***(Quán niệm hơi thở)***
 
 Ở đây, này các Tỷ-kheo, Tỷ-kheo đi đến khu rừng, hay đi đến gốc cây, hay đi đến ngôi nhà trống và
@@ -40,6 +41,7 @@ thân, tôi sẽ thở vô", vị ấy tập. "Cảm giác cả toàn thân, tô
 tinh cần, các niệm và tư duy thuộc về thế tục được đoạn trừ. Nhờ đoạn trừ các pháp ấy, nội tâm được an
 trú, an tọa, chuyên nhất, định tĩnh. Như vậy, này các Tỷ-kheo, Tỷ-kheo tu tập thân hành niệm.
 
+<!--pg-->
 ***(Bốn oai nghi)***
 
 Lại nữa, này các Tỷ-kheo, Tỷ-kheo đi, biết rằng: "Tôi đi". Hay đứng, biết rằng: "Tôi đứng". Hay ngồi,
@@ -48,6 +50,7 @@ thân thể như thế ấy. Trong khi vị ấy sống không phóng dật, nhi
 về thế tục được đoạn trừ. Nhờ đoạn trừ các pháp ấy, nội tâm được an trú, an tọa, chuyên nhất, định tĩnh.
 Như vậy, này các Tỷ-kheo, Tỷ-kheo tu tập thân hành niệm.
 
+<!--pg-->
 ***(Ðầy đủ chánh niệm)***
 
 Lại nữa, này các Tỷ-kheo, Tỷ-kheo khi bước tới, bước lui biết rõ việc mình đang làm; khi ngó tới ngó
@@ -59,6 +62,7 @@ Trong khi vị ấy sống không phóng dật, nhiệt tâm, tinh cần, các n
 đoạn trừ. Nhờ đoạn trừ các pháp ấy, nội tâm được an trú, an tọa, chuyên nhất, định tĩnh. Như vậy, này
 các Tỷ-kheo, Tỷ-kheo tu tập thân hành niệm.
 
+<!--pg-->
 ***(Quán thân bất tịnh)***
 
 Lại nữa, này các Tỷ-kheo, Tỷ-kheo quán sát thân này, dưới từ bàn chân trở lên, trên cho đến đảnh tóc,
@@ -77,6 +81,7 @@ Trong khi vị ấy sống không phóng dật, nhiệt tâm, tinh cần, các n
 đoạn trừ. Nhờ đoạn trừ các pháp ấy, nội tâm được an trú, an tọa, chuyên nhất, định tĩnh. Như vậy, này
 các Tỷ-kheo, Tỷ-kheo tu tập thân hành niệm.
 
+<!--pg-->
 ***(Quán tứ đại)***
 
 Lại nữa, này các Tỷ-kheo, Tỷ-kheo quán sát thân này về các vị trí các giới và sự sắp đặt các giới: "Trong
@@ -89,6 +94,7 @@ Trong khi vị ấy sống không phóng dật, nhiệt tâm, tinh cần, các n
 đoạn trừ. Nhờ đoạn trừ các pháp ấy, nội tâm được an trú, an tọa, chuyên nhất, định tĩnh. Như vậy, này
 các Tỷ-kheo, Tỷ-kheo tu tập thân hành niệm.
 
+<!--pg-->
 ***(Quán tử thi)***
 
 Lại nữa, này các Tỷ-kheo, Tỷ-kheo như thấy một thi thể quăng bỏ trong nghĩa địa một ngày, hai ngày,
@@ -126,6 +132,7 @@ chất ấy".
 
 Trong khi vị ấy sống không phóng dật... Tỷ-kheo tu tập thân hành niệm.
 
+<!--pg-->
 ***(Các bậc Thiền)***
 
 Lại nữa, này các Tỷ-kheo, Tỷ-kheo ly dục, ly ác pháp, chứng và trú Thiền thứ nhất, một trạng thái hỷ lạc
@@ -184,6 +191,7 @@ sáng ấy thấm nhuần.
 
 Trong khi vị ấy sống an trú không phóng dật... Tỷ-kheo tu tập thân hành niệm.
 
+<!--pg-->
 ***(Sự phát triển qua thân hành niệm)***
 
 Này các Tỷ-kheo, đối với vị nào tu tập, làm cho sung mãn thân hành niệm, các thiện pháp của vị ấy đi
@@ -282,6 +290,7 @@ con ngựa đáng được điều ngự, leo lên xe ấy, tay trái nắm dây
 trí đến pháp nào cần phải chứng ngộ nhờ thắng trí, vị ấy đối mặt được sự tinh xảo (của pháp ấy), dầu
 thuộc giới xứ nào.
 
+<!--pg-->
 ***(Công đức của thân hành niệm)***
 
 Này các Tỷ-kheo, thân hành niệm được thực hành, được tu tập, được làm cho sung mãn, được làm như

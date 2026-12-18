@@ -1,4 +1,4 @@
-# MN 13. ÐẠI KINH KHỔ UẨN
+# MN 13. ĐẠI KINH KHỔ UẨN
 
 ***(Mahàdukkhakkhanda Sutta)***
 

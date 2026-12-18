@@ -1,135 +1,164 @@
-# MN 119. Kāyagatāsatisutta
+---
+description: Đức Phật thuyết giảng chi tiết về phương pháp thực hành tập trung chú ý vào thân cùng mười lợi ích thiết thực mang lại.
+---
 
-1\. Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. {#1}
+# MN 119. KINH TẬP TRUNG CHÚ Ý VÀO THÂN
+*(Kāyagatāsatisutta)*
+[Bản tóm tắt→](/kinhtrungbo/pali-vi/sum/mn-sum-119){."note-link"}
 
-2\. Atha kho sambahulānaṁ bhikkhūnaṁ pacchābhattaṁ piṇḍapātapaṭikkantānaṁ upaṭṭhānasālāyaṁ sannisinnānaṁ sannipatitānaṁ ayamantarākathā udapādi: {#2}
+1\. Tôi đã nghe như vầy − một thời Thế Tôn ở tại Sāvatthī, trong rừng Jeta, khu vườn của ông Anāthapiṇḍika. {#1}
 
-“acchariyaṁ, āvuso, abbhutaṁ, āvuso. Yāvañcidaṁ tena bhagavatā jānatā passatā arahatā sammāsambuddhena kāyagatāsati bhāvitā bahulīkatā mahapphalā vuttā mahānisaṁsā”ti.
+2\. Lúc bấy giờ, một số đông các tỳ kheo sau bữa ăn, khi đi khất thực trở về, cùng ngồi tụ họp tại giảng đường, câu chuyện trao đổi này đã khởi lên giữa họ: {#2}
 
-Ayañca hidaṁ tesaṁ bhikkhūnaṁ antarākathā vippakatā hoti, atha kho bhagavā sāyanhasamayaṁ paṭisallānā vuṭṭhito yena upaṭṭhānasālā tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi. Nisajja kho bhagavā bhikkhū āmantesi: “kāya nuttha, bhikkhave, etarahi kathāya sannisinnā, kā ca pana vo antarākathā vippakatā”ti?
+− Thật kỳ diệu, thưa các hiền giả! Thật phi thường, thưa các hiền giả! Thế Tôn − bậc biết rõ, bậc thấy rõ, bậc A-la-hán, bậc Chánh Đẳng Giác − đã nói rằng *tập trung chú ý vào thân* (niệm thân / kāyagatāsati), khi được luyện tập và thực hành thường xuyên, sẽ mang lại quả lớn và lợi ích lớn đến như vậy!
 
-“Idha, bhante, amhākaṁ pacchābhattaṁ piṇḍapātapaṭikkantānaṁ upaṭṭhānasālāyaṁ sannisinnānaṁ sannipatitānaṁ ayamantarākathā udapādi: ‘acchariyaṁ, āvuso, abbhutaṁ, āvuso. Yāvañcidaṁ tena bhagavatā jānatā passatā arahatā sammāsambuddhena kāyagatāsati bhāvitā bahulīkatā mahapphalā vuttā mahānisaṁsā’ti. Ayaṁ kho no, bhante, antarākathā vippakatā, atha bhagavā anuppatto”ti.
+Và câu chuyện trao đổi ấy của các tỳ kheo vẫn đang dở dang thì vào buổi chiều, Thế Tôn rời khỏi nơi thanh vắng, đi đến giảng đường. Sau khi đến nơi, Ngài ngồi xuống chỗ ngồi đã được trải sẵn. Ngồi xuống rồi, Thế Tôn gọi các tỳ kheo [và hỏi]:
 
-3\. “Kathaṁ bhāvitā ca, bhikkhave, kāyagatāsati kathaṁ bahulīkatā mahapphalā hoti mahānisaṁsā? {#3}
+− Này các tỳ kheo, hiện tại các ông đang ngồi tụ họp về câu chuyện gì? Câu chuyện trao đổi nào của các ông đang bị bỏ dở?
 
-4\. Idha, bhikkhave, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā nisīdati pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya parimukhaṁ satiṁ upaṭṭhapetvā. So satova assasati satova passasati; dīghaṁ vā assasanto ‘dīghaṁ assasāmī’ti pajānāti, dīghaṁ vā passasanto ‘dīghaṁ passasāmī’ti pajānāti; rassaṁ vā assasanto ‘rassaṁ assasāmī’ti pajānāti, rassaṁ vā passasanto ‘rassaṁ passasāmī’ti pajānāti; ‘sabbakāyapaṭisaṁvedī assasissāmī’ti sikkhati, ‘sabbakāyapaṭisaṁvedī passasissāmī’ti sikkhati; ‘passambhayaṁ kāyasaṅkhāraṁ assasissāmī’ti sikkhati, ‘passambhayaṁ kāyasaṅkhāraṁ passasissāmī’ti sikkhati. Tassa evaṁ appamattassa ātāpino pahitattassa viharato ye gehasitā sarasaṅkappā te pahīyanti. Tesaṁ pahānā ajjhattameva cittaṁ santiṭṭhati sannisīdati ekodi hoti samādhiyati. Evaṁ, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti. {#4}
+− Bạch Thế Tôn, ở đây, sau bữa ăn, khi đi khất thực trở về, chúng con cùng ngồi tụ họp tại giảng đường, câu chuyện trao đổi này đã khởi lên: "Thật kỳ diệu, thưa các hiền giả! Thật phi thường, thưa các hiền giả! Thế Tôn − bậc biết rõ, bậc thấy rõ, bậc A-la-hán, bậc Chánh Đẳng Giác − đã nói rằng *tập trung chú ý vào thân*, khi được luyện tập và thực hành thường xuyên, sẽ mang lại quả lớn và lợi ích lớn đến như vậy!" Bạch Thế Tôn, câu chuyện trao đổi này của chúng con đang bị bỏ dở thì Thế Tôn quang lâm.
 
-5\. Puna caparaṁ, bhikkhave, bhikkhu gacchanto vā ‘gacchāmī’ti pajānāti, ṭhito vā ‘ṭhitomhī’ti pajānāti, nisinno vā ‘nisinnomhī’ti pajānāti, sayāno vā ‘sayānomhī’ti pajānāti. Yathā yathā vā panassa kāyo paṇihito hoti tathā tathā naṁ pajānāti. Tassa evaṁ appamattassa ātāpino pahitattassa viharato ye gehasitā sarasaṅkappā te pahīyanti. Tesaṁ pahānā ajjhattameva cittaṁ santiṭṭhati sannisīdati ekodi hoti samādhiyati. Evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti. {#5}
+3\. − Này các tỳ kheo, *tập trung chú ý vào thân* được luyện tập như thế nào, được thực hành thường xuyên như thế nào thì mang lại quả lớn và lợi ích lớn? {#3}
 
-6\. Puna caparaṁ, bhikkhave, bhikkhu abhikkante paṭikkante sampajānakārī hoti, ālokite vilokite sampajānakārī hoti, samiñjite pasārite sampajānakārī hoti, saṅghāṭipattacīvaradhāraṇe sampajānakārī hoti, asite pīte khāyite sāyite sampajānakārī hoti, uccārapassāvakamme sampajānakārī hoti, gate ṭhite nisinne sutte jāgarite bhāsite tuṇhībhāve sampajānakārī hoti. Tassa evaṁ appamattassa ātāpino pahitattassa viharato ye gehasitā sarasaṅkappā te pahīyanti. Tesaṁ pahānā ajjhattameva cittaṁ santiṭṭhati sannisīdati ekodi hoti samādhiyati. Evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti. {#6}
+<!--pg-->
+#### Theo dõi hơi thở
 
-7\. Puna caparaṁ, bhikkhave, bhikkhu imameva kāyaṁ uddhaṁ pādatalā adho kesamatthakā tacapariyantaṁ pūraṁ nānappakārassa asucino paccavekkhati: ‘atthi imasmiṁ kāye kesā lomā nakhā dantā taco maṁsaṁ nhāru aṭṭhi aṭṭhimiñjaṁ vakkaṁ hadayaṁ yakanaṁ kilomakaṁ pihakaṁ papphāsaṁ antaṁ antaguṇaṁ udariyaṁ karīsaṁ pittaṁ semhaṁ pubbo lohitaṁ sedo medo assu vasā kheḷo siṅghāṇikā lasikā muttan’ti. {#7}
+4\. Này các tỳ kheo, ở đây, tỳ kheo đi vào rừng, đến gốc cây hoặc đến căn nhà trống, ngồi kiết già, giữ thân thẳng [và] thiết lập *niệm* (niệm / sati) ngay trước mặt. Vị ấy có *niệm* hít vào [và] có *niệm* thở ra. Khi hít vào hơi dài, vị ấy *biết rõ* (tuệ tri / pajānāti): "Tôi đang hít vào hơi dài"; khi thở ra hơi dài, vị ấy *biết rõ*: "Tôi đang thở ra hơi dài". Khi hít vào hơi ngắn, vị ấy *biết rõ*: "Tôi đang hít vào hơi ngắn"; khi thở ra hơi ngắn, vị ấy *biết rõ*: "Tôi đang thở ra hơi ngắn". Vị ấy luyện tập: "Cảm nhận toàn bộ thân [này], tôi sẽ hít vào"; vị ấy luyện tập: "Cảm nhận toàn bộ thân [này], tôi sẽ thở ra". Vị ấy luyện tập: "Làm dịu xuống *hoạt động của thân* (thân hành / kāyasaṅkhāraṁ), tôi sẽ hít vào"; vị ấy luyện tập: "Làm dịu xuống *hoạt động của thân*, tôi sẽ thở ra". Khi vị ấy sống *không sao nhãng* (bất phóng dật / appamattassa), nhiệt tâm [và] *quyết tâm kiên định* (tinh cần / pahitattassa) như vậy, những *ký ức và ý nghĩ hướng về đời sống thế tục* (tư duy và ức niệm liên hệ thế tục / gehasitā sarasaṅkappā) nào [khởi lên] thì đều bị *loại bỏ* (đoạn trừ / pahīyanti). Nhờ *hoàn toàn từ bỏ* (đoạn tận / pahānā) chúng, [ở bên trong] tâm trở nên ổn định, lắng đọng, *tâm hợp thành một* (nhất tâm / ekodi) và đạt định. Này các tỳ kheo, như vậy là tỳ kheo luyện tập *tập trung chú ý vào thân*. {#4}
 
-Seyyathāpi, bhikkhave, ubhatomukhā putoḷi pūrā nānāvihitassa dhaññassa, seyyathidaṁ—sālīnaṁ vīhīnaṁ muggānaṁ māsānaṁ tilānaṁ taṇḍulānaṁ, tamenaṁ cakkhumā puriso muñcitvā paccavekkheyya: ‘ime sālī ime vīhī ime muggā ime māsā ime tilā ime taṇḍulā’ti; evameva kho, bhikkhave, bhikkhu imameva kāyaṁ uddhaṁ pādatalā adho kesamatthakā tacapariyantaṁ pūraṁ nānappakārassa asucino paccavekkhati: ‘atthi imasmiṁ kāye kesā lomā nakhā dantā taco maṁsaṁ nhāru aṭṭhi aṭṭhimiñjaṁ vakkaṁ hadayaṁ yakanaṁ kilomakaṁ pihakaṁ papphāsaṁ antaṁ antaguṇaṁ udariyaṁ karīsaṁ pittaṁ semhaṁ pubbo lohitaṁ sedo medo assu vasā kheḷo siṅghāṇikā lasikā muttan’ti. Tassa evaṁ appamattassa ātāpino pahitattassa viharato ye gehasitā sarasaṅkappā te pahīyanti. Tesaṁ pahānā ajjhattameva cittaṁ santiṭṭhati sannisīdati ekodi hoti samādhiyati. Evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti.
+<!--pg-->
+#### (Nhận biết tư thế cơ thể)
+5\. Hơn nữa, này các tỳ kheo, tỳ kheo khi đi thì *biết rõ*: "Tôi đang đi"; khi đứng thì *biết rõ*: "Tôi đang đứng"; khi ngồi thì *biết rõ*: "Tôi đang ngồi"; khi nằm thì *biết rõ*: "Tôi đang nằm". Hoặc thân của vị ấy được đặt ở tư thế nào, vị ấy *biết rõ* thân ấy đúng như tư thế đó. Khi vị ấy sống *không sao nhãng*, nhiệt tâm [và] *quyết tâm kiên định* như vậy, những *ký ức và ý nghĩ hướng về đời sống thế tục* nào [khởi lên] thì đều bị *loại bỏ*. Nhờ *hoàn toàn từ bỏ* chúng, [ở bên trong] tâm trở nên ổn định, lắng đọng, *tâm hợp thành một* và đạt định. Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*. {#5}
 
-8\. Puna caparaṁ, bhikkhave, bhikkhu imameva kāyaṁ yathāṭhitaṁ yathāpaṇihitaṁ dhātuso paccavekkhati: ‘atthi imasmiṁ kāye pathavīdhātu āpodhātu tejodhātu vāyodhātū’ti. {#8}
+<!--pg-->
+#### (Nhận biết trong sinh hoạt hàng ngày)
+6\. Hơn nữa, này các tỳ kheo, tỳ kheo khi bước tới và bước lui đều hành động với *sự nhận biết rõ ràng* (tỉnh giác / sampajānakārī); khi nhìn thẳng và nhìn quanh đều hành động với *sự nhận biết rõ ràng*; khi co [tay chân] lại và duỗi ra đều hành động với *sự nhận biết rõ ràng*; khi mang y hai lớp, bình bát và y áo đều hành động với *sự nhận biết rõ ràng*; khi ăn, uống, nhai và nếm đều hành động với *sự nhận biết rõ ràng*; khi đi đại tiện và tiểu tiện đều hành động với *sự nhận biết rõ ràng*; khi đi, đứng, ngồi, ngủ, thức, nói và giữ im lặng đều hành động với *sự nhận biết rõ ràng*. Khi vị ấy sống *không sao nhãng*, nhiệt tâm [và] *quyết tâm kiên định* như vậy, những *ký ức và ý nghĩ hướng về đời sống thế tục* nào [khởi lên] thì đều bị *loại bỏ*. Nhờ *hoàn toàn từ bỏ* chúng, [ở bên trong] tâm trở nên ổn định, lắng đọng, *tâm hợp thành một* và đạt định. Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*. {#6}
 
-Seyyathāpi, bhikkhave, dakkho goghātako vā goghātakantevāsī vā gāviṁ vadhitvā catumahāpathe bilaso vibhajitvā nisinno assa; evameva kho, bhikkhave, bhikkhu imameva kāyaṁ yathāṭhitaṁ yathāpaṇihitaṁ dhātuso paccavekkhati: ‘atthi imasmiṁ kāye pathavīdhātu āpodhātu tejodhātu vāyodhātū’ti. Tassa evaṁ appamattassa ātāpino pahitattassa viharato ye gehasitā sarasaṅkappā te pahīyanti. Tesaṁ pahānā ajjhattameva cittaṁ santiṭṭhati sannisīdati ekodi hoti samādhiyati. Evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti.
+<!--pg-->
+#### (Quan sát các bộ phận giải phẫu)
+7\. Hơn nữa, này các tỳ kheo, tỳ kheo *xem xét kỹ lưỡng* (quán sát / paccavekkhati) chính thân này − từ lòng bàn chân trở lên, từ đỉnh tóc trở xuống, được bao bọc bởi lớp da, chứa đầy nhiều thứ bất tịnh khác nhau: "Trong thân này có tóc, lông, móng, răng, da, thịt, gân, xương, tủy xương, thận, tim, gan, màng ngực, lá lách, phổi, ruột, màng ruột, thức ăn chưa tiêu, phân, mật, đờm, mủ, máu, mồ hôi, mỡ cứng, nước mắt, mỡ lỏng, nước bọt, nước mũi, nước khớp xương và nước tiểu." {#7}
 
-9\. Puna caparaṁ, bhikkhave, bhikkhu seyyathāpi passeyya sarīraṁ sivathikāya chaḍḍitaṁ ekāhamataṁ vā dvīhamataṁ vā tīhamataṁ vā uddhumātakaṁ vinīlakaṁ vipubbakajātaṁ. So imameva kāyaṁ upasaṁharati: ‘ayampi kho kāyo evaṁdhammo evaṁbhāvī evaṁanatīto’ti. Tassa evaṁ appamattassa ātāpino pahitattassa viharato ye gehasitā sarasaṅkappā te pahīyanti. Tesaṁ pahānā ajjhattameva cittaṁ santiṭṭhati sannisīdati ekodi hoti samādhiyati. Evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti. {#9}
+Này các tỳ kheo, ví như một chiếc bao mở hai đầu chứa đầy nhiều loại ngũ cốc khác nhau − như là lúa thượng hạng, lúa thường, đậu xanh, đậu đen, mè và gạo đã xát. Một người có mắt sáng mở [bao ấy] ra rồi *xem xét kỹ lưỡng*: "Đây là lúa thượng hạng, đây là lúa thường, đây là đậu xanh, đây là đậu đen, đây là mè, đây là gạo đã xát." Cũng vậy, này các tỳ kheo, tỳ kheo *xem xét kỹ lưỡng* chính thân này − từ lòng bàn chân trở lên, từ đỉnh tóc trở xuống, được bao bọc bởi lớp da, chứa đầy nhiều thứ bất tịnh khác nhau: "Trong thân này có tóc, lông, móng, răng, da, thịt, gân, xương, tủy xương, thận, tim, gan, màng ngực, lá lách, phổi, ruột, màng ruột, thức ăn chưa tiêu, phân, mật, đờm, mủ, máu, mồ hôi, mỡ cứng, nước mắt, mỡ lỏng, nước bọt, nước mũi, nước khớp xương và nước tiểu." Khi vị ấy sống *không sao nhãng*, nhiệt tâm [và] *quyết tâm kiên định* như vậy, những *ký ức và ý nghĩ hướng về đời sống thế tục* nào [khởi lên] thì đều bị *loại bỏ*. Nhờ *hoàn toàn từ bỏ* chúng, [ở bên trong] tâm trở nên ổn định, lắng đọng, *tâm hợp thành một* và đạt định. Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*.
 
-10\. Puna caparaṁ, bhikkhave, bhikkhu seyyathāpi passeyya sarīraṁ sivathikāya chaḍḍitaṁ kākehi vā khajjamānaṁ kulalehi vā khajjamānaṁ gijjhehi vā khajjamānaṁ kaṅkehi vā khajjamānaṁ sunakhehi vā khajjamānaṁ byagghehi vā khajjamānaṁ dīpīhi vā khajjamānaṁ siṅgālehi vā khajjamānaṁ vividhehi vā pāṇakajātehi khajjamānaṁ. So imameva kāyaṁ upasaṁharati: ‘ayampi kho kāyo evaṁdhammo evaṁbhāvī evaṁanatīto’ti. Tassa evaṁ appamattassa …pe… evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti. {#10}
+<!--pg-->
+#### (Phân tích theo bốn đặc tính vật lý)
 
-11-14\. Puna caparaṁ, bhikkhave, bhikkhu seyyathāpi passeyya sarīraṁ sivathikāya chaḍḍitaṁ aṭṭhikasaṅkhalikaṁ samaṁsalohitaṁ nhārusambandhaṁ …pe… aṭṭhikasaṅkhalikaṁ nimmaṁsalohitamakkhitaṁ nhārusambandhaṁ …pe… aṭṭhikasaṅkhalikaṁ apagatamaṁsalohitaṁ nhārusambandhaṁ …pe… aṭṭhikāni apagatasambandhāni disāvidisāvikkhittāni aññena hatthaṭṭhikaṁ aññena pādaṭṭhikaṁ aññena gopphakaṭṭhikaṁ aññena jaṅghaṭṭhikaṁ aññena ūruṭṭhikaṁ aññena kaṭiṭṭhikaṁ aññena phāsukaṭṭhikaṁ aññena piṭṭhiṭṭhikaṁ aññena khandhaṭṭhikaṁ aññena gīvaṭṭhikaṁ aññena hanukaṭṭhikaṁ aññena dantaṭṭhikaṁ aññena sīsakaṭāhaṁ. So imameva kāyaṁ upasaṁharati: ‘ayampi kho kāyo evaṁdhammo evaṁbhāvī evaṁanatīto’ti. Tassa evaṁ appamattassa …pe… evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti.
+8\. Hơn nữa, này các tỳ kheo, tỳ kheo *xem xét kỹ lưỡng* chính thân này, đúng như nó đang hiện hữu [và] đúng như nó đang được đặt để, theo từng *đặc tính* (giới / dhātuso): "Trong thân này có *tính đất* (địa đại / pathavīdhātu), *tính nước* (thủy đại / āpodhātu), *tính lửa* (hỏa đại / tejodhātu) và *tính gió* (phong đại / vāyodhātu)." {#8}
 
-15-17\. Puna caparaṁ, bhikkhave, bhikkhu seyyathāpi passeyya sarīraṁ sivathikāya chaḍḍitaṁ—aṭṭhikāni setāni saṅkhavaṇṇapaṭibhāgāni …pe… aṭṭhikāni puñjakitāni terovassikāni …pe… aṭṭhikāni pūtīni cuṇṇakajātāni. So imameva kāyaṁ upasaṁharati: ‘ayampi kho kāyo evaṁdhammo evaṁbhāvī evaṁanatīto’ti. Tassa evaṁ appamattassa … pe… evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti.
+Này các tỳ kheo, ví như một người đồ tể khéo tay hoặc người học việc của đồ tể, sau khi giết một con bò, đã chia [thịt] thành từng phần và ngồi [bán] tại ngã tư đường lớn. Cũng vậy, này các tỳ kheo, tỳ kheo *xem xét kỹ lưỡng* chính thân này, đúng như nó đang hiện hữu [và] đúng như nó đang được đặt để, theo từng *đặc tính*: "Trong thân này có *tính đất*, *tính nước*, *tính lửa* và *tính gió*." Khi vị ấy sống *không sao nhãng*, nhiệt tâm [và] *quyết tâm kiên định* như vậy, những *ký ức và ý nghĩ hướng về đời sống thế tục* nào [khởi lên] thì đều bị *loại bỏ*. Nhờ *hoàn toàn từ bỏ* chúng, [ở bên trong] tâm trở nên ổn định, lắng đọng, *tâm hợp thành một* và đạt định. Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*.
 
-18\. Puna caparaṁ, bhikkhave, bhikkhu vivicceva kāmehi …pe… paṭhamaṁ jhānaṁ upasampajja viharati. So imameva kāyaṁ vivekajena pītisukhena abhisandeti parisandeti paripūreti parippharati, nāssa kiñci sabbāvato kāyassa vivekajena pītisukhena apphuṭaṁ hoti. Seyyathāpi, bhikkhave, dakkho nhāpako vā nhāpakantevāsī vā kaṁsathāle nhānīyacuṇṇāni ākiritvā udakena paripphosakaṁ paripphosakaṁ sanneyya, sāyaṁ nhānīyapiṇḍi snehānugatā snehaparetā santarabāhirā phuṭā snehena na ca pagghariṇī; evameva kho, bhikkhave, bhikkhu imameva kāyaṁ vivekajena pītisukhena abhisandeti parisandeti paripūreti parippharati; nāssa kiñci sabbāvato kāyassa vivekajena pītisukhena apphuṭaṁ hoti. Tassa evaṁ appamattassa … pe… evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti. {#18}
+<!--pg-->
+#### (Quán sát quá trình phân hủy của tử thi)
+9\. Hơn nữa, này các tỳ kheo, ví như tỳ kheo nhìn thấy một tử thi bị vứt bỏ tại bãi tha ma, đã chết một ngày, hai ngày hoặc ba ngày, trương phình lên, tím bầm lại [và] rỉ mủ chảy ra. Vị ấy liên hệ đến chính thân này: "Thân này cũng có *quy luật* (pháp / dhammo) như vậy, sẽ trở thành như vậy [và] không vượt thoát được tình trạng như vậy." Khi vị ấy sống *không sao nhãng*, nhiệt tâm [và] *quyết tâm kiên định* như vậy, những *ký ức và ý nghĩ hướng về đời sống thế tục* nào [khởi lên] thì đều bị *loại bỏ*. Nhờ *hoàn toàn từ bỏ* chúng, [ở bên trong] tâm trở nên ổn định, lắng đọng, *tâm hợp thành một* và đạt định. Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*. {#9}
 
-19\. Puna caparaṁ, bhikkhave, bhikkhu vitakkavicārānaṁ vūpasamā …pe… dutiyaṁ jhānaṁ upasampajja viharati. So imameva kāyaṁ samādhijena pītisukhena abhisandeti parisandeti paripūreti parippharati; nāssa kiñci sabbāvato kāyassa samādhijena pītisukhena apphuṭaṁ hoti. Seyyathāpi, bhikkhave, udakarahado gambhīro ubbhidodako. Tassa nevassa puratthimāya disāya udakassa āyamukhaṁ na pacchimāya disāya udakassa āyamukhaṁ na uttarāya disāya udakassa āyamukhaṁ na dakkhiṇāya disāya udakassa āyamukhaṁ; devo ca na kālena kālaṁ sammā dhāraṁ anuppaveccheyya; atha kho tamhāva udakarahadā sītā vāridhārā ubbhijjitvā tameva udakarahadaṁ sītena vārinā abhisandeyya parisandeyya paripūreyya paripphareyya, nāssa kiñci sabbāvato udakarahadassa sītena vārinā apphuṭaṁ assa; evameva kho, bhikkhave, bhikkhu imameva kāyaṁ samādhijena pītisukhena abhisandeti parisandeti paripūreti parippharati, nāssa kiñci sabbāvato kāyassa samādhijena pītisukhena apphuṭaṁ hoti. Tassa evaṁ appamattassa …pe… evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti. {#19}
+10\. Hơn nữa, này các tỳ kheo, ví như tỳ kheo nhìn thấy một tử thi bị vứt bỏ tại bãi tha ma, đang bị quạ rỉa ăn, bị diều hâu rỉa ăn, bị kền kền rỉa ăn, bị chim ưng rỉa ăn, bị chó cắn xé, bị hổ ăn thịt, bị báo ăn thịt, bị chó rừng ăn thịt hoặc bị nhiều loài sinh vật nhỏ khác nhau rúc ăn. Vị ấy liên hệ đến chính thân này: "Thân này cũng có *quy luật* như vậy, sẽ trở thành như vậy [và] không vượt thoát được tình trạng như vậy." Khi vị ấy sống *không sao nhãng* [...lặp lại...] Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*. {#10}
 
-20\. Puna caparaṁ, bhikkhave, bhikkhu pītiyā ca virāgā …pe… tatiyaṁ jhānaṁ upasampajja viharati. So imameva kāyaṁ nippītikena sukhena abhisandeti parisandeti paripūreti parippharati, nāssa kiñci sabbāvato kāyassa nippītikena sukhena apphuṭaṁ hoti. Seyyathāpi, bhikkhave, uppaliniyaṁ vā paduminiyaṁ vā puṇḍarīkiniyaṁ vā appekaccāni uppalāni vā padumāni vā puṇḍarīkāni vā udake jātāni udake saṁvaḍḍhāni udakānuggatāni antonimuggaposīni, tāni yāva caggā yāva ca mūlā sītena vārinā abhisannāni parisannāni paripūrāni paripphuṭāni, nāssa kiñci sabbāvataṁ uppalānaṁ vā padumānaṁ vā puṇḍarīkānaṁ vā sītena vārinā apphuṭaṁ assa; evameva kho, bhikkhave, bhikkhu imameva kāyaṁ nippītikena sukhena abhisandeti parisandeti paripūreti parippharati, nāssa kiñci sabbāvato kāyassa nippītikena sukhena apphuṭaṁ hoti. Tassa evaṁ appamattassa …pe… evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti. {#20}
+11-14\. Hơn nữa, này các tỳ kheo, ví như tỳ kheo nhìn thấy một tử thi bị vứt bỏ tại bãi tha ma: [chỉ còn là] một bộ xương còn dính thịt và máu, được kết nối bằng gân [...lặp lại...] một bộ xương không còn thịt nhưng còn dính máu, được kết nối bằng gân [...lặp lại...] một bộ xương không còn thịt và máu, [chỉ còn] được kết nối bằng gân [...lặp lại...] những mảnh xương không còn liên kết, vương vãi khắp các phương và phương phụ − chỗ này là xương tay, chỗ kia là xương bàn chân, chỗ kia là xương mắt cá chân, chỗ kia là xương ống chân, chỗ kia là xương đùi, chỗ kia là xương hông, chỗ kia là xương sườn, chỗ kia là xương sống, chỗ kia là xương vai, chỗ kia là xương cổ, chỗ kia là xương hàm, chỗ kia là xương răng, chỗ kia là hộp sọ. Vị ấy liên hệ đến chính thân này: "Thân này cũng có *quy luật* như vậy, sẽ trở thành như vậy [và] không vượt thoát được tình trạng như vậy." Khi vị ấy sống *không sao nhãng* [...lặp lại...] Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*.
 
-21\. Puna caparaṁ, bhikkhave, bhikkhu sukhassa ca pahānā …pe… catutthaṁ jhānaṁ upasampajja viharati. So imameva kāyaṁ parisuddhena cetasā pariyodātena pharitvā nisinno hoti; nāssa kiñci sabbāvato kāyassa parisuddhena cetasā pariyodātena apphuṭaṁ hoti. Seyyathāpi, bhikkhave, puriso odātena vatthena sasīsaṁ pārupitvā nisinno assa, nāssa kiñci sabbāvato kāyassa odātena vatthena apphuṭaṁ assa; evameva kho, bhikkhave, bhikkhu imameva kāyaṁ parisuddhena cetasā pariyodātena pharitvā nisinno hoti, nāssa kiñci sabbāvato kāyassa parisuddhena cetasā pariyodātena apphuṭaṁ hoti. Tassa evaṁ appamattassa ātāpino pahitattassa viharato ye gehasitā sarasaṅkappā te pahīyanti. Tesaṁ pahānā ajjhattameva cittaṁ santiṭṭhati, sannisīdati ekodi hoti samādhiyati. Evampi, bhikkhave, bhikkhu kāyagatāsatiṁ bhāveti. {#21}
+15-17\. Hơn nữa, này các tỳ kheo, ví như tỳ kheo nhìn thấy một tử thi bị vứt bỏ tại bãi tha ma − những mảnh xương trắng hếu có màu giống như vỏ ốc [...lặp lại...] những mảnh xương chất thành đống đã quá một năm [...lặp lại...] những mảnh xương mục nát biến thành tro bụi. Vị ấy liên hệ đến chính thân này: "Thân này cũng có *quy luật* như vậy, sẽ trở thành như vậy [và] không vượt thoát được tình trạng như vậy." Khi vị ấy sống *không sao nhãng* [...lặp lại...] Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*.
 
-22\. Yassa kassaci, bhikkhave, kāyagatāsati bhāvitā bahulīkatā, antogadhāvāssa kusalā dhammā ye keci vijjābhāgiyā. Seyyathāpi, bhikkhave, yassa kassaci mahāsamuddo cetasā phuṭo, antogadhāvāssa kunnadiyo yā kāci samuddaṅgamā; evameva kho, bhikkhave, yassa kassaci kāyagatāsati bhāvitā bahulīkatā, antogadhāvāssa kusalā dhammā ye keci vijjābhāgiyā. {#22}
+<!--pg-->
+#### (Cảm nhận thân trong bốn tầng Thiền-na)
+18\. Hơn nữa, này các tỳ kheo, tỳ kheo *rời bỏ khỏi* (ly / vivicca) *bản năng* (dục / kāmehi) [...lặp lại...] đạt được và an trú tầng *Thiền-na* (thiền / jhānaṁ) thứ nhất. Vị ấy làm cho chính thân này thấm đẫm, dầm ướt, tràn đầy và lan tỏa khắp bằng sự *phấn chấn* (hỷ / pīti) và *hạnh phúc* (lạc / sukha) sinh ra từ sự *rời bỏ* (viễn ly / viveka); không có bất kỳ phần nào trên toàn bộ thân của vị ấy mà không được thấm nhuần sự *phấn chấn* và *hạnh phúc* sinh ra từ sự *rời bỏ* ấy. Này các tỳ kheo, ví như một người hầu tắm khéo tay hoặc người học việc của người hầu tắm rắc bột tắm vào chậu đồng, rồi vừa vẩy nước từng chút từng chút vừa nhào nặn; cục bột tắm ấy thấm đẫm độ ẩm, hòa quyện độ ẩm, thấm đều cả trong lẫn ngoài mà không nhỏ giọt. Cũng vậy, này các tỳ kheo, tỳ kheo làm cho chính thân này thấm đẫm, dầm ướt, tràn đầy và lan tỏa khắp bằng sự *phấn chấn* và *hạnh phúc* sinh ra từ sự *rời bỏ*; không có bất kỳ phần nào trên toàn bộ thân của vị ấy mà không được thấm nhuần sự *phấn chấn* và *hạnh phúc* sinh ra từ sự *rời bỏ* ấy. Khi vị ấy sống *không sao nhãng* [...lặp lại...] Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*. {#18}
 
-23\. Yassa kassaci, bhikkhave, kāyagatāsati abhāvitā abahulīkatā, labhati tassa māro otāraṁ, labhati tassa māro ārammaṇaṁ. Seyyathāpi, bhikkhave, puriso garukaṁ silāguḷaṁ allamattikāpuñje pakkhipeyya. {#23}
+19\. Hơn nữa, này các tỳ kheo, tỳ kheo do sự *lắng dịu* (diệt / vūpasamā) của việc *chủ động hướng sự chú ý và nỗ lực duy trì sự chú ý* (tầm và tứ / vitakkavicārānaṁ) [...lặp lại...] đạt được và an trú tầng *Thiền-na* thứ hai. Vị ấy làm cho chính thân này thấm đẫm, dầm ướt, tràn đầy và lan tỏa khắp bằng sự *phấn chấn* và *hạnh phúc* sinh ra từ định; không có bất kỳ phần nào trên toàn bộ thân của vị ấy mà không được thấm nhuần sự *phấn chấn* và *hạnh phúc* sinh ra từ định ấy. Này các tỳ kheo, ví như một hồ nước sâu có mạch nước ngầm phun lên. Hồ ấy không có cửa nước chảy vào từ hướng đông, không có cửa nước chảy vào từ hướng tây, không có cửa nước chảy vào từ hướng bắc, không có cửa nước chảy vào từ hướng nam; và trời cũng không đổ mưa đúng lúc theo từng thời kỳ. Thế nhưng, từ chính hồ nước ấy, dòng nước mát lạnh phun lên làm thấm đẫm, dầm ướt, tràn đầy và lan tỏa khắp chính hồ nước ấy bằng nước mát lạnh; không có bất kỳ phần nào của toàn bộ hồ nước ấy mà không được thấm nhuần nước mát lạnh. Cũng vậy, này các tỳ kheo, tỳ kheo làm cho chính thân này thấm đẫm, dầm ướt, tràn đầy và lan tỏa khắp bằng sự *phấn chấn* và *hạnh phúc* sinh ra từ định; không có bất kỳ phần nào trên toàn bộ thân của vị ấy mà không được thấm nhuần sự *phấn chấn* và *hạnh phúc* sinh ra từ định ấy. Khi vị ấy sống *không sao nhãng* [...lặp lại...] Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*. {#19}
 
-Taṁ kiṁ maññatha, bhikkhave, api nu taṁ garukaṁ silāguḷaṁ allamattikāpuñje labhetha otāran”ti?
+20\. Hơn nữa, này các tỳ kheo, tỳ kheo do *cạn đắm nhiễm* (ly tham / virāgā) đối với *phấn chấn* [...lặp lại...] đạt được và an trú tầng *Thiền-na* thứ ba. Vị ấy làm cho chính thân này thấm đẫm, dầm ướt, tràn đầy và lan tỏa khắp bằng *hạnh phúc* không có *phấn chấn*; không có bất kỳ phần nào trên toàn bộ thân của vị ấy mà không được thấm nhuần *hạnh phúc* không có *phấn chấn* ấy. Này các tỳ kheo, ví như trong một hồ súng xanh, hồ sen hồng hoặc hồ sen trắng, có một số hoa súng xanh, sen hồng hoặc sen trắng sinh ra trong nước, lớn lên trong nước, không vươn khỏi mặt nước [mà] được nuôi dưỡng chìm trong lòng nước; từ ngọn cho đến gốc rễ, chúng được thấm đẫm, dầm ướt, tràn đầy và lan tỏa khắp bởi nước mát lạnh; không có bất kỳ phần nào của toàn bộ những hoa súng xanh, sen hồng hoặc sen trắng ấy mà không được thấm nhuần nước mát lạnh. Cũng vậy, này các tỳ kheo, tỳ kheo làm cho chính thân này thấm đẫm, dầm ướt, tràn đầy và lan tỏa khắp bằng *hạnh phúc* không có *phấn chấn*; không có bất kỳ phần nào trên toàn bộ thân của vị ấy mà không được thấm nhuần *hạnh phúc* không có *phấn chấn* ấy. Khi vị ấy sống *không sao nhãng* [...lặp lại...] Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*. {#20}
 
-“Evaṁ, bhante”.
+21\. Hơn nữa, này các tỳ kheo, tỳ kheo do *hoàn toàn từ bỏ* *hạnh phúc* [...lặp lại...] đạt được và an trú tầng *Thiền-na* thứ tư. Vị ấy ngồi, lan tỏa khắp chính thân này bằng một tâm *trong sạch* (thanh tịnh / parisuddhena) và sáng ngời; không có bất kỳ phần nào trên toàn bộ thân của vị ấy mà không được lan tỏa bởi tâm *trong sạch* và sáng ngời ấy. Này các tỳ kheo, ví như một người đang ngồi, trùm kín cả đầu bằng một tấm vải trắng; không có bất kỳ phần nào trên toàn bộ thân của người ấy mà không được che phủ bởi tấm vải trắng. Cũng vậy, này các tỳ kheo, tỳ kheo ngồi, lan tỏa khắp chính thân này bằng một tâm *trong sạch* và sáng ngời; không có bất kỳ phần nào trên toàn bộ thân của vị ấy mà không được lan tỏa bởi tâm *trong sạch* và sáng ngời ấy. Khi vị ấy sống *không sao nhãng*, nhiệt tâm [và] *quyết tâm kiên định* như vậy, những *ký ức và ý nghĩ hướng về đời sống thế tục* nào [khởi lên] thì đều bị *loại bỏ*. Nhờ *hoàn toàn từ bỏ* chúng, [ở bên trong] tâm trở nên ổn định, lắng đọng, *tâm hợp thành một* và đạt định. Này các tỳ kheo, như vậy nữa là tỳ kheo luyện tập *tập trung chú ý vào thân*. {#21}
 
-“Evameva kho, bhikkhave, yassa kassaci kāyagatāsati abhāvitā abahulīkatā, labhati tassa māro otāraṁ, labhati tassa māro ārammaṇaṁ.
+<!--pg-->
+#### (Nền tảng và khả năng phòng vệ tâm lý)
+22\. Này các tỳ kheo, đối với bất kỳ ai đã luyện tập và thực hành thường xuyên *tập trung chú ý vào thân*, mọi *những điều thiện* (thiện pháp / kusalā dhammā) nào thuộc phần *hiểu biết* (minh phần / vijjābhāgiyā) đều được bao hàm trong đó. Này các tỳ kheo, ví như đối với bất kỳ ai đã bao quát đại dương bằng tâm [của mình], mọi con sông nhỏ nào đổ ra biển đều được bao hàm trong đó. Cũng vậy, này các tỳ kheo, đối với bất kỳ ai đã luyện tập và thực hành thường xuyên *tập trung chú ý vào thân*, mọi *những điều thiện* nào thuộc phần *hiểu biết* đều được bao hàm trong đó. {#22}
 
-24\. Seyyathāpi, bhikkhave, sukkhaṁ kaṭṭhaṁ koḷāpaṁ; atha puriso āgaccheyya uttarāraṇiṁ ādāya: ‘aggiṁ abhinibbattessāmi, tejo pātukarissāmī’ti. {#24}
+23\. Này các tỳ kheo, đối với bất kỳ ai không luyện tập và không thực hành thường xuyên *tập trung chú ý vào thân*, Ác ma tìm được *lối xâm nhập* (cơ hội / otāraṁ) ở người ấy, Ác ma tìm được *chỗ bám víu* (đối tượng / ārammaṇaṁ) ở người ấy. Này các tỳ kheo, ví như một người ném một hòn đá tròn nặng vào một đống đất sét ướt. {#23}
 
-Taṁ kiṁ maññatha, bhikkhave, api nu so puriso amuṁ sukkhaṁ kaṭṭhaṁ koḷāpaṁ uttarāraṇiṁ ādāya abhimanthento aggiṁ abhinibbatteyya, tejo pātukareyyā”ti?
+− Này các tỳ kheo, các ông nghĩ thế nào? Hòn đá tròn nặng ấy có tìm được *lối xâm nhập* vào đống đất sét ướt không?
 
-“Evaṁ, bhante”.
+− Thưa vâng, bạch Thế Tôn.
 
-“Evameva kho, bhikkhave, yassa kassaci kāyagatāsati abhāvitā abahulīkatā, labhati tassa māro otāraṁ, labhati tassa māro ārammaṇaṁ.
+− Cũng vậy, này các tỳ kheo, đối với bất kỳ ai không luyện tập và không thực hành thường xuyên *tập trung chú ý vào thân*, Ác ma tìm được *lối xâm nhập* ở người ấy, Ác ma tìm được *chỗ bám víu* ở người ấy.
 
-25\. Seyyathāpi, bhikkhave, udakamaṇiko ritto tuccho ādhāre ṭhapito; atha puriso āgaccheyya udakabhāraṁ ādāya. {#25}
+24\. Này các tỳ kheo, ví như có một khúc củi khô và rỗng kiệt; rồi một người cầm que khoan lửa đi tới [nghĩ rằng]: "Tôi sẽ tạo ra lửa, tôi sẽ làm xuất hiện sức nóng." {#24}
 
-Taṁ kiṁ maññatha, bhikkhave, api nu so puriso labhetha udakassa nikkhepanan”ti?
+− Này các tỳ kheo, các ông nghĩ thế nào? Khi người ấy cầm que khoan lửa chà xát vào khúc củi khô và rỗng kiệt kia, người ấy có thể tạo ra lửa, làm xuất hiện sức nóng không?
 
-“Evaṁ, bhante”.
+− Thưa vâng, bạch Thế Tôn.
 
-“Evameva kho, bhikkhave, yassa kassaci kāyagatāsati abhāvitā abahulīkatā, labhati tassa māro otāraṁ, labhati tassa māro ārammaṇaṁ.
+− Cũng vậy, này các tỳ kheo, đối với bất kỳ ai không luyện tập và không thực hành thường xuyên *tập trung chú ý vào thân*, Ác ma tìm được *lối xâm nhập* ở người ấy, Ác ma tìm được *chỗ bám víu* ở người ấy.
 
-26\. Yassa kassaci, bhikkhave, kāyagatāsati bhāvitā bahulīkatā, na tassa labhati māro otāraṁ, na tassa labhati māro ārammaṇaṁ. {#26}
+25\. Này các tỳ kheo, ví như có một chiếc lu nước trống rỗng đặt trên giá đỡ; rồi một người mang một gánh nước đi tới. {#25}
 
-Seyyathāpi, bhikkhave, puriso lahukaṁ suttaguḷaṁ sabbasāramaye aggaḷaphalake pakkhipeyya.
+− Này các tỳ kheo, các ông nghĩ thế nào? Người ấy có tìm được chỗ để đổ nước vào không?
 
-Taṁ kiṁ maññatha, bhikkhave, api nu so puriso taṁ lahukaṁ suttaguḷaṁ sabbasāramaye aggaḷaphalake labhetha otāran”ti?
+− Thưa vâng, bạch Thế Tôn.
 
-“No hetaṁ, bhante”.
+− Cũng vậy, này các tỳ kheo, đối với bất kỳ ai không luyện tập và không thực hành thường xuyên *tập trung chú ý vào thân*, Ác ma tìm được *lối xâm nhập* ở người ấy, Ác ma tìm được *chỗ bám víu* ở người ấy.
 
-“Evameva kho, bhikkhave, yassa kassaci kāyagatāsati bhāvitā bahulīkatā, na tassa labhati māro otāraṁ, na tassa labhati māro ārammaṇaṁ.
+26\. Này các tỳ kheo, đối với bất kỳ ai đã luyện tập và thực hành thường xuyên *tập trung chú ý vào thân*, Ác ma không tìm được *lối xâm nhập* ở người ấy, Ác ma không tìm được *chỗ bám víu* ở người ấy. {#26}
 
-27\. Seyyathāpi, bhikkhave, allaṁ kaṭṭhaṁ sasnehaṁ; atha puriso āgaccheyya uttarāraṇiṁ ādāya: ‘aggiṁ abhinibbattessāmi, tejo pātukarissāmī’ti. {#27}
+Này các tỳ kheo, ví như một người ném một cuộn chỉ nhẹ vào một tấm ván cửa làm hoàn toàn bằng gỗ lõi cứng.
 
-Taṁ kiṁ maññatha, bhikkhave, api nu so puriso amuṁ allaṁ kaṭṭhaṁ sasnehaṁ uttarāraṇiṁ ādāya abhimanthento aggiṁ abhinibbatteyya, tejo pātukareyyā”ti?
+− Này các tỳ kheo, các ông nghĩ thế nào? Người ấy có thể làm cho cuộn chỉ nhẹ ấy tìm được *lối xâm nhập* vào tấm ván cửa làm hoàn toàn bằng gỗ lõi cứng không?
 
-“No hetaṁ, bhante”.
+− Thưa không, bạch Thế Tôn.
 
-“Evameva kho, bhikkhave, yassa kassaci kāyagatāsati bhāvitā bahulīkatā, na tassa labhati māro otāraṁ, na tassa labhati māro ārammaṇaṁ. Seyyathāpi, bhikkhave, udakamaṇiko pūro udakassa samatittiko kākapeyyo ādhāre ṭhapito; atha puriso āgaccheyya udakabhāraṁ ādāya.
+− Cũng vậy, này các tỳ kheo, đối với bất kỳ ai đã luyện tập và thực hành thường xuyên *tập trung chú ý vào thân*, Ác ma không tìm được *lối xâm nhập* ở người ấy, Ác ma không tìm được *chỗ bám víu* ở người ấy.
 
-28\. Taṁ kiṁ maññatha, bhikkhave, api nu so puriso labhetha udakassa nikkhepanan”ti? {#28}
+27\. Này các tỳ kheo, ví như có một khúc củi tươi còn đầy nhựa; rồi một người cầm que khoan lửa đi tới [nghĩ rằng]: "Tôi sẽ tạo ra lửa, tôi sẽ làm xuất hiện sức nóng." {#27}
 
-“No hetaṁ, bhante”.
+− Này các tỳ kheo, các ông nghĩ thế nào? Khi người ấy cầm que khoan lửa chà xát vào khúc củi tươi còn đầy nhựa kia, người ấy có thể tạo ra lửa, làm xuất hiện sức nóng không?
 
-“Evameva kho, bhikkhave, yassa kassaci kāyagatāsati bhāvitā bahulīkatā, na tassa labhati māro otāraṁ, na tassa labhati māro ārammaṇaṁ.
+− Thưa không, bạch Thế Tôn.
 
-29\. Yassa kassaci, bhikkhave, kāyagatāsati bhāvitā bahulīkatā, so yassa yassa abhiññāsacchikaraṇīyassa dhammassa cittaṁ abhininnāmeti abhiññāsacchikiriyāya, tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane. {#29}
+− Cũng vậy, này các tỳ kheo, đối với bất kỳ ai đã luyện tập và thực hành thường xuyên *tập trung chú ý vào thân*, Ác ma không tìm được *lối xâm nhập* ở người ấy, Ác ma không tìm được *chỗ bám víu* ở người ấy. Này các tỳ kheo, ví như có một chiếc lu nước đầy ắp ngang miệng đến mức quạ [đậu trên miệng] có thể uống được, đặt trên giá đỡ; rồi một người mang một gánh nước đi tới.
 
-Seyyathāpi, bhikkhave, udakamaṇiko pūro udakassa samatittiko kākapeyyo ādhāre ṭhapito. Tamenaṁ balavā puriso yato yato āviñcheyya, āgaccheyya udakan”ti?
+28\. − Này các tỳ kheo, các ông nghĩ thế nào? Người ấy có tìm được chỗ để đổ nước vào không? {#28}
 
-“Evaṁ, bhante”.
+− Thưa không, bạch Thế Tôn.
 
-“Evameva kho, bhikkhave, yassa kassaci kāyagatāsati bhāvitā bahulīkatā so, yassa yassa abhiññāsacchikaraṇīyassa dhammassa cittaṁ abhininnāmeti abhiññāsacchikiriyāya, tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane.
+− Cũng vậy, này các tỳ kheo, đối với bất kỳ ai đã luyện tập và thực hành thường xuyên *tập trung chú ý vào thân*, Ác ma không tìm được *lối xâm nhập* ở người ấy, Ác ma không tìm được *chỗ bám víu* ở người ấy.
 
-30\. Seyyathāpi, bhikkhave, same bhūmibhāge caturassā pokkharaṇī assa āḷibandhā pūrā udakassa samatittikā kākapeyyā. Tamenaṁ balavā puriso yato yato āḷiṁ muñceyya āgaccheyya udakan”ti? {#30}
+29\. Này các tỳ kheo, đối với bất kỳ ai đã luyện tập và thực hành thường xuyên *tập trung chú ý vào thân*, hễ vị ấy hướng tâm đến bất kỳ *Điều* (pháp / dhammassa) nào cần được *hiểu toàn bộ* (thắng tri / abhiññā) và *trực tiếp chứng nghiệm* (chứng ngộ / sacchikaraṇīyassa) để *hiểu toàn bộ* và *trực tiếp chứng nghiệm* [điều ấy], thì ngay tại đó vị ấy đạt được *khả năng tự mình chứng kiến* (khả năng tự chứng / sakkhibhabbataṁ), mỗi khi có cơ hội thích hợp. {#29}
 
-“Evaṁ, bhante”.
+Này các tỳ kheo, ví như có một chiếc lu nước đầy ắp ngang miệng đến mức quạ có thể uống được, đặt trên giá đỡ. Một người khỏe mạnh nghiêng chiếc lu ấy về bất kỳ phía nào, nước có chảy ra không?
 
-“Evameva kho, bhikkhave, yassa kassaci kāyagatāsati bhāvitā bahulīkatā, so yassa yassa abhiññāsacchikaraṇīyassa dhammassa cittaṁ abhininnāmeti abhiññāsacchikiriyāya, tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane. Seyyathāpi, bhikkhave, subhūmiyaṁ catumahāpathe ājaññaratho yutto assa ṭhito odhastapatodo; tamenaṁ dakkho yoggācariyo assadammasārathi abhiruhitvā vāmena hatthena rasmiyo gahetvā dakkhiṇena hatthena patodaṁ gahetvā yenicchakaṁ yadicchakaṁ sāreyyāpi paccāsāreyyāpi; evameva kho, bhikkhave, yassa kassaci kāyagatāsati bhāvitā bahulīkatā, so yassa yassa abhiññāsacchikaraṇīyassa dhammassa cittaṁ abhininnāmeti abhiññāsacchikiriyāya, tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane.
+− Thưa vâng, bạch Thế Tôn.
 
-32\. Kāyagatāya, bhikkhave, satiyā āsevitāya bhāvitāya bahulīkatāya yānīkatāya vatthukatāya anuṭṭhitāya paricitāya susamāraddhāya dasānisaṁsā pāṭikaṅkhā. {#32}
+− Cũng vậy, này các tỳ kheo, đối với bất kỳ ai đã luyện tập và thực hành thường xuyên *tập trung chú ý vào thân*, hễ vị ấy hướng tâm đến bất kỳ *Điều* nào cần được *hiểu toàn bộ* và *trực tiếp chứng nghiệm* để *hiểu toàn bộ* và *trực tiếp chứng nghiệm* [điều ấy], thì ngay tại đó vị ấy đạt được *khả năng tự mình chứng kiến*, mỗi khi có cơ hội thích hợp.
 
-33\. Aratiratisaho hoti, na ca taṁ arati sahati, uppannaṁ aratiṁ abhibhuyya viharati. {#33}
+30\. Này các tỳ kheo, ví như trên một khu đất bằng phẳng có một ao vuông được đắp bờ xung quanh, nước đầy ắp ngang bờ đến mức quạ có thể uống được. Một người khỏe mạnh mở bờ ao ấy ra ở bất kỳ chỗ nào, nước có chảy ra không? {#30}
 
-34\. Bhayabheravasaho hoti, na ca taṁ bhayabheravaṁ sahati, uppannaṁ bhayabheravaṁ abhibhuyya viharati. {#34}
+− Thưa vâng, bạch Thế Tôn.
 
-35\. Khamo hoti sītassa uṇhassa jighacchāya pipāsāya ḍaṁsamakasavātātapasarīsapasamphassānaṁ duruttānaṁ durāgatānaṁ vacanapathānaṁ, uppannānaṁ sārīrikānaṁ vedanānaṁ dukkhānaṁ tibbānaṁ kharānaṁ kaṭukānaṁ asātānaṁ amanāpānaṁ pāṇaharānaṁ adhivāsakajātiko hoti. {#35}
+− Cũng vậy, này các tỳ kheo, đối với bất kỳ ai đã luyện tập và thực hành thường xuyên *tập trung chú ý vào thân*, hễ vị ấy hướng tâm đến bất kỳ *Điều* nào cần được *hiểu toàn bộ* và *trực tiếp chứng nghiệm* để *hiểu toàn bộ* và *trực tiếp chứng nghiệm* [điều ấy], thì ngay tại đó vị ấy đạt được *khả năng tự mình chứng kiến*, mỗi khi có cơ hội thích hợp. Này các tỳ kheo, ví như trên một mặt đất bằng phẳng tại ngã tư đường lớn, có một cỗ xe ngựa thuần chủng đã thắng yên cương đứng sẵn, roi thúc đặt sẵn trên xe; một người huấn luyện khéo léo, bậc đánh xe điều ngự bước lên xe, tay trái cầm dây cương, tay phải cầm roi thúc, có thể đánh xe đi tới và quay lui về bất cứ nơi nào, theo bất cứ hướng nào tùy thích. Cũng vậy, này các tỳ kheo, đối với bất kỳ ai đã luyện tập và thực hành thường xuyên *tập trung chú ý vào thân*, hễ vị ấy hướng tâm đến bất kỳ *Điều* nào cần được *hiểu toàn bộ* và *trực tiếp chứng nghiệm* để *hiểu toàn bộ* và *trực tiếp chứng nghiệm* [điều ấy], thì ngay tại đó vị ấy đạt được *khả năng tự mình chứng kiến*, mỗi khi có cơ hội thích hợp.
 
-36\. Catunnaṁ jhānānaṁ ābhicetasikānaṁ diṭṭhadhammasukhavihārānaṁ nikāmalābhī hoti akicchalābhī akasiralābhī. {#36}
+<!--pg-->
+#### (Lợi ích của bài tập)
 
-37\. So anekavihitaṁ iddhividhaṁ paccānubhoti. Ekopi hutvā bahudhā hoti, bahudhāpi hutvā eko hoti, āvibhāvaṁ …pe… yāva brahmalokāpi kāyena vasaṁ vatteti. {#37}
+32\. Này các tỳ kheo, khi *tập trung chú ý vào thân* được thực hành thân thuộc, được luyện tập, được thực hành thường xuyên, được làm thành phương tiện, được làm thành nền tảng, được duy trì vững chắc, được tích lũy thuần thục [và] được thực hiện khéo léo trọn vẹn, có thể trông đợi mười lợi ích [sau đây]. {#32}
 
-38\. Dibbāya sotadhātuyā visuddhāya atikkantamānusikāya ubho sadde suṇāti dibbe ca mānuse ca, ye dūre santike ca …pe…. {#38}
+33\. Vị ấy chế ngự được sự chán nản và sự thích thú; sự chán nản không chế ngự được vị ấy; vị ấy sống áp đảo sự chán nản đã khởi lên. {#33}
 
-39\. Parasattānaṁ parapuggalānaṁ cetasā ceto paricca pajānāti. Sarāgaṁ vā cittaṁ ‘sarāgaṁ cittan’ti pajānāti, vītarāgaṁ vā cittaṁ …pe… sadosaṁ vā cittaṁ … vītadosaṁ vā cittaṁ … samohaṁ vā cittaṁ … vītamohaṁ vā cittaṁ … saṅkhittaṁ vā cittaṁ … vikkhittaṁ vā cittaṁ … mahaggataṁ vā cittaṁ … amahaggataṁ vā cittaṁ … sauttaraṁ vā cittaṁ … anuttaraṁ vā cittaṁ … samāhitaṁ vā cittaṁ … asamāhitaṁ vā cittaṁ … vimuttaṁ vā cittaṁ … avimuttaṁ vā cittaṁ ‘avimuttaṁ cittan’ti pajānāti. {#39}
+34\. Vị ấy chế ngự được nỗi sợ hãi và kinh hoàng; nỗi sợ hãi và kinh hoàng không chế ngự được vị ấy; vị ấy sống áp đảo nỗi sợ hãi và kinh hoàng đã khởi lên. {#34}
 
-40\. So anekavihitaṁ pubbenivāsaṁ anussarati, seyyathidaṁ—ekampi jātiṁ dvepi jātiyo …pe… iti sākāraṁ sauddesaṁ anekavihitaṁ pubbenivāsaṁ anussarati. {#40}
+35\. Vị ấy chịu đựng được lạnh, nóng, đói, khát, sự va chạm của ruồi, muỗi, gió, nắng và loài bò sát, cũng như những lời nói ác độc, những lời xúc phạm [từ người khác]; vị ấy có bản lĩnh chịu đựng những *cảm thọ* (thọ / vedanānaṁ) trên thân *đau khổ* (khổ / dukkhānaṁ), dữ dội, nhói buốt, gay gắt, khó chịu, không vừa ý, có thể cướp đi mạng sống khi chúng khởi lên. {#35}
 
-41\. Dibbena cakkhunā visuddhena atikkantamānusakena satte passati cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe, sugate duggate yathākammūpage satte pajānāti. {#41}
+36\. Vị ấy đạt được theo ý muốn, không khó khăn, không vất vả bốn tầng *Thiền-na* thuộc về tâm cao thượng, [vốn là] sự an trú *hạnh phúc* ngay trong đời sống hiện tại. {#36}
 
-42\. Āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati. {#42}
+37\. Vị ấy trải nghiệm nhiều loại thần thông khác nhau: từ một người biến thành nhiều người, từ nhiều người biến thành một người, hiện hình [...lặp lại...] làm chủ bằng thân cho đến tận cõi Phạm thiên. {#37}
 
-43\. Kāyagatāya, bhikkhave, satiyā āsevitāya bhāvitāya bahulīkatāya yānīkatāya vatthukatāya anuṭṭhitāya paricitāya susamāraddhāya ime dasānisaṁsā pāṭikaṅkhā”ti. {#43}
+38\. Với tai thần *trong sạch* vượt trên loài người, vị ấy nghe được cả hai loại âm thanh − của chư thiên và của loài người − dù ở xa hay ở gần [...lặp lại...] {#38}
 
-Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandunti.
+39\. Vị ấy dùng tâm của mình nắm bắt và *biết rõ* tâm của các chúng sinh khác, của những người khác: tâm có *đắm nhiễm* (tham / rāga) thì *biết rõ* "tâm có *đắm nhiễm*"; tâm không còn *đắm nhiễm* [...lặp lại...] tâm có *ám ảnh khó chịu* (sân / dosa) ... tâm không còn *ám ảnh khó chịu* ... tâm có *sự u mê* (si / moha) ... tâm không còn *sự u mê* ... tâm co rút ... tâm tán loạn ... tâm rộng lớn ... tâm không rộng lớn ... tâm còn có trạng thái cao hơn ... tâm không có trạng thái cao hơn ... tâm có định ... tâm không có định ... tâm đã giải thoát ... tâm chưa giải thoát thì *biết rõ* "tâm chưa giải thoát". {#39}
 
-Kāyagatāsatisuttaṁ niṭṭhitaṁ navamaṁ.
+40\. Vị ấy nhớ lại nhiều đời sống quá khứ khác nhau − như là một lần *tái sinh* (sinh / jātiṁ), hai lần *tái sinh* [...lặp lại...] Như vậy, vị ấy nhớ lại nhiều đời sống quá khứ khác nhau với đầy đủ đặc điểm và chi tiết. {#40}
+
+41\. Với mắt thần *trong sạch* vượt trên loài người, vị ấy thấy các chúng sinh đang chết đi và sinh ra, thấp kém và cao quý, đẹp đẽ và xấu xí, đi đến cõi lành và đi đến cõi dữ; vị ấy *biết rõ* các chúng sinh tái sinh tùy theo hành động của họ. {#41}
+
+42\. Do *nguồn ác* (lậu hoặc / āsavānaṁ) đã *cạn kiệt* (đoạn tận / khayā), vị ấy tự mình *hiểu toàn bộ* và *trực tiếp chứng nghiệm*, đạt được và an trú trong tâm giải thoát và tuệ giải thoát không còn *nguồn ác* [nữa] ngay trong đời sống hiện tại. {#42}
+
+43\. Này các tỳ kheo, khi *tập trung chú ý vào thân* được thực hành thân thuộc, được luyện tập, được thực hành thường xuyên, được làm thành phương tiện, được làm thành nền tảng, được duy trì vững chắc, được tích lũy thuần thục [và] được thực hiện khéo léo trọn vẹn, có thể trông đợi mười lợi ích này. {#43}
+
+Thế Tôn đã nói như vậy. Các tỳ kheo ấy hoan hỷ, vui mừng đón nhận lời giảng của Thế Tôn.
+
+Kết thúc Kinh Tập Trung Chú Ý Vào Thân, bài kinh thứ chín.

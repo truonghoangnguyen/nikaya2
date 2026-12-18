@@ -155,7 +155,7 @@ _Bậc Trí giả, Hiền giả._
 <!--pg-->
 ### (VI) (44) Cho Các Vật Khả Ái
 
-1\. Một thời, Thế Tôn trú ở Vesàlì, rừng Ðại Lâm, tại giảng đường có nóc nhọn. Rồi Thế Tôn, vào buổi
+1\. Một thời, Thế Tôn trú ở Vesàlì, rừng Đại Lâm, tại giảng đường có nóc nhọn. Rồi Thế Tôn, vào buổi
 sáng đắp y, cầm y bát đi đến trú xứ của gia chủ Ugga người Vesàlì, sau khi đến, ngồi xuống trên chỗ đã
 soạn sẵn. Rồi gia chủ Ugga, người Vesàlì đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn, rồi ngồi xuống
 một bên. Ngồi xuống một bên, gia chủ Ugga, người Vesàlì bạch Thế Tôn:
@@ -429,12 +429,12 @@ _Phải kiên trì thế nào?_
 Rồi vua Pasenadi nước Kosala đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên.
 
 Lúc bấy giờ hoành hậu Mallikà mệnh chung. Rồi một người đi đến Pasenadi nước Kosala; sau khi đến,
-báo tin kề bên tai vua Pasenadi nước Kosala: “Tâu Ðại vương, hoàng hậu Mallikà đã mệnh chung”.
+báo tin kề bên tai vua Pasenadi nước Kosala: “Tâu Đại vương, hoàng hậu Mallikà đã mệnh chung”.
 Ðược nghe nói vậy, vua Pasenadi nước Kosala khổ đau, ưu tư, thụt vai, cúi đầu, sững sờ, không nói nên
 lời. Rồi Thế Tôn biết được vua Pasenadi nước Kosala đang đau khổ, ưu tư, thụt vai, cúi đầu, sững sờ,
 không nói nên lời, liền nói với vua Pasenadi nước Kosala:
 
-2\. - Thưa Ðại vương, có năm sự kiện này không thể có được bởi một Sa-môn hay Bà-la-môn, bởi Ma
+2\. - Thưa Đại vương, có năm sự kiện này không thể có được bởi một Sa-môn hay Bà-la-môn, bởi Ma
 hay Phạm thiên hay bởi một ai ở đời. Thế nào là năm?
 
 _... (Hoàn toàn giống như kinh trước cho đến câu: “... Phải kiên trì thế nào”, với những thay_\
@@ -453,7 +453,7 @@ Piyaka, người giữ kho bạc:
 lại với một hòm bằng sắt khác; nhờ vậy chúng ta có thể thấy thân hoàng hậu Bhaddà lâu
 hơn.
 
-   - Thưa vâng, tâu Ðại vương.
+   - Thưa vâng, tâu Đại vương.
 
 Piyaka, người giữ kho bạc vâng đáp vua Munda, đặt thân hoàng hậu Bhaddà vào trong một
 hòm sắt đều đầy dầu, và đậy lại với một hòm bằng sắt khác. Rồi Piyaka, vị giữ kho bạc cho
@@ -468,17 +468,17 @@ khéo nói, thiện biện tài, bậc Trưởng lão, bậc A-la-hán”. Hãy 
 Tôn giả Nàrada. Sau khi nghe pháp từ vị ấy, vua có thể gạt bỏ mũi tên sầu muộn”. Rồi
 Piyaka, người giữ kho bạc đi đến vua Munda, sau khi đến, nói với vua Munda:
 
--Tâu Ðại vương, có Tôn giả Nàrada nay trú ở Pàtaliputta, tại khu vườn Kukkuta. Tiếng đồn
+-Tâu Đại vương, có Tôn giả Nàrada nay trú ở Pàtaliputta, tại khu vườn Kukkuta. Tiếng đồn
 tốt đẹp sau đây được truyền đi về Tôn giả Nàrada: “Bậc Hiền trí, thông minh, bậc trí giả,
-được nghe nhiều, khéo nói, thiện biện tài, bậc Trưởng lão, bậc A-la-hán”. Nếu Ðại vương
-yết kiến Tôn giả Nàrada, rất có thể, sau khi nghe pháp từ Tôn giả Nàrada, Ðại vương có thể
+được nghe nhiều, khéo nói, thiện biện tài, bậc Trưởng lão, bậc A-la-hán”. Nếu Đại vương
+yết kiến Tôn giả Nàrada, rất có thể, sau khi nghe pháp từ Tôn giả Nàrada, Đại vương có thể
 gạt bỏ mũi tên sầu muộn.
 
 − Vậy này Piyaka, hãy tin cho Tôn giả Nàrada được biết.
 
 Rồi vua nghĩ: “Làm sao ta tự nghĩ, một người như ta, phải đến thăm như thế nào một Samôn hay Bà-la-môn sống ở trong quốc độ, từ trước chưa được ai biết?”
 
-− Thưa vâng, tâu Ðại vương
+− Thưa vâng, tâu Đại vương
 
 Pijaka, người giữ kho bạc vâng đáp vua Munda; đi đến Tôn giả Nàrada, sau khi đến, đảnh lễ
 Tôn giả Nàrasa rồi ngồi xuống một bên. Ngồi xuống một bên, Piyaka, vị giữ kho bạc bạch
@@ -495,17 +495,17 @@ nghe pháp từ Tôn giả Nàrada, có thể gạt bỏ mũi tên sầu muộn.
 Rồi Piyaka, người giữ kho bạc, từ chỗ ngồi đứng dậy, đảnh lễ tôn giả Nàrada, thân bên hữu
 hướng về ngài rồi ra đi, và đi đến vua Munda; sau khi đến, thưa với vua Munda:
 
-− Tâu Ðại vương, cơ hội đã được sắp đặt với Tôn giả Nàrada. Này Ðại vương hãy làm
-những gì Ðại vương nghĩ là phải thời.
+− Tâu Đại vương, cơ hội đã được sắp đặt với Tôn giả Nàrada. Này Đại vương hãy làm
+những gì Đại vương nghĩ là phải thời.
 
 − Vậy này Piyaka, hãy cho thắng các cỗ xe tốt đẹp.
 
-− Thưa vâng, tâu Ðại vương.
+− Thưa vâng, tâu Đại vương.
 
 Pikaka, người giữ kho bạc vâng đáp vua Munda, cho thắng các cỗ xe tốt đẹp, rồi thưa với
 vua Munda:
 
-− Tâu Ðại vương, các cỗ xe tốt đẹp đã thắng xong. Nay Ðại vương hãy làm những gì Ðại
+− Tâu Đại vương, các cỗ xe tốt đẹp đã thắng xong. Nay Đại vương hãy làm những gì Đại
 vương nghĩ là phải thời.
 
 2\. Rồi vua Munda leo lên cỗ xe tốt đẹp, cùng với các cỗ xe tốt đẹp khác đi đến khu vườn
@@ -514,7 +514,7 @@ Kukkuta với uy nghi oai lực của nhà vua để yết kiến Tôn giả Nà
 giả Nàrada, sau khi đến, đảnh lễ Tôn giả Nàrada rồi ngồi xuống một bên. Rồi Tôn giả
 Nàrada nói với vua đang ngồi một bên.
 
-− Thưa Ðại vương, có năm sự kiện này không thể có được bởi một Sa-môn, hay Bà-la-môn,
+− Thưa Đại vương, có năm sự kiện này không thể có được bởi một Sa-môn, hay Bà-la-môn,
 bởi Ma hay Phạm thiên, hay bởi một ai ở đời. Thế nào là năm?
 
 3\. Bị già và muốn không già, là một sự kiện không thể có được bởi một Sa-môn hay Bà-lamôn, bởi Ma hay Phạm thiên, hay bởi một ai ở đời. Bị bệnh và muốn không bệnh... bị chết
@@ -522,7 +522,7 @@ và muốn không chết... bị hoại diệt và muốn không hoại diệt..
 tiêu diệt, là một sự kiện không thể có được bởi một Sa-môn hay Bà-la-môn, bởi Ma hay
 Phạm thiên, hay bởi một ai ở đời.
 
-4\. Với phàm phu không học, thưa Ðại vương, phải bị già và già đến; và khi già đến, kẻ ấy
+4\. Với phàm phu không học, thưa Đại vương, phải bị già và già đến; và khi già đến, kẻ ấy
 không suy tư: “Không phải chỉ một mình ta phải bị già và già đến. Nhưng đối với loài hữu
 tình, có đến, có đi, có diệt, có sanh, tất cả loài hữu tình đều phải bị già và già đến. Và nếu
 phải bị già và khi già đến, ta lại sầu, bi, than khóc, đập ngực, đi đến bất tỉnh, thời ăn uống,
@@ -530,10 +530,10 @@ không làm ta ưa thích; thân ta trở thành xấu xí; các công việc kh
 hoan hỷ; bạn bè sẽ lo buồn”. Kẻ ấy phải bị già, khi già đến, sầu, bi, than khóc, đập ngực, đi
 đến bất tỉnh.
 
-Thưa Ðại Vương, đây gọi là kẻ phàm phu không học bị mũi tên sầu muộn tẩm thuốc độc
+Thưa Đại Vương, đây gọi là kẻ phàm phu không học bị mũi tên sầu muộn tẩm thuốc độc
 bắn trùng, kẻ ấy tự làm mình ưu não.
 
-5\. Lại nữa, thưa Ðại vương, với kẻ phàm phu không học, phải bị bệnh và bệnh đến... phải bị
+5\. Lại nữa, thưa Đại vương, với kẻ phàm phu không học, phải bị bệnh và bệnh đến... phải bị
 chết và chết đến... phải bị hoại diệt và hoại diệt đến... phải bị tiêu diệt và tiêu diệt đến; khi
 tiêu diệt đến, kẻ ấy không suy tư: “Không phải chỉ một mình ta phải bị tiêu diệt và tiêu diệt
 đến. Nhưng đối với các loài hữu tình có đến, có đi, có diệt, có sanh, tất cả loài hữu tình đều
@@ -542,10 +542,10 @@ than khóc, đập ngực, đi đến bất tỉnh, thời ăn uống không là
 xấu xí; các công việc không có xúc tiến; kẻ thù sẽ hoan hỷ, bạn bè sẽ lo buồn”. Kẻ ấy phải
 bị tiêu diệt, khi tiêu diệt đến, sầu, bi than khóc, đập ngực, đi đến bất tỉnh.
 
-Thưa Ðại vương, đây gọi là kẻ phàm phu không học bị mũi tên sầu muộn tẩm thuốc độc bắn
+Thưa Đại vương, đây gọi là kẻ phàm phu không học bị mũi tên sầu muộn tẩm thuốc độc bắn
 trúng, vị ấy tự làm mình ưu não.
 
-6\. Với vị Thánh đệ tử có học, thưa Ðại vương, bị già đến; và già đến; khi già đến, vị ấy có
+6\. Với vị Thánh đệ tử có học, thưa Đại vương, bị già đến; và già đến; khi già đến, vị ấy có
 suy tư: “Không phải chỉ một mình ta phải bị già và già đến. Nhưng đối với các loài hữu tình
 có đến, có đi; có diệt, có sanh, tất cả các loài hữu tình đều phải bị già và già đến. Và nếu
 phải bị già và khi già đến, ta lại sầu, bi, than khóc, đập ngực, đi đến bất tỉnh, thời ăn uống
@@ -553,11 +553,11 @@ không làm ta ưa thích; thân ta trở thành xấu xí; các công việc kh
 hoan hỷ; bạn bè sẽ lo buồn”. Vị ấy phải bị già, khi già đến, không sầu, không bi, không than
 khóc, không đập ngựa, không đi đến bất tỉnh.
 
-Thưa Ðại vương, đây gọi là vị Thánh đệ tử có học, được nhổ lên là mũi tên sầu muộn có
+Thưa Đại vương, đây gọi là vị Thánh đệ tử có học, được nhổ lên là mũi tên sầu muộn có
 tẩm thuốc độc, mà kẻ phàm phu không học bị bắn trúng, tự làm mình ưu não. Không sầu
 muộn, không bị tên bắn trúng, vị Thánh đệ tử tự làm mình được hoàn toàn tịch tịnh.
 
-7\. Lại nữa, thưa Ðại vương, với vị Thánh đệ tử có học phải bị bệnh và bệnh đến... phải bị
+7\. Lại nữa, thưa Đại vương, với vị Thánh đệ tử có học phải bị bệnh và bệnh đến... phải bị
 chết và chết đến... phải bị hoại diệt và hoại diệt đến... phải bị tiêu diệt và tiêu diệt đến; khi
 tiêu diệt đến, vị ấy có suy tư: “Không phải chỉ một mình ta phải bị tiêu diệt và tiêu diệt đến.
 Nhưng đối với các loài hữu tình, có đến, có đi, có diệt, có sanh, tất cả các loài hữu tình đều
@@ -567,11 +567,11 @@ xấu xí; các công việc không có xúc tiến; kẻ thù sẽ hoan hỷ; b
 bị tiêu diệt, khi tiêu diệt đến không sầu, không bi, không than khóc, không đập ngực, không
 đi đến bất tỉnh.
 
-Thưa Ðại vương, đây gọi là vị Thánh đệ tử có học, được nhổ lên là mũi tên sầu muộn có
+Thưa Đại vương, đây gọi là vị Thánh đệ tử có học, được nhổ lên là mũi tên sầu muộn có
 tẩm thuốc độc mà kẻ phàm phu không học bị bắn trúng, tự làm mình ưu não. Không sầu
 muộn, không bị tên bắn, vị Thánh đệ tử tự làm mình được hoàn toàn tịch tịnh.
 
-Các pháp này, thưa Ðại vương, là năm sự kiện không thể có được bởi Sa-môn hay Bà-lamôn, bởi Ma hay Phạm thiên, hay bởi một ai ở đời.
+Các pháp này, thưa Đại vương, là năm sự kiện không thể có được bởi Sa-môn hay Bà-lamôn, bởi Ma hay Phạm thiên, hay bởi một ai ở đời.
 
 _Không sầu, không than khóc,_\
 _Lợi ích được thật ít,_\
@@ -600,7 +600,7 @@ _Phải kiên trì thế nào?_
 
 − Thưa Tôn giả, pháp thoại này tên gì?
 
-− Thưa Ðại vương, pháp thoại này tên là “Nhổ lên mũi tên sầu muộn”.
+− Thưa Đại vương, pháp thoại này tên là “Nhổ lên mũi tên sầu muộn”.
 
 − Thật vậy, thưa Tôn giả, được nhổ lên là mũi tên sầu muộn! Khi con nghe pháp thoại này,
 mũi tên sầu muộn đã được đoạn tận.

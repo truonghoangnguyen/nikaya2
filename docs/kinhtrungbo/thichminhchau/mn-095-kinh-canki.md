@@ -4,7 +4,7 @@
 
 Như vầy tôi nghe.
 
-Một thời Thế Tôn du hành trong nước Kosala cùng với Ðại chúng Tỷ-kheo, và đi đến một làng Bà-la-
+Một thời Thế Tôn du hành trong nước Kosala cùng với Đại chúng Tỷ-kheo, và đi đến một làng Bà-la-
 môn của dân chúng Kosala, tên là Opasada.
 
 Thế Tôn trú tại Opasada, tại rừng chư Thiên (Devavana), rừng cây sala (salavana), phía Bắc làng
@@ -58,7 +58,7 @@ không bị một chỉ trích nào về vấn đề huyết thống thọ sanh.
 giả Canki đến yết kiến Sa-môn Gotama; trái lại, thật xứng đáng cho Sa-môn Gotama đến yết kiết Bà-la-
 môn Canki. Lại nữa, Tôn giả Canki là nhà giàu có, đại phú, sung túc. Lại nữa, Tôn giả Canki là nhà
 phúng tụng, nhà trì chú, thông hiểu ba tập Veda với danh nghĩa, lễ nghi, ngữ nguyên, chú giải và lịch sử
-truyền thống là thứ năm, thông hiểu ngữ pháp và văn phạm, biện tài về Thuận thế luận và Ðại nhân
+truyền thống là thứ năm, thông hiểu ngữ pháp và văn phạm, biện tài về Thuận thế luận và Đại nhân
 tướng. Tôn giả Canki đẹp trai, khả ái, làm đẹp lòng người, với màu da thù thắng, khôi ngô tuấn tú, cử
 chỉ trang nhã, dáng điệu cao thượng. Tôn giả Canki có giới hạnh, trưởng thành trong giới hạnh, thành
 tựu sự trưởng thành trong giới hạnh. Tôn giả Canki thiện ngôn, dùng lời thiện ngôn, nói lời tao nhã, ý
@@ -98,7 +98,7 @@ băng qua nhiều quốc độ) đến hỏi đạo Sa-môn Gotama. Này các Hi
 nhân đến quy y Sa-môn Gotama. Này các Hiền giả, thật vậy, tiếng đồn tốt đẹp sau đây được truyền đi về
 Sa-môn Gotama: "Ngài là bậc Thế Tôn, A-la-hán, Chánh Ðẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế
 Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên Nhơn Sư, Phật, Thế Tôn". Này các Hiền giả,
-thật vậy, Sa-môn Gotama có đầy đủ ba mươi hai tướng tốt của bậc Ðại nhân. Này các Hiền giả, thật vậy,
+thật vậy, Sa-môn Gotama có đầy đủ ba mươi hai tướng tốt của bậc Đại nhân. Này các Hiền giả, thật vậy,
 vua Seniya Bimbisara nước Magadha, cùng với vương tử, cung phi, thị tùng đều quy y Sa-môn Gotama.
 
 Này các Hiền giả, thật vậy, vua Pasenadi nước Kosala, cùng với nương tử, cung phi, thị tùng đều quy y
@@ -125,7 +125,7 @@ một bên.
 Lúc bấy giờ Thế Tôn đang ngồi và nói lên với những Bà-la-môn trưởng thượng những lời thân hữu về
 vấn đề này, vấn đề khác. Khi ấy có thanh niên Bà-la-môn tên Kapathika, trẻ tuổi, đầu cạo trọc, mới có
 mười sáu tuổi, từ khi sanh, thông hiểu ba tập Veda với danh nghĩa, lễ nghi, ngữ nguyên, chú giải và lịch
-sử truyền thống là thứ năm, thông hiểu ngữ pháp và văn phạm, biệt tài về Thuận thế luận và Ðại nhân
+sử truyền thống là thứ năm, thông hiểu ngữ pháp và văn phạm, biệt tài về Thuận thế luận và Đại nhân
 tướng, thanh niên này đang ngồi giữa hội chúng ấy. Thanh niên này thỉnh thoảng cắt đứt cuộc đàm luận
 giữa Thế Tôn và các vị Bà-la-môn trưởng thượng. Rồi Thế Tôn khiển trách thanh niên Bà-la-môn
 Kapathika:
@@ -162,7 +162,7 @@ này, tôi thấy việc này. Chỉ đây là sự thật, ngoài ra đều là
 -- Thưa không, Tôn giả Gotama.
 
 -- Nhưng này Bharadvaja, có một vị Tôn sư nào của các vị Bà-la-môn, cho đến vị Tôn sư của các vị Tôn
-sư trở lui cho đến bảy đời, các vị Ðại Tôn sư đã nói như sau: "Chỉ đây là sự thật, ngoài ra đều là sai
+sư trở lui cho đến bảy đời, các vị Đại Tôn sư đã nói như sau: "Chỉ đây là sự thật, ngoài ra đều là sai
 lầm"?
 
 -- Thưa không, Tôn giả Gotama.
@@ -177,7 +177,7 @@ nói như sau: "Chỉ đây là sự thật, ngoài ra đều là sai lầm"?
 
 -- Như vậy này Bharadvaja, không có một Bà-la-môn nào nói như vậy với một Bà-la-môn: "Tôi biết việc
 này, tôi thấy việc này. Chỉ đây là sự thật, ngoài ra đều là sai lầm". Không có một vị Tôn sư nào của các
-vị Bà-la-môn, một vị Ðại Tôn sư, cho đến bảy đời, vị Ðại Tôn sư đã nói như sau: "Tôi biết việc này, tôi
+vị Bà-la-môn, một vị Đại Tôn sư, cho đến bảy đời, vị Đại Tôn sư đã nói như sau: "Tôi biết việc này, tôi
 thấy việc này. Chỉ đây là sự thật, ngoài ra đều là sai lầm". Thuở xưa những vị ẩn sĩ, giữa các Bà-la-môn,
 những tác giả các chú thuật, những nhà tụng tán các chú thuật, đã hát, đã nói lên, đã sưu tầm những
 Thánh cú và nay, những Bà-la-môn hiện tại cũng đã hát lên, nói lên giống như các vị trước đã làm. Như

@@ -1,4 +1,4 @@
-# VI. Ðại Phẩm
+# VI. Đại Phẩm
 
 ### (I) (55) Sona
 
@@ -605,7 +605,7 @@ sau bữa ăn, trên con đường đi khất thực trở về, ngồi tụ h�
 
 _Ai biết hai cực đoan,_\
 _Giữa bậc Trí không nhiễm,_\
-_Ta gọi bậc Ðại nhân,_\
+_Ta gọi bậc Đại nhân,_\
 _Ðây, vượt người dệt vải._
 
 − Thưa Hiền giả, thế nào là một cực đoan? Thế nào là cực đoan thứ hai? Thế nào là chặng giữa? Thế nào
@@ -661,7 +661,7 @@ nói về con đường đi đến bờ bên kia trong các câu hỏi của Met
 
 _Ai biết hai cực đoan,_\
 _Giữa bậc Trí không nhiễm,_\
-_Ta gọi bậc Ðại nhân,_\
+_Ta gọi bậc Đại nhân,_\
 _Ðây, vượt người dệt vải._
 
 Hãy nghe và suy nghiệm kỹ, Ta sẽ nói:

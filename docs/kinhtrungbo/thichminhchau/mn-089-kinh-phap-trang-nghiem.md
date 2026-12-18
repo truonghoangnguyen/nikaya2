@@ -12,13 +12,13 @@ nước Kosala nói với Digha Karayana:
 -- Này Karayana, hãy sửa soạn các cỗ xe thù thắng, ta muốn đi đến các thượng uyển để ngắm phong
 cảnh.
 
--- Thưa vâng, Ðại vương.
+-- Thưa vâng, Đại vương.
 
 Digha Karayana vâng đáp vua Pasenadi nước Kosala, cho sửa soạn các cỗ xe thù thắng, rồi thưa với vua
 Pasenadi nước Kosala:
 
--- Tâu Ðại vương, các cỗ xe thù thắng của Ðại vương đã sửa soạn xong, nay Ðại vương hãy làm những
-gì Ðại vương nghĩ là hợp thời.
+-- Tâu Đại vương, các cỗ xe thù thắng của Đại vương đã sửa soạn xong, nay Đại vương hãy làm những
+gì Đại vương nghĩ là hợp thời.
 
 Rồi vua Pasenadi nước Kosala, leo lên một cỗ xe thù thắng, đi ra khỏi Nangaraka cùng nhiều cỗ xe thù
 thắng khác, với tất cả uy vệ của vua chúa, và đi đến vườn thượng uyển, đi xe cho đến chỗ còn đi xe
@@ -32,22 +32,22 @@ Thế Tôn, bậc A-la-hán, Chánh Ðẳng Giác". Rồi vua Pasenadi nước K
 -- Này Karayana, những gốc cây khả ái... Chánh Ðẳng Giác. Này Karayana, nay Thế Tôn, bậc A-la-hán,
 Chánh Ðẳng Giác trú tại chỗ nào?
 
--- Tâu Ðại vương, có một thị trấn của dân chúng Sakka tên là Medalumpa. Tại đấy, Thế Tôn, bậc A-la-
+-- Tâu Đại vương, có một thị trấn của dân chúng Sakka tên là Medalumpa. Tại đấy, Thế Tôn, bậc A-la-
 hán, Chánh Ðẳng Giác đang trú.
 
 -- Này Karayana, Medalumpa, thị trấn của dân chúng Sakka, cách xa Nangaraka bao nhiêu?
 
--- Tâu Ðại vương, cách không xa, có ba yojana (do tuần). Có thể đi đến chỗ ấy trong ngày.
+-- Tâu Đại vương, cách không xa, có ba yojana (do tuần). Có thể đi đến chỗ ấy trong ngày.
 
 -- Vậy này Karayana, hãy sửa soạn các cỗ xe thù thắng, chúng ta sẽ đi yết kiến Thế Tôn, bậc A-la-hán,
 Chánh Ðẳng Giác.
 
--- Thưa vâng, tâu Ðại vương.
+-- Thưa vâng, tâu Đại vương.
 
 Digha Karayana vâng đáp vua Pasenadi nước Kosala, cho sửa soạn các cỗ xe thù thắng, sau khi sửa soạn
 xong các cỗ xe thù thắng, liền tâu với vua Pasenadi nước Kosala:
 
--- Tâu Ðại vương các cỗ xe thù thắng đã sửa soạn xong, nay Ðại vương hãy làm những gì Ðại vương
+-- Tâu Đại vương các cỗ xe thù thắng đã sửa soạn xong, nay Đại vương hãy làm những gì Đại vương
 nghĩ là hợp thời.
 
 Rồi vua Pasenadi nước Kosala, leo lên một cỗ xe thù thắng, và cùng với các cỗ xe thù thắng khác, từ
@@ -59,8 +59,8 @@ xá. Vua đi xe cho đến chỗ nào có thể đi xe được, rồi xuống x
 -- Chư Tôn giả, nay Thế Tôn, bậc A-la-hán, Chánh Ðẳng Giác ở đâu? Chúng tôi muốn yết kiến Thế Tôn,
 bậc A-la-hán, Chánh Ðẳng Giác.
 
--- Thưa Ðại vương, Thế Tôn ở trong ngôi nhà này với các cửa khép kín. Hãy im lặng đến gần, bước vào
-hành lang nhưng không vượt qua, sau khi đằng hắng, hãy gõ vào khóa cửa. Thế Tôn sẽ mở cửa cho Ðại
+-- Thưa Đại vương, Thế Tôn ở trong ngôi nhà này với các cửa khép kín. Hãy im lặng đến gần, bước vào
+hành lang nhưng không vượt qua, sau khi đằng hắng, hãy gõ vào khóa cửa. Thế Tôn sẽ mở cửa cho Đại
 vương.
 
 Rồi vua Pasenadi nước Kosala, ngay tại chỗ ấy, trao kiếm và vành khăn cho Digha Karayana. Rồi Digha
@@ -73,7 +73,7 @@ chân Thế Tôn, tay xoa rờ xung quanh chân và tự xưng tên:
 
 -- Bạch Thế Tôn, con là vua Pasenadi nước Kosala. Bạch Thế Tôn, con là vua Pasenadi nước Kosala.
 
--- Thưa Ðại vương, do thấy nguyên nhân gì, Ðại vương lại hạ mình tột bực như vậy đối với thân này và
+-- Thưa Đại vương, do thấy nguyên nhân gì, Đại vương lại hạ mình tột bực như vậy đối với thân này và
 biểu lộ tình thân ái như vậy?
 
 -- Bạch Thế Tôn, con có pháp truyền thống (Dhammanvaya) này đối với Thế Tôn. "Thế Tôn là bậc
@@ -109,7 +109,7 @@ không có gì đẹp mắt để người ta nhìn. Con đi đến các vị �
 
 Các vị ấy trả lời như sau:
 
--- "Tâu Ðại vương, chúng tôi bị bệnh gia truyền".
+-- "Tâu Đại vương, chúng tôi bị bệnh gia truyền".
 
 Còn ở đây, bạch Thế Tôn, con thấy các Tỷ-kheo hân hoan, phấn khởi, hỷ lạc, các căn thoải mái, không
 dao động, bình tĩnh, sống dựa vào (sự hỷ cúng) của người khác, với tâm tư như con thú rừng. Bạch Thế
@@ -182,7 +182,7 @@ Kosala, con cũng thuộc người Kosala; vì Thế Tôn được tám mươi t
 nên con sẵn sàng hạ mình tột bực đối với Thế Tôn, và biểu lộ tình thân ái. Bạch Thế Tôn, nay chúng con
 phải đi, chúng con nhiều công việc, có nhiều bổn phận phải làm.
 
--- Thưa Ðại vương, Ðại vương hãy làm những gì Ðại vương nghĩ là hợp thời.
+-- Thưa Đại vương, Đại vương hãy làm những gì Đại vương nghĩ là hợp thời.
 
 Rồi vua Pasenadi nước Kosala từ chỗ ngồi đứng dậy, đảnh lễ Thế Tôn, thân phía hữu hướng về Ngài rồi
 ra đi.

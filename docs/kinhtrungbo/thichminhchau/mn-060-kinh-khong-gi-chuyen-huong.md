@@ -4,11 +4,11 @@
 
 Như vầy tôi nghe.
 
-Một thời, Thế Tôn du hành giữa dân chúng Kosala với Ðại chúng Tỷ-kheo và đến tại Sala, một làng Bà-
+Một thời, Thế Tôn du hành giữa dân chúng Kosala với Đại chúng Tỷ-kheo và đến tại Sala, một làng Bà-
 la-môn của dân chúng Kosala.
 
 Các Bà-la-môn gia chủ ở Sala được nghe tiếng đồn như sau: "Sa-môn Gotama, giòng họ Thích-ca, xuất
-gia từ gia tộc Thích-ca, đang du hành giữa dân chúng Kosala với Ðại chúng Tỷ-kheo, đã đến Sala".
+gia từ gia tộc Thích-ca, đang du hành giữa dân chúng Kosala với Đại chúng Tỷ-kheo, đã đến Sala".
 Tiếng đồn tốt đẹp sau đây được truyền đi về Sa-môn Gotama: "Ðây là Thế Tôn, bậc A-la-hán, Chánh
 Ðẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên
 Nhân Sư, Phật, Thế Tôn. Với thắng trí, Ngài tự thân chứng ngộ thế giới này cùng với Thiên giới, Ma

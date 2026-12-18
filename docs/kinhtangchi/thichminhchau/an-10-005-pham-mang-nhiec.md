@@ -206,7 +206,7 @@ rằng trong đời sống liên hệ đến sợ hãi về đau khổ, trong đ
 <!--pg-->
 ### (VII) (47) Mahàli
 
-1\. Một thời, Thế Tôn trú ở Vesàli, tại Ðại Lâm, tại ngôi nhà có nóc nhọn. Rồi Mahàli người Licchavi, đi
+1\. Một thời, Thế Tôn trú ở Vesàli, tại Đại Lâm, tại ngôi nhà có nóc nhọn. Rồi Mahàli người Licchavi, đi
 đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, Mahàli người
 Licchavi bạch Thế Tôn:
 

@@ -5,7 +5,7 @@ _**(Anamatagga)**_
 <!--pg-->
 ## I. Phẩm Thứ Nhất
 
-### I. Cỏ Và Củi (Tạp, Ðại 2, 24b) (Biệt Tạp, Ðại 2, 486c) (S.ii,178)
+### I. Cỏ Và Củi (Tạp, Đại 2, 24b) (Biệt Tạp, Đại 2, 486c) (S.ii,178)
 Như vầy tôi nghe.
 
 Một thời Thế Tôn trú ở Sàvatthi, Jetavana, tại vườn ông Anàthapindika.
@@ -31,7 +31,7 @@ họa, và các mộ phần ngày một lớn lên.
 vừa đủ để các Ông giải thoát đối với tất cả các hành.
 
 <!--pg-->
-### II. Quả Ðất (Tạp, Ðại 2, 241b) (S.ii,179) (Biệt Tạp 16.5, Ðại 2, 486c)
+### II. Quả Ðất (Tạp, Đại 2, 241b) (S.ii,179) (Biệt Tạp 16.5, Đại 2, 486c)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -52,7 +52,7 @@ họa, và các mộ phần ngày càng lớn lên.
 vừa đủ để các Ông giải thoát đối với tất cả các hành.
 
 <!--pg-->
-### III. Nước Mắt (Tạp, Ðại 2, 240c) (S.ii,179) (Biệt Tạp 16.2 Ðại 2, 486a) (Tăng 51,I, Ðại 2, 814a)
+### III. Nước Mắt (Tạp, Đại 2, 240c) (S.ii,179) (Biệt Tạp 16.2 Đại 2, 486a) (Tăng 51,I, Đại 2, 814a)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -96,7 +96,7 @@ nước trong bốn biển.
 vừa đủ để các Ông giải thoát đối với tất cả các hành.
 
 <!--pg-->
-### IV. Sữa (Tạp, Ðại 2, 241a) (Biệt Tạp 16.3, Ðại 2, 486b) (S.ii,180)
+### IV. Sữa (Tạp, Đại 2, 241a) (Biệt Tạp 16.3, Đại 2, 486b) (S.ii,180)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -120,7 +120,7 @@ chuyển luân hồi trong một thời gian dài chớ không phải nước tr
 hành.
 
 <!--pg-->
-### V. Núi (Tạp, Ðại 2, 242c) (Biệt Tạp, Ðại 2, 487c) (S.ii,181)
+### V. Núi (Tạp, Đại 2, 242c) (Biệt Tạp, Đại 2, 487c) (S.ii,181)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -146,7 +146,7 @@ Tỷ-kheo, hòn núi đá lớn ấy được làm như vậy có thể đi đ�
 8\. Vì sao? Vô thỉ là luân hồi này, này... vừa đủ để giải thoát.
 
 <!--pg-->
-### VI. Hột Cải (Tạp, Ðại 2, 242b) (S.ii,182) (Tăng 52.3, Ðại 2, 825b) (Biệt Tạp 16.12, Ðại 2, 487c)
+### VI. Hột Cải (Tạp, Đại 2, 242b) (S.ii,182) (Tăng 52.3, Đại 2, 825b) (Biệt Tạp 16.12, Đại 2, 487c)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -172,7 +172,7 @@ trăm kiếp đã qua, hơn một ngàn kiếp đã qua, hơn một trăm ngàn 
 8\. Vì sao? Vô thỉ là luân hồi, này Tỷ-kheo... vừa đủ để giải thoát.
 
 <!--pg-->
-### VII. Các Ðệ Tử (Tạp, Ðại 2, 242c) (Biệt Tạp 16.14, Ðại 2, 488a) (S.ii,182)
+### VII. Các Ðệ Tử (Tạp, Đại 2, 242c) (Biệt Tạp 16.14, Đại 2, 488a) (S.ii,182)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -198,7 +198,7 @@ mệnh chung.
 8\. Vì sao? Vô thỉ là luân hồi này, này các Tỷ-kheo... là vừa đủ để được giải thoát.
 
 <!--pg-->
-### VIII. Sông Hằng (Tạp, Ðại 2, 242) (Biệt Tạp 16.10, Ðại 2, 487b) (S.ii,183)
+### VIII. Sông Hằng (Tạp, Đại 2, 242) (Biệt Tạp 16.10, Đại 2, 487b) (S.ii,183)
 
 1\. ... Trú ở Ràjagaha (Vương Xá), Veluvana (Trúc Lâm).
 
@@ -233,7 +233,7 @@ vừa đủ để từ bỏ, là vừa đủ để giải thoát đối với t�
 con làm đệ tử, từ nay cho đến mạng chung, con trọn đời quy ngưỡng!
 
 <!--pg-->
-### IX. Cây Gậy (Tạp, Ðại 2,242a. Tạp, Ðại 2,112b, Biệt Tạp, Ðại 2,488b) (S.ii,184)
+### IX. Cây Gậy (Tạp, Đại 2,242a. Tạp, Đại 2,112b, Biệt Tạp, Đại 2,488b) (S.ii,184)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -248,7 +248,7 @@ tham ái trói buộc, lưu chuyển luân hồi, khi thì từ thế giới nà
 4\. Vì sao? Vô thỉ là luân hồi, này các Tỷ-kheo... là vừa đủ để được giải thoát.
 
 <!--pg-->
-### X. Người (Tạp, Ðại 2,242a. Biệt Tạp. Ðại 2,487b. Ðơn tạp 11, Ðại 2,496b) (S.ii,185)
+### X. Người (Tạp, Đại 2,242a. Biệt Tạp. Đại 2,487b. Ðơn tạp 11, Đại 2,496b) (S.ii,185)
 
 1\. ... Thế Tôn trú ở Ràjagaha (Vương Xá), tại núi Gijjhakuuta (Linh Thứu).
 
@@ -289,7 +289,7 @@ _Ðoạn diệt mọi kiết sử._
 <!--pg-->
 ## II. Phẩm Thứ Hai
 
-### I. Khốn Cùng (Tạp, Ðại 2, 241c. Biệt Tạp 16.7, 487a) (S.ii,186)
+### I. Khốn Cùng (Tạp, Đại 2, 241c. Biệt Tạp 16.7, 487a) (S.ii,186)
 
 1\. Một thời Thế Tôn trú ở Sàvatthi...
 
@@ -304,7 +304,7 @@ chịu đựng như vậy trong thời gian dài này".
 5\. Vì sao? Vô thỉ là luân hồi này, này các Tỷ-kheo... là vừa đủ để giải thoát đối với tất cả các hành.
 
 <!--pg-->
-### II. An Lạc (Tạp, Ðại 2, 241c) (Biệt Tạp 16.6, Ðại 2, 486c) (S.ii, 186).
+### II. An Lạc (Tạp, Đại 2, 241c) (Biệt Tạp 16.6, Đại 2, 486c) (S.ii, 186).
 
 1\. ... Trú ở Sàvatthi...
 
@@ -316,7 +316,7 @@ chịu đựng như vậy trong thời gian dài này".
 4\. Vì sao? Vô thỉ là luân hồi này, này các Tỷ-kheo... là vừa đủ để giải thoát đối với tất cả các hành.
 
 <!--pg-->
-### III. Khoảng Ba Mươi (Tạp, Ðại 2, 240b) (S.ii,187)
+### III. Khoảng Ba Mươi (Tạp, Đại 2, 240b) (S.ii,187)
 
 1\. ... Trú ở Vương Xá, Trúc Lâm.
 
@@ -384,7 +384,7 @@ hành...
 giải thoát khỏi các lậu hoặc, không có chấp thủ.
 
 <!--pg-->
-### IV. Mẹ (Tạp, Ðại 2,241c) (Biệt Tạp 16.9, Ðại 2,487a) (S.ii,189)
+### IV. Mẹ (Tạp, Đại 2,241c) (Biệt Tạp 16.9, Đại 2,487a) (S.ii,189)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -430,7 +430,7 @@ lần đã làm chị...
 lần đã làm con trai...
 
 <!--pg-->
-### IX. Con Gái (Tạp, Ðại 2,241c) (Biệt Tạp 16,9, Ðại 2,487a) (S.ii,190)
+### IX. Con Gái (Tạp, Đại 2,241c) (Biệt Tạp 16,9, Đại 2,487a) (S.ii,190)
 
 1\. ... Trú ở Sàvatthi.
 
@@ -448,7 +448,7 @@ với sự lưu chuyển luân hồi của các chúng sanh bị vô minh che đ
 chán, là vừa đủ để từ bỏ, là vừa đủ để giải thoát đối với tất cả các hành.
 
 <!--pg-->
-### X. Núi Vepulla (Tạp, Ðại 2,243b) (Biệt Tạp 16.21, Ðại 2,488c) (S.ii,190)
+### X. Núi Vepulla (Tạp, Đại 2,243b) (Biệt Tạp 16.21, Đại 2,488c) (S.ii,190)
 
 1\. Một thời Thế Tôn trú ở Ràjagaha (Vương Xá), tại núi Gijjhakùta (Linh Thứu).
 

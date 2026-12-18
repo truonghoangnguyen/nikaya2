@@ -361,7 +361,7 @@ _Chớ nghĩ Ngài thắng trận!_
 
 4\. (Thế Tôn):
 
-_Bậc Ðại Hùng rống lên,_\
+_Bậc Đại Hùng rống lên,_\
 _Vô úy trước đại chúng,_\
 _Như Lai chứng mười lực,_\
 _Vượt tham ái ở đời._
@@ -511,7 +511,7 @@ _Ma quân không gặp được._
 <!--pg-->
 ### VII. Xứ (S.i,112)
 
-1\. Một thời Thế Tôn trú ở Vesàli (Tỳ-xá-ly), Ðại Lâm, chỗ Trùng Các giảng đường.
+1\. Một thời Thế Tôn trú ở Vesàli (Tỳ-xá-ly), Đại Lâm, chỗ Trùng Các giảng đường.
 
 2\. Lúc bấy giờ, Thế Tôn đang thuyết pháp cho các Tỷ-kheo về sáu xúc xứ, khích lệ, làm cho phấn khởi,
 làm cho hoan hỷ. Và các vị Tỷ-kheo ấy hết sức chú tâm, hết sức chú ý, tập trung mọi tư tưởng, lóng tai
@@ -721,8 +721,8 @@ Một thời Thế Tôn ở giữa các vị Sakkà, tại Silàvatii
 lưng còm như xà nhà, hơi thở hổn hển, tay cầm gậy bằng gỗ udumbara, đi đến các Tỷ-kheo ấy; sau khi
 đến, nói với các Tỷ-kheo:
 
-− Chư Ðại đức xuất gia quá trẻ, niên thiếu, tóc còn đen nhánh, trong tuổi thanh xuân, trong thời trẻ thơ
-của tuổi đời, không thọ hưởng các dục. Chư Ðại đức hãy thọ hưởng các ái dục của con người, chớ có bỏ
+− Chư Đại đức xuất gia quá trẻ, niên thiếu, tóc còn đen nhánh, trong tuổi thanh xuân, trong thời trẻ thơ
+của tuổi đời, không thọ hưởng các dục. Chư Đại đức hãy thọ hưởng các ái dục của con người, chớ có bỏ
 hiện tại và chạy theo những gì bị thời gian chi phối.
 
 4\. − Này Bà-la-môn, chúng tôi không bỏ hiện tại và chạy theo những gì bị thời gian chi phối. Và này
@@ -741,8 +741,8 @@ bạch Thế Tôn, một người Bà-la-môn, với búi tóc lớn, mặc áo 
 như xà nhà, hơi thở hổn hển, tay cầm gậy bằng gỗ udumbara, đi đến chúng con; sau khi đến, nói với
 chúng con như sau:
 
-" − Chư Ðại đức xuất gia quá trẻ, niên thiếu, tóc còn đen nhánh, trong buổi thanh xuân, trong thời trẻ
-thơ của tuổi đời, không thọ hưởng các dục. Chư Ðại đức, hãy thọ hưởng các ái dục của con người, chớ
+" − Chư Đại đức xuất gia quá trẻ, niên thiếu, tóc còn đen nhánh, trong buổi thanh xuân, trong thời trẻ
+thơ của tuổi đời, không thọ hưởng các dục. Chư Đại đức, hãy thọ hưởng các ái dục của con người, chớ
 có bỏ hiện tại để chạy theo những gì bị thời gian chi phối".
 
 8\. Khi được nghe nói vậy, bạch Thế Tôn, chúng con nói với Bà la môn ấy:
@@ -853,15 +853,15 @@ ta hãy đem lại con dao".
 11\. Rồi Ác ma biết được tâm tư của Tôn giả Godhika, liền đi đến Thế Tôn; sau khi đến nói lên bài kệ
 với Thế Tôn:
 
-_Ôi, bậc Ðại Anh hùng!_\
-_Ôi, bậc Ðại Trí tuệ!_\
+_Ôi, bậc Đại Anh hùng!_\
+_Ôi, bậc Đại Trí tuệ!_\
 _Ngài chói sáng hào quang,_\
 _Thần lực và danh xưng._\
 _Ngài vượt qua tất cả,_\
 _Mọi sân hận hãi hùng._\
 _Con chân thành đảnh lễ,_\
 _Dưới chân bậc Pháp nhãn._\
-_Ôi, bậc Ðại Anh hùng!_\
+_Ôi, bậc Đại Anh hùng!_\
 _Bậc Chinh phục tử thần!_\
 _Ðệ tử Ngài muốn chết,_\
 _Ðang suy nghĩ đến chết._\
@@ -880,7 +880,7 @@ _Ôi, danh vọng thế gian!_
 13\. Rồi Thế Tôn được biết: "Ðây là Ác ma", liền nói lên bài kệ với Ác ma:
 
 _Như vậy là sở hành,_\
-_Của bậc Ðại Anh hùng,_\
+_Của bậc Đại Anh hùng,_\
 _Không còn nuôi ước vọng_\
 _Tạo thêm dòng sinh mạng,_\
 _Ðoạn tận ái, ái căn,_\
@@ -1188,7 +1188,7 @@ _Thoát khỏi Ma vương quốc._
 
 20\. (Thế Tôn):
 
-_Thật vậy, chư Ðại Hùng,_\
+_Thật vậy, chư Đại Hùng,_\
 _Thật vậy, chư Như Lai,_\
 _Với chơn vi diệu pháp,_\
 _Hướng dẫn (mọi quần sanh),_\

@@ -3,7 +3,7 @@
 <!--pg-->
 ## I. Phẩm Thứ Nhất
 
-### I. Màra (Tạp 6, Ðại 2,39b) (S.iii,188)
+### I. Màra (Tạp 6, Đại 2,39b) (S.iii,188)
 ## 1) Nhân duyên ở Sàvatthi.
 
 2\. Rồi Tôn giả Ràdha đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên.
@@ -46,7 +46,7 @@ thấy chơn chánh.
 − Này Ràdha, Ông đi quá xa với câu hỏi này, không thế nắm được giới hạn của câu hỏi. Nhập vào Niếtbàn, này Ràdha, là sự thực hành Phạm hạnh; Niết-bàn là mục tiêu cuối cùng; Niết-bàn là cứu cánh.
 
 <!--pg-->
-### II. Chúng Sanh (Tạp 6, Ðại 2,40a) (S.iii,189)
+### II. Chúng Sanh (Tạp 6, Đại 2,40a) (S.iii,189)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -84,7 +84,7 @@ nhà bằng đất ấy.
 16\. Ðoạn diệt khát ái, này Ràdha, là Niết-bàn.
 
 <!--pg-->
-### III. Sợi Dây Tái Sanh (Tạp 6, Ðại 2,37c) (S.iii,190)
+### III. Sợi Dây Tái Sanh (Tạp 6, Đại 2,37c) (S.iii,190)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -103,7 +103,7 @@ diệt sợi dây tái sanh.
 tùy miên gì đối với thức, đó gọi là sợi dây tái sanh. Sự đoạn diệt chúng là sự đoạn diệt sợi dây tái sanh.
 
 <!--pg-->
-### IV. Sở Biến Tri (Tạp 6, Ðại 2,37c) (Parinneyya) (S.iii,191)
+### IV. Sở Biến Tri (Tạp 6, Đại 2,37c) (Parinneyya) (S.iii,191)
 
 1-2. Nhân duyên ở Sàvatthi...
 
@@ -296,7 +296,7 @@ _(Như kinh trên, chỉ thay "khổ" bằng "đoạn diệt pháp")._
 <!--pg-->
 ## III. Phẩm Sơ Vấn
 
-### I. Về Màra (Tạp quyển 6, Ðại 2,40c) (S.iii,198)
+### I. Về Màra (Tạp quyển 6, Đại 2,40c) (S.iii,198)
 
 1-2. Nhân duyên ở Sàvatthi...
 

@@ -137,11 +137,11 @@ Vị trưởng lão, giữa bốn chúng, tuyên bố Tỷ-kheo-ni ấy là than
 
 Nhà vua, một hôm đi đến gần trú xứ của Tỷ-kheo-ni, nghe tiếng của đứa trẻ, và hỏi các đình thần. Các đình thần biết câu chuyện, thưa lại với vua:
 
-– Tâu Ðại Vương, vị Tỷ-kheo-ni trẻ ấy sanh được một đứa con trai. Ðây là tiếng khóc của đứa trẻ.
+– Tâu Đại Vương, vị Tỷ-kheo-ni trẻ ấy sanh được một đứa con trai. Ðây là tiếng khóc của đứa trẻ.
 
 – Này các khanh, nuôi con là một chướng ngại cho các Tỷ-kheo-ni. Chúng ta sẽ nuôi dưỡng nó.
 
-Vua giao đứa trẻ cho các thiếu phụ bà con và bảo nuôi dưỡng nó lớn như một hoàng tử. Ðến ngày đặt tên, nó được tên là Kassapa, nhưng được biệt danh là hoàng tử Kassapa, vì được nuôi dưỡng như một hoàng tử. Khi lên bảy tuổi, Kassapa xuất gia với bậc Ðạo Sư, và khi đầy đủ tuổi, được thọ Ðại Giới. Thời gian đi qua, vị ấy trở thành một nhà thuyết pháp tài giỏi giữa các nhà thuyết pháp. Rồi bậc Ðạo Sư ấn chứng cho vị ấy:
+Vua giao đứa trẻ cho các thiếu phụ bà con và bảo nuôi dưỡng nó lớn như một hoàng tử. Ðến ngày đặt tên, nó được tên là Kassapa, nhưng được biệt danh là hoàng tử Kassapa, vì được nuôi dưỡng như một hoàng tử. Khi lên bảy tuổi, Kassapa xuất gia với bậc Ðạo Sư, và khi đầy đủ tuổi, được thọ Đại Giới. Thời gian đi qua, vị ấy trở thành một nhà thuyết pháp tài giỏi giữa các nhà thuyết pháp. Rồi bậc Ðạo Sư ấn chứng cho vị ấy:
 
 – Này các Tỷ-kheo, vị này là đệ nhất trong các đệ tử thuyết pháp của Ta, tức là Hoàng tử Kassapa. Hoàng tử Kassapa, nhờ kinh Vammika (Kinh Trung Bộ, số 23) chứng quả A-la-hán. Tỷ-kheo-ni, mẹ vị ấy, nhờ phát triển Thiền quán, chứng quả cao nhất. Trưởng lão Cumarakassapa, giữa giáo pháp đức Phật, sáng chói như mặt trăng rằm giữa hư không.
 
@@ -171,7 +171,7 @@ Như vậy, họ gieo cỏ làm bẫy mồi, đặt nước uống khắp vườ
 
 Khi thấy đàn nai, họ bắt đầu lấy gậy đập cây, đập bụi, đập đất, đuổi đàn nai ra khỏi chỗ ở của chúng, khua động các loại vũ khí như gươm, giáo, cung, la hét và đuổi đàn nai vào rừng. Rồi họ đóng cửa lại, đi đến gặp vua và thưa:
 
-– Thưa Ðại Vương, vì luôn luôn đi săn nai, Ðại Vương phá hoại công việc của chúng con. Nay chúng con đã dẫn đàn nai rừng vào đầy cả vườn của Ðại Vương. Từ nay trở đi, Ðại Vương có thể ăn thịt chúng.
+– Thưa Đại Vương, vì luôn luôn đi săn nai, Đại Vương phá hoại công việc của chúng con. Nay chúng con đã dẫn đàn nai rừng vào đầy cả vườn của Đại Vương. Từ nay trở đi, Đại Vương có thể ăn thịt chúng.
 
 Sau khi thưa như vậy, dân chúng bỏ đi. Nhà vua nghe họ nói, đi đến khu vườn, nhìn các con nai, thấy hai con nai vàng, liền tha chết cho chúng. Từ đấy về sau, có khi nhà vua tự đi bắn một con nai rồi đem về. Có khi người đầu bếp đi đến, bắn nai rồi đem về. Các con nai, thấy cây cung, liền run rẩy vì sợ chết nên bỏ chạy. Nhưng khi bị hai hay ba vết thương, chúng mệt mỏi, bị bệnh, và bị giết. Ðàn nai báo cáo sự việc như vậy lên Bồ-tát. Bồ-tát cho gọi Sakha và nói:
 
@@ -199,7 +199,7 @@ Rồi kẻ ấy đi báo cáo cho vua hay. Nhà vua lập tức ngự lên xe, �
 
 – Này bạn nai chúa, ta đã tha khỏi chết cho người. Sao nay ngươi nằm ở đây?
 
-– Thưa Ðại Vương, một con nai cái đến gặp tôi, yêu cầu một con khác thay phiên cho nó. Tôi không có thể bắt một con nào khác chịu đau đớn vì bị chết được. Tôi quyết định cho con nai cái ấy mạng sống của tôi, nhận lấy cái chết thay cho con nai cái, nên nằm ở đây, Ðại Vương chớ có nghi ngờ gì khác!
+– Thưa Đại Vương, một con nai cái đến gặp tôi, yêu cầu một con khác thay phiên cho nó. Tôi không có thể bắt một con nào khác chịu đau đớn vì bị chết được. Tôi quyết định cho con nai cái ấy mạng sống của tôi, nhận lấy cái chết thay cho con nai cái, nên nằm ở đây, Đại Vương chớ có nghi ngờ gì khác!
 
 Vua nói:
 
@@ -209,21 +209,21 @@ Vua nói:
 
 – Này nai chúa, ta sẽ cho đàn nai còn lại thoát khỏi sợ hãi.
 
-– Thưa Ðại vương, các con nai được thoát khỏi sự sợ hãi, nhưng các con sinh vật bốn chân khác thì sao?
+– Thưa Đại vương, các con nai được thoát khỏi sự sợ hãi, nhưng các con sinh vật bốn chân khác thì sao?
 
 – Này nai chúa, ta cũng cho chúng thoát khỏi sợ hãi!
 
-– Thưa Ðại Vương, các loài bốn chân được thoát khỏi sợ hãi, nhưng các đàn chim thì thế nào?
+– Thưa Đại Vương, các loài bốn chân được thoát khỏi sợ hãi, nhưng các đàn chim thì thế nào?
 
 – Này nai chúa, ta cũng sẽ cho chúng thoát khỏi sợ hãi!
 
-– Thưa Ðại Vương, các loại chim như vậy được thoát khỏi sợ hãi, nhưng còn đàn cá sống ở trong nước thì thế nào?
+– Thưa Đại Vương, các loại chim như vậy được thoát khỏi sợ hãi, nhưng còn đàn cá sống ở trong nước thì thế nào?
 
 – Này nai chúa, ta cũng sẽ cho chúng thoát khỏi sợ hãi!
 
 Như vậy con nai chúa đã xin vua được thoát khỏi sợ hãi cho tất cả chúng sanh, đứng dậy, khuyên nhà vua thọ năm giới, và nói:
 
-– Thưa Ðại Vương, hãy sống theo Chánh pháp! Hãy xử sự đúng Chánh pháp đối với cha mẹ, đối với con trai, con gái, đối với Bà-la-môn, gia chủ, đối với dân ở thành phố, dân ở các tỉnh. Hãy tự mình sống đúng Chánh pháp, khi nhân loại mạng chung, sẽ được sanh lên thiện thú, thiên giới, cõi đời này!
+– Thưa Đại Vương, hãy sống theo Chánh pháp! Hãy xử sự đúng Chánh pháp đối với cha mẹ, đối với con trai, con gái, đối với Bà-la-môn, gia chủ, đối với dân ở thành phố, dân ở các tỉnh. Hãy tự mình sống đúng Chánh pháp, khi nhân loại mạng chung, sẽ được sanh lên thiện thú, thiên giới, cõi đời này!
 
 Sau khi thuyết pháp cho vua với uy lực kỳ diệu của Ðức phật, Bồ-tát sống tại khu vườn trong một vài ngày để khuyến giáo vua, rồi cùng với đàn nai vây quanh, lên núi đi theo chúng vào rừng. Con nai cái đẻ ra một con nai đực đẹp như một nụ hoa. Nai con này đi chơi với đàn nai Sakha. Thấy nai mình đi chơi với đàn nai Sakha, nai mẹ khuyên con mình, bắt đầu từ nay chớ đi tới Sakha, nên đi tới Nigrodha và nói lên bài kệ:
 
@@ -349,7 +349,7 @@ Thuở xưa, khi vua Brahmadattha trị vì ở Ba-la-nại, có một người 
 
 – Này khanh, khanh có thấy sự việc gì lạ ở trong khu vườn không?
 
-– Tâu Ðại Vương, con không thấy gì khác, con chỉ thấy một con nai gió đi đến, đi qua đi lại trong khu vườn.
+– Tâu Đại Vương, con không thấy gì khác, con chỉ thấy một con nai gió đi đến, đi qua đi lại trong khu vườn.
 
 – Khanh có bắt nó được không?
 
@@ -455,7 +455,7 @@ Câu chuyện này, khi ở tại tinh xá Badarika ở Kosambi, bậc Ðạo S�
 
 Sau buổi thuyết pháp, các Tỷ-kheo trưởng lão đi về chỗ ở của mình, còn các tu sĩ trẻ nằm tại phòng giảng với các nam giới. Khi họ ngủ, một số nằm ngáy khò khò và nghiến răng. Một số chỉ nằm một lát rồi dậy, nhìn thấy sự kiện không thích đáng ấy, và báo cáo lên Thế Tôn. Thế Tôn chế ra học giới như sau:
 
-– Tỷ-kheo nào nằm ngủ với người chưa thọ Ðại giới là phạm tội Pàcittiya (Ba-dật-đề: tội phải thú nhận trước Tăng chúng)
+– Tỷ-kheo nào nằm ngủ với người chưa thọ Đại giới là phạm tội Pàcittiya (Ba-dật-đề: tội phải thú nhận trước Tăng chúng)
 
 Rồi Ngài đi đến Kosambi. Lúc bấy giờ, các Tỷ-kheo nói với Tôn giả La-hầu-la:
 
@@ -463,7 +463,7 @@ Rồi Ngài đi đến Kosambi. Lúc bấy giờ, các Tỷ-kheo nói với Tôn
 
 Lúc trước, vì kính trọng Thế Tôn, vì Tôn giả tha thiết học hỏi các học giới, các Tỷ-kheo ấy đã tiếp đón La-hầu-la như vào nhà của mình, đã soạn một chiếc giường nhỏ và cho Tôn giả một cái y lam gối. Nhưng hôm ấy, các Tỷ-kheo vì sợ vi phạm học giới, nên không cho La-hầu-la chỗ ở.
 
-Hiền giả La-hầu-la không đi đến Thế Tôn là phụ thân của mình, cũng không đi đến Xá-lợi-phất là vị Tướng quân Chánh pháp và là giáo thọ sư của mình, cũng không đi đến Ðại-mục-kiền-liên là bậc sư trưởng của mình, lại đi vào phòng vệ sinh của Thế Tôn, như thể đi vào cung điện Phạm thiên và trú ở đấy.
+Hiền giả La-hầu-la không đi đến Thế Tôn là phụ thân của mình, cũng không đi đến Xá-lợi-phất là vị Tướng quân Chánh pháp và là giáo thọ sư của mình, cũng không đi đến Đại-mục-kiền-liên là bậc sư trưởng của mình, lại đi vào phòng vệ sinh của Thế Tôn, như thể đi vào cung điện Phạm thiên và trú ở đấy.
 
 Trong phòng vệ sinh của đức Phật, cửa luôn luôn khéo đóng, nền làm bằng đất thơm. Hoa và vòng hoa kết thành vòng dọc theo những bức tường. Suốt đêm có cây đèn thắp sáng. Hiền giả La-hầu-la không vì cảnh sang trọng này mà trú ở đấy, chỉ vì các Tỷ-kheo bảo tìm lấy chỗ ở, chỉ vì tôn trọng lời khuyên bảo, vì muốn học tập nên trú chỗ ấy.
 
@@ -495,7 +495,7 @@ Buổi sáng sớm, Thế Tôn cho họp các Tỷ-kheo và hỏi Tướng quân
 
 – Bạch Thế Tôn, con không biết.
 
-– Này Xá-lợi-phất, La-hầu-la đang ở trong nhà vệ sinh! Này Xá-lợi-phất, nếu các ông vứt bỏ La-hầu-la như vậy, thì đối với các lớp trẻ mới xuất gia, có gì các ông không làm được? Nếu sự việc là vậy, những ai xuất gia trong Giáo pháp này sẽ không ở lại. Bắt đầu từ hôm nay, các ông được phép cho người chưa thọ Ðại giới ở chung một hay hai ngày. Ðến ngày thứ ba, cho họ ở ngoài, sau khi biết chỗ ở của họ.
+– Này Xá-lợi-phất, La-hầu-la đang ở trong nhà vệ sinh! Này Xá-lợi-phất, nếu các ông vứt bỏ La-hầu-la như vậy, thì đối với các lớp trẻ mới xuất gia, có gì các ông không làm được? Nếu sự việc là vậy, những ai xuất gia trong Giáo pháp này sẽ không ở lại. Bắt đầu từ hôm nay, các ông được phép cho người chưa thọ Đại giới ở chung một hay hai ngày. Ðến ngày thứ ba, cho họ ở ngoài, sau khi biết chỗ ở của họ.
 
 Sau khi thêm điều khoản phụ này, Thế Tôn chế định học giới. Lúc bấy giờ, các Tỷ-kheo ngồi trong pháp đường tán thán đức hạnh của La-hầu-la:
 
@@ -670,7 +670,7 @@ Giết hại hữu tình nữa,\
 Vì ai giết hũu tình,\
 Sẽ phải sầu, phải khổ.
 
-Như vậy, bậc Ðại Sĩ thuyết pháp khiến cho mọi người sợ hãi địa ngục. Và nhiều người nghe bài thuyết pháp ấy, biết sợ hãi điạ ngục, nên từ bỏ sát sanh. Bồ-tát thuyết pháp xong, an trú quần chúng vào Ngũ giới, rồi về sau đi theo nghiệp của mình. Còn quần chúng, an trú trong lời khuyên của Bồ-tát, sau khi làm các phước đức như bố thí v.v… được sanh lên thiên giới, làm tràn đầy thành phố chư Thiên.
+Như vậy, bậc Đại Sĩ thuyết pháp khiến cho mọi người sợ hãi địa ngục. Và nhiều người nghe bài thuyết pháp ấy, biết sợ hãi điạ ngục, nên từ bỏ sát sanh. Bồ-tát thuyết pháp xong, an trú quần chúng vào Ngũ giới, rồi về sau đi theo nghiệp của mình. Còn quần chúng, an trú trong lời khuyên của Bồ-tát, sau khi làm các phước đức như bố thí v.v… được sanh lên thiên giới, làm tràn đầy thành phố chư Thiên.
 
 \*
 

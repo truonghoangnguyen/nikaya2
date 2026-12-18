@@ -240,10 +240,10 @@ ta là không chấp thủ".
 Ở đây, này các Tỷ-kheo, Như Lai biết như sau: Vị Tôn giả Sa-môn, Bà la môn này, do từ bỏ các quan
 điểm về quá khứ, do từ bỏ các quan điểm về tương lai, do hoàn toàn không chú tâm đến các dục kiết sử,
 do vượt khỏi viễn ly hỷ, do vượt khỏi phi vật chất lạc, do vượt khỏi vô khổ vô lạc thọ, vị ấy quán: "Ta là
-tịch tịnh, ta là tịch diệt, ta là không chấp thủ". Chắc chắn vị Ðại đức này tuyên bố con đường thích hợp
+tịch tịnh, ta là tịch diệt, ta là không chấp thủ". Chắc chắn vị Đại đức này tuyên bố con đường thích hợp
 (đưa đến) Niết-bàn. Nhưng vị Tôn giả Sa-môn, Bà-la-môn này khởi lên chấp thủ, hoặc chấp thủ quan
 điểm về quá khứ, hoặc chấp thủ quan điểm về tương lai, hoặc chấp thủ dục kiết sử, hoặc chấp thủ viễn ly
-hỷ, hoặc chấp thủ phi vật chất lạc, hoặc chấp thủ vô khổ vô lạc thọ. Dầu cho vị Ðại đức này quán: "Ta là
+hỷ, hoặc chấp thủ phi vật chất lạc, hoặc chấp thủ vô khổ vô lạc thọ. Dầu cho vị Đại đức này quán: "Ta là
 tịch tịnh, ta là tịch diệt, ta không có chấp trước", nhưng vị này vẫn được xem là có chấp trước về điểm
 ấy. Biết rằng cái này thuộc hữu vi pháp là thô pháp, nhưng có đoạn diệt các hành, sau khi biết được có
 (sự đoạn diệt các hành) này, Như Lai thấy được sự giải thoát khỏi (hữu vi pháp) và đã vượt khỏi (hữu vi

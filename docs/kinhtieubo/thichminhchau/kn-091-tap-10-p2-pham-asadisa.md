@@ -43,7 +43,7 @@ Khi Bồ-tát đến yết kiến và đứng chầu, vua hỏi:
 
 – Khanh là người bắn cung?
 
-– Thưa vâng, tâu Ðại vương.
+– Thưa vâng, tâu Đại vương.
 
 – Lành thay, hãy phục vụ ta.
 
@@ -55,17 +55,17 @@ Một hôm vua đi đến ngự uyển, tại chỗ đó dưới gốc xoài đ�
 
 Họ đáp:
 
-– Tâu Ðại vương, làm việc này không khó gì đối với chúng thần. Ðại vương đã thấy tài nghệ chúng thần nhiều lần trước rồi. Người bắn cung mới tới nhận tiền lương nhiều hơn chúng thần, xin hãy bảo kẻ ấy bắn rơi chùm xoài.
+– Tâu Đại vương, làm việc này không khó gì đối với chúng thần. Đại vương đã thấy tài nghệ chúng thần nhiều lần trước rồi. Người bắn cung mới tới nhận tiền lương nhiều hơn chúng thần, xin hãy bảo kẻ ấy bắn rơi chùm xoài.
 
 Vua truyền Bồ-tát đến và hỏi:
 
 – Khanh có thể bắn rơi chùm xoài ấy không?
 
-– Thưa vâng, tâu Ðại vương. Nếu được chọn chỗ đứng, thần có thể.
+– Thưa vâng, tâu Đại vương. Nếu được chọn chỗ đứng, thần có thể.
 
 – Chỗ đứng nào?
 
-– Chỗ đứng tại tọa sàng mà Ðại vương nằm!
+– Chỗ đứng tại tọa sàng mà Đại vương nằm!
 
 Vua bảo dời tọa sàng và nhường chỗ cho Bồ-tát.
 
@@ -73,19 +73,19 @@ Bồ-tát không có cung tầm tay, nhưng thường nai nịt nó trong bộ �
 
 Từ một cái túi, Bồ-tát lấy ra một cây kiếm được tách rời từng mảnh, ráp chúng lại và đeo vào phía bên trái. Kế đó ngài mang một áo giáp bằng vàng, đeo ống tên sau lưng, lấy ra cái cung lớn bằng sừng dê được làm bằng nhiều mảnh. Bồ-tát lắp chúng lại, buộc dây cung đỏ như màu san hô, đội một chiếc khăn trên đầu, lấy móng tay quay mũi tên hai ba vòng và vén màn đi ra giống như hoàng tử rắn từ hang hiện lên. Bồ-tát đi đến chỗ bắn cung, lắp tên vào cung và hỏi vua:
 
-– Tâu Ðại vương, thần có thể cắt chùm xoài này với mũi tên bắn lên hay tên rơi xuống?
+– Tâu Đại vương, thần có thể cắt chùm xoài này với mũi tên bắn lên hay tên rơi xuống?
 
 – Này khanh, ta thường thấy một vật rơi xuống do một mũi tên bắn lên, chứ chưa hề thấy mũi tên từ trên rơi xuống. Vậy khanh nên làm mũi tên rơi xuống chùm xoài.
 
-– Thưa Ðại vương, mũi tên này sẽ được bắn lên xa đến tận trời của Bốn Thiên vương, rồi mới rơi xuống. Xin Ðại vương chịu khó chờ đợi.
+– Thưa Đại vương, mũi tên này sẽ được bắn lên xa đến tận trời của Bốn Thiên vương, rồi mới rơi xuống. Xin Đại vương chịu khó chờ đợi.
 
 – Lành thay.
 
 Vua chấp nhận. Rồi Bồ-tát nói:
 
-– Thưa Ðại vương, mũi tên này khi bắn lên sẽ cắt đứt cành xoài ở chính giữa, và khi rơi xuống, nó không rơi trật ra bên này bên kia, dù chỉ một sợi tóc, nhưng rơi đúng chỗ mình muốn và mang theo chùm xoài. Ðại vương hãy xem.
+– Thưa Đại vương, mũi tên này khi bắn lên sẽ cắt đứt cành xoài ở chính giữa, và khi rơi xuống, nó không rơi trật ra bên này bên kia, dù chỉ một sợi tóc, nhưng rơi đúng chỗ mình muốn và mang theo chùm xoài. Đại vương hãy xem.
 
-Với sự nhanh nhẹn, Bồ-tát bắn lên mũi tên ấy đâm đúng chỗ giữa của chùm xoài. Ngay khi biết mũi tên ấy đã lên đến cung điện của Bốn Thiên vương, ngài bắn thêm một mũi tên khác, đi nhanh hơn cả mũi tên trước, và chạm vào lông của mũi tên đầu, khiến nó quay trở lại, còn mũi tên sau bay thẳng đến lâu đài ở cõi trời Ba mươi ba. Tại đây, chư Thiên giữ lại mũi tên ấy. Tiếng xé gió của mũi tên rơi xuống vang động như tiếng sấm. Ðại chúng hỏi:
+Với sự nhanh nhẹn, Bồ-tát bắn lên mũi tên ấy đâm đúng chỗ giữa của chùm xoài. Ngay khi biết mũi tên ấy đã lên đến cung điện của Bốn Thiên vương, ngài bắn thêm một mũi tên khác, đi nhanh hơn cả mũi tên trước, và chạm vào lông của mũi tên đầu, khiến nó quay trở lại, còn mũi tên sau bay thẳng đến lâu đài ở cõi trời Ba mươi ba. Tại đây, chư Thiên giữ lại mũi tên ấy. Tiếng xé gió của mũi tên rơi xuống vang động như tiếng sấm. Đại chúng hỏi:
 
 – Ðó là tiếng gì?
 
@@ -97,7 +97,7 @@ Bồ-tát biết rằng mọi người sợ mũi tên rơi trúng mình bèn an 
 
 – Chớ sợ hãi. Ta sẽ không cho mũi tên rơi xuống đất đâu.
 
-Mũi tên rơi xuống, không đi trật ra bên này bên kia dù chỉ một sợi tóc, nhưng rơi đúng chính giữa và cắt đứt chùm xoài. Bồ-tát không cho chùm xoài và mũi tên rơi xuống đất, một tay bắt lấy chùm xoài, một tay bắt lấy mũi tên. Ðại chúng thấy sự kiện kỳ diệu ấy tán thán bậc Ðại Sĩ:
+Mũi tên rơi xuống, không đi trật ra bên này bên kia dù chỉ một sợi tóc, nhưng rơi đúng chính giữa và cắt đứt chùm xoài. Bồ-tát không cho chùm xoài và mũi tên rơi xuống đất, một tay bắt lấy chùm xoài, một tay bắt lấy mũi tên. Đại chúng thấy sự kiện kỳ diệu ấy tán thán bậc Đại Sĩ:
 
 – Chúng ta chưa bao giờ thấy sự kiện hy hữu này.
 
@@ -123,7 +123,7 @@ Ngài xin phép vua của mình trở về Ba-la-nại, an ủi em đừng sợ,
 
 Rồi đứng trên tháp canh, Bồ-tát bắn mũi tên này làm nó rơi vào chính giữa cái đĩa vàng mà bảy ông vua ấy đang ăn chung. Khi họ đọc các chữ ấy, họ hoảng hốt sợ chết và tất cả đều tháo chạy.
 
-Như vậy bậc Ðại Sĩ không làm rơi một giọt máu để một con ruồi nhỏ có thể uống được và đã khiến cho bảy vua bỏ chạy. Rồi nhìn em trai, ngài từ bỏ các dục, xuất gia làm vị đạo sĩ, ngài đạt được các Thắng trí và các Thiền chứng, đến khi mạng chung, ngài được sanh lên Phạm thiên giới.
+Như vậy bậc Đại Sĩ không làm rơi một giọt máu để một con ruồi nhỏ có thể uống được và đã khiến cho bảy vua bỏ chạy. Rồi nhìn em trai, ngài từ bỏ các dục, xuất gia làm vị đạo sĩ, ngài đạt được các Thắng trí và các Thiền chứng, đến khi mạng chung, ngài được sanh lên Phạm thiên giới.
 
 Bậc Ðạo Sư nói:
 
@@ -138,7 +138,7 @@ Tên A-sa-di-sa,\
 Bậc đại hùng vô địch,\
 Bắn xa, nhanh như chớp,\
 Ðã phá vỡ tan tành\
-Ðại bộ phận quân địch.*
+Đại bộ phận quân địch.*
 
 *Giao chiến giữa quân thù,\
 Nhưng không hại một ai,\
@@ -397,7 +397,7 @@ Bồ-tát đi đến, biết con ngựa ấy què do thân cận với người 
 Rồi Bồ-tát đọc bài kệ đầu:
 
 Con ngựa Pan-da-va,\
-Của Ðại vương Sà-ma,\
+Của Đại vương Sà-ma,\
 Bị tật nguyền tai hại,\
 Vì Ga-ri-dan-ta,\
 Nó bỏ bản tánh xưa,\
@@ -564,7 +564,7 @@ Vua được tin liền nói:
 
 – Ta sẽ bắt tên đạo tặc kia.
 
-Và vua đi ra khỏi thành. Tên cướp ấy đánh trên một mặt trống, khiến bốn loại binh chủng vây quanh mình. Khi biết vua đã dàn bày thế trận, anh ta lật ngược cái ghè sữa đông, khiến dòng sông lớn tuôn chảy. Ðại quân của vua bị sữa đông chìm ngập không thể ra được. Rồi anh ta gõ cây kiếm có búa, bảo con dao chặt đầu vua. Con dao bay đi, đem đầu vua lại và quăng dưới chân anh ta. Không một ai có thể đưa binh khí lên chống anh ta. Với quân lực bao quanh, anh ta vào thành, làm lễ quán đảnh, trở thành vua tên là Dadhivahana (Vua mang sữa đông) và trị nước.
+Và vua đi ra khỏi thành. Tên cướp ấy đánh trên một mặt trống, khiến bốn loại binh chủng vây quanh mình. Khi biết vua đã dàn bày thế trận, anh ta lật ngược cái ghè sữa đông, khiến dòng sông lớn tuôn chảy. Đại quân của vua bị sữa đông chìm ngập không thể ra được. Rồi anh ta gõ cây kiếm có búa, bảo con dao chặt đầu vua. Con dao bay đi, đem đầu vua lại và quăng dưới chân anh ta. Không một ai có thể đưa binh khí lên chống anh ta. Với quân lực bao quanh, anh ta vào thành, làm lễ quán đảnh, trở thành vua tên là Dadhivahana (Vua mang sữa đông) và trị nước.
 
 Một hôm, trong khi đang chơi thả lưới trên sông lớn, một trái xoài chín, được chư thần sử dụng, trôi từ hồ Kannamundà (ở Tuyết Sơn) xuống và mắc vào lưới. Khi lưới được kéo lên, thấy trái xoài ấy, các quan liền dâng vua. Trái xoài ấy lớn bằng cái ghè, tròn trịa, màu sắc vàng. Vua hỏi các người đi rừng:
 
@@ -578,7 +578,7 @@ Khi vua Dadhivahana gửi các trái xoài để tặng các vua khác, vì sợ
 
 Người ấy đáp:
 
-– Tâu Ðại vương, có thể được.
+– Tâu Đại vương, có thể được.
 
 Vua liền sai người ấy đi và cho một ngàn đồng tiền vàng. Người ấy đi đến Ba-la-nại, báo tin cho vua này biết có một người giữ vườn đến. Khi được vua cho gọi, anh ta vào thành, đảnh lễ vua. Vua hỏi:
 
@@ -586,7 +586,7 @@ Vua liền sai người ấy đi và cho một ngàn đồng tiền vàng. Ngư�
 
 Anh ta thưa:
 
-– Tâu Ðại vương, phải.
+– Tâu Đại vương, phải.
 
 Và anh ta bắt đầu ca tụng khả năng của mình. Vua nói:
 

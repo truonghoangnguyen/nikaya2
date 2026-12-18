@@ -36,7 +36,7 @@ title: Chuyện Tiền Thân Phần III
 
 *Một hôm, bậc Ðạo Sư cùng với năm trăm Tỷ-Kheo đến cung điện vua và ngồi xuống. Chúng Tỷ-Kheo cùng đức Phật được vua đãi thức ăn ngon, gồm cả loại cứng và loại mềm. Sau khi đảnh lễ bậc Ðạo sư, vua ngồi xuống nghe Ngài thuyết pháp. Bấy giờ thái tử bé bỏng kia được ăn mặc đẹp đẽ và được mang đến cho vua. Vua bày tỏ tình cảm nồng nàn đón tiếp đứa bé, đặt nó lên đùi, vuốt ve nó với tình thương yêu tự nhiên của một người cha đối với con. Thế là vua không còn nghe Pháp nữa. Bậc Ðạo sư thấy vua lơ đãng liền bảo:*
 
-*– Tâu Ðại Vương, ngày xưa, khi các vị vua ngờ vực các con trai của mình, đã bắt giữ riêng chúng ở một nơi kín đáo và ra lệnh rằng khi nào họ chết đi thì chúng mới được mang về và lên nối ngôi.*
+*– Tâu Đại Vương, ngày xưa, khi các vị vua ngờ vực các con trai của mình, đã bắt giữ riêng chúng ở một nơi kín đáo và ra lệnh rằng khi nào họ chết đi thì chúng mới được mang về và lên nối ngôi.*
 
 *Rồi do yêu cầu của vua, Ngài kể một chuyện đời xưa.*
 
@@ -118,7 +118,7 @@ Sau khi quở trách thái tử, vua ra lệnh xích chàng lại, bỏ vào ng�
 
 Ðến đây bậc Ðạo sư chấm dứt bài thuyết giảng và nói:
 
-– Thế đấy, tâu Ðại vương, các vua chúa ngày xưa đã nghi ngờ trong những trường hợp nghi ngờ là đúng.
+– Thế đấy, tâu Đại vương, các vua chúa ngày xưa đã nghi ngờ trong những trường hợp nghi ngờ là đúng.
 
 Và Ngài nêu sự kiện này nhưng vua cũng không lưu ý đến lời Ngài. Rồi bậc Ðạo sư nhận diện Tiền thân:
 
@@ -422,7 +422,7 @@ Sau khi chấm dứt bài thuyết giảng, bậc Bồ-Tát nhận diện tiền
 
 Ngày xưa, Bồ-Tát ở Ba-la-nại trị vì vương quốc của ngài rất công chính. Một con Hạc nọ ở trong điện của ngài, thường mang thư tín cho ngài. Câu chuyện xảy ra y như ở trên. Ðiểm đặc biệt ở đây là sau khi con Hạc để cho con hổ giết chết các cậu bé, liền tự nghĩ: “Ta không thể ở đây mà. Ta sẽ ra đi, nhưng dù ta bỏ đi, ta cũng sẽ không ra đi mà không nói với đức vua. Nói với vua xong, ta sẽ bỏ đi”. Vì vậy nó đến ngồi gần vua, vái chào và đứng xa xa một tí rồi thưa:
 
-– Tâu Ðại vương, chính ngài bất cẩn mà các hoàng tử đã giết các con nhỏ của tôi và vì quá căm giận tôi đã khiến cho họ chết để báo thù. Bây giờ tôi không thể sống ở đây nữa.
+– Tâu Đại vương, chính ngài bất cẩn mà các hoàng tử đã giết các con nhỏ của tôi và vì quá căm giận tôi đã khiến cho họ chết để báo thù. Bây giờ tôi không thể sống ở đây nữa.
 
 Rồi nó đọc bài kệ đầu:
 
@@ -454,7 +454,7 @@ Này hạc hiền ơi, ở lại mà.*
 
 Chim Hạc nói:
 
-– Tâu Ðại vương, sự việc đã như vậy, tôi không thể ở lại nữa.
+– Tâu Đại vương, sự việc đã như vậy, tôi không thể ở lại nữa.
 
 Rồi nó chào vua, bay lên không và về thẳng dãy Tuyết Sơn.
 
@@ -592,7 +592,7 @@ Vua trông thấy nó bèn hỏi:
 
 Bồ-Tát trả lời:
 
-– Tâu Ðại vương, đây là một con Rùa; nó quá lười chậm đến nỗi dù nó di chuyển suốt cả ngày cũng chỉ dịch được một hai phân mà thôi.
+– Tâu Đại vương, đây là một con Rùa; nó quá lười chậm đến nỗi dù nó di chuyển suốt cả ngày cũng chỉ dịch được một hai phân mà thôi.
 
 Rồi ngài gọi con Rùa và nói:
 
@@ -666,7 +666,7 @@ Bậc Ðạo Sư chấm dứt bài thuyết giảng rồi nhận diện Tiền t
 
 *Bậc Ðạo Sư nói:*
 
-*– Thức ăn tốt nhất là thức ăn được cho với tình yêu thương. Vì thiếu những người tạo mối thân tình bằng cách bố thí với niềm yêu thương nên các Tỷ-kheo đã lấy thức ăn ở đó và mang đến ăn tại các nhà thân hữu của họ. Tâu Ðại vương, không có vị ngọt nào bằng vị ngọt của tình thương. Thứ gì được cho mà không tình thương thì dù nó gồm bốn thứ ngon ngọt cũng không xứng bằng gạo rừng được cho với tình thương. Các giá trị ngày xưa, khi họ bị bệnh dù vua cùng với năm gia đình ngự y chữa trị thuốc men, nếu bệnh vẫn không giảm, thì họ đến với các bằng hữu thân tình. Rồi nhờ ăn cháo gạo rừng và hạt cỏ không có muối, và ngay cả rau cũng không muối, chỉ đổ nước vào thôi, thế mà họ được lành bệnh.*
+*– Thức ăn tốt nhất là thức ăn được cho với tình yêu thương. Vì thiếu những người tạo mối thân tình bằng cách bố thí với niềm yêu thương nên các Tỷ-kheo đã lấy thức ăn ở đó và mang đến ăn tại các nhà thân hữu của họ. Tâu Đại vương, không có vị ngọt nào bằng vị ngọt của tình thương. Thứ gì được cho mà không tình thương thì dù nó gồm bốn thứ ngon ngọt cũng không xứng bằng gạo rừng được cho với tình thương. Các giá trị ngày xưa, khi họ bị bệnh dù vua cùng với năm gia đình ngự y chữa trị thuốc men, nếu bệnh vẫn không giảm, thì họ đến với các bằng hữu thân tình. Rồi nhờ ăn cháo gạo rừng và hạt cỏ không có muối, và ngay cả rau cũng không muối, chỉ đổ nước vào thôi, thế mà họ được lành bệnh.*
 
 *Nói xong, do yêu cầu của mọi người, bậc Ðạo Sư kể một câu chuyện ngày xưa.*
 
@@ -682,7 +682,7 @@ Chẳng bao lâu, Kesava cùng với các nhà tu hành ấy đến Ba-la-nại
 
 Kesava chấp thuận bảo đoàn tu sĩ cùng người trưởng môn về Tuyết Sơn và trú ở đó với các tu sĩ kia. Kesava đau khổ vì bị tách khỏi hội chúng của Kappa, ông cứ mong mỏi gặp Kappa nên không ngủ được. Vì mất ngủ, ông ăn không tiêu, ông bị chứng đi tiêu ra máu đau đớn vô cùng. Nhà vua cùng năm gia đình ngự y săn sóc vị ẩn sĩ, nhưng bệnh của ông không bớt được. Vị ẩn sĩ hỏi vua:
 
-– Tâu Ðại vương, ngài muốn tôi chết đi hay lành bệnh?
+– Tâu Đại vương, ngài muốn tôi chết đi hay lành bệnh?
 
 Vua đáp:
 
@@ -773,7 +773,7 @@ Bấy giờ Bồ-tát chỉ trông thấy quỷ Yakkha mà không trông thấy 
 
 Nghe Bồ-tát bảo thế, con quỷ nói:
 
-– Tâu Ðại vương, không phải tôi đứng đây để canh giữ ngài, tôi định đập ngài bằng khối sắt sáng ngời này nhưng vì sợ Ðế Thích nên tôi không dám đập.
+– Tâu Đại vương, không phải tôi đứng đây để canh giữ ngài, tôi định đập ngài bằng khối sắt sáng ngời này nhưng vì sợ Ðế Thích nên tôi không dám đập.
 
 Ðể giải thích ý mình, con quỷ đọc bài kệ thứ hai:
 
@@ -785,7 +785,7 @@ Vì đầu ấy, chính Ind-ra bảo vệ.*
 Nghe thế, Bồ-tát đọc thêm hai bài kệ nữa:
 
 *Nếu Ind-ra là Su-jà Chúa tể\
-Ðấng Ðại vương, Thiên chủ đoái giúp ta,\
+Ðấng Đại vương, Thiên chủ đoái giúp ta,\
 Dù xé trời, yêu quỷ thét gầm la,\
 Cũng chẳng đủ sức làm ta sợ hãi.*
 
@@ -796,7 +796,7 @@ Khi có cuộc đối đầu rất nghiêm trọng!*
 
 Thế rồi Ðế Thích đuổi Dạ-xoa chạy. Thiên chủ khích lệ Bồ-tát và nói:
 
-– Ðại vương đừng sợ, Từ nay chúng ta sẽ bảo vệ ngài. Ðừng sợ.
+– Đại vương đừng sợ, Từ nay chúng ta sẽ bảo vệ ngài. Ðừng sợ.
 
 Nói xong, Thiên chủ quay thẳng về trú xứ của mình.
 
@@ -904,7 +904,7 @@ Một người thợ rừng thường mang các lâm sản đến Ba-la-nại �
 
 Ông đáp:
 
-– Tâu Ðại vương, tôi chẳng thấy điều gì kỳ diệu ngoài một con sư tử đực và một con bò mộng đi với nhau rất thân ái.
+– Tâu Đại vương, tôi chẳng thấy điều gì kỳ diệu ngoài một con sư tử đực và một con bò mộng đi với nhau rất thân ái.
 
 Vua bảo:
 
@@ -912,7 +912,7 @@ Vua bảo:
 
 Ông ấy đáp:
 
-– Tâu Ðại vương, chắc chắn tôi sẽ theo lời ngài.
+– Tâu Đại vương, chắc chắn tôi sẽ theo lời ngài.
 
 Khi người thợ rừng rời Ba-la-nại, một con chó rừng đến phục vụ sư tử và bò mộng kia. Ông ta trở về rừng và thấy thế liền tự nhủ: “Ta sẽ báo với đức vua rằng con vật thứ ba đã xuất hiện”.
 
@@ -926,13 +926,13 @@ Thế là chó rừng chia rẽ hai con vật kia ra, rồi nó gây ra một cu
 
 Người thợ rừng đến tâu vua:
 
-– Tâu Ðại vương, con vật thứ ba đã đến.
+– Tâu Đại vương, con vật thứ ba đã đến.
 
 Vua hỏi:
 
 – Con gì thế?
 
-– Tâu Ðại vương, một chó rừng.
+– Tâu Đại vương, một chó rừng.
 
 Vua nói:
 

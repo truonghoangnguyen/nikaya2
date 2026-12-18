@@ -50,14 +50,14 @@ các học pháp. Như vậy được nói đến, chính do duyên này đượ
 <!--pg-->
 ### (II) (72) Cây Gai
 
-1\. Một thời, Thế Tôn trú ở Vesàli, tại Ðại Lâm, ở ngôi nhà có nó nhọn, với rất nhiều các Thượng tọa có
+1\. Một thời, Thế Tôn trú ở Vesàli, tại Đại Lâm, ở ngôi nhà có nó nhọn, với rất nhiều các Thượng tọa có
 danh tiếng, có danh tiếng như Tôn giả Càla, Tôn giả Upàcàla. Tôn giả Kakkata, Tôn giả Kalimbha, Tôn
 giả Nikata, Tôn giả Katissaha, cùng nhiều Tôn giả có danh tiếng khác.
 
 2\. Lúc bấy giờ có nhiều Licchavì có danh tiếng, có danh tiếng lớn đang cỡi các cỗ xe lộng lẫy, tranh đua
-cao tiếng, lớn tiếng đi vào Ðại Lâm để yết kiến Thế Tôn. Rồi các trưởng lão ấy suy nghĩ: “Có nhiều
+cao tiếng, lớn tiếng đi vào Đại Lâm để yết kiến Thế Tôn. Rồi các trưởng lão ấy suy nghĩ: “Có nhiều
 Licchavì có danh tiếng, có danh tiếng lớn đang cỡi các cỗ xe lộng lẫy, tranh đua, cao tiếng, lớn tiếng đi
-vào Ðại lâm để yết kiến Thế Tôn, Thế Tôn có dạy: “Tiếng ồn là cây gai cho Thiền.” Vậy chúng ta hãy đi
+vào Đại lâm để yết kiến Thế Tôn, Thế Tôn có dạy: “Tiếng ồn là cây gai cho Thiền.” Vậy chúng ta hãy đi
 đến Gosinga, khu rừng cây sàla. Tại đây, chúng ta có thể sống an ồn, không ồn ào, không có chen chúc.”
 
 3\. Rồi các Tôn giả ấy đi đến Gosinga, ngôi rừng các cây sàla. Tại đây, các Tôn giả ấy sống an ổn, không
@@ -67,7 +67,7 @@ vào Ðại lâm để yết kiến Thế Tôn, Thế Tôn có dạy: “Tiếng
 Katissaha ở đâu? Này các Tỷ-kheo, các trưởng lão đệ tử ấy đi đâu?
 
 − Ở đây bạch Thế Tôn, các Tôn giả ấy suy nhĩ như sau: “Có nhiều Licchavì có danh tiếng có danh tiếng
-lớn đang cỡi các cỗ xe lộng lẫy, tranh đua, cao tiếng, lớn tiếng, đi vào Ðại Lâm để yết kiến Thế Tôn,
+lớn đang cỡi các cỗ xe lộng lẫy, tranh đua, cao tiếng, lớn tiếng, đi vào Đại Lâm để yết kiến Thế Tôn,
 Thế Tôn có dạy: “Tiếng ồn là cây gai cho thiền”. Vậy chúng ta hãy đi đến Gosinga khu rừng cây sàla.
 Tại đây, chúng ta có thể sống an ổn, không ồn ào, không chen chúc”. Bạch Thế Tôn, các Tôn giả ấy đã
 đi đến Gosinga, khu rừng cây sàla. Tại đây, các bậc Tôn giả ấy sống an ổn, không ồn ào, không chen

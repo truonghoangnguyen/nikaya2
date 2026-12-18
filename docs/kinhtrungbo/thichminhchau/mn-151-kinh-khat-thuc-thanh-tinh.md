@@ -16,8 +16,8 @@ lễ Thế Tôn rồi ngồi xuống một bên. Thế Tôn nói với Tôn gi�
 <!--pg-->
 -- Bạch Thế Tôn, con nay đang phần lớn an trú với Không trú.
 
--- Lành thay, lành thay! Này Sariputta, Ông nay đang phần lớn an trú với sự an trú của bậc Ðại nhân.
-Này Sariputta, sự an trú của bậc Ðại nhân tức là không tánh. Do vậy, này Sariputta, nếu Tỷ-kheo ước
+-- Lành thay, lành thay! Này Sariputta, Ông nay đang phần lớn an trú với sự an trú của bậc Đại nhân.
+Này Sariputta, sự an trú của bậc Đại nhân tức là không tánh. Do vậy, này Sariputta, nếu Tỷ-kheo ước
 mong rằng: "Mong rằng tôi nay phần lớn an trú với sự an trú không tánh", thời này các Tỷ-kheo, Tỷ-
 kheo ấy cần phải suy tư như sau: "Trên con đường ta đã đi vào làng để khất thực, tại trú xứ ta đã đi khất
 thực, và trên con đường từ làng ta đi khất thực trở về, tại chỗ ấy, đối với các sắc do mắt nhận thức, có

@@ -17,8 +17,8 @@ một bên.
 
 − Tôn giả Gotama có tự cho mình đã chứng Vô Thượng Chánh Ðẳng Chánh Giác không?
 
-4\. − Thưa Ðại vương, nếu có ai có thể nói một cách chơn chánh là mình đã chứng Vô Thượng Chánh
-Ðẳng Chánh Giác, thời người ấy phải chính là Ta. Thưa Ðại vương, Ta đã chứng Vô thượng Chánh đẳng
+4\. − Thưa Đại vương, nếu có ai có thể nói một cách chơn chánh là mình đã chứng Vô Thượng Chánh
+Ðẳng Chánh Giác, thời người ấy phải chính là Ta. Thưa Đại vương, Ta đã chứng Vô thượng Chánh đẳng
 Chánh giác.
 
 5\. − Thưa Tôn giả Gotama, có những vị Sa-môn, Bà-la-môn là vị hội chủ, vị giáo trưởng, vị sư trưởng
@@ -28,15 +28,15 @@ Kesakambala. Khi con hỏi các vị ấy: "Có tự xem là đã chứng Vô th
 không?", thời họ đã trả lời, không tự xem mình đã chứng Vô thượng Chánh đẳng Chánh giác. Vậy làm
 sao Tôn giả Gotama, trẻ tuổi, sanh sau đẻ muộn, và chỉ mới xuất gia lại tự cho mình như vậy?
 
-6\. − Thưa Ðại vương, có bốn loại trẻ tuổi không nên khinh thường, hay không nên miệt thị vì họ là trẻ.
+6\. − Thưa Đại vương, có bốn loại trẻ tuổi không nên khinh thường, hay không nên miệt thị vì họ là trẻ.
 Thế nào là bốn?
 
-− Thưa Ðại vương, Khattiya trẻ tuổi không nên khinh thường hay không nên miệt thị vì họ là trẻ. Thưa
-Ðại vương, con rắn trẻ tuổi không nên khinh thường hay không nên miệt thị vì chúng là trẻ. Thưa Ðại
-vương, ngọn lửa trẻ tuổi không nên khinh thường hay không nên miệt thị vì chúng là trẻ. Thưa Ðại
+− Thưa Đại vương, Khattiya trẻ tuổi không nên khinh thường hay không nên miệt thị vì họ là trẻ. Thưa
+Đại vương, con rắn trẻ tuổi không nên khinh thường hay không nên miệt thị vì chúng là trẻ. Thưa Đại
+vương, ngọn lửa trẻ tuổi không nên khinh thường hay không nên miệt thị vì chúng là trẻ. Thưa Đại
 vương, Tỷ-kheo trẻ tuổi không nên khinh thường hay không nên miệt thị vì họ là trẻ.
 
-Thưa Ðại vương, bốn loại trẻ tuổi này không nên khinh thường hay không nên miệt thị vì chúng là trẻ.
+Thưa Đại vương, bốn loại trẻ tuổi này không nên khinh thường hay không nên miệt thị vì chúng là trẻ.
 
 7\. Thế Tôn nói như vậy. Nói xong, bậc Thiện Thệ lại nói thêm như sau:
 
@@ -123,12 +123,12 @@ Tăng. Mong Thế Tôn nhận con làm đệ tử, từ nay trở đi cho đến
 − Có bao nhiêu loại pháp, bạch Thế Tôn, khi khởi lên trong nội tâm của một người, sẽ đưa lại bất lợi,
 khổ não và bất an cho người ấy?
 
-4\. − Thưa Ðại vương có ba loại pháp khi khởi lên trong nội tâm của một người, sẽ đưa lại bất lợi, khổ
-não và bất an cho người ấy. Thế nào là ba? Tham pháp, thưa Ðại vương, khi khởi lên trong nội tâm của
-một người, sẽ đưa lại bất lợi, khổ não và bất an cho người ấy. Sân pháp, thưa Ðại vương, khi khởi lên
-trong nội tâm của một người, sẽ đưa lại bất lợi, khổ não và bất an trú cho người ấy. Si pháp, thưa Ðại
+4\. − Thưa Đại vương có ba loại pháp khi khởi lên trong nội tâm của một người, sẽ đưa lại bất lợi, khổ
+não và bất an cho người ấy. Thế nào là ba? Tham pháp, thưa Đại vương, khi khởi lên trong nội tâm của
+một người, sẽ đưa lại bất lợi, khổ não và bất an cho người ấy. Sân pháp, thưa Đại vương, khi khởi lên
+trong nội tâm của một người, sẽ đưa lại bất lợi, khổ não và bất an trú cho người ấy. Si pháp, thưa Đại
 vương, khi khởi lên trong nội tâm của một người sẽ đưa lại bất lợi, khổ não và bất an cho người ấy. Ba
-pháp ấy, thưa Ðại vương, khi khởi lên trong nội tâm của một người, sẽ đưa lại bất lợi, khổ não và bất an
+pháp ấy, thưa Đại vương, khi khởi lên trong nội tâm của một người, sẽ đưa lại bất lợi, khổ não và bất an
 cho người ấy.
 
 5\.
@@ -148,17 +148,17 @@ _Tự tác thành trái cây._
 
 − Bạch Thế Tôn, có cái gì sanh mà không già và không chết không?
 
-3\. − Thưa Ðại vương, không có cái gì sanh mà không già và không chết.
+3\. − Thưa Đại vương, không có cái gì sanh mà không già và không chết.
 
-4\. Thưa Ðại vương, dầu cho những vị Sát-đế-lỵ là những bậc đại phú, phú hào, có tiền của lớn, có tài
+4\. Thưa Đại vương, dầu cho những vị Sát-đế-lỵ là những bậc đại phú, phú hào, có tiền của lớn, có tài
 sản lớn, có nhiều vàng và bạc, có nhiều tài sản vật dụng, có nhiều tiền của, ngũ cốc. Các vị ấy có sanh
 cũng không thoát khỏi già và chết.
 
-5\. Thưa Ðại vương, dầu cho những vị Bà-la-môn là những bậc đại phú, dầu cho những gia chủ là những
+5\. Thưa Đại vương, dầu cho những vị Bà-la-môn là những bậc đại phú, dầu cho những gia chủ là những
 bậc đại phú, phú hào, có tiền của lớn, có tài sản lớn, có nhiều vàng bạc, có nhiều tài sản vật dụng, có
 nhiều tiền của, ngũ cốc, các vị ấy có sanh cũng không thoát khỏi già và chết.
 
-6\. Thưa Ðại vương, cho đến các vị Tỷ-kheo, những bậc A-la-hán, đã đoạn tận các lậu hoặc, Phạm hạnh
+6\. Thưa Đại vương, cho đến các vị Tỷ-kheo, những bậc A-la-hán, đã đoạn tận các lậu hoặc, Phạm hạnh
 đã thành, những việc nên làm đã làm, đã đặt gánh nặng xuống, đã đạt được mục đích tối hậu, đã đoạn
 được hữu kiết sử, đã được giải thoát nhờ chánh trí, cho đến thân này của các vị ấy cũng phải bị hủy hoại,
 cũng phải bị từ bỏ.
@@ -192,8 +192,8 @@ Dầu cho họ có nói: "Tự ngã là kẻ thù của chúng tôi", nhưng t�
 Những gì kẻ thân ái làm cho kẻ thân ái, tự ngã của họ làm cho tự ngã của họ như vậy. Do vậy, đối với
 họ, tự ngã là kẻ thân ái."
 
-5\. − Như vậy là phải, thưa Ðại vương. Như vậy là phải, thưa Ðại vương. Thưa Ðại vương, những ai
-sống thân làm ác... Do vậy, đối với họ, tự ngã là kẻ thù. Thưa Ðại vương, những ai sống thân làm thiện...
+5\. − Như vậy là phải, thưa Đại vương. Như vậy là phải, thưa Đại vương. Thưa Đại vương, những ai
+sống thân làm ác... Do vậy, đối với họ, tự ngã là kẻ thù. Thưa Đại vương, những ai sống thân làm thiện...
 
 Do vậy, đối với họ, tự ngã là kẻ thân ái.
 
@@ -267,7 +267,7 @@ các người khác. Trái lại, thật là nhiều thay, những người tron
 dồi dào, có thể bị lôi cuốn, bị chìm đắm, bị say mê trong các dục và có những hành vi không tốt đẹp đối
 với các người khác.
 
-3\. − Thật sự là vậy, thưa Ðại vương. Thật sự là vậy, thưa Ðại vương. Ít thay là những người trong đời
+3\. − Thật sự là vậy, thưa Đại vương. Thật sự là vậy, thưa Đại vương. Ít thay là những người trong đời
 này, sau khi được tài sản phong phú, dồi dào, lại có thể không bị lôi cuốn, không bị chìm đắm, không bị
 say mê trong các dục và không có những hành vi không tốt đẹp đối với người khác. Trái lại, thật là
 nhiều thay những người trong đời này, sau khi được tài sản phong phú, dồi dào, có thể bị lôi cuốn, bị
@@ -296,7 +296,7 @@ và bạc, có nhiều tài sản vật dụng, có nhiều tiền của, ngũ c
 nguyên nhân các dục, đã dụng ý nói lời vọng ngôn. Bạch Thế Tôn, con suy nghĩ như sau: "Nay ta đã
 chán ngấy xử kiện. Nay hãy để cho vị hiền diện (bhadramukha) được có danh tiếng nhờ tài xử kiện."
 
-3\. − Thưa Ðại vương, các vị Sát-đế-lỵ đại phú, các vị Bà-la-môn đại phú, các vị gia chủ đại phú, phú
+3\. − Thưa Đại vương, các vị Sát-đế-lỵ đại phú, các vị Bà-la-môn đại phú, các vị gia chủ đại phú, phú
 hào có tiền của lớn, có tài sản lớn, có nhiều vàng và bạc, có nhiều tài sản vật dụng, có nhiều tiền của,
 ngũ cốc; vì nhân các dục, vì duyên các dục, vì nhân duyên các dục, đã dụng ý nói lên lời vọng ngôn. Do
 vậy họ sẽ gánh chịu bất lợi, đau khổ trong một thời gian dài.
@@ -324,8 +324,8 @@ _Chịu quả báo ác nghiệp._
 
 − Này Mallikà, có ai khác thân ái với hoàng hậu hơn là tự ngã của hoàng hậu.
 
-4\. − Thưa Ðại vương, không có ai khác thân ái với thiếp hơn là tự ngã của thiếp. Nhưng thưa Ðại
-vương, có ai khác thân ái với Ðại vương hơn là tự ngã của Ðại vương?
+4\. − Thưa Đại vương, không có ai khác thân ái với thiếp hơn là tự ngã của thiếp. Nhưng thưa Đại
+vương, có ai khác thân ái với Đại vương hơn là tự ngã của Đại vương?
 
 5\. − Này Mallikà, không có ai khác thân ái với ta hơn là tự ngã của ta.
 
@@ -339,8 +339,8 @@ hoàng hậu Mallikà:
 
 Khi được nói vậy, bạch Thế Tôn, hoàng hậu Mallikà trả lời với con:
 
-" − Thưa Ðại vương, không có ai khác thân ái với thiếp hơn là tự ngã của thiếp. Nhưng thưa Ðại vương,
-có ai khác thân ái với Ðại vương hơn là tự ngã của Ðại vương?". Ðược nói vậy, bạch Thế Tôn, con trả
+" − Thưa Đại vương, không có ai khác thân ái với thiếp hơn là tự ngã của thiếp. Nhưng thưa Đại vương,
+có ai khác thân ái với Đại vương hơn là tự ngã của Đại vương?". Ðược nói vậy, bạch Thế Tôn, con trả
 lời cho hoàng hậu Mallikà:
 
 " − Này Mallikà, không có ai khác thân ái với ta hơn là tự ngã của ta".
@@ -387,13 +387,13 @@ _Chúng không phải quả lớn._\
 _Chỗ nào có giết hại,_\
 _Dê, cừu và trâu bò,_\
 _Lễ tế đàn như vậy,_\
-_Bậc Ðại Thánh không đi._\
+_Bậc Đại Thánh không đi._\
 _Tế đàn không rộn ràng,_\
 _Cúng dường được thường hằng,_\
 _Không có sự giết hại,_\
 _Dê, cừu và trâu bò,_\
 _Lễ tế đàn như vậy,_\
-_Bậc Ðại Thánh sẽ đi._\
+_Bậc Đại Thánh sẽ đi._\
 _Bậc trí tế như vậy,_\
 _Tế đàn vậy, quả lớn._\
 _Ai tế lễ như vậy,_\
@@ -465,29 +465,29 @@ và bảy vị du sĩ ấy đã đi qua không lâu liền đi đến Thế Tôn
 − Bạch Thế Tôn, có phải những Tôn giả ấy là những vị A-la-hán trên đời này, hay là những vị đang đi
 trên con đường hướng đến đạo quả A-la-hán?
 
-7\. − Thưa Ðại vương, khi Ðại vương còn là cư sĩ, trong khi còn sống thọ hưởng các dục, bị con cái trói
+7\. − Thưa Đại vương, khi Đại vương còn là cư sĩ, trong khi còn sống thọ hưởng các dục, bị con cái trói
 buộc, quen dùng các loại chiên đàn ở xứ Kàsi, trang sức với vòng hoa, hương thơm, dầu sáp, sử dụng
-vàng và bạc, thời Ðại vương thật khó biết được các vị ấy là bậc A-la-hán hay là bậc đang đi con đường
+vàng và bạc, thời Đại vương thật khó biết được các vị ấy là bậc A-la-hán hay là bậc đang đi con đường
 hướng đến A-la-hán quả.
 
-8\. Thưa Ðại vương, chính phải cọng trú mới biết được giới đức của một người, và phải trong một thời
+8\. Thưa Đại vương, chính phải cọng trú mới biết được giới đức của một người, và phải trong một thời
 gian dài không thể khác được, phải có tác ý, không phải không có tác ý, phải có trí tuệ, không phải với
 ác tuệ.
 
-9\. Thưa Ðại vương, chính phải cùng chung một nghề mới biết được sự thanh tịnh của một người, phải
+9\. Thưa Đại vương, chính phải cùng chung một nghề mới biết được sự thanh tịnh của một người, phải
 trong một thời gian dài không thể khác được, phải có tác ý, không phải không tác ý, phải có trí tuệ,
 không phải với ác tuệ.
 
-10\. Thưa Ðại vương, chính trong thời gian bất hạnh mới biết được sự trung kiên của một người, phải
+10\. Thưa Đại vương, chính trong thời gian bất hạnh mới biết được sự trung kiên của một người, phải
 trong một thời gian dài không thể không khác được, phải có tác ý, không phải không tác ý, phải có trí
 tuệ, không phải với ác tuệ.
 
-11\. Thưa Ðại vương, chính phải đàm đạo mới biết được trí tuệ của một người, và phải trong một thời
+11\. Thưa Đại vương, chính phải đàm đạo mới biết được trí tuệ của một người, và phải trong một thời
 gian dài không thể khác được, phải có tác ý, không phải không tác ý, phải có trí tuệ, không phải với ác
 tuệ.
 
 12\. − Thật vi diệu thay, bạch Thế Tôn! Thật hy hữu thay, bạch Thế Tôn, khi Thế Tôn đã khéo nói như
-sau: " Thưa Ðại vương, khi Ðại vương còn là cư sĩ... ... không phải không với ác tuệ"!
+sau: " Thưa Đại vương, khi Đại vương còn là cư sĩ... ... không phải không với ác tuệ"!
 
 13\. Bạch Thế Tôn, có những người trinh thám này của con, những người trinh sát, sau khi đi trinh sát
 một nước, họ đến con. Trước hết họ báo cáo rồi con mới đúc kết.
@@ -548,14 +548,14 @@ nói: "Sắc là dục tối thượng". Có người nói: "Tiếng là dục t
 thượng". Có người nói: "Vị là dục tối thượng". Có người nói: "Xúc là dục tối thượng". Bạch Thế Tôn,
 dục nào là tối thượng?
 
-8\. − Thưa Ðại vương, tùy theo cùng độ ưa thích mà Ta nói rằng dục ấy là tối thượng trong năm dục
-công đức. Và thưa Ðại vương, các sắc ấy đối với một số người được ưa thích, các sắc ấy đối với một số
-người không được ưa thích. Thưa Ðại vương, nếu một ai ưa thích đối với các sắc pháp, tâm viên ý mãn,
+8\. − Thưa Đại vương, tùy theo cùng độ ưa thích mà Ta nói rằng dục ấy là tối thượng trong năm dục
+công đức. Và thưa Đại vương, các sắc ấy đối với một số người được ưa thích, các sắc ấy đối với một số
+người không được ưa thích. Thưa Đại vương, nếu một ai ưa thích đối với các sắc pháp, tâm viên ý mãn,
 không có muốn các sắc pháp nào khác hơn, các sắc pháp nào tốt đẹp hơn các sắc pháp ấy, thời đối với vị
 này, các sắc pháp ấy là tối thượng, đối với vị này, các sắc pháp ấy là vô thượng.
 
-9\. Thưa Ðại vương,các tiếng ấy... ... Các hương ấy ... ... Các vị ấy... ... Thưa Ðại vương, các xúc ấy đối
-với một số người được ưa thích, các xúc ấy đối với một số người không được ưa thích. Thưa Ðại vương,
+9\. Thưa Đại vương,các tiếng ấy... ... Các hương ấy ... ... Các vị ấy... ... Thưa Đại vương, các xúc ấy đối
+với một số người được ưa thích, các xúc ấy đối với một số người không được ưa thích. Thưa Đại vương,
 nếu một ai ưa thích đối với xúc pháp, tâm viên ý mãn, không có ý muốn các xúc pháp nào khác hơn, các
 xúc pháp nào tốt hơn các xúc pháp ấy, thời đối với vị này, các xúc pháp ấy là tối thượng, các xúc pháp
 ấy là vô thượng.
@@ -585,7 +585,7 @@ _Giữa hư không bao la._
 14\. Nhưng cư sĩ Candanangalika đắp năm áo ấy lên trên thân Thế Tôn.
 
 <!--pg-->
-### III. Ðại Thực: Ăn nhiều (S.i,81)
+### III. Đại Thực: Ăn nhiều (S.i,81)
 
 1\. Trú ở Sàvatthi.
 
@@ -609,7 +609,7 @@ _Già chậm, tuổi thọ dài._
 − Này Bạn, hãy đi đến và học thuộc lòng bài kệ từ Thế Tôn và trong khi dọn ăn cho ta, hãy đọc lên bài
 kệ ấy. Ta sẽ cấp thường nhật cho ông một trăm đồng tiền vàng.
 
-6\. − Thưa vâng, Ðại vương.
+6\. − Thưa vâng, Đại vương.
 
 Thanh niên Sudassana vâng đáp vua Pasenadi nước Kosala, học thuộc lòng bài kệ này từ Thế Tôn, và
 trong khi dọn cơm cho vua Pasenadi nước Kosala, đọc lên bài kệ này:
@@ -731,7 +731,7 @@ _Bị hại, lại hại người._
 2\. Rồi vua Pasenadi nước Kosala đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn và ngồi xuống một bên.
 
 3\. Rồi một người đi đến vua Pasenadi nước Kosala và báo tin kề bên tai vua Pasenadi nước Kosala:
-"Thưa Ðại vương, hoàng hậu Mallikà đã sinh hạ được một người con gái".
+"Thưa Đại vương, hoàng hậu Mallikà đã sinh hạ được một người con gái".
 
 4\. Khi được nói vậy, vua Pasenadi nước Kosala không được hoan hỷ.
 
@@ -760,16 +760,16 @@ _Giáo giới cho toàn quốc._
 − Bạch Thế Tôn, có một pháp nào có thể đưa đến chứng đắc và tồn tại cả hai hạnh phúc: hạnh phúc đời
 này và hạnh phúc đời sau?
 
-3\. − Thưa Ðại vương, có một pháp có thể đưa đến chứng đắc và tồn tại cả hai hạnh phúc: hạnh phúc đời
+3\. − Thưa Đại vương, có một pháp có thể đưa đến chứng đắc và tồn tại cả hai hạnh phúc: hạnh phúc đời
 này và hạnh phúc đời sau.
 
 4\. − Bạch Thế Tôn, pháp ấy là gì, có thể đưa đến chứng đắc và tồn tại cả hai hạnh phúc: hạnh phúc đời
 này và hạnh phúc đời sau?
 
-5\. − Bất phóng dật, thưa Ðại vương, là một pháp có thể đưa đến chứng đắc và tồn tại cả hai hạnh phúc:
-hạnh phúc đời này và hạnh phúc đời sau. Thưa Ðại vương, cũng như con voi, trong tất cả loài hữu tình
+5\. − Bất phóng dật, thưa Đại vương, là một pháp có thể đưa đến chứng đắc và tồn tại cả hai hạnh phúc:
+hạnh phúc đời này và hạnh phúc đời sau. Thưa Đại vương, cũng như con voi, trong tất cả loài hữu tình
 có chân, tóm thâu tất cả đặc tướng của chân trong bàn chân của nó; và bàn chân của voi được xem là đệ
-nhất về phương diện to lớn trong tất cả loại chân. Cũng vậy, thưa Ðại vương, bất phóng dật là một pháp
+nhất về phương diện to lớn trong tất cả loại chân. Cũng vậy, thưa Đại vương, bất phóng dật là một pháp
 có thể đưa đến chứng đắc và tồn tại cả hai hạnh phúc: hạnh phúc đời này và hạnh phúc đời sau.
 
 6\.
@@ -803,18 +803,18 @@ _Hạnh phúc cho chính mình._
 được Thế Tôn khéo giảng. Và pháp ấy giảng cho thiện hữu, thiện bạn lữ, thiện giao du, không phải cho
 ác hữu, ác bạn lữ, ác giao du".
 
-3\. − Như vậy là phải, thưa Ðại vương. Thưa Ðại vương, pháp được Ta khéo giảng. Và pháp ấy giảng
+3\. − Như vậy là phải, thưa Đại vương. Thưa Đại vương, pháp được Ta khéo giảng. Và pháp ấy giảng
 cho thiện hữu, thiện bạn lữ, thiện giao du, không phải cho ác hữu, ác bạn lữ, ác giao du.
 
-4\. Một thời, thưa Ðại vương, Ta ở giữa dòng họ Sakka (Thích-ca) tại một thị trấn của các vị Sakka.
+4\. Một thời, thưa Đại vương, Ta ở giữa dòng họ Sakka (Thích-ca) tại một thị trấn của các vị Sakka.
 
-5\. Rồi thưa Ðại vương, Tỷ-kheo Ananda đến Ta, sau khi đến, đảnh lễ Ta và ngồi xuống một bên. Ngồi
-xuống một bên, thưa Ðại vương, Tỷ-kheo Ananda bạch với Ta:
+5\. Rồi thưa Đại vương, Tỷ-kheo Ananda đến Ta, sau khi đến, đảnh lễ Ta và ngồi xuống một bên. Ngồi
+xuống một bên, thưa Đại vương, Tỷ-kheo Ananda bạch với Ta:
 
 "− Bạch Thế Tôn, quá phân nửa đời sống Phạm hạnh này thuộc về thiện hữu, thiện bạn lữ, thiện giao
 du."
 
-6\. Khi được nói vậy, thưa Ðại vương. Ta nói với Tỷ-kheo Ananda:
+6\. Khi được nói vậy, thưa Đại vương. Ta nói với Tỷ-kheo Ananda:
 
 " − Này Ananda, không phải vậy. Này Ananda, không phải vậy. Thật sự, này Ananda, toàn phần đời
 sống Phạm hạnh này thuộc về thiện hữu, thiện bạn lữ, thiện giao du. Từ một Tỷ-kheo làm bạn với thiện,
@@ -839,24 +839,24 @@ các chúng sanh bị chết được giải thoát khỏi chết; các chúng s
 khỏi sầu, bi, khổ ưu, não. Và chính theo pháp môn này, này Ananda, Ông cần phải hiểu như thế nào toàn
 phần đời sống Phạm hạnh này là thuộc về thiện hữu, thiện bạn lữ, thiện giao du."
 
-11\. Do vậy, này Ðại vương, cần phải học như sau: "Tôi sẽ là thiện hữu, thiện bạn lữ, thiện giao du". Như
-vậy, này Ðại vương, Ðại vương cần phải học. Này Ðại vương, để Ðại vương có thể trở thành thiện hữu,
-thiện bạn lữ, thiện giao du, Ðại vương cần phải y cứ, an trú vào một pháp, tức là không phóng dật trong
+11\. Do vậy, này Đại vương, cần phải học như sau: "Tôi sẽ là thiện hữu, thiện bạn lữ, thiện giao du". Như
+vậy, này Đại vương, Đại vương cần phải học. Này Đại vương, để Đại vương có thể trở thành thiện hữu,
+thiện bạn lữ, thiện giao du, Đại vương cần phải y cứ, an trú vào một pháp, tức là không phóng dật trong
 các thiện pháp.
 
-12\. Thưa Ðại vương, nếu Ðại vương an trú không phóng dật, y cứ không phóng dật, thời các nữ cung
-nhân sẽ suy nghĩ: "Ðại vương an trú không phóng dật, y cứ không phóng dật; vậy chúng ta hãy an trú
+12\. Thưa Đại vương, nếu Đại vương an trú không phóng dật, y cứ không phóng dật, thời các nữ cung
+nhân sẽ suy nghĩ: "Đại vương an trú không phóng dật, y cứ không phóng dật; vậy chúng ta hãy an trú
 không phóng dật, y cứ không phóng dật."
 
-13\. Thưa Ðại vương, nếu Ðại vương an trú không phóng dật, y cứ không phóng dật, các vị Sát-đế-lỵ chư
-hầu sẽ suy nghĩ: "Ðại vương an trú không phóng dật, y cứ không phóng dật; vậy chúng ta hãy an trú
+13\. Thưa Đại vương, nếu Đại vương an trú không phóng dật, y cứ không phóng dật, các vị Sát-đế-lỵ chư
+hầu sẽ suy nghĩ: "Đại vương an trú không phóng dật, y cứ không phóng dật; vậy chúng ta hãy an trú
 không phóng dật, y cứ không phóng dật."
 
-14\. Thưa Ðại vương, nếu Ðại vương an trú không phóng dật, y cứ không phóng dật, các dân chúng ở thị
-trấn và quốc độ sẽ suy nghĩ: "Ðại vương an trú không phóng dật, y cứ không phóng dật. Vậy chúng ta
+14\. Thưa Đại vương, nếu Đại vương an trú không phóng dật, y cứ không phóng dật, các dân chúng ở thị
+trấn và quốc độ sẽ suy nghĩ: "Đại vương an trú không phóng dật, y cứ không phóng dật. Vậy chúng ta
 hãy an trú không phóng dật, y cứ không phóng dật."
 
-15\. Thưa Ðại vương, nếu Ðại vương an trú không phóng dật, y cứ không phóng dật, thời tự ngã được
+15\. Thưa Đại vương, nếu Đại vương an trú không phóng dật, y cứ không phóng dật, thời tự ngã được
 che chở, hộ trì, nội cung được che chở hộ trì, kho tàng được che chở, hộ trì.
 
 16\.
@@ -883,7 +883,7 @@ _Hạnh phúc cho chính mình._
 2\. Rồi vua Pasenadi nước Kosala, vào buổi trưa đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn và ngồi
 xuống một bên. Thế Tôn nói với vua Pasenadi nước Kosala đang ngồi một bên:
 
-− Thưa Ðại vương, Ðại vương đi từ đâu đến trong giữa trưa như thế này?.
+− Thưa Đại vương, Đại vương đi từ đâu đến trong giữa trưa như thế này?.
 
 3\. − Ở đây, bạch Thế Tôn, có triệu phú gia chủ ở Sàvatthi bị mệnh chung, và con đến để xem tài sản của
 vị không có con ấy được chở vào nội thành. Bạch Thế Tôn, có đến tám triệu đồng tiền vàng, không nói
@@ -891,38 +891,38 @@ vị không có con ấy được chở vào nội thành. Bạch Thế Tôn, c�
 ngày hôm qua để lại. Còn vải mặc chỉ mang vải gai may thành ba tấm. Còn xe thì đi xe nhỏ, cũ kỹ và hư
 nát, có gắn tán che bằng lá.
 
-4\. − Thật như vậy, thưa Ðại vương! Thật như vậy, thưa Ðại vương! Một kẻ không phải Chân nhân, thưa
-Ðại vương, dầu cho có được tài sản lớn không đem lại an lạc cho mình, không đem lại an lạc cho cha
+4\. − Thật như vậy, thưa Đại vương! Thật như vậy, thưa Đại vương! Một kẻ không phải Chân nhân, thưa
+Đại vương, dầu cho có được tài sản lớn không đem lại an lạc cho mình, không đem lại an lạc cho cha
 mẹ, không đem lại an lạc cho vợ con, không đem lại an lạc cho các người phục vụ, cho các người làm
 công hoan hỷ, không đem lại an lạc cho bạn bè thân hữu; đối với các vị Sa-môn, Bà-la-môn, không thiết
 trí các sự cúng dường hướng thượng, có khả năng đưa lên thượng giới, đưa đến lạc quả, hướng đến
 Thiên giới. Các tài sản của người ấy nếu không thọ dụng chơn chánh, thời vua chúa sẽ cướp đoạt, hay
 trộm cắp cướp đoạt, hay bị lửa đốt, hay bị nước cuốn trôi, hay bị con cháu thừa tự thù nghịch cướp đoạt.
-Sự việc là như vậy, thưa Ðại vương, các tài sản nếu không thọ dụng chơn chánh, đưa đến tổn giảm,
+Sự việc là như vậy, thưa Đại vương, các tài sản nếu không thọ dụng chơn chánh, đưa đến tổn giảm,
 không đưa đến thọ hưởng.
 
-5\. Ví như, thưa Ðại vương, một hồ nước tại chỗ vắng người, với nước trong sáng, với nước mát lạnh,
+5\. Ví như, thưa Đại vương, một hồ nước tại chỗ vắng người, với nước trong sáng, với nước mát lạnh,
 với nước dịu ngọt, với nước trắng tinh, với bờ bến tốt đẹp và khả ái. Nhưng không có người đến gánh
-nước, hay uống nước, hay tắm, hay sử dụng hồ nước ấy vào bất cứ công việc gì. Như vậy, thưa Ðại
+nước, hay uống nước, hay tắm, hay sử dụng hồ nước ấy vào bất cứ công việc gì. Như vậy, thưa Đại
 vương, nước ấy không được thọ dụng chơn chánh sẽ đưa đến tổn giảm, không đưa đến thọ hưởng. Cũng
-vậy, thưa Ðại vương, một kẻ không phải Chân nhân, dầu cho có được tài sản lớn, không đem lại an lạc
-cho mình... ... Sự việc là như vậy, thưa Ðại vương, các tài sản nếu không thọ dụng chơn chánh, đưa đến
+vậy, thưa Đại vương, một kẻ không phải Chân nhân, dầu cho có được tài sản lớn, không đem lại an lạc
+cho mình... ... Sự việc là như vậy, thưa Đại vương, các tài sản nếu không thọ dụng chơn chánh, đưa đến
 tổn giảm, không đưa đến thọ hưởng.
 
-6\. Và bậc Chân nhân, thưa Ðại vương, có được tài sản lớn, đem lại an lạc cho mình, đem lại an lạc cho
+6\. Và bậc Chân nhân, thưa Đại vương, có được tài sản lớn, đem lại an lạc cho mình, đem lại an lạc cho
 cha mẹ, đem lại an lạc cho vợ con, đem lại an lạc cho người phục vụ, cho người làm công, đem lại an
 lạc cho bạn bè thân hữu; đối với các vị Sa-môn, Bà-la-môn, thiết trí các sự cúng dường hướng thượng,
 có khả năng thăng lên thượng giới, đưa đến lạc quả, hướng đến Thiên giới. Các tài sản của người ấy
 được thọ dụng chơn chánh, thời vua chúa không cướp đoạt, hay trộm cắp không cướp đoạt, hay không bị
 lửa đốt, hay không bị nước cuốn trôi, hay không bị con cháu thừa tự thù nghịch cướp đoạt. Sự việc là
-như vậy, thưa Ðại vương, các tài sản nếu thọ dụng chơn chánh, sẽ đưa đến thọ hưởng, không đưa đến
+như vậy, thưa Đại vương, các tài sản nếu thọ dụng chơn chánh, sẽ đưa đến thọ hưởng, không đưa đến
 tổn giảm.
 
-7\. Ví như, thưa Ðại vương, một hồ nước không xa làng mạc hay thị trấn, với nước trong sáng, với nước
+7\. Ví như, thưa Đại vương, một hồ nước không xa làng mạc hay thị trấn, với nước trong sáng, với nước
 mát lạnh, với nước dịu ngọt, với nước trắng tinh, với bờ bến tốt đẹp và khả ái. Và có người đến gánh
-nước, hay uống nước, hay tắm, hay xử dụng hồ nước ấy vào bất cứ công việc gì. Như vậy, thưa Ðại
+nước, hay uống nước, hay tắm, hay xử dụng hồ nước ấy vào bất cứ công việc gì. Như vậy, thưa Đại
 vương, nước ấy được thọ dụng chơn chánh, sẽ đưa đến thọ hưởng, không đưa đến tổn giảm. Cũng vậy,
-thưa Ðại vương, một bậc Chân nhân khi được tài sản lớn, đem lại an lạc cho mình... ... Sự việc là vậy,
+thưa Đại vương, một bậc Chân nhân khi được tài sản lớn, đem lại an lạc cho mình... ... Sự việc là vậy,
 các tài sản được sử dụng chơn chánh, sẽ đưa đến thọ hưởng, không đưa đến tổn giảm.
 
 8\.
@@ -949,7 +949,7 @@ _Ðược sanh lên Thiên giới._
 1\. Rồi vua Pasenadi nước Kosala, giữa trưa, đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn và ngồi
 xuống một bên. Thế Tôn nói với vua Pasenadi nước Kosala đang ngồi một bên:
 
-− Thưa Ðại vương, Ðại vương đi đâu lại giữa trưa như thế này?.
+− Thưa Đại vương, Đại vương đi đâu lại giữa trưa như thế này?.
 
 2\. − Ở đây, bạch Thế Tôn, có triệu phú gia chủ ở Sàvatthi bị mệnh chung. Và con đến để xem tài sản
 của vị không có con ấy được chở vào nội thành. Bạch Thế Tôn, có đến tám triệu đồng tiền vàng, không
@@ -957,32 +957,32 @@ nói đến tiền bằng bạc. Bạch Thế Tôn, tuy vậy đồ ăn của v�
 chua ngày hôm qua để lại. Còn vải mặc chỉ mang vải gai may thành ba tấm. Còn xe thì đi xe nhỏ cũ kỹ
 và hư nát, có gắn tán che bằng lá.
 
-3\. − Thật như vậy, thưa Ðại vương. Thật như vậy, thưa Ðại vương. Thưa Ðại vương, vị triệu phú gia
+3\. − Thật như vậy, thưa Đại vương. Thật như vậy, thưa Đại vương. Thưa Đại vương, vị triệu phú gia
 chủ ấy thuở xưa, đã bố thí đồ ăn khất thực cho một vị Bích-chi Phật tên là Tagarasikkhi. Vị ấy nói: "
 Hãy bố thí cho vị Sa-môn". Nói xong, vị ấy từ chỗ ngồi đứng dậy, rồi bỏ đi. Nhưng về sau, vị ấy hối
 tiếc, nói rằng: "Tốt hơn, các người phục dịch hay làm công ăn đồ ăn khất thực này". Và hơn nữa, vị ấy
 đoạt mạng sống người con độc nhất của người anh, vì tài sản của người ấy.
 
-4\. Thưa Ðại vương, vì người triệu phú gia chủ ấy có bố thí đồ ăn khất thực cho vị Ðộc Giác Phật tên là
+4\. Thưa Đại vương, vì người triệu phú gia chủ ấy có bố thí đồ ăn khất thực cho vị Ðộc Giác Phật tên là
 Tagarasikkhi. Do kết quả hành động ấy, vị ấy được sanh bảy lần lên thiện thú, Thiên giới. Do kết quả dư
 hưởng còn lại, vị ấy được làm nhà triệu phú bảy lần ở Sàvatthi này.
 
-5\. Thưa Ðại vương, vì người triệu phú gia chủ ấy sau khi bố thí về, lại hối tiếc nói rằng: "Tốt hơn, các
+5\. Thưa Đại vương, vì người triệu phú gia chủ ấy sau khi bố thí về, lại hối tiếc nói rằng: "Tốt hơn, các
 người phục vụ hay làm công ăn đồ ăn khất thực này". Do kết quả của hành động ấy, tâm của vị ấy
 hướng về các món ăn không được tốt đẹp, tâm của vị ấy hướng về các đồ mặc không được tốt đẹp, tâm
 của vị ấy hướng về các xe cộ không được tốt đẹp, tâm của vị ấy hướng về sự thọ hưởng năm dục công
 đức không được tốt đẹp.
 
-6\. Thưa Ðại vương, vì người triệu phú gia chủ ấy đoạt mạng sống người con độc nhất của người anh, vì
+6\. Thưa Đại vương, vì người triệu phú gia chủ ấy đoạt mạng sống người con độc nhất của người anh, vì
 tài sản của người ấy. Do kết quả hành động của vị ấy, vị ấy bị nung nấu ở địa ngục nhiều năm, nhiều
 trăm năm, nhiều trăm ngàn năm. Do kết quả dư hưởng còn lại, gia tài không con bảy lần phải nhập vào
-công khố của vua. Thưa Ðại vương, đối với người triệu phú gia chủ này, các công đức cũ bị đoạn diệt và
-công đức mới chưa được chứa cất thêm. Và nay, thưa Ðại vương, người triệu phú gia chủ đang bị nung
+công khố của vua. Thưa Đại vương, đối với người triệu phú gia chủ này, các công đức cũ bị đoạn diệt và
+công đức mới chưa được chứa cất thêm. Và nay, thưa Đại vương, người triệu phú gia chủ đang bị nung
 nấu trong địa ngục Mahàroruva.
 
 7\. − Bạch Thế Tôn, như vậy người triệu phú gia chủ đã sanh vào địa ngục Mahàroruva?
 
-8\. − Thưa Ðại vương, như vậy người triệu phú gia chủ đã sanh vào địa ngục Mahàroruva.
+8\. − Thưa Đại vương, như vậy người triệu phú gia chủ đã sanh vào địa ngục Mahàroruva.
 
 9\.
 _Lúa, tài sản, vàng bạc,_\
@@ -1018,62 +1018,62 @@ I. Người (S.i,93)
 2\. Rồi vua Pasenadi nước Kosala đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên.
 Thế Tôn nói với vua Pasenadi nước Kosala đang ngồi một bên:
 
-− Thưa Ðại vương, có bốn loại người này có mặt, hiện diện ở đời.
+− Thưa Đại vương, có bốn loại người này có mặt, hiện diện ở đời.
 
 3\. Thế nào là bốn? Sống trong bóng tối và hướng đến bóng tối, sống trong bóng tối hướng đến ánh sáng,
 sống trong ánh sáng hướng đến bóng tối, sống trong ánh sáng hướng đến ánh sáng. (Xem A ii, 85; Tăng
 II 85).
 
-4\. Thưa Ðại vương, và thế nào là người sống trong bóng tối hướng đến bóng tối? Ở đây, thưa Ðại
+4\. Thưa Đại vương, và thế nào là người sống trong bóng tối hướng đến bóng tối? Ở đây, thưa Đại
 vương, có một số người sanh trong gia đình hạ tiện, gia đình kẻ chiên-đà-la hay gia đình người đan rổ,
 hay gia đình người làm bẫy sập, hay gia đình người làm xe, hay gia đình người đổ rác nghèo đói, ăn
 uống thiếu thốn, sanh kế khó khăn, khó kiếm đồ ăn mặc, và người ấy xấu xí khó nhìn, còm lưng, nhiều
 bệnh, mù lòa, quẹo tay, bại chân, hay nửa thân tê liệt. Người ấy không nhận được đồ ăn, đồ uống, vải
 mặc, xe cộ, vòng hoa, hương liệu, phấn sáp, không nhận được chỗ nằm, chỗ ở, đèn đuốc. Người ấy thân
 làm ác, miệng nói ác, ý nghĩ ác. Do thân làm ác, miệng nói ác, ý nghĩ ác, sau khi thân hoại mạng chung,
-người ấy sanh vào cõi dữ, ác thú, đọa xứ, địa ngục. Thưa Ðại vương, ví như một người đi từ tối tăm này
+người ấy sanh vào cõi dữ, ác thú, đọa xứ, địa ngục. Thưa Đại vương, ví như một người đi từ tối tăm này
 đến tối tăm khác, hay đi từ hắc ám này đến hắc ám khác, hay từ vết máu đỏ này đến vết máu đỏ khác.
-Thưa Ðại vương, Ta nói người ấy với ví dụ như vậy. Thưa Ðại vương, như vậy là người sống trong bóng
+Thưa Đại vương, Ta nói người ấy với ví dụ như vậy. Thưa Đại vương, như vậy là người sống trong bóng
 tối, hướng đến bóng tối.
 
-5\. Và thưa Ðại vương, thế nào là người sống trong bóng tối hướng đến ánh sáng? Ở đây, thưa Ðại
+5\. Và thưa Đại vương, thế nào là người sống trong bóng tối hướng đến ánh sáng? Ở đây, thưa Đại
 vương, có một số người sanh trong gia đình hạ tiện, gia đình kẻ chiên-đà-la, hay gia đình người đan rổ,
 hay gia đình người làm bẫy sập, hay gia đình người làm xe, hay gia đình người đổ rác, nghèo đói, ăn
 uống thiếu thốn, sanh kế khó khăn, khó kiếm đồ ăn mặc. Và người ấy xấu xí, khó nhìn, còm lưng, nhiều
 bệnh, mù lòa, quẹo tay, bại chân hay nửa thân tê liệt. Người ấy không nhận được đồ ăn, đồ uống, vải
 mặc, xe cộ, vòng hoa, hương liệu, phấn sáp, không nhận được chỗ nằm, chỗ ở, đèn đuốc. Người ấy thân
 làm thiện, miệng nói thiện, ý nghĩ thiện. Do thân làm thiện, miệng nói thiện, ý nghĩ thiện, sau khi thân
-hoại mạng chung người ấy được sanh lên thiện thú, Thiên giới, cõi đời này. Thưa Ðại vương, ví như một
+hoại mạng chung người ấy được sanh lên thiện thú, Thiên giới, cõi đời này. Thưa Đại vương, ví như một
 người từ đất leo lên kiệu, hay từ kiệu leo lên lưng ngựa, hay từ lưng ngựa leo lên thân voi, hay từ thân
-voi leo lên lầu. Thưa Ðại vương, Ta nói người ấy với ví dụ như vậy. Thưa Ðại vương, như vậy là người
+voi leo lên lầu. Thưa Đại vương, Ta nói người ấy với ví dụ như vậy. Thưa Đại vương, như vậy là người
 sống trong bóng tối hướng đến ánh sáng.
 
-6\. Và thưa Ðại vương, thế nào là người sống trong ánh sáng hướng đến bóng tối? Ở đây, thưa Ðại
+6\. Và thưa Đại vương, thế nào là người sống trong ánh sáng hướng đến bóng tối? Ở đây, thưa Đại
 vương, có số người sanh ra trong gia đình cao quý, trong gia đình Sát-đế-lỵ đại phú, hay trong gia đình
 Bà-la-môn đại phú, hay trong gia đình gia chủ đại phú, phú hào có tiền của lớn, có tài sản lớn, có nhiều
 vàng và bạc, có nhiều tài sản vật dụng, nhiều tiền của, ngũ cốc. Người ấy đẹp trai, dễ nhìn, dễ thương,
 với màu da tuyệt đẹp, mỹ miều. Người ấy lại nhận được đồ ăn, đồ uống, áo mặc, xe cộ, vòng hoa, hương
 liệu, phấn sáp, chỗ nằm, chỗ trú, đèn đuốc. Người ấy, thân làm ác, miệng nói ác, ý nghĩ ác. Do thân làm
 ác, miệng nói ác, ý nghĩ ác, sau khi thân hoại mạng chung, người ấy sanh vào cõi dữ, ác thú, đọa xứ, địa
-ngục. Ví như, thưa Ðại vương, một người từ lầu leo xuống thân voi, hay từ thân voi leo xuống lưng
+ngục. Ví như, thưa Đại vương, một người từ lầu leo xuống thân voi, hay từ thân voi leo xuống lưng
 ngựa, hay từ lưng ngựa leo xuống chiếc kiệu, hay từ chiếc kiệu leo xuống đất, hay từ đất leo xuống lòng
-đất tối tăm. Thưa Ðại vương, Ta nói người ấy với ví dụ như vậy. Thưa Ðại vương, như vậy là người
+đất tối tăm. Thưa Đại vương, Ta nói người ấy với ví dụ như vậy. Thưa Đại vương, như vậy là người
 sống trong ánh sáng hướng đến bóng tối.
 
-7\. Và thưa Ðại vương, thế nào là người sống trong ánh sáng hướng đến ánh sáng? Ở đây, thưa Ðại
+7\. Và thưa Đại vương, thế nào là người sống trong ánh sáng hướng đến ánh sáng? Ở đây, thưa Đại
 vương, có người sanh ra trong gia đình cao quý, trong gia đình Sát-đế-lỵ đại phú, hay trong gia đình Bàla-môn đại phú, hay trong gia đình gia chủ đại phú, phú hào, có tiền của lớn, có tài sản lớn, có nhiều
 vàng và bạc, có nhiều tài sản vật dụng, có nhiều tiền của, ngũ cốc. Và người ấy đẹp trai, dễ nhìn, dễ
 thương, với màu da tuyệt đẹp, mỹ miều. Người ấy lại nhận được đồ ăn, đồ uống, vải mặc, xe cộ, vòng
 hoa, hương liệu, phấn sáp, chỗ nằm, chỗ trú, đèn đuốc. Người ấy thân làm thiện, miệng nói thiện, ý nghĩ
 thiện. Do thân làm thiện, miệng nói thiện, ý nghĩ thiện, người ấy khi thân hoại mạng chung được sanh
-lên thiện thú, Thiên giới, cõi đời này. Ví như, thưa Ðại vương, một người từ chiếc kiệu này bước qua
+lên thiện thú, Thiên giới, cõi đời này. Ví như, thưa Đại vương, một người từ chiếc kiệu này bước qua
 chiếc kiệu khác, hay từ lưng ngựa này bước qua lưng ngựa khác, hay từ thân voi này bước qua thân voi
-khác, hay từ lầu này bước qua lầu khác. Thưa Ðại vương, Ta nói người ấy với ví dụ như vậy. Thưa Ðại
+khác, hay từ lầu này bước qua lầu khác. Thưa Đại vương, Ta nói người ấy với ví dụ như vậy. Thưa Đại
 vương, như vậy là người sống trong ánh sáng, hướng đến ánh sáng.
 
-8\. Thưa Ðại vương, những người như vậy có mặt, hiện diện trong đời.
+8\. Thưa Đại vương, những người như vậy có mặt, hiện diện trong đời.
 
-9\. Thưa Ðại vương, người nghèo đói bất tín và xan tham :
+9\. Thưa Đại vương, người nghèo đói bất tín và xan tham :
 
 _Keo kiết, ác tư duy,_\
 _Tà kiến, thiếu lễ nghĩa,_\
@@ -1083,7 +1083,7 @@ _Cùng các khất sĩ khác;_\
 _Không cho, làm phiền nhiễu,_\
 _Ngăn chận sự bố thí,_\
 _Cơm nước cho người xin;_\
-_Ðại vương, người như vậy,_\
+_Đại vương, người như vậy,_\
 _Khi thân hoại mạng chung,_\
 _Sanh địa ngục hãi hùng._\
 _Ôi Nhân chủ, người vậy,_\
@@ -1091,7 +1091,7 @@ _Ðược gọi sanh bóng tối,_\
 _Và hướng đến bóng tối._
 
 10\.
-_Ðại vương, người nghèo đói_\
+_Đại vương, người nghèo đói_\
 _Có tín, không xan tham,_\
 _Bố thí, thiện tư duy,_\
 _Có chí, tâm không loạn,_\
@@ -1101,7 +1101,7 @@ _Cùng các khất sĩ khác,_\
 _Tu học hạnh thăng bằng;_\
 _Không ngăn sự bố thí,_\
 _Cơm nước cho người xin;_\
-_Ðại vương, người như vậy,_\
+_Đại vương, người như vậy,_\
 _Khi thân hoại mạng chung,_\
 _Ðược sanh lên Thiên giới,_\
 _Ôi Nhân chủ, người vậy,_\
@@ -1109,7 +1109,7 @@ _Ðược gọi sanh bóng tối,_\
 _Nhưng hướng đến ánh sáng._
 
 11\.
-_Ðại vương, người hào phú,_\
+_Đại vương, người hào phú,_\
 _Bất tín và xan tham,_\
 _Keo kiết, ác tư duy,_\
 _Tà kiến, không lễ nghĩa,_\
@@ -1119,7 +1119,7 @@ _Cùng các khất sĩ khác,_\
 _Không cho, làm phiền nhiễu,_\
 _Ngăn chận sự bố thí,_\
 _Cơm nước cho người xin._\
-_Ðại vương, người như vậy,_\
+_Đại vương, người như vậy,_\
 _Khi thân hoại mạng chung,_\
 _Phải sanh vào địa ngục._\
 _Ôi Nhân chủ, người vậy,_\
@@ -1127,7 +1127,7 @@ _Ðược gọi sanh ánh sáng,_\
 _Và hướng đến bóng tối._
 
 12\.
-_Ðại vương, người hào phú,_\
+_Đại vương, người hào phú,_\
 _Có tín, không xan tham,_\
 _Bố thí, thiện tư duy,_\
 _Có chí, tâm không loạn._\
@@ -1137,7 +1137,7 @@ _Cùng các khất sĩ khác,_\
 _Tu học hạnh hòa bình,_\
 _Không ngăn sự bố thí,_\
 _Cơm nước cho người xin._\
-_Ðại vương, người như vậy,_\
+_Đại vương, người như vậy,_\
 _Khi thân hoại mạng chung,_\
 _Ðược sanh lên Thiên giới,_\
 _Ôi Nhân chủ, người vậy,_\
@@ -1151,7 +1151,7 @@ _Và hướng đến ánh sáng._
 
 2\. Thế Tôn nói với vua Pasenadi nước Kosala đang ngồi một bên:
 
-− Ðại vương đi từ đâu lại, giữa trưa như thế này?
+− Đại vương đi từ đâu lại, giữa trưa như thế này?
 
 3\. − Bạch Thế Tôn, tổ mẫu của con mệnh chung, già nua, tuổi tác, đã đến tuổi trưởng thượng, đã đạt đến
 tuổi thọ, đã mệnh chung, được một trăm hai mươi tuổi.
@@ -1164,16 +1164,16 @@ Tôn, nếu con được cho một thôn làng tốt đẹp, hay để tổ mẫ
 để tổ mẫu con khỏi chết. Bạch Thế Tôn, nếu con có thể được cho một quốc độ, hay để tổ mẫu con khỏi
 chết, con sẽ cho quốc độ để tổ mẫu con khỏi chết.
 
-5\. − Tất cả chúng sanh, thưa Ðại vương, đều phải chết, đều kết thúc trong sự chết, đều không vượt qua
+5\. − Tất cả chúng sanh, thưa Đại vương, đều phải chết, đều kết thúc trong sự chết, đều không vượt qua
 sự chết.
 
 6\. − Thật là vi diệu, bạch Thế Tôn! Thật là hy hữu, bạch Thế Tôn! Bạch Thế Tôn, Thế Tôn đã khéo nói:
 "Tất cả chúng sanh đều phải chết, đều kết thúc trong sự chết, đều không vượt qua sự chết."
 
-7\. − Như vậy là phải, thưa Ðại vương. Như vậy là phải, thưa Ðại vương. Tất cả chúng sanh đều phải
-chết, đều kết thúc trong sự chết, đều không vượt qua sự chết. Ví như, thưa Ðại vương, tất cả đồ gốm do
+7\. − Như vậy là phải, thưa Đại vương. Như vậy là phải, thưa Đại vương. Tất cả chúng sanh đều phải
+chết, đều kết thúc trong sự chết, đều không vượt qua sự chết. Ví như, thưa Đại vương, tất cả đồ gốm do
 người thợ gốm làm ra, chưa nung chín hay đã nung chín, tất cả đồ gốm ấy đều phải bể, đều kết thúc
-trong sự bể, đều không vượt qua sự bể. Cũng vậy, thưa Ðại vương, tất cả chúng sanh đều phải chết, đều
+trong sự bể, đều không vượt qua sự bể. Cũng vậy, thưa Đại vương, tất cả chúng sanh đều phải chết, đều
 kết thúc trong sự chết, đều không vượt qua sự chết.
 
 8\.
@@ -1197,13 +1197,13 @@ _Làm hậu cứ cho người._
 
 − Bạch Thế Tôn, có bao nhiêu pháp ở đời, khi khởi lên đưa lại bất lợi, đau khổ, bất an trú?
 
-3\. − Thưa Ðại vương, có ba pháp ở đời, khi khởi lên đưa lại bất lợi, đau khổ, bất an trú.
+3\. − Thưa Đại vương, có ba pháp ở đời, khi khởi lên đưa lại bất lợi, đau khổ, bất an trú.
 
-4\. Thế nào là ba? Thưa Ðại vương, tham là pháp ở đời, khi khởi lên đưa lại bất lợi, đau khổ, bất an trú.
-Thưa Ðại vương, sân là pháp ở đời, khi khởi lên đưa lại bất lợi, đau khổ, bất an trú. Thưa Ðại vương, si
+4\. Thế nào là ba? Thưa Đại vương, tham là pháp ở đời, khi khởi lên đưa lại bất lợi, đau khổ, bất an trú.
+Thưa Đại vương, sân là pháp ở đời, khi khởi lên đưa lại bất lợi, đau khổ, bất an trú. Thưa Đại vương, si
 là pháp ở đời, khi khởi lên đưa lại bất lợi, đau khổ, bất an trú.
 
-5\. Thưa Ðại vương, ba pháp này ở đời, khi khởi lên đem lại bất lợi, đau khổ, bất an trú.
+5\. Thưa Đại vương, ba pháp này ở đời, khi khởi lên đem lại bất lợi, đau khổ, bất an trú.
 
 6\.
 _Tham, sân, si ba pháp,_\
@@ -1223,19 +1223,19 @@ _Tự tác thành trái cây._
 
 − Chỗ nào, bạch Thế Tôn, bố thí cần phải đem cho?
 
-3\. Thưa Ðại vương, tại chỗ nào, tâm được hoan hỷ.
+3\. Thưa Đại vương, tại chỗ nào, tâm được hoan hỷ.
 
 4\. Bạch Thế Tôn, chỗ nào cho được quả lớn?
 
-5\. − Thưa Ðại vương, câu : "Chỗ nào bố thí cần phải đem cho" khác với câu: "Chỗ nào cho được quả
-lớn". Thưa Ðại vương, cho người trì giới được quả báo lớn. Cho người không giữ giới không được như
-vậy. Về vấn đề này, thưa Ðại vương, Ta sẽ hỏi Ðại vương, Ðại vương kham nhẫn như thế nào, hãy trả
+5\. − Thưa Đại vương, câu : "Chỗ nào bố thí cần phải đem cho" khác với câu: "Chỗ nào cho được quả
+lớn". Thưa Đại vương, cho người trì giới được quả báo lớn. Cho người không giữ giới không được như
+vậy. Về vấn đề này, thưa Đại vương, Ta sẽ hỏi Đại vương, Đại vương kham nhẫn như thế nào, hãy trả
 lời câu hỏi ấy như vậy.
 
-6\. Thưa Ðại vương, Ðại vương nghĩ thế nào? Ở đây, Ðại vương đang lâm chiến, và cuộc giao tranh đang
+6\. Thưa Đại vương, Đại vương nghĩ thế nào? Ở đây, Đại vương đang lâm chiến, và cuộc giao tranh đang
 tiếp diễn dữ dội. Rồi một thanh niên Sát-đế-lỵ đến, không có học tập, không có huấn luyện, không có
-thực tập, không có phục vụ, rụt rè, sợ hãi, run sợ. Ðại vương có chấp nhận người ấy không? Ðại vương
-có ủng hộ người ấy không, và một người như vậy có lợi ích gì cho Ðại vương không?
+thực tập, không có phục vụ, rụt rè, sợ hãi, run sợ. Đại vương có chấp nhận người ấy không? Đại vương
+có ủng hộ người ấy không, và một người như vậy có lợi ích gì cho Đại vương không?
 
 7\. − Bạch Thế Tôn, con không ủng hộ người ấy và một người như vậy không có lợi ích gì cho con cả.
 
@@ -1243,19 +1243,19 @@ có ủng hộ người ấy không, và một người như vậy có lợi íc
 một thanh niên Sudda (Thủ-đà: cùng đinh) đến, không có học tập...,... và một người như vậy không có
 lợi ích gì cho con cả.
 
-9\. − Thưa Ðại vương, Ðại vương nghĩ thế nào? Ở đây, Ðại vương đang lâm chiến, và cuộc giao tranh
+9\. − Thưa Đại vương, Đại vương nghĩ thế nào? Ở đây, Đại vương đang lâm chiến, và cuộc giao tranh
 đang tiếp diễn dữ dội. Rồi một thanh niên Sát-đế-lỵ đến, có học tập, có huấn luyện, có thực tập, có phục
-vụ, không rụt rè, không sợ hãi, không run sợ. Ðại vương có chấp nhận người ấy không? Ðại vương có
-ủng hộ người ấy không, và một người như vậy có lợi ích gì cho Ðại vương không?
+vụ, không rụt rè, không sợ hãi, không run sợ. Đại vương có chấp nhận người ấy không? Đại vương có
+ủng hộ người ấy không, và một người như vậy có lợi ích gì cho Đại vương không?
 
 10\. − Bạch Thế Tôn, con ủng hộ người ấy. Và một người như vậy có lợi ích cho con.
 
 11\. − Rồi một thanh niên Bà-la-môn đến, có học tập... Rồi một thanh niên Vessa đến... Rồi một thanh
-niên Sudda đến có học tập..,.... và một người như vậy có ích lợi gì cho Ðại vương không?
+niên Sudda đến có học tập..,.... và một người như vậy có ích lợi gì cho Đại vương không?
 
 12\. − Bạch Thế Tôn, con ủng hộ người ấy và một người như vậy có lợi ích cho con.
 
-13\. − Cũng vậy, thưa Ðại vương, dầu cho một người có xuất gia từ một gia đình nào, từ bỏ gia đình,
+13\. − Cũng vậy, thưa Đại vương, dầu cho một người có xuất gia từ một gia đình nào, từ bỏ gia đình,
 sống không gia đình, vị ấy đoạn trừ năm chi và hội đủ năm chi. Bố thí cho một người như vậy có quả
 báo lớn.
 
@@ -1313,31 +1313,31 @@ _Trên những người bố thí._
 
 2\. Thế Tôn nói với vua Pasenadi nước Kosala đang ngồi một bên:
 
-− Thưa Ðại vương, Ðại vương đi từ đâu lại?
+− Thưa Đại vương, Đại vương đi từ đâu lại?
 
 3\. − Bạch Thế Tôn, con rất là bận rộn với những sự việc các vua chúa bận rộn. Các vua chúa Sát-đế-lỵ
 đã làm lễ quán đảnh, say đắm kiêu hãnh với vương quyền, thọ hưởng tham lam vật dục, đạt được sự an
 toàn quốc độ, và sống chinh phục cả vùng đất đai rộng lớn.
 
-4\. − Thưa Ðại vương, Ðại vương nghĩ thế nào? Ở đây, nếu có người đến với Ðại vương từ phương
-Ðông, một người thân tín, đáng tin cậy. Người ấy đến Ðại vương và thưa: "Tâu Ðại vương, mong Ðại
+4\. − Thưa Đại vương, Đại vương nghĩ thế nào? Ở đây, nếu có người đến với Đại vương từ phương
+Ðông, một người thân tín, đáng tin cậy. Người ấy đến Đại vương và thưa: "Tâu Đại vương, mong Đại
 vương được biết, con từ phương Ðông lại và có thấy tại đấy một ngọn núi cao như hư không, đang di
-chuyển và chà đạp, đè bẹp tất cả loại hữu tình. Tâu Ðại vương, Ðại vương hãy làm những gì cần phải
+chuyển và chà đạp, đè bẹp tất cả loại hữu tình. Tâu Đại vương, Đại vương hãy làm những gì cần phải
 làm".
 
 5\. Rồi một người khác đến từ phương Tây... Rồi một người thứ ba đến từ phương Bắc... Rồi một người
-thứ tư đến từ phương Nam, thân tín đáng tin cậy. Người ấy đến Ðại vương và thưa: "Tâu Ðại vương,
-mong Ðại vương được biết, con từ phương Nam lại và có thấy tại đấy một ngọn núi cao như hư không,
-đang di chuyển và chà đạp, đè bẹp lên tất cả loại hữu tình. Tâu Ðại vương, Ðại vương hãy làm những gì
-cần phải làm". Như vậy, thưa Ðại vương, một khủng bố lớn khởi lên cho Ðại vương, sự diệt tận nhân
-loại thật khủng khiếp, được tái sanh làm người thật khó khăn, thời Ðại vương có thể làm được những gì?
+thứ tư đến từ phương Nam, thân tín đáng tin cậy. Người ấy đến Đại vương và thưa: "Tâu Đại vương,
+mong Đại vương được biết, con từ phương Nam lại và có thấy tại đấy một ngọn núi cao như hư không,
+đang di chuyển và chà đạp, đè bẹp lên tất cả loại hữu tình. Tâu Đại vương, Đại vương hãy làm những gì
+cần phải làm". Như vậy, thưa Đại vương, một khủng bố lớn khởi lên cho Đại vương, sự diệt tận nhân
+loại thật khủng khiếp, được tái sanh làm người thật khó khăn, thời Đại vương có thể làm được những gì?
 
 6\. − Như vậy, bạch Thế Tôn, một khủng bố lớn khởi lên, sự diệt tận nhân loại thật khủng khiếp, được tái
 sanh làm người thật khó khăn, thời con có thể làm được những gì, ngoại trừ sống đúng pháp, sống chơn
 chánh làm các hạnh lành, làm các công đức!
 
-7\. − Thưa Ðại vương, Ta nói cho Ðại vương biết, Ta cáo cho Ðại vương hay. Thưa Ðại vương, già và
-chết đang tiến đến chinh phục Ðại vương. Khi Ðại vương bị già chết chinh phục, Ðại vương có thể làm
+7\. − Thưa Đại vương, Ta nói cho Đại vương biết, Ta cáo cho Đại vương hay. Thưa Đại vương, già và
+chết đang tiến đến chinh phục Đại vương. Khi Đại vương bị già chết chinh phục, Đại vương có thể làm
 được gì?.
 
 8\. − Bạch Thế Tôn, khi con bị già và chết chinh phục, thời con có thể làm được gì, ngoại trừ sống đúng
@@ -1354,7 +1354,7 @@ vùng đất đai rộng lớn cùng các trận chiến với mã binh...,... v
 các trận chiến với bộ binh không đem lại một hướng đi, một điểm tựa cho các vị vua chúa ấy một khi bị
 già chết chinh phục.
 
-11\. Bạch Thế Tôn, trong vương quốc này có những Ðại thần tinh luyện về thần chú. Các vị này có thể
+11\. Bạch Thế Tôn, trong vương quốc này có những Đại thần tinh luyện về thần chú. Các vị này có thể
 với thần chú, phá tan quân địch tới tấn công. Nhưng bạch Thế Tôn, các trận chiến chú thuật không đem
 lại một hướng đi, một điểm tựa cho các vị vua ấy một khi bị già chết chinh phục.
 
@@ -1366,8 +1366,8 @@ khi bị già chết chinh phục.
 13\. Và bạch Thế Tôn, khi con bị già chết chinh phục, thời con có thể làm được gì, ngoại trừ sống đúng
 pháp, sống chơn chánh, làm các hạnh lành, làm các công đức!
 
-14\. − Như vậy là phải, thưa Ðại vương. Như vậy là phải, thưa Ðại vương. Khi Ðại vương bị già chết
-chinh phục, Ðại vương có thể làm được gì, ngoại trừ sống đúng pháp, sống chơn chánh, làm các hạnh
+14\. − Như vậy là phải, thưa Đại vương. Như vậy là phải, thưa Đại vương. Khi Đại vương bị già chết
+chinh phục, Đại vương có thể làm được gì, ngoại trừ sống đúng pháp, sống chơn chánh, làm các hạnh
 lành, làm các công đức!
 
 15\. Thế Tôn nói như vậy...,... và bậc Ðạo Sư nói thêm:

@@ -63,7 +63,7 @@ _Không thể bị thối đọa,_\
 _Nhất định gần Niết-bàn._
 
 <!--pg-->
-### (IV) (34) Ðại Mục Kiền Liên
+### (IV) (34) Đại Mục Kiền Liên
 
 1\. Một thời, Thế Tôn trú ở Sàvavatthì, tại Jetavana, chỗ khu vườn ông Anàthapindika. Rồi Tôn giả Mahà
 Moggallàna trong khi độc cư thiền tịnh, những suy nghĩ như sau được khởi lên: “Có bao nhiêu chư

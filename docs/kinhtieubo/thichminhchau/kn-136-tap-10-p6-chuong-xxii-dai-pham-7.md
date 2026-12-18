@@ -255,7 +255,7 @@ Long thần, quái vật hoặc tiên, nhân,\
 Bậc hiền, tài đủ ban điều ước,\
 Ai sẽ làm chồng tiện nữ chăng?*
 
-Lúc bấy giờ cháu của Ðại vương Vessavana (Tỳ-sa-môn), tên gọi Punnaka, là một đại tướng Yakkha (Dạ-xoa, thần Ðại lực) đang phi thần mã Sindh dài ba dặm, băng qua triền núi đỏ tía của ngọn Hắc Sơn, để đến nơi hội họp của các thần Dạ-xoa, chợt nghe lời ca của nàng, và lời ca của nữ nhân này chàng đã từng nghe trong đời vừa qua xoáy sâu tận thịt da cân não chàng, thấm vào tận xương tủy khiến chàng ngơ ngẩn say mê, liền quay ngựa lại, ngồi trên lưng thần mã, chàng vội an ủi nàng:
+Lúc bấy giờ cháu của Đại vương Vessavana (Tỳ-sa-môn), tên gọi Punnaka, là một đại tướng Yakkha (Dạ-xoa, thần Đại lực) đang phi thần mã Sindh dài ba dặm, băng qua triền núi đỏ tía của ngọn Hắc Sơn, để đến nơi hội họp của các thần Dạ-xoa, chợt nghe lời ca của nàng, và lời ca của nữ nhân này chàng đã từng nghe trong đời vừa qua xoáy sâu tận thịt da cân não chàng, thấm vào tận xương tủy khiến chàng ngơ ngẩn say mê, liền quay ngựa lại, ngồi trên lưng thần mã, chàng vội an ủi nàng:
 
 – Ôi nương tử, ta xin vì nàng đem trái tim của Vidhura đến đây bằng trí lực của ta, bằng thần lực cũng như bằng tính trầm tĩnh của ta, xin nàng chớ lo ngại việc đó nữa.
 
@@ -301,7 +301,7 @@ Thế là Long vương Varuna bước ra khỏi cung, hội ý với Punnaka, v�
 
 Punnaka đáp lời:
 
-– Có người được kẻ này gọi là hiền nhân thì kẻ khác lại gọi là “ngốc tử”, vì nhân thế có nhiều ý kiến khác nhau về một vấn đề như vậy. Vậy xin Ðại vương cho tiểu thần biết rõ ai là người được Ðại vương gọi là Trí nhân?
+– Có người được kẻ này gọi là hiền nhân thì kẻ khác lại gọi là “ngốc tử”, vì nhân thế có nhiều ý kiến khác nhau về một vấn đề như vậy. Vậy xin Đại vương cho tiểu thần biết rõ ai là người được Đại vương gọi là Trí nhân?
 
 Long vương đáp:
 
@@ -319,7 +319,7 @@ Việc này được diễn tả như sau:
 
 Punnaka lên ngựa, một tuấn mã đủ năng lực mang các Thiên thần, chàng trang sức thật sang trọng, đầy ngọc ngà trân bảo, râu tóc tỉa thật gọn gàng, rồi phi nhanh qua bầu trời.
 
-Lòng chàng đầy ước vọng đắm say, khao khát chiếm được Long nữ Irandatì, chàng tìm đến Ðại vương Vessavana Kuvera, tâu trình:
+Lòng chàng đầy ước vọng đắm say, khao khát chiếm được Long nữ Irandatì, chàng tìm đến Đại vương Vessavana Kuvera, tâu trình:
 
 – Có cung thất Bhogavati được gọi là Kim Ðường, đó là kinh thành của Long vương được xây trong thành trì bằng vàng.
 
@@ -333,9 +333,9 @@ Lại có một cây chà là khổng lồ bằng ngọc quý và hoa vàng khô
 
 Cũng là nơi ngự trị của hoàng hậu Vimalà với hình dáng mềm mại như cây leo bằng vàng, thanh thanh như cây kàlà mới mọc, yêu kiều với bộ ngực như đôi quả nimba.
 
-Da mượt mà tô điểm bằng son tươi thắm tựa hồ cây Kanikàra nở hoa trong bóng mát, như một nữ thần trên thiên giới, như ánh chớp lóe sáng giữa vầng mây. Bà đang say sưa tràn trề niềm ước vọng lạ lùng, bà mong có được quả tim của Vidhura Hiền sĩ. Tiểu điệt xin đem nó lại cho các vị ấy, tâu Ðại vương, rồi họ sẽ gả công chúa Irandatì cho tiểu điệt.
+Da mượt mà tô điểm bằng son tươi thắm tựa hồ cây Kanikàra nở hoa trong bóng mát, như một nữ thần trên thiên giới, như ánh chớp lóe sáng giữa vầng mây. Bà đang say sưa tràn trề niềm ước vọng lạ lùng, bà mong có được quả tim của Vidhura Hiền sĩ. Tiểu điệt xin đem nó lại cho các vị ấy, tâu Đại vương, rồi họ sẽ gả công chúa Irandatì cho tiểu điệt.
 
-Vì không dám ra đi nếu không được lệnh của Ðại vương Vessavana, nên chàng ngâm các bài kệ trên để đức vua nghe chàng vì ngài đang bận dàn xếp một cuộc tranh chấp về một cung điện giữa hai vị Thiên tử. Punnaka biết rằng lời chàng nói không được vua để ý đến nên chàng lại gần một trong hai vị đang tranh chấp nắm phần thắng lợi trong cuộc. Vua Vessavana sau khi đã quyết định xong, không để ý đến vị Thiên tử bại cuộc mà chỉ bảo vị kia:
+Vì không dám ra đi nếu không được lệnh của Đại vương Vessavana, nên chàng ngâm các bài kệ trên để đức vua nghe chàng vì ngài đang bận dàn xếp một cuộc tranh chấp về một cung điện giữa hai vị Thiên tử. Punnaka biết rằng lời chàng nói không được vua để ý đến nên chàng lại gần một trong hai vị đang tranh chấp nắm phần thắng lợi trong cuộc. Vua Vessavana sau khi đã quyết định xong, không để ý đến vị Thiên tử bại cuộc mà chỉ bảo vị kia:
 
 – Chàng hãy đi về cung điện mà an trú.
 
@@ -345,7 +345,7 @@ Ngay khi ngài bảo:
 
 Punnaka liền gọi vài vị Thiên tử làm chứng và bảo:
 
-– Các vị xem thấy ta đã được Ðại vương phái đi rồi.
+– Các vị xem thấy ta đã được Đại vương phái đi rồi.
 
 Lập tức chàng ra lệnh đem tuấn mã đến và leo lên yên ngựa khởi hành.
 
@@ -353,7 +353,7 @@ Lập tức chàng ra lệnh đem tuấn mã đến và leo lên yên ngựa k
 
 Bậc Ðạo Sư tả cảnh ấy như sau:
 
-Sau khi Punnaka từ giã Vessavana Kuvera, Ðại đế vinh quang của mọi loài, liền ra lệnh cho cận thần:
+Sau khi Punnaka từ giã Vessavana Kuvera, Đại đế vinh quang của mọi loài, liền ra lệnh cho cận thần:
 
 – Mang thần mã lại đây đầy đủ yên cương, với tai đeo vòng, mông đeo ngọc, áo giáp bằng vàng dát sáng ngời.
 
@@ -378,7 +378,7 @@ Ai, ta sẽ thắng cuộc tranh hùng?\
 Vô song bảo ngọc nào ta đoạt?\
 Ai sẽ chiếm ưu hạng bảo trân?*
 
-Chàng nói lên bốn câu kệ tán thán Ðại vương Koravya như vậy. Vua nghĩ thầm: “Ta chưa từng nghe một vị anh hùng nào mở lời ca ngợi như thế này, vậy vị này là ai đây?” Và ngài liền hỏi chàng qua vần kệ này:
+Chàng nói lên bốn câu kệ tán thán Đại vương Koravya như vậy. Vua nghĩ thầm: “Ta chưa từng nghe một vị anh hùng nào mở lời ca ngợi như thế này, vậy vị này là ai đây?” Và ngài liền hỏi chàng qua vần kệ này:
 
 *22. Công tử sinh ra quốc độ nào,\
 Lời này chẳng phải Ko-ra đâu,\
@@ -423,17 +423,17 @@ Và nhiều tuấn mã tốc như phong!*
 
 Khi nghe lời vua phán, chàng thưa trình:
 
-– Tâu Ðại vương, tại sao Ðại vương lại nói vậy? Chỉ có một thần mã và cũng có cả ngàn cả vạn tuấn mã khác; chỉ có một bảo châu và cũng có cả ngàn bảo châu khác; nhưng mọi tuấn mã hiệp lực lại cũng không sánh được với thần mã này, xin Ðại vương xem sức phi nhanh của nó đây.
+– Tâu Đại vương, tại sao Đại vương lại nói vậy? Chỉ có một thần mã và cũng có cả ngàn cả vạn tuấn mã khác; chỉ có một bảo châu và cũng có cả ngàn bảo châu khác; nhưng mọi tuấn mã hiệp lực lại cũng không sánh được với thần mã này, xin Đại vương xem sức phi nhanh của nó đây.
 
 Nói xong, chàng lên ngựa phi trên đỉnh trường thành và bức trường thành bảy dặm này tựa hồđược vây quanh bởi bầy ngựa kề cổ nhau trùng trùng điệp điệp, rồi chẳng bao lâu chẳng còn phân biệt được đâu là ngựa, đâu là thần Dạ-xoa nữa, mà chỉ còn thấy dải lụa hồng trên lưng chàng như thể phủ khắp trường thành.
 
 Rồi chàng xuống ngựa, tâu vua rằng bây giờ vua đã chứng kiến sức phi nhanh của thần mã, chàng lại xin vua chứng kiến một chuyện kỳ lạ khác: chàng bảo thần mã phi nhanh trong hoa viên của kinh thành, trên mặt nước, ngựa phóng nhanh không ướt đến móng chân; rồi chàng lại bảo ngựa dạo bước trên đám lá sen và khi chàng vỗ tay, xòe bàn tay ra, ngựa liền đến đứng trên lòng bàn tay chàng. Sau đó chàng lại nói:
 
-– Ðây chính là ngựa báu, tâu Ðại vương.
+– Ðây chính là ngựa báu, tâu Đại vương.
 
 – Ðúng vậy, thưa Công tử.
 
-– Giờ đây xin hãy để ngựa báu qua một bên trong chốc lát, xin Ðại vương hãy xem thần lực của bảo châu. Tâu Chúa thượng, xin ngài ngự lãm viên bảo châu vô song địch của tiểu sinh: Trong bảo châu này có đủ thân hình nam nhân cùng nữ nhân, thân hình của thú vật, cùng thân hình của chim muông, Long vương và Ðiểu vương, tất cả muôn loài đều hiện ra trong bảo châu này.
+– Giờ đây xin hãy để ngựa báu qua một bên trong chốc lát, xin Đại vương hãy xem thần lực của bảo châu. Tâu Chúa thượng, xin ngài ngự lãm viên bảo châu vô song địch của tiểu sinh: Trong bảo châu này có đủ thân hình nam nhân cùng nữ nhân, thân hình của thú vật, cùng thân hình của chim muông, Long vương và Ðiểu vương, tất cả muôn loài đều hiện ra trong bảo châu này.
 
 Cả một đàn voi, một đàn xe ngựa, quân sĩ, cờ xí, xin Chúa thượng ngự lãm cả đoàn kỵ mã, vệ sĩ của vua, chiến sĩ đang chiến đấu trên cỗ xe, chiến sĩ chiến đấu trên bộ, quân sĩ đang bày binh bố trận, xin Chúa thượng ngự lãm mọi vật xuất hiện trong viên bảo châu này.`
 
@@ -467,7 +467,7 @@ Xin ngự lãm xứ Videha phía trước, Goyàniya phía sau, Kuru (Câu-lâu)
 
 Xin ngự lãm mặt trời, mặt trăng, chiếu sáng bốn phương trong khi đi vòng quanh núi Sineru (Tu-di) cũng xuất hiện trong bảo ngọc này.
 
-Xin ngự lãm núi Sineru và Tuyết Sơn cùng Thần Hải và Tứ Ðại Thiên vương bảo hộ thế giới, thảy đều xuất hiện trong bảo ngọc này.
+Xin ngự lãm núi Sineru và Tuyết Sơn cùng Thần Hải và Tứ Đại Thiên vương bảo hộ thế giới, thảy đều xuất hiện trong bảo ngọc này.
 
 Các hoa viên của Thiên chủ Indra như Phàrusaka, Cittalatà, Missaka, Nandana và cung Vejayanta, thảy đều xuất hiện trong bảo ngọc này.
 
@@ -489,7 +489,7 @@ Tâu Chúa thượng, xin ngự lãm viên ngọc sáng rực như lửa này v�
 
 *Sau khi nói xong, Punnaka liền hỏi:*
 
-– Tâu Ðại vương, ví thử tiểu thần thua cuộc, tiểu thần xin dâng viên bảo ngọc này, song ví thử tiểu thần thắng cuộc, xin Chúa thượng ban vật gì cho tiểu thần?
+– Tâu Đại vương, ví thử tiểu thần thua cuộc, tiểu thần xin dâng viên bảo ngọc này, song ví thử tiểu thần thắng cuộc, xin Chúa thượng ban vật gì cho tiểu thần?
 
 – Ngoài thân ta cùng chiếc lọng trắng ra, tất cả giang sơn ta ngự trị đều đem ra treo giải được cả.
 
@@ -499,7 +499,7 @@ Thế là vua ra lệnh cho các đại thần chuẩn bị phòng đánh bài
 
 Punnaka liền tâu vua qua bài kệ sau:
 
-*27. Ðại vương, hãy đến đích cầu mong,\
+*27. Đại vương, hãy đến đích cầu mong,\
 Ngài sẽ không giành được bảo trân,\
 Ta hãy thắng không nhờ bạo lực,\
 Và ta thắng bởi lẽ công bằng,\
@@ -512,22 +512,22 @@ Vua liền đáp:
 
 Thế rồi Punnaka ngâm kệ thỉnh cầu các vị vua kia chứng kiến cuộc thắng trận bằng lẽ công bình:
 
-*28. Hỡi các Ðại vương Pañ-ca-la,\
+*28. Hỡi các Đại vương Pañ-ca-la,\
 Su-ra-se-na và Mac-cha,\
 Mad-da cùng với Ke-ka-ka,\
-Xin các Ðại vương ngắm cuộc cờ,\
+Xin các Đại vương ngắm cuộc cờ,\
 Không có dối gian hay phỉnh gạt,\
 Không ai can thiệp việc đôi ta.*
 
 Sau đó vua được cả trăm vị vua khác hộ tống cùng Punnaka vào phòng đánh bài, tất cả đều ngồi xuống các bảo tọa, đặt con súc sắc vàng lên tấm bảng bằng bạc. Punnaka vội tâu:
 
-– Tâu Ðại vương, có hai mươi bốn lần ném súc sắc, gọi là màlika, sàvata, bahula, santi và bhadra v.v… xin Ðại vương chọn con bài nào vừa ý.
+– Tâu Đại vương, có hai mươi bốn lần ném súc sắc, gọi là màlika, sàvata, bahula, santi và bhadra v.v… xin Đại vương chọn con bài nào vừa ý.
 
 Vua ưng thuận, rồi chọn con bài bahula, Punnaka chọn con bài sàvata. Rồi vua bảo:
 
 – Này thiếu sinh, chàng đánh bài trước đi.
 
-– Tâu Ðại vương, lần ném đầu tiên không phải của tiểu thần, xin Ðại vương đi trước.
+– Tâu Đại vương, lần ném đầu tiên không phải của tiểu thần, xin Đại vương đi trước.
 
 Vua chấp thuận. Lúc bấy giờ mẫu thân của vua trong đời sống ngay trước đời này là thần hộ vệ của ngài, nên nhờ thần lực của bà, ngài thắng cuộc. Bà đứng cạnh đó, vua vừa nhớ lại nữ thần vừa ca bài đánh súc sắc, rồi xoay con bài trong tay và ném lên không. Nhờ thần lực của Punnaka, các con bài rơi xuống đúng cho chàng thắng vua.
 
@@ -551,7 +551,7 @@ Vua không đẹp ý vì thua cuộc, và Punnaka vội ngâm kệ an ủi ngà
 
 *29. Thắng, bại thuộc về một phía thôi,\
 Giữa hai phe chiến đấu tranh tài,\
-Ðại vương đã mất phần ưu thắng,\
+Đại vương đã mất phần ưu thắng,\
 Chiến bại, xin trao giải thưởng tôi.*
 
 Sau đó vua bảo chàng nhận giải qua vần kệ:
@@ -595,7 +595,7 @@ Theo cách này, ta sẽ đẹp lòng.*
 
 Nói xong vua đưa cả trăm vị vua kia cùng đi, Punnaka sung sướng vội vàng đến tòa án và bậc Trí nhân từ chỗ ngồi đứng dậy chào đón vua rồi ngồi xuống một bên.
 
-Sau đó Punnaka nói với bậc Ðại Sĩ:
+Sau đó Punnaka nói với bậc Đại Sĩ:
 
 – Thưa bậc Trí giả, ngài thật chí công, ngài không hề nói lời hư vọng dù có đổi cả sinh mạng đi nữa, đó là danh tiếng ngài lẫy lừng khắp thế giới này. Hôm nay tiểu sinh sẽ biết được ngài có thật chí công như vậy chăng?
 
@@ -608,7 +608,7 @@ Ngài là quyến thuộc hoặc tùy tùng,\
 Của vương gia đấy, xin ngài nói,\
 Giá trị của ngài giữa thế nhân?*
 
-Bậc Ðại Sĩ nghĩ thầm: “Người này hỏi về ta, nhưng ta không thể cho người ấy biết được ta là quyến thuộc của vua hay là thượng nhân đối với vua, hay chẳng có giá trị gì đối với vua cả. Trên thế gian này không có gì bảo đảm cho ta bằng sự thật, ta phải nói lên sự thật”.
+Bậc Đại Sĩ nghĩ thầm: “Người này hỏi về ta, nhưng ta không thể cho người ấy biết được ta là quyến thuộc của vua hay là thượng nhân đối với vua, hay chẳng có giá trị gì đối với vua cả. Trên thế gian này không có gì bảo đảm cho ta bằng sự thật, ta phải nói lên sự thật”.
 
 Rồi ngài ngâm hai vần kệ chứng tỏ ngài không phải là quyến thuộc hay thượng nhân của vua, mà chỉ là một trong bốn loại tùy tùng của vua:
 
@@ -630,12 +630,12 @@ Punnaka nghe lời này vô cùng thích thú, vừa vỗ tay vừa nói:
 
 *38. Hôm nay tôi chiến thắng lần hai,\
 Ðược hỏi, đại thần đã đáp ngài,\
-Thật vậy, Ðại vương không đúng lý,\
+Thật vậy, Đại vương không đúng lý,\
 Việc này đã quyết định xong xuôi,\
 Nhưng ngài không muốn đem trao trả,\
 Phần thưởng ngài dành để tặng tôi!*
 
-Nghe vậy, vua liền nổi giận với bậc Ðại Sĩ và bảo:
+Nghe vậy, vua liền nổi giận với bậc Đại Sĩ và bảo:
 
 – Ngươi chẳng hề quan tâm đến ta là người đã ban vinh quang cho ngươi, lại quan tâm đến chàng thiếu sinh này hợp nhãn ngươi mà thôi.
 
@@ -652,11 +652,11 @@ Bảo vật tối ưu này của ta,\
 Kac-cà-na, nhận ngay, chàng hỡi,\
 Rồi hãy đi đâu hợp ý mà.*
 
-Nhưng khi nói vậy, ngài suy nghĩ: “Thiếu sinh này sẽ đem Ðại trí nhân đi đâu tùy ý, sau khi vị ấy đi rồi, ta tìm đâu ra được một buổi đàm đạo lý thú về các thánh sự, vậy sao ta lại không thử thỉnh cầu vị ấy lên bảo tọa ngồi rồi ta hỏi vài câu liên quan đến cuộc sống cư sĩ tại gia”? Thế là vua bảo:
+Nhưng khi nói vậy, ngài suy nghĩ: “Thiếu sinh này sẽ đem Đại trí nhân đi đâu tùy ý, sau khi vị ấy đi rồi, ta tìm đâu ra được một buổi đàm đạo lý thú về các thánh sự, vậy sao ta lại không thử thỉnh cầu vị ấy lên bảo tọa ngồi rồi ta hỏi vài câu liên quan đến cuộc sống cư sĩ tại gia”? Thế là vua bảo:
 
 – Thưa bậc Trí giả, khi ngài đi rồi, trẫm sẽ khó tìm đâu ra được một buổi đàm đạo thú vị về các thánh sự. Vậy xin ngài ngồi xuống bảo tọa đã được trang hoàng uy nghi đúng theo cương vị của ngài và giải thích cho trẫm một vấn đề liên quan đến cuộc sống cư sĩ tại gia có được chăng?
 
-Bậc Ðại Sĩ liền ưng thuận, và sau khi ngồi xuống bảo tọa được trang hoàng uy nghi, ngài giải thích vấn đề vua hỏi, đó là vấn đề:
+Bậc Đại Sĩ liền ưng thuận, và sau khi ngồi xuống bảo tọa được trang hoàng uy nghi, ngài giải thích vấn đề vua hỏi, đó là vấn đề:
 
 – Thưa bậc Trí giả Vidhura, làm thế nào có được cuộc sống hưng thịnh cho một cư sĩ tại gia? Làm thế nào có được lòng ưu ái của đồng loại mình? Làm thế nào thoát được đau khổ? Và làm thế nào chàng niên thiếu nói điều chân thật thoát được mọi ưu não khi qua đến đời sau?
 
@@ -664,9 +664,9 @@ Lúc ấy Vidhura đầy đủ đại trí và minh sát, là bậc thấy mụ
 
 – Ðừng chung chạ vợ người, đừng hưởng cao lương mỹ vị một mình, đừng nói chuyện phù phiếm, vì việc này không tăng trưởng trí tuệ. Phải đức độ, tận tụy với nhiệm vụ mình, không phóng dật, sáng suốt, khiêm tốn, không nhẫn tâm, đầy từ bi, thân ái, hòa nhã, khéo léo chinh phục bạn lành, sẵn sàng phân phát bố thí, thận trọng sắp xếp công việc tùy theo mùa, luôn luôn sẵn sàng cúng dường các Sa-môn, Bà-la-môn đầy đủ vật thực. Phải mong cầu công chính và làm cột trụ hộ trì Chánh pháp, sẵn sàng học hỏi và cung kính theo hầu các bậc đa văn đầy đức độ. Như vậy sẽ là cuộc sống hưng thịnh cho một cư sĩ tại gia, như vậy là sẽ chiếm được lòng ưu ái của đồng loại mình, như vậy là sẽ thoát khổ; và như vậy là chàng trẻ tuổi nói điều chân thật sẽ thoát khỏi sầu bi khi sang đến đời sau.
 
-Như vậy sau khi giải đáp câu hỏi liên quan cuộc sống cư sĩ, bậc Ðại Sĩ bước xuống từ bảo tọa và vái chào vua. Phần vua cũng đáp lễ ngài vô cùng cung kính, rồi đi cùng với cả trăm vị vua khác, đến viếng tư thất của ngài .
+Như vậy sau khi giải đáp câu hỏi liên quan cuộc sống cư sĩ, bậc Đại Sĩ bước xuống từ bảo tọa và vái chào vua. Phần vua cũng đáp lễ ngài vô cùng cung kính, rồi đi cùng với cả trăm vị vua khác, đến viếng tư thất của ngài .
 
-Khi bậc Ðại Sĩ trở lại, Punnaka nói:
+Khi bậc Đại Sĩ trở lại, Punnaka nói:
 
 – Xin ngài đến đây, ta cùng khởi hành, đức vua đã trao ngài cho tiểu sinh; vậy phải theo đúng nhiệm vụ đó. Ấy là qui luật từ ngàn đời.
 
@@ -678,7 +678,7 @@ Punnaka nghe vậy nghĩ thầm: “Bậc Trí giả này đã nói chân thậ
 
 – Chuyện này cũng thuận lợi cho tiểu sinh, vậy ta cùng ở lại đó ba ngày, thưa bậc Trí giả, nếu có việc gì cần giải quyết trong gia đình của bậc Trí giả, xin chỉ dạy cho quý phu nhân và các công tử, hầu mong các vị được hạnh phúc sau khi ngài đi rồi.
 
-Nới xong Punnaka cùng bậc Ðại Sĩ đi về tư thất ngài.
+Nới xong Punnaka cùng bậc Đại Sĩ đi về tư thất ngài.
 
 *\**
 
@@ -686,7 +686,7 @@ Bậc Ðạo Sư tả sự việc ấy như sau:
 
 Lòng đầy hoan hỷ và háo hức khát khao, chàng Dạ-xoa đi cùng bậc Trí giả Vidhura, vị đệ nhất hiền giả, đưa chàng vào nội thất với đoàn bảo tượng và tuấn mã theo hầu.
 
-Lúc bấy giờ bậc Ðại Sĩ có ba cung thất dành cho ba mùa, cung đầu tiên là Koñca, cung thứ hai là Mayùra, cung thứ ba là Piyaketa. Bài kệ sau đây nói về ba cung ấy:
+Lúc bấy giờ bậc Đại Sĩ có ba cung thất dành cho ba mùa, cung đầu tiên là Koñca, cung thứ hai là Mayùra, cung thứ ba là Piyaketa. Bài kệ sau đây nói về ba cung ấy:
 
 *40. Chàng đã đến nơi chốn đại gia:\
 Koñca, Mayùra, Piyaketa,\
@@ -729,9 +729,9 @@ Bậc Ðạo Sư tả cảnh ấy như sau:
 
 Bậc hộ trì Chánh pháp, lòng không chút sợ hãi, hôn trán các con khi họ đến gần ngài, và sau khi chào hỏi xong, ngài bảo họ:
 
-– Ta được đức vua giao cho chàng thiếu sinh này. Ta thuộc quyền sở hữu của chàng rồi, nhưng hôm nay ta còn được tự do tìm thú vui riêng cho mình, rồi chàng sẽ đem ta đi đâu tùy ý, cho nên ta muốn nhắn nhủ các con đôi điều, vì làm sao ta ra đi mà không tìm cách cứu khổ các con được? Ví như Janasandha, vua xứ Câu Lâu, trịnh trọng hỏi các con: “Các khanh xem cái gì thật cổ kính ngay trong thời thượng cổ? Thân phụ các khanh dạy bảo điều gì tiên khởi và tối thượng”? Rồi ví như nhà vua bảo: “Các khanh đồng đẳng với ta, ai trong các khanh lại không hơn một vị vua đã chứ”?, các con sẽ kính cẩn đảnh lễ vua và tâu: “Xin Ðại vương đừng nói vậy, không có luật lệ nào như thế cả, làm sao một con chó rừng hèn mọn lại đồng đẳng với một vương hổ được”?
+– Ta được đức vua giao cho chàng thiếu sinh này. Ta thuộc quyền sở hữu của chàng rồi, nhưng hôm nay ta còn được tự do tìm thú vui riêng cho mình, rồi chàng sẽ đem ta đi đâu tùy ý, cho nên ta muốn nhắn nhủ các con đôi điều, vì làm sao ta ra đi mà không tìm cách cứu khổ các con được? Ví như Janasandha, vua xứ Câu Lâu, trịnh trọng hỏi các con: “Các khanh xem cái gì thật cổ kính ngay trong thời thượng cổ? Thân phụ các khanh dạy bảo điều gì tiên khởi và tối thượng”? Rồi ví như nhà vua bảo: “Các khanh đồng đẳng với ta, ai trong các khanh lại không hơn một vị vua đã chứ”?, các con sẽ kính cẩn đảnh lễ vua và tâu: “Xin Đại vương đừng nói vậy, không có luật lệ nào như thế cả, làm sao một con chó rừng hèn mọn lại đồng đẳng với một vương hổ được”?
 
-Sau khi nghe thuyết giáo xong, các vị công tử, công nương, thân bằng, quyến thuộc, gia nhân, dân chúng đều không giữ được lòng bình thản, đồng khóc lớn khiến bậc Ðại Sĩ lại phải an ủi họ thêm nữa.
+Sau khi nghe thuyết giáo xong, các vị công tử, công nương, thân bằng, quyến thuộc, gia nhân, dân chúng đều không giữ được lòng bình thản, đồng khóc lớn khiến bậc Đại Sĩ lại phải an ủi họ thêm nữa.
 
 *\**
 
@@ -801,7 +801,7 @@ Phải biết cúi đầu chào một chiếc bình đầy nước hay cung k�
 
 **VI. CUỘC DU HÀNH CỦA VIDHURA VÀ PUNNAKA**
 
-Ba ngày trôi qua, bậc Ðại Sĩ thuyết giáo cho đám vợ con, bạn hữu cùng nhiều người khác đã xong. Khi biết thời hạn đã mãn, từ tinh sương, sau bữa ăn đầy cao lương mỹ vị, ngài bảo:
+Ba ngày trôi qua, bậc Đại Sĩ thuyết giáo cho đám vợ con, bạn hữu cùng nhiều người khác đã xong. Khi biết thời hạn đã mãn, từ tinh sương, sau bữa ăn đầy cao lương mỹ vị, ngài bảo:
 
 – Ta sẽ tạ từ đức vua và ra đi cùng chàng thiếu niên này.
 
@@ -811,9 +811,9 @@ Rồi ngài đi đến cung vua, cùng với đám quyến thuộc vây quanh,
 
 Bậc Ðạo Sư tả cảnh ấy như sau:
 
-Sau khi nhắn nhủ thân bằng quyến thuộc xong, bậc Ðại trí được đám thân hữu vây quanh, cùngđi đến cung vua. Ðảnh lễ dưới chân vua và chúc tụng vua rất kính cẩn xong, Vidhura chắp tay lại tâu:
+Sau khi nhắn nhủ thân bằng quyến thuộc xong, bậc Đại trí được đám thân hữu vây quanh, cùngđi đến cung vua. Ðảnh lễ dưới chân vua và chúc tụng vua rất kính cẩn xong, Vidhura chắp tay lại tâu:
 
-– Thiếu sinh này muốn sử dụng thần theo ý chàng, nên sẽ đem thần đi xa. Thần xin bày tỏ đôi lời vì các thân bằng quyến thuộc còn ở lại, xin hãy nghe thần tâu, hỡi đấng Ðại vương đã chinh phục bao cừu thù. Xin Ðại vương chăm sóc đám thê tử và tài sản trong gia tộc tiểu thần, để khi thần đã đi rồi, thân quyến của thần cũng không bị tàn mạt. Vì khi quả đất rung chuyển, thì mọi vật trên đó đều rung chuyển theo và khi quả đất vững vàng, thì mọi vật mới vững vàng được. Vì thế thần thấy quyến thuộc của thần sẽ suy sụp theo sự suy sụp của thần; thần nhận đó là lỗi của thần vậy.
+– Thiếu sinh này muốn sử dụng thần theo ý chàng, nên sẽ đem thần đi xa. Thần xin bày tỏ đôi lời vì các thân bằng quyến thuộc còn ở lại, xin hãy nghe thần tâu, hỡi đấng Đại vương đã chinh phục bao cừu thù. Xin Đại vương chăm sóc đám thê tử và tài sản trong gia tộc tiểu thần, để khi thần đã đi rồi, thân quyến của thần cũng không bị tàn mạt. Vì khi quả đất rung chuyển, thì mọi vật trên đó đều rung chuyển theo và khi quả đất vững vàng, thì mọi vật mới vững vàng được. Vì thế thần thấy quyến thuộc của thần sẽ suy sụp theo sự suy sụp của thần; thần nhận đó là lỗi của thần vậy.
 
 Vua nghe vậy, liền bảo:
 
@@ -826,11 +826,11 @@ Ngài phát họa chuyện này qua vần kệ:
 Khi đã giết xong chàng trẻ ấy,\
 Khanh cần ở lại chốn này mà.\
 Ðây là thượng sách cho ta đó,\
-Bậc Ðại trí, xin chớ bỏ ta!*
+Bậc Đại trí, xin chớ bỏ ta!*
 
-Bậc Ðại Sĩ nghe vậy liền kêu to:
+Bậc Đại Sĩ nghe vậy liền kêu to:
 
-– Ý định như thế quả không xứng chút nào với Ðại vương.
+– Ý định như thế quả không xứng chút nào với Đại vương.
 
 Rồi ngài nói thêm:
 
@@ -848,9 +848,9 @@ Quyền uy với kẻ dưới tồi tàn,\
 Muốn đem giết nó hay thiêu sống,\
 Thần giã từ không dám hận sân.*
 
-Nói xong Ðại Sĩ kính cẩn vái chào vua rồi khích lệ các cung phi, quần thần đôi lời, xong bước ra khỏi cung điện, trong khi họ không còn giữ được lòng can đảm, chịu đựng được nữa, cùng bật tiếng khóc to và dân chúng trong kinh thành đồng kêu lên:
+Nói xong Đại Sĩ kính cẩn vái chào vua rồi khích lệ các cung phi, quần thần đôi lời, xong bước ra khỏi cung điện, trong khi họ không còn giữ được lòng can đảm, chịu đựng được nữa, cùng bật tiếng khóc to và dân chúng trong kinh thành đồng kêu lên:
 
-– Bậc Ðại trí đang ra đi cùng chàng tuổi trẻ, ta hãy mau mau ra tiễn ngài lên đường.
+– Bậc Đại trí đang ra đi cùng chàng tuổi trẻ, ta hãy mau mau ra tiễn ngài lên đường.
 
 Họ nhìn theo ngài trong sân chầu, song họ bảo nhau:
 
@@ -860,7 +860,7 @@ Họ nhìn theo ngài trong sân chầu, song họ bảo nhau:
 
 Bậc Ðạo Sư tả cảnh ấy như sau:
 
-Sau khi ôm hôn trưởng nam và đè nén nỗi đau đớn trong lòng, mắt đẫm lệ, bậc Ðại Sĩ bước vào cung thất. Lúc bấy giờ có cả ngàn công tử, cả ngàn công nương, cả ngàn phu nhân, bảy trăm cung nữ, cùng nhiều nô tỳ, cận vệ, thân bằng quyến thuộc quỳ xuống khắp nơi, cả cung điện chẳng khác nào vườn cây sà-la ngả nghiêng trong cơn cuồng phong bão táp báo hiệu giờ tận thế.
+Sau khi ôm hôn trưởng nam và đè nén nỗi đau đớn trong lòng, mắt đẫm lệ, bậc Đại Sĩ bước vào cung thất. Lúc bấy giờ có cả ngàn công tử, cả ngàn công nương, cả ngàn phu nhân, bảy trăm cung nữ, cùng nhiều nô tỳ, cận vệ, thân bằng quyến thuộc quỳ xuống khắp nơi, cả cung điện chẳng khác nào vườn cây sà-la ngả nghiêng trong cơn cuồng phong bão táp báo hiệu giờ tận thế.
 
 *\**
 
@@ -870,7 +870,7 @@ Gia quyến của Trí giả Vidhura nằm phủ phục khắp cung điện nh�
 
 Cả ngàn phu nhân, bảy trăm nữ tỳ dang tay ra than khóc trong cung của Vidhura. Các hậu phi, vương tử, các Vệ-xá, Bà-la-môn, đang dang tay ra than khóc trong cung Vidhura. Các quan quản tượng, vệ sĩ, quản xa, bộ binh, đều dang tay than khóc trong cung của Vidhura. Thần dân khắp chốn thành thị, thôn quê tụ tập lại đồng dang tay than khóc trong cung của Vidhura.
 
-Sau khi an ủi quần chúng và hoàn tất mọi việc còn sót lại, bậc Ðại Sĩ khích lệ các hậu phi và chỉ bảo cho họ những gì cần chỉ bảo, ngài đến gặp Punnaka cho chàng hay rằng ngài đã làm xong mọi việc cần làm.
+Sau khi an ủi quần chúng và hoàn tất mọi việc còn sót lại, bậc Đại Sĩ khích lệ các hậu phi và chỉ bảo cho họ những gì cần chỉ bảo, ngài đến gặp Punnaka cho chàng hay rằng ngài đã làm xong mọi việc cần làm.
 
 *\**
 
@@ -884,11 +884,11 @@ Punnaka đáp lại:
 
 – Nếu ngài đã hành động theo ý ngài, đã chỉ bảo vợ con, tùy tướng xong rồi, thì than ôi, giờ đây ngài đứng đó như người sắp vượt biển, cả một cuộc hành trình dài trước mắt ngài. Vậy đừng sợ hãi gì, hãy nắm lấy đuôi tuấn mã cao sang của ta và đây là lần cuối ngài thấy cảnh nhân gian.
 
-Bậc Ðại Sĩ liền đáp lại:
+Bậc Đại Sĩ liền đáp lại:
 
 – Ta còn phải sợ ai chứ, khi ta không hề làm ác đối với ai từ thân, ngữ, ý, thì làm sao ta gặp tai họa được?
 
-Thế là bậc Ðại Sĩ can đảm như con sư tử kiêu hùng, lớn tiếng bảo:
+Thế là bậc Đại Sĩ can đảm như con sư tử kiêu hùng, lớn tiếng bảo:
 
 – Ðây là cẩm bào của ta, đừng cởi nó ra nếu ta không cho phép.
 
@@ -904,15 +904,15 @@ Bậc Ðạo Sư tả cảnh ấy như sau:
 
 Ngựa chúa mang Vidhura lên bầu trời, chẳng bao lâu đến ngọn Hắc Sơn mà chẳng đụng vào cây cối núi non chập chùng.
 
-Trong khi Punnaka đem bậc Ðại Sĩ đi như vậy, các con ngài cùng nhiều người đến chứng kiến đi vào cung thất của ngài. Khi họ không thấy bậc Ðại Sĩ đâu cả, họ liền khóc lóc thảm thiết và ngã sóng sượt như thể chân cẳng họ đã đứt lìa.
+Trong khi Punnaka đem bậc Đại Sĩ đi như vậy, các con ngài cùng nhiều người đến chứng kiến đi vào cung thất của ngài. Khi họ không thấy bậc Đại Sĩ đâu cả, họ liền khóc lóc thảm thiết và ngã sóng sượt như thể chân cẳng họ đã đứt lìa.
 
-Rồi khi họ thấy và nghe bậc Ðại Sĩ đang lúc ngài bay lên trời mà chẳng rõ duyên cớ gì, họ lại than khóc đi thẳng vào hoàng môn, với đám dân chúng theo sau. Vua nghe tiếng than khóc rền rỉ liền mở cửa sổ ra hỏi tại sao họ than khóc như vậy. Họ trình:
+Rồi khi họ thấy và nghe bậc Đại Sĩ đang lúc ngài bay lên trời mà chẳng rõ duyên cớ gì, họ lại than khóc đi thẳng vào hoàng môn, với đám dân chúng theo sau. Vua nghe tiếng than khóc rền rỉ liền mở cửa sổ ra hỏi tại sao họ than khóc như vậy. Họ trình:
 
-– Tâu Ðại vương, đó chẳng phải là chàng Bà-la-môn nào cả, mà chính thần Dạ-xoa giả dạng Bà-la-môn mang bậc Trí giả đi mất rồi. Không có ngài, chúng thần không thiết sống nữa; nếu ngài không trở về trong vòng bảy ngày nữa, chúng thần sẽ chất gỗ hàng trăm hàng ngàn xe và tự thiêu cả cho rồi.
+– Tâu Đại vương, đó chẳng phải là chàng Bà-la-môn nào cả, mà chính thần Dạ-xoa giả dạng Bà-la-môn mang bậc Trí giả đi mất rồi. Không có ngài, chúng thần không thiết sống nữa; nếu ngài không trở về trong vòng bảy ngày nữa, chúng thần sẽ chất gỗ hàng trăm hàng ngàn xe và tự thiêu cả cho rồi.
 
 Vua nghe vậy liền đáp:
 
-– Bậc Ðại trí giả có giọng nói êm dịu sẽ thuyết phục chàng trai kia bằng giáo pháp của ngài và sẽ khiến chàng quy phục dưới nhân ngài, chẳng mấy chốc ngài sẽ trở về mang lại nụ cười cho bộ mặt sầu thảm của các khanh. Thôi đừng buồn rầu nữa.
+– Bậc Đại trí giả có giọng nói êm dịu sẽ thuyết phục chàng trai kia bằng giáo pháp của ngài và sẽ khiến chàng quy phục dưới nhân ngài, chẳng mấy chốc ngài sẽ trở về mang lại nụ cười cho bộ mặt sầu thảm của các khanh. Thôi đừng buồn rầu nữa.
 
 Rồi ngài ngâm kệ:
 
@@ -921,7 +921,7 @@ Uyên thâm và đủ mọi tài năng;\
 Không lâu ngài tự tìm đường thoát,\
 Ngài sẽ trở lui, chớ hãi hùng.*
 
-Trong khi đó Punnaka, sau khi đã đem bậc Ðại Sĩ lên đỉnh Hắc Sơn, liền nghĩ thầm: “Người này còn sống thì ta không vinh hiển được, vậy ta sẽ giết y lấy quả tim đem về xứ Long vương dâng cho vương hậu Vimalà và sau khi chiếm được công chúa Irandatì, ta sẽ lên Thiên giới “.
+Trong khi đó Punnaka, sau khi đã đem bậc Đại Sĩ lên đỉnh Hắc Sơn, liền nghĩ thầm: “Người này còn sống thì ta không vinh hiển được, vậy ta sẽ giết y lấy quả tim đem về xứ Long vương dâng cho vương hậu Vimalà và sau khi chiếm được công chúa Irandatì, ta sẽ lên Thiên giới “.
 
 *\**
 
@@ -929,7 +929,7 @@ Bậc Ðạo Sư tả cảnh ấy như sau:
 
 Khi đã đến nơi, chàng nghĩ thầm: “Loài có trí hiện hữu trong nhiều đẳng cấp. Người này sống, ta chẳng ích gì, vậy ta hãy giết y và lấy con tim”.
 
-Rồi chàng lại nghĩ: “Nếu chẳng cần giết y bằng chính tay ta, sao ta lại chẳng làm y chết đi vì kinh sợ bằng cách hiện ra hình thù khủng khiếp”. Thế là sau khi hiện hình ác quỷ, chàng đến gần nắm ngài xuống đất, ngoạm ngài trong miệng như thể sắp nuốt sống ngài, nhưng bậc Ðại Sĩ chẳng hề dựng sợi tóc nào. Chàng lại hiện hình sư tử và voi hung, lấy răng và ngà dọa tấn công ngài. Khi ngài chẳng tỏ ra khiếp sợ, chàng liền hiện hình đại mãng xà, to như chiếc thuyền lớn, hình máng xối, đến gần ngài rít lên, cuộn thân quanh ngài, phủ đầu ngài bằng chiếc mào, ngài vẫn chẳng tỏ chút gì sợ hãi. Rồi chàng bảo:
+Rồi chàng lại nghĩ: “Nếu chẳng cần giết y bằng chính tay ta, sao ta lại chẳng làm y chết đi vì kinh sợ bằng cách hiện ra hình thù khủng khiếp”. Thế là sau khi hiện hình ác quỷ, chàng đến gần nắm ngài xuống đất, ngoạm ngài trong miệng như thể sắp nuốt sống ngài, nhưng bậc Đại Sĩ chẳng hề dựng sợi tóc nào. Chàng lại hiện hình sư tử và voi hung, lấy răng và ngà dọa tấn công ngài. Khi ngài chẳng tỏ ra khiếp sợ, chàng liền hiện hình đại mãng xà, to như chiếc thuyền lớn, hình máng xối, đến gần ngài rít lên, cuộn thân quanh ngài, phủ đầu ngài bằng chiếc mào, ngài vẫn chẳng tỏ chút gì sợ hãi. Rồi chàng bảo:
 
 – Nếu y đứng trên đỉnh núi và rơi xuống ta sẽ làm y tan vụn ra từng mảnh.
 
@@ -937,9 +937,9 @@ Thế là chàng nổi trận cuồng phong, nhưng nó cũng chẳng lay độ
 
 – Ta sẽ làm tim y vỡ ra vì khiếp đảm khi nghe một tiếng gầm kinh khủng.
 
-Rồi chàng đi vào trong núi, rống lên một tiếng gầm khủng khiếp rền vang cả đất trời nhưng bậc Ðại Sĩ cũng chẳng tỏ ra khiếp sợ, vì ngài biết rằng dù chàng hiện hình Dạ-xoa, sư tử, voi hay Long vương, có làm mưa gió rung chuyển núi rừng hay vào trong núi gầm thét vang dội đi nữa, chàng cũng chỉ là một phàm phu, không là gì khác.
+Rồi chàng đi vào trong núi, rống lên một tiếng gầm khủng khiếp rền vang cả đất trời nhưng bậc Đại Sĩ cũng chẳng tỏ ra khiếp sợ, vì ngài biết rằng dù chàng hiện hình Dạ-xoa, sư tử, voi hay Long vương, có làm mưa gió rung chuyển núi rừng hay vào trong núi gầm thét vang dội đi nữa, chàng cũng chỉ là một phàm phu, không là gì khác.
 
-Chàng Dạ-xoa liền nghĩ thầm: “Ta không thể nào giết y bằng cách tấn công bên ngoài, vậy ta chỉ còn cách giết y bằng chính tay ta”. Thế là chàng đặt bậc Ðại Sĩ lên trên đỉnh núi, còn chính chàng xuống chân núi đi lên từ lòng núi, như thể chàng xuyên sợi chỉ trắng qua hạt ngọc có xoi lỗ, với tiếng gầm lớn, chàng thô bạo chụp bậc Ðại Sĩ tung lên xoay tít, dựng đầu ngài xuống phía dưới trong khoảng không chẳng có vật gì để ngài có thể nắm lấy được.
+Chàng Dạ-xoa liền nghĩ thầm: “Ta không thể nào giết y bằng cách tấn công bên ngoài, vậy ta chỉ còn cách giết y bằng chính tay ta”. Thế là chàng đặt bậc Đại Sĩ lên trên đỉnh núi, còn chính chàng xuống chân núi đi lên từ lòng núi, như thể chàng xuyên sợi chỉ trắng qua hạt ngọc có xoi lỗ, với tiếng gầm lớn, chàng thô bạo chụp bậc Đại Sĩ tung lên xoay tít, dựng đầu ngài xuống phía dưới trong khoảng không chẳng có vật gì để ngài có thể nắm lấy được.
 
 Cảnh ấy được miêu tả như sau:
 
@@ -951,7 +951,7 @@ Punnaka đáp lại:
 
 – Có lẽ ngài đã nghe danh thần Dạ-xoa Punnaka, là đại thần của vua Kuvera. Có một Long vương cai trị địa giới tên gọi Varuna, thật oai hùng, liêm khiết, có đầy đủ phong thái tốt đẹp cùng dũng lực. Ta mơ ước công chúa, con của ngài, một Long nữ tên gọi Irandatì, vì yêu nương tử diễm kiều ấy nên ta đã quyết tâm sát hại ngài đấy, thưa bậc Trí giả.
 
-Bậc Ðại Sĩ suy nghĩ: “Thế giới này sụp đổ chỉ vì một việc hiểu lầm, tại sao một kẻ si tình Long nữ lại muốn giết ta? Ta phải biết tất cả sự thật của câu chuyện này mới được”. Rồi ngài ngâm kệ:
+Bậc Đại Sĩ suy nghĩ: “Thế giới này sụp đổ chỉ vì một việc hiểu lầm, tại sao một kẻ si tình Long nữ lại muốn giết ta? Ta phải biết tất cả sự thật của câu chuyện này mới được”. Rồi ngài ngâm kệ:
 
 *45. Này chớ bị lừa, hỡi Dạ-xoa,\
 Nhiều người bị hại bởi lầm to,\
@@ -987,7 +987,7 @@ Giết ngài theo cách chúng ta cần,\
 Nếu ta ném xác ngài trong vực\
 Ta sẽ giết ngài, lấy quả tâm!*
 
-Khi bậc Ðại Sĩ nghe vậy, ngài suy nghĩ:
+Khi bậc Đại Sĩ nghe vậy, ngài suy nghĩ:
 
 “Vương hậu Vimàla không cần trái tim của ta đâu. Vua Varuna sau khi nghe Pháp thoại, đã tán thán ta và ban ta châu báu; có lẽ khi ngài về cung đã tả lại năng lực thuyết Pháp của ta nên Vimalà cũng mong muốn nghe ta thuyết giảng. Punnaka có lẽ đã nhận được lệnh của Varuna qua một sự hiểu lầm và chàng ta cũng chịu tác động của sự lầm tưởng riêng nên mới gây ra tai họa này. Vậy nay đặc tính của một bậc trí như ta là có khả năng đưa ra ánh sáng và khám phá mọi chân lý. Nếu Punnaka giết ta thì có ích gì? Nay ta sẽ bảo chàng: “Này thiếu sinh, ta biết Chánh pháp mà thiện nhân phải tuân theo, vậy trước khi ta chết, hãy đặt ta trên đỉnh núi và nghe ta nói Pháp lành của thiện nhân, sau đó chàng muốn làm gì tùy ý”, rồi sau khi thuyết Pháp thiện nhân cho chàng, ta hãy để chàng giết đi”.
 
@@ -998,7 +998,7 @@ Nếu chàng cần có trái tim kia,\
 Hôm nay ta thuyết cho chàng rõ\
 Pháp của thiện nhân, hãy lắng nghe.*
 
-Punnaka suy nghĩ: “Pháp lành chưa hề được tuyên thuyết trước chư Thiên và loài người. Vậy ta phải lập tức đặt ngài đứng xuống và nghe Pháp thiện nhân mới được”. Thế là chàng nhấc bậc Ðại Sĩ lên và đặt ngài trên đỉnh núi.
+Punnaka suy nghĩ: “Pháp lành chưa hề được tuyên thuyết trước chư Thiên và loài người. Vậy ta phải lập tức đặt ngài đứng xuống và nghe Pháp thiện nhân mới được”. Thế là chàng nhấc bậc Đại Sĩ lên và đặt ngài trên đỉnh núi.
 
 *\**
 
@@ -1008,15 +1008,15 @@ Punnaka, sau khi vội vàng đặt vị đệ nhất thiện nhân của xứ 
 
 – Ta đã đưa ngài lên từ vực thẳm, ta cần quả tim ngài hôm nay, vậy hãy giảng cho ta nghe Pháp lành của thiện nhân.
 
-Bậc Ðại Sĩ đáp lại:
+Bậc Đại Sĩ đáp lại:
 
 – Ta đã được chàng cứu khỏi vực thẳm, nếu chàng cần trái tim ta, ta nguyện thuyết Pháp lành của thiện nhân cho chàng nghe hôm nay.
 
-Rồi bậc Ðại Sĩ bảo:
+Rồi bậc Đại Sĩ bảo:
 
 – Thân thể ta nhơ uế, cho ta tắm rửa ngay.
 
-Thần Dạ-xoa ưng thuận, mang nước đến và khi ngài đang tắm rửa, chàng liền đem thiên y cùng dầu thơm cho ngài. Sau khi ngài đã mặc y phục, trang điểm xong, chàng lại đem vật thực trên thiên giới cho ngài. Sau bữa ăn, bậc Ðại Sĩ trang hoàng đỉnh Hắc Sơn thật tràn trề hoa lá, lại bài trí một sàng tọa lộng lẫy xong, ngài ngồi xuống ngâm vần kệ, trình bày phận sự của một thiện nhân với vẻ uy nghi tối thắng của một vị Phật:
+Thần Dạ-xoa ưng thuận, mang nước đến và khi ngài đang tắm rửa, chàng liền đem thiên y cùng dầu thơm cho ngài. Sau khi ngài đã mặc y phục, trang điểm xong, chàng lại đem vật thực trên thiên giới cho ngài. Sau bữa ăn, bậc Đại Sĩ trang hoàng đỉnh Hắc Sơn thật tràn trề hoa lá, lại bài trí một sàng tọa lộng lẫy xong, ngài ngồi xuống ngâm vần kệ, trình bày phận sự của một thiện nhân với vẻ uy nghi tối thắng của một vị Phật:
 
 *50. Chàng hãy theo đường đã vạch ra,\
 Chùi cho thật sạch bàn tay dơ,\
@@ -1027,7 +1027,7 @@ Chàng Dạ-xoa không thể nào thấu triệt ý nghĩa của bốn qui luậ
 
 – Thế nào đi theo con đường đã vạch sẵn? Thế nào là đốt đi bàn tay lấm dơ? Những ai là nữ nhân bất tịnh? Những ai phản bội thân bằng? Xin ngài nói rõ theo yêu cầu của ta.
 
-Bậc Ðại Sĩ đáp lại:
+Bậc Đại Sĩ đáp lại:
 
 – Kẻ nào mời ta vào nghỉ ngơi khi ta là lữ khách chưa hề quen biết trước đây, ta hãy làm theo họ. Bậc Trí giả gọi đó là người đi theo con đường đã vạch sẵn. Ta trú chân trong bất kỳ nhà nào dù chỉ qua một đêm và được mời ăn uống, thì ta đừng có ý nghĩ xấu trong đầu về người đó, kẻ nào phản bội bạn hữu là đốt một bàn tay vô tội . Ðừng bẻ cành cây đã cho ta bóng mát khi nằm ngồi, kẻ phản bội bạn bè thật hèn hạ. Hãy trao tặng mọi thứ vàng bạc của cải ở đời cho nữ nhân mà ta đã lựa chọn, tuy thế nữ nhân sẽ khinh bỉ ta khi có dịp; vậy đừng rơi vào uy lực của các nữ nhân bất tịnh. Như thế là một người biết theo đạo lộ đã vạch sẵn; thế là người ấy đốt cháy bàn tay vấy bẩn; đây là nữ nhân bất tịnh; đây là kẻ phản bội bằng hữu; còn kia là chính nhân, vậy hãy từ bỏ mọi bất công sai trái.
 
@@ -1035,7 +1035,7 @@ Như vậy, bậc Đại Sĩ đã thuyết Pháp cho chàng Dạ-xoa với uy n
 
 – Ta đã ở lại ba ngày trong nhà ngài, ta đã được ngài cung phụng thức ăn thức uống, ngài là bằng hữu của ta, ta sẽ để ngài đi, hỡi bậc Trí giả tối thắng, ngài cứ trở về nhà ngài theo ý nguyện. Ngoài ra những việc liên quan đến dòng giống Long vương đều hủy bỏ, ta không cần gì Long nữ nữa nhờ những lời lẽ chính đáng của ngài, nên ngài được thoát khỏi tai họa do ta giáng xuống hôm nay.
 
-Bậc Ðại Sĩ đáp lại:
+Bậc Đại Sĩ đáp lại:
 
 – Này thiếu sinh, đừng đưa ta trở lại nhà mà cứ đem ta đến cung Long vương đi.
 
@@ -1055,7 +1055,7 @@ Những gì không lợi lạc thường nhân,\
 Tại sao bậc Trí vô song địch,\
 Ước muốn ra đi giữa địch quân?*
 
-Bậc Ðại Sĩ đáp:
+Bậc Đại Sĩ đáp:
 
 *53. Quả thật ta đây biết rõ rành,\
 Trí nhân chỉ để ý điều lành,\
@@ -1074,20 +1074,20 @@ Nghe vậy, Punnaka ưng thuận đáp:
 
 Rồi Punnaka đặt vị đệ nhất thiện nhân của xứ Câu-lâu ngồi đằng sau chàng và mang bậc Hiền trí lỗi lạc ấy đến cung Long vương. Khi đến cung điện huy hoàng vô song ấy, bậc hiền trí đứng sau Punnaka và Long vương nhìn thấy sự hòa hợp giữa hai vị, liền nói với phò mã tương lai như ngài đã nói trước kia:
 
-– Khanh đã lên cõi nhân gian, đi tìm quả tim của bậc Hiền trí. Nay phải chăng khanh đã chiến thắng trở về, mang theo bậc Ðại trí vô song kia?
+– Khanh đã lên cõi nhân gian, đi tìm quả tim của bậc Hiền trí. Nay phải chăng khanh đã chiến thắng trở về, mang theo bậc Đại trí vô song kia?
 
 Punnaka đáp:
 
-– Người mà Ðại vương mong cầu đã đến, đó là bậc bảo hộ tiểu thần trong mọi việc, người mà thần đã chiếm được bằng phương tiện chính đáng. Ðại vương hãy xem ngài thuyết Pháp trước Ðại vương. Diện kiến với thiện nhân sẽ đem lại an lạc.
+– Người mà Đại vương mong cầu đã đến, đó là bậc bảo hộ tiểu thần trong mọi việc, người mà thần đã chiếm được bằng phương tiện chính đáng. Đại vương hãy xem ngài thuyết Pháp trước Đại vương. Diện kiến với thiện nhân sẽ đem lại an lạc.
 
-Long vương ngâm kệ khi thấy bậc Ðại Sĩ:
+Long vương ngâm kệ khi thấy bậc Đại Sĩ:
 
 *54. Người này đang đứng ngắm nhìn ta,\
 Rồng chúa, người chưa thấy trước kia,\
 Nên hoảng hốt vì lòng sợ chết,\
 Giờ không thể nói được lời ra,\
 Với ta, trong lúc đầy kinh hãi,\
-Ðây chẳng phải người Ðại trí mà!*
+Ðây chẳng phải người Đại trí mà!*
 
 Trong lúc Long vương có ý nghĩ như vậy và mặc dù vua rồng không nói thẳng ra rằng vua không tôn trọng ngài, ngài vẫn biết, nhờ thượng trí, cách cư xử cao đẹp nhất đối với mọi chúng sinh, nên ngài nói với vua rồng:
 
@@ -1098,48 +1098,48 @@ Với đao phủ nọ sắp hành hình,\
 Và ngài cũng chẳng nên đòi hỏi,\
 Kẻ tội phạm kia đối đáp mình.*
 
-Long vương liền ngâm kệ tán thán bậc Ðại Sĩ:
+Long vương liền ngâm kệ tán thán bậc Đại Sĩ:
 
 *56. Ðúng như ngài nói, hỡi Hiền nhân,\
 Ngài nói chánh chân: Một tội nhân,\
 Không quyền nói với người hành quyết,\
 Người ấy cũng không hỏi tội nhân!*
 
-Sau đó bậc Ðại Sĩ ân cần nói với Long vương:
+Sau đó bậc Đại Sĩ ân cần nói với Long vương:
 
-– Cảnh vinh quang, huy hoàng, oai lực cùng dòng dõi Long vương của Đại vương đều phải chịu sinh diệt, chưa phải trường tồn bất biến, thần xin hỏi Ðại vương: Tâu Ðại vương, làm thế nào ngài hưởng được cung điện này? Có phải không do duyên cớ gì cả hoặc do một nhân duyên trước kia phát khởi ra chăng? Có phải do ngài tạo ra hay do chư Thiên ban xuống? Xin hãy giải thích cho thần rõ, tâu Long vương, làm thế nào Ðại vương hưởng được cung điện này?
+– Cảnh vinh quang, huy hoàng, oai lực cùng dòng dõi Long vương của Đại vương đều phải chịu sinh diệt, chưa phải trường tồn bất biến, thần xin hỏi Đại vương: Tâu Đại vương, làm thế nào ngài hưởng được cung điện này? Có phải không do duyên cớ gì cả hoặc do một nhân duyên trước kia phát khởi ra chăng? Có phải do ngài tạo ra hay do chư Thiên ban xuống? Xin hãy giải thích cho thần rõ, tâu Long vương, làm thế nào Đại vương hưởng được cung điện này?
 
 Long vương đáp lời:
 
 – Chẳng phải không có nguyên nhân gì mà ta hưởng được cảnh này, cũng không phải do một nhân duyên nào trước kia phát khởi ra, cũng không phải do ta tạo hay chư Thiên ban xuống, mà ta hưởng thụ cảnh này do công đức của ta đạt được.
 
-Bậc Ðại Sĩ lại nói:
+Bậc Đại Sĩ lại nói:
 
-– Ðại vương phát nguyện ra sao? Và thực hành thánh hạnh như thế nào? Thiện nghiệp nào đãđưa lại phước quả này? Ðó là cảnh vinh quang, huy hoàng, uy lực và dòng dõi Long vương của ngài cùng cung điện này, tâu Long vương.
+– Đại vương phát nguyện ra sao? Và thực hành thánh hạnh như thế nào? Thiện nghiệp nào đãđưa lại phước quả này? Ðó là cảnh vinh quang, huy hoàng, uy lực và dòng dõi Long vương của ngài cùng cung điện này, tâu Long vương.
 
 Long vương đáp lại:
 
 – Ở cõi trần thế, trẫm cùng vương hậu đều rất tín thành và đầy lòng nhân từ: tư thất của trẫm biến thành khách đường. Các Sa-môn, Bà-la-môn được cung phụng ẩm thực linh đình tại đó. Vòng hoa, hương liệu, dầu thơm, đèn đuốc, tọa sàng, tư phòng, y phục, lương thực trẫm đều chuyên tâm cúng dường quảng đại tại đó. Ấy là hạnh nguyện và cách hành trì công đức của trẫm; còn đây là phước quả của công đức ấy: Cảnh vinh quang, huy hoàng, dòng dõi Long vương cùng cung điện này, thưa bậc Trí giả.
 
-Bậc Ðại Sĩ lại bảo:
+Bậc Đại Sĩ lại bảo:
 
-– Nếu Ðại vương hưởng được cung điện này bằng cách ấy, Ðại vương đã thấu hiểu quả báo của thiện nghiệp và luân hồi sinh tử, vậy thì xin Ðại vương tinh tấn hành trì công đức để đời sau lại tái sinh vào chốn cung đình.
+– Nếu Đại vương hưởng được cung điện này bằng cách ấy, Đại vương đã thấu hiểu quả báo của thiện nghiệp và luân hồi sinh tử, vậy thì xin Đại vương tinh tấn hành trì công đức để đời sau lại tái sinh vào chốn cung đình.
 
 Long vương đáp:
 
 – Không có vị Sa-môn, Bà-la-môn nào đến đây để trẫm cúng dường vật thực, vậy thưa Tôn giả, xin cho trẫm biết điều trẫm đang mong cầu, đó là làm cách nào để trẫm lại có thể tái sinh vào chốn cung đình?
 
-Bậc Ðại Sĩ bảo:
+Bậc Đại Sĩ bảo:
 
-– Có nhiều rồng rắn tái sinh trong chốn này, cùng với quyến thuộc, thê nhi, nô tỳ của chúng, vậy xin Ðại vương đừng sát hại chúng bất kỳ bằng lời nói hay hành động. Xin Ðại vương thực hành thiện pháp trong lời nói cũng như hành động. Thế là Ðại vương sẽ được sống trọn đời trong cung điện này và khi từ trần sẽ lên cõi chư Thiên.
+– Có nhiều rồng rắn tái sinh trong chốn này, cùng với quyến thuộc, thê nhi, nô tỳ của chúng, vậy xin Đại vương đừng sát hại chúng bất kỳ bằng lời nói hay hành động. Xin Đại vương thực hành thiện pháp trong lời nói cũng như hành động. Thế là Đại vương sẽ được sống trọn đời trong cung điện này và khi từ trần sẽ lên cõi chư Thiên.
 
-Sau khi nghe Pháp thoại của bậc Ðại Sĩ, Long vương nghĩ thầm: “Bậc Hiền trí này không thể xa nhà quá lâu, vậy ta sẽ đưa ngài đến yết kiến Vimalà cho nàng nghe chân ngôn của ngài, để xoa dịu nỗi ước vọng khát khao của nàng bấy lâu, thế là ta sẽ làm đẹp lòng vua Dhanañjaya vàđưa bậc Hiền trí trở về là chuyện rất phải”. Thế rồi ngài nói:
+Sau khi nghe Pháp thoại của bậc Đại Sĩ, Long vương nghĩ thầm: “Bậc Hiền trí này không thể xa nhà quá lâu, vậy ta sẽ đưa ngài đến yết kiến Vimalà cho nàng nghe chân ngôn của ngài, để xoa dịu nỗi ước vọng khát khao của nàng bấy lâu, thế là ta sẽ làm đẹp lòng vua Dhanañjaya vàđưa bậc Hiền trí trở về là chuyện rất phải”. Thế rồi ngài nói:
 
-– Vị đệ nhất minh quân quả thật đang ưu sầu vì vắng ngài, vì ngài là cận thần của Ðại vương ấy; một khi ngài đã trở về đó, dù nay đang gặp hoạn nạn, khổ đau, thì người như ngài cũng sẽ chóng tìm được an lạc.
+– Vị đệ nhất minh quân quả thật đang ưu sầu vì vắng ngài, vì ngài là cận thần của Đại vương ấy; một khi ngài đã trở về đó, dù nay đang gặp hoạn nạn, khổ đau, thì người như ngài cũng sẽ chóng tìm được an lạc.
 
-Bậc Ðại Sĩ liền tán thán Long vương:
+Bậc Đại Sĩ liền tán thán Long vương:
 
-– Ðại vương thật đã phán lên những lời cao quý của thiện nhân, đó là Chánh pháp tối thượng, chính trong những cơn nguy biến của cuộc đời như thế này, mà đặc tính của những kẻ như tiểu thần mới được sáng tỏ.
+– Đại vương thật đã phán lên những lời cao quý của thiện nhân, đó là Chánh pháp tối thượng, chính trong những cơn nguy biến của cuộc đời như thế này, mà đặc tính của những kẻ như tiểu thần mới được sáng tỏ.
 
 Long vương càng thêm hoan hỷ liền ngâm kệ:
 
@@ -1148,14 +1148,14 @@ Chàng hơn ngài lúc trổ tài cao?\
 Chàng tâu thắng cuộc công bình lắm,\
 Ngài thuộc quyền chàng bởi cách nào?*
 
-Bậc Ðại Sĩ đáp:
+Bậc Đại Sĩ đáp:
 
 *58. Pun-na-ka thắng cuộc tranh tài,\
 Với Chúa thượng tôi lúc đánh bài,\
 Ngài đã tặng tôi vì chiến bại,\
 Công bằng chàng thắng chẳng gì sai.*
 
-Long vương vô cùng hân hoan khi nghe những lời lẽ cao quý của bậc Hiền nhân, liền nắm tay bậc Ðại trí đệ nhất ấy đưa vào diện kiến vương hậu:
+Long vương vô cùng hân hoan khi nghe những lời lẽ cao quý của bậc Hiền nhân, liền nắm tay bậc Đại trí đệ nhất ấy đưa vào diện kiến vương hậu:
 
 – Này Vimalà, vì vị này mà ái khanh đã xanh xao, hao mòn vóc ngọc bấy lâu, cao lương đã mất hương vị dưới mắt khanh, vì trái tim của vầng nhật này mà khanh đã chuốc lấy phiền não bấy lâu, nay hãy nghe lời ngài cho kỹ, khanh sẽ không còn dịp gặp lại ngài nữa đâu.
 
@@ -1179,13 +1179,13 @@ Rồi Long nữ cũng hỏi bậc Hiền trí như Long vương đã hỏi trư
 
 Bậc Hiền trí thấy rằng Long vương cùng Long nữ đều đẹp ý với câu đối đáp của ngài, tâm trí càng kiên cường, chẳng chút sợ hãi liền nói với Long vương:
 
-– Tâu Ðại vương đừng ngại gì, có tiểu thần đây, xin Ðại vương tùy ý sử dụng sinh mạng tiểu thần, thịt da, tim óc tiểu thần ích lợi được việc gì, tiểu thần xin tuân hành, Ðại vương mặc tình định đoạt.
+– Tâu Đại vương đừng ngại gì, có tiểu thần đây, xin Đại vương tùy ý sử dụng sinh mạng tiểu thần, thịt da, tim óc tiểu thần ích lợi được việc gì, tiểu thần xin tuân hành, Đại vương mặc tình định đoạt.
 
 Long vương đáp:
 
 – Trái tim của các bậc Hiền nhân chính là đại trí, hôm nay vương tộc chúng ta được hoan hỷ chính nhờ đại trí của ngài. Vậy chàng thiếu niên có uy danh toàn hảo kia (tức Punnaka) hãy rước công chúa vu quy ngay hôm nay, cùng đưa ngài trở về xứ Câu-lâu.
 
-Nói xong Long vương Varuna trao công chúa Irandatì cho Punnaka khiến chàng vô cùng hoan hỷ liền dốc hết tâm can với bậc Ðại Sĩ.
+Nói xong Long vương Varuna trao công chúa Irandatì cho Punnaka khiến chàng vô cùng hoan hỷ liền dốc hết tâm can với bậc Đại Sĩ.
 
 *\**
 
@@ -1198,14 +1198,14 @@ Ta mong đền đáp xứng người hiền,\
 Ta trao ngài ngọc vô song địch,\
 Và rước ngài về xứ sở liền.*
 
-Lúc ấy bậc Ðại Sĩ ngâm kệ khác tán dương chàng :
+Lúc ấy bậc Đại Sĩ ngâm kệ khác tán dương chàng :
 
 *62. Mong tình đôi lứa chẳng phai tàn,\
 Do chính lòng hoan hỷ ngập tràn,\
 Chàng hãy tặng ta viên ngọc quý,\
 Rồi mang ta trở lại quê hương.*
 
-Sau đó Punnaka đặt vị đệ nhất thiện nhân xứ Câu-lâu vào chỗ ngồi trước chàng và đưa bậc Ðại trí tối thượng về thành Indapatta. Chàng phi nhanh còn hơn cả tâm tư con người có thể bay bổng; rồi Punnaka đem vị đệ nhất thiện nhân của dân tộc Câu-lâu về thành Indapatta.
+Sau đó Punnaka đặt vị đệ nhất thiện nhân xứ Câu-lâu vào chỗ ngồi trước chàng và đưa bậc Đại trí tối thượng về thành Indapatta. Chàng phi nhanh còn hơn cả tâm tư con người có thể bay bổng; rồi Punnaka đem vị đệ nhất thiện nhân của dân tộc Câu-lâu về thành Indapatta.
 
 Sau đó chàng nói với ngài:
 
@@ -1224,7 +1224,7 @@ Thế là ngài hoan hỷ ban lệnh cho cả kinh thành trang hoàng rực r�
 
 – Các khanh đừng lo gì, các khanh sẽ lại gặp bậc Hiền trí hôm nay.
 
-Ngài cũng ngồi trong Chánh pháp đường, mong đợi bậc Hiền trí trở về. Lát sau Punnaka đem bậc Ðại Sĩ đến đặt giữa đám đông ấy ngay cửa Chánh pháp đường rồi cùng Irandatì trở về thiên giới của chàng.
+Ngài cũng ngồi trong Chánh pháp đường, mong đợi bậc Hiền trí trở về. Lát sau Punnaka đem bậc Đại Sĩ đến đặt giữa đám đông ấy ngay cửa Chánh pháp đường rồi cùng Irandatì trở về thiên giới của chàng.
 
 *\**
 
@@ -1239,13 +1239,13 @@ Dân Câu-lâu hỷ lạc tràn trề,\
 Khi nhìn khanh, trả lời ta rõ,\
 Sao chàng niên thiếu để khanh về?*
 
-Bậc Ðại Sĩ đáp:
+Bậc Đại Sĩ đáp:
 
-*65 – 66. Chàng thiếu niên kia, tấu Ðại vương,\
+*65 – 66. Chàng thiếu niên kia, tấu Đại vương,\
 Chàng không phải một kẻ tầm thường,\
 Hỡi anh hùng, có từng nghe nói,\
-Ðại lực Pun-na-ka, đại thần,\
-Của Ðại vương Ða-văn thượng giới?\
+Đại lực Pun-na-ka, đại thần,\
+Của Đại vương Ða-văn thượng giới?\
 Có Long vương nọ đại hùng cường,\
 Va-ru-na ấy là danh tánh,\
 Ðầy đủ oai phong với lực thần.*
@@ -1259,13 +1259,13 @@ Thần được phép về đến cố hương,\
 Và bảo ngọc kia thần chiếm được,\
 Là trân châu xứng Chuyển luân vương.*
 
-– Long vương hài lòng lối thần giải đáp vấn đề liên quan đến bốn cứu cánh của con người, nên ban cho thần vinh dự nhận lãnh một viên bảo ngọc. Khi ngài trở về Long cung, vương hậu Vimalà hỏi ngài viên bảo ngọc của ngài để đâu rồi, ngài liền kể lại tài thuyết Pháp của tiểu thần, khiến vương hậu ước ao được nghe Pháp thoại ấy nên giả cách ước muốn trái tim tiểu thần. Long vương không hiểu rõ ước nguyện thật sự của bà, nên bảo Long nữ Irandatì: “Mẫu hậu của con đòi trái tim của Vidhura, vậy con hãy tìm cho được một hiệp sĩ có khả năng đem trái tim ấy về đây”. Trong khi công chúa đi tìm, nàng gặp thần Dạ-xoa Punnaka là cháu của Ðại vương Vessavana. Biết chàng ấy đang yêu nàng say đắm, nên đem chàng về trình phụ vương, ngài liền bảo chàng: “Nếu chàng đủ khả năng đem về cho trẫm trái tim của Vidhura, chàng sẽ chiếm được công chúa”.
+– Long vương hài lòng lối thần giải đáp vấn đề liên quan đến bốn cứu cánh của con người, nên ban cho thần vinh dự nhận lãnh một viên bảo ngọc. Khi ngài trở về Long cung, vương hậu Vimalà hỏi ngài viên bảo ngọc của ngài để đâu rồi, ngài liền kể lại tài thuyết Pháp của tiểu thần, khiến vương hậu ước ao được nghe Pháp thoại ấy nên giả cách ước muốn trái tim tiểu thần. Long vương không hiểu rõ ước nguyện thật sự của bà, nên bảo Long nữ Irandatì: “Mẫu hậu của con đòi trái tim của Vidhura, vậy con hãy tìm cho được một hiệp sĩ có khả năng đem trái tim ấy về đây”. Trong khi công chúa đi tìm, nàng gặp thần Dạ-xoa Punnaka là cháu của Đại vương Vessavana. Biết chàng ấy đang yêu nàng say đắm, nên đem chàng về trình phụ vương, ngài liền bảo chàng: “Nếu chàng đủ khả năng đem về cho trẫm trái tim của Vidhura, chàng sẽ chiếm được công chúa”.
 
 Thế rồi chàng Dạ-xoa ấy, sau khi tìm được trên núi Vepulla viên bảo châu của một vị Chuyển luân vương, liền đi đến đây chơi bài súc sắc và chiếm được thần nhờ thắng cuộc và chàng ở lại tư thất tiểu thần ba ngày. Rồi chàng bảo tiểu thần nắm lấy đuôi thần mã của chàng, ném tung tiểu thần lên không qua bao nhiêu cây cối, núi non ở vùng Tuyết Sơn, nhưng không giết được tiểu thần. Chàng liền nổi trận cuồng phong trong đệ thất cảnh giới đầy cuồng phong ấy và tung tiểu thần lên đỉnh Hắc Sơn cao sáu mươi dặm, nơi đây chàng hiện hình sư tử cùng nhiều hình quái vật khác tấn công tiểu thần, nhưng cũng không giết được tiểu thần.
 
 Cuối cùng theo lời thỉnh cầu của chàng, tiểu thần bảo cho chàng biết cách giết được tiểu thần. Kế đó tiểu thần thuyết giáo chàng về thiện nhân pháp; khi nghe xong, chàng vô cùng hoan hỷ nên muốn đem tiểu thần trở về đây. Tiểu thần lại cùng chàng đi đến Long cung, thuyết Pháp cho Long vương cùng vương hậu nghe, cả triều đình Long vương đều thỏa dạ. Sau sáu ngày thần ở lại Long cung, Long vương liền gả công chúa Irandatì cho Punnaka. Chàng thỏa nguyện khi đã chinh phục được nàng nên ban tặng thần nhiều châu báu làm quà. Sau đó Long vương ra lệnh chàng đưa tiểu thần lên thần mã do ý chàng tạo ra, chàng ngồi giữa công chúa ngồi phía sau, chàng đem tiểu thần về đây đặt giữa sân chầu, rồi cùng Irandatì bay về kinh thành của chàng.
 
-Tâu Ðại vương, như vậy là vì mỹ nữ chàng yêu, chàng đã dự định giết tiểu thần để cưới được nàng. Nhưng khi Long vương nghe tiểu thần thuyết Pháp xong, lại hoan hỷ cho phép thần ra về. Và Punnaka lại trao tặng tiểu thần viên bảo châu như ý xúng đáng với một vị Chuyển luân vương, vậy xin Ðại vương nhận lấy bảo châu này.
+Tâu Đại vương, như vậy là vì mỹ nữ chàng yêu, chàng đã dự định giết tiểu thần để cưới được nàng. Nhưng khi Long vương nghe tiểu thần thuyết Pháp xong, lại hoan hỷ cho phép thần ra về. Và Punnaka lại trao tặng tiểu thần viên bảo châu như ý xúng đáng với một vị Chuyển luân vương, vậy xin Đại vương nhận lấy bảo châu này.
 
 Nói xong ngài dâng bảo ngọc lên vua. Sáng hôm sau vua muốn thuật lại cho thần dân nghe về giấc mộng của mình, liền kể câu chuyện như sau:
 
@@ -1281,7 +1281,7 @@ Khi vua đã ra lệnh như vậy, các cung phi, vương tử, vệ xá, Bà-l
 
 Các tượng sư, vệ sĩ, kỵ mã, bộ binh liền đem thức ăn uống cho ngài. Dân chúng khắp thành thị, thôn quê tụ tập lại thành từng đám đem tặng thật nhiều thức ăn uống. Ðám đông hoan hỷ, chiêm ngưỡng bậc Hiền trí sau khi ngài xuất hiện. Khi ngài mới đến, họ vẫy khăn tay và reo vang khúc khải hoàn.
 
-Một tháng sau, hội hè kết thúc. Bậc Ðại Sĩ muốn hoàn thành thiện pháp của một vị Phật, liền thuyết giáo cho dân chúng, khuyên cáo vua và khi mạng chung, ngài được lên thiên giới. Tuân theo lời dạy của ngài cùng theo gương vua, dân chúng xứ Câu-lâu đã cúng dường và thực hành thiện pháp, nên khi mạng chung đều đi lên cộng trú với chư Thiên thật đông đảo.
+Một tháng sau, hội hè kết thúc. Bậc Đại Sĩ muốn hoàn thành thiện pháp của một vị Phật, liền thuyết giáo cho dân chúng, khuyên cáo vua và khi mạng chung, ngài được lên thiên giới. Tuân theo lời dạy của ngài cùng theo gương vua, dân chúng xứ Câu-lâu đã cúng dường và thực hành thiện pháp, nên khi mạng chung đều đi lên cộng trú với chư Thiên thật đông đảo.
 
 *\**
 
