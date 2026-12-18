@@ -9,13 +9,13 @@ tags:
 
 ## Tụng Phẩm I
 
-1\. Một thời Thế Tôn du hành giữa dân tộc Mallà cùng với Ðại chúng Tỷ-kheo khoảng năm trăm vị. Ngài
+1\. Một thời Thế Tôn du hành giữa dân tộc Mallà cùng với Đại chúng Tỷ-kheo khoảng năm trăm vị. Ngài
 đến tại thành của dân chúng Mallà tên là Pàvà và trú tại đấy. Thế Tôn trú tại Pàvà trong rừng xoài của
 thợ rèn Cunda.
 
 2\. Lúc bấy giờ, một hội trường tên là Ubbhataka mới được dựng lên giữa dân chúng Mallà, trú ở Pàvà,
 và hội trường này chưa có vị Sa-môn, Bà-la-môn, hay một người nào khác an trú. Dân chúng Mallà ở
-Pàvà được nghe: “Thế Tôn du hành giữa dân tộc Mallà, cùng với Ðại chúng Tỷ-kheo khoảng năm trăm
+Pàvà được nghe: “Thế Tôn du hành giữa dân tộc Mallà, cùng với Đại chúng Tỷ-kheo khoảng năm trăm
 vị. Ngài đến tại Pàvà, trú tại đấy, trong rừng xoài của thợ rèn Cunda”. Rồi các vị Mallà ở Pàvà đến chỗ
 Thế Tôn ở, sau khi đến, đảnh lễ Ngài rồi ngồi xuống một bên. Sau khi ngồi xuống một bên, các vị Mallà
 ở Pàvà bạch Thế Tôn:
@@ -1007,7 +1007,7 @@ xvi) Sáu giới: Ðịa giới, thủy giới, hỏa giới, phong giới, khô
 xvii) Sáu xuất ly giới: Này các Hiền giả, ở đây vị Tỷ kheo nói như sau: “Ta đã tu tập từ tâm
 giải thoát, làm cho sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo
 léo tinh cần. Tuy vậy sân tâm vẫn ngự trị tâm ta”. Vị ấy cần phải được nói như sau: “Chớ có
-như vậy, chớ nói như vậy, Ðại đức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy
+như vậy, chớ nói như vậy, Đại đức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy
 thật không tốt. Thế Tôn không nói như vậy”. Này các Hiền giả, sự kiện không phải như vậy,
 trường hợp không phải như vậy. Ai tu tập từ tâm giải thoát, làm cho sung mãn, làm thành cỗ
 xe, làm thành căn cứ, an trú, chất chứa và khéo léo tinh cần, mà sân tâm vẫn ngự trị, an trí,
@@ -1017,7 +1017,7 @@ sân tâm.
 Này các Hiền giả, ở đây vị Tỷ kheo nói như sau: “Ta đã tu tập bi tâm giải thoát, làm cho
 sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo léo tinh cần. Tuy
 vậy hại tâm vẫn ngự trị tâm ta”. Vị ấy cần phải được nói như sau: “Chớ có như vậy, chớ nói
-như vậy, Ðại đức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy thật không tốt.
+như vậy, Đại đức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy thật không tốt.
 Thế Tôn không nói như vậy”. Này các Hiền giả, sự kiện không phải như vậy. Trường hợp
 không phải như vậy. Nếu tu tập bi tâm giải thoát, làm cho sung mãn, làm thành cỗ xe, làm
 thành căn cứ, an trú, chất chứa và khéo léo tinh cần, mà hại tâm vẫn ngự trị an trú, sự kiện
@@ -1026,7 +1026,7 @@ không xảy ra như vậy. Này các Hiền giả, bi tâm giải thoát có kh
 Này các Hiền giả, ở đây vị Tỷ kheo nói như sau: “Ta đã tu tập hỷ tâm giải thoát, làm cho
 sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo léo tinh cần. Tuy
 vậy bất lạc tâm vẫn ngự trị tâm ta”. Vị ấy cần phải được nói như sau: “Chớ có như vậy, chớ
-nói như vậy, Ðại đức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy”. Này các
+nói như vậy, Đại đức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy”. Này các
 Hiền giả, sự kiện không phải như vậy. Trường hợp không phải như vậy. Nếu tu tập hỷ tâm
 giải thoát, làm cho sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo
 léo tinh cần, bất lạc tâm vẫn ngự trị an trú, sự kiện không xảy ra như vậy. Này các Hiền giả,
@@ -1035,7 +1035,7 @@ hỷ tâm giải thoát có khả năng giải thoát bất lạc tâm.
 Này các Hiền giả, ở đây vị Tỷ kheo nói như sau: “Ta đã tu tập xả tâm giải thoát, làm cho
 sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo léo tinh cần. Tuy
 vậy tham tâm vẫn ngự trị tâm ta”. Vị ấy cần được nói như sau: “Chớ có như vậy, chớ nói
-như vậy, Ðại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy thật không tốt.
+như vậy, Đại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy thật không tốt.
 Thế Tôn không nói như vậy”. Này các Hiền giả, sự kiện không phải như vậy. Trường hợp
 không phải như vậy. Nếu tu tập xả tâm giải thoát, làm cho sung mãn, làm thành cỗ xe, làm
 thành căn cứ, an trú, chất chứa và khéo léo tinh cần mà tham tâm vẫn ngự trị an trú, sự kiện
@@ -1044,7 +1044,7 @@ không xảy ra như vậy. Này các Hiền giả, xả tâm giải thoát, có
 Này các Hiền giả, lại nữa ở đây vị Tỷ kheo nói như sau: “Ta đã tu tập vô tướng tâm giải
 thoát, làm cho sung mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo léo
 tinh cần. Tuy vậy thức của tôi vẫn chạy theo các tướng”. Vị ấy cần phải được nói như sau:
-“Chớ có như vậy, chớ nói như vậy, Ðại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn
+“Chớ có như vậy, chớ nói như vậy, Đại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn
 như vậy không tốt. Thế Tôn không nói như vậy”. Này các Hiền giả, sự kiện không phải như
 vậy. Trường hợp không phải như vậy. Nếu tu tập vô tướng tâm giải thoát, làm cho sung
 mãn, làm thành cỗ xe, làm thành căn cứ, an trú, chất chứa và khéo léo tinh cần, mà thức vẫn
@@ -1056,7 +1056,7 @@ tâm giải thoát có khả năng giải thoát tất cả tướng.
 Này các Hiền giả, lại nữa, ở đây vị Tỷ kheo nói như sau: “Quan điểm “tôi có mặt” bị tôi từ
 khước. Quan điểm “tôi là cái này” không được tôi chấp nhận. Tuy vậy mũi tên nghi ngờ do
 dự vẫn ám ảnh an trú tôi”. Vị ấy cần phải được nói như sau: “Chớ có như vậy, chớ nói như
-vậy, Ðại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy không tốt. Thế Tôn
+vậy, Đại Ðức! Chớ có hiểu lầm Thế Tôn, vu khống Thế Tôn như vậy không tốt. Thế Tôn
 không nói như vậy”. Này các Hiền giả, sự kiện không phải như vậy. Trường hợp không
 phải như vậy. “Quan điểm “tôi có mặt” bị tôi từ khước. Quan điểm “tôi là cái này” không
 được tôi chấp thuận. Tuy vậy nghi ngờ, do dự vẫn ám ảnh an trú nơi tôi”. Sự kiện không
@@ -1286,9 +1286,9 @@ sanh trong tầm ấy. Và tôi xác nhận, đây là trường hợp một v�
 phá giới luật. Này các Hiền giả, tâm nguyện của một vị giữ giới được thành tựu nhờ sự
 thanh tịnh. Này các Hiền giả, lại nữa, ở đây, có người bố thí cho Sa môn hay Bà la môn, đồ
 ăn, đồ uống, vải, xe cộ, hoa man, hương xông, hương thoa, sàng tọa, phòng xá, đèn sáng.
-Ðồ vật vị này bố thí, vị này mong được trở lại. Vị này nghe: “Tứ Ðại Thiên vương thọ mạng
+Ðồ vật vị này bố thí, vị này mong được trở lại. Vị này nghe: “Tứ Đại Thiên vương thọ mạng
 lâu dài, đẹp trai và nhiều an lạc”. Vị này nghĩ: “Mong rằng sau khi thân hoại mạng chung,
-ta được sanh thành một trong hàng Tứ Ðại Thiên vương”. Vị này nắm vững tâm ấy, an trú
+ta được sanh thành một trong hàng Tứ Đại Thiên vương”. Vị này nắm vững tâm ấy, an trú
 tâm ấy, tu tập tâm ấy. Tâm này được giải thoát trong tầm hạ liệt, không tu tập cao hơn, nên
 đưa đến tái sanh trong tầm ấy. Và tôi xác nhận đây là trường hợp một vị đầy đủ giới luật,
 không phải vị phá giới luật. Này các Hiền giả, tâm nguyện của một vị giữ giới được thành
@@ -1315,7 +1315,7 @@ một vị giữ giới được thành tựu nhờ sự thanh tịnh.
 
 <!--pg-->
 viii) Tám chúng: Chúng Sát đế lỵ, chúng Bà la môn, chúng Gia chủ, chúng Sa môn, chúng
-Tứ Ðại Thiên vương, chúng Tam thập tam thiên, chúng (Thiên) Ma, chúng Phạm thiên.
+Tứ Đại Thiên vương, chúng Tam thập tam thiên, chúng (Thiên) Ma, chúng Phạm thiên.
 
 ix) Tám thế gian pháp: Ðắc, bất đắc, danh văn, ác văn, phỉ báng, tán thán, lạc, khổ.
 
