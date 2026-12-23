@@ -76,6 +76,7 @@ Samiddhi đã trả lời một cách chơn chánh cho du sĩ ngoại đạo Pot
 những kẻ du sĩ ngoại đạo ngu si, kém học, họ sẽ hiểu được đại phân biệt về nghiệp của Như Lai, này
 Ananda, nếu Ông nghe Như Lai phân tích đại phân biệt về nghiệp".
 
+<!--pg-->
 -- Bạch Thế Tôn, nay đã đến thời; bạch Thiện Thệ nay đã đến thời, Thế Tôn hãy phân tích đại phân biệt
 về nghiệp! Sau khi nghe Thế Tôn, các Tỷ-kheo sẽ thọ trì.
 
@@ -100,6 +101,7 @@ chánh kiến; sau khi thân hoại mạng chung, người ấy được sanh v�
 Nhưng ở đây, này Ananda, có người từ bỏ sát sanh,... có chánh kiến; sau khi thân hoại mạng chung,
 người ấy sanh vào cõi dữ, ác thú, đọa xứ, địa ngục.
 
+<!--pg-->
 Ở đây, này Ananda, có vị Sa-môn hay Bà-la-môn nhờ nhiệt tâm, nhờ tinh tấn, nhờ cần mẫn, nhờ không
 phóng dật, nhờ chánh tác ý, nên tâm nhập định. Khi tâm nhập định, nhờ thiên nhãn thanh tịnh siêu nhân,
 vị ấy thấy có người ở đây sát sanh, lấy của không cho, sống tà hạnh trong các dục, nói láo, nói hai lưỡi,
@@ -144,6 +146,7 @@ bỏ lấy của không cho... có chánh kiến; sau khi thân hoại mạng ch
 vậy, trí của họ thuộc tà kiến". Như vậy, điều vị ấy tự mình biết, tự mình thấy, tự mình hiểu rõ, ở đây vị
 ấy nắm giữ, chấp trước và tuyên bố: "Chỉ như vậy mới chân thực, ngoài ra đều là hư vọng".
 
+<!--pg-->
 Ở đây, này Ananda, Sa-môn hay Bà-la-môn nào nói như sau: "Chắc chắn có ác nghiệp, có quả báo ác
 nghiệp". Như vậy, Ta chấp nhận cho vị ấy. Vị ấy nói như sau: "Tôi đã thấy ở đây có người sát sanh, lấy
 của không cho... có tà kiến, sau khi thân hoại mạng chung, tôi thấy người ấy sanh vào cõi dữ, ác thú, đọa
@@ -151,7 +154,6 @@ xứ, địa ngục". Như vậy, Ta cũng chấp nhận cho vị ấy. Còn n�
 những ai sát sanh, lấy của không cho... ; sau khi thân hoại mạng chung, họ đều sanh vào cõi dữ, ác thú,
 đọa xứ, địa ngục", như vậy, Ta không chấp nhận cho vị ấy. Và nếu vị ấy nói như sau: "Những ai biết
 như vậy, những vị ấy biết một cách chân chánh. Những ai biết khác như vậy, trí của họ thuộc tà kiến";
-
 như vậy, Ta không chấp nhận cho vị ấy. Ðiều vị ấy tự mình biết, tự mình thấy, tự mình hiểu rõ, ở đây vị
 ấy nắm giữ, chấp trước và tuyên bố: "Chỉ như vậy mới chơn thực, ngoài ra đều là hư vọng". Như vậy, Ta
 cũng không chấp nhận cho vị ấy. Vì cớ sao? Khác như vậy, này Ananda, là trí của Như Lai về Đại phân
@@ -203,7 +205,6 @@ cho... có tà kiến, người ấy phải lãnh thọ quả báo được kh�
 Ở đây, này Ananda, người nào sát sanh, lấy của không cho... có tà kiến; sau khi thân hoại mạng chung,
 người ấy bị sanh vào thiện thú, Thiên giới, cõi đời này... Hoặc là một thiện nghiệp đưa đến cảm giác lạc
 thọ do người ấy làm lúc trước, hay một thiện nghiệp đưa đến cảm giác lạc thọ do người ấy làm về sau,
-
 hay trong khi mệnh chung, một chánh kiến được người ấy chấp nhận và chấp chặt. Do vậy sau khi thân
 hoại mạng chung, người ấy sanh vào thiện thú, Thiên giới, cõi đời này. Và ai ở đây sát sanh, lấy của
 không cho... có tà kiến, người ấy phải lãnh thọ quả báo được khởi lên ngay hiện tại hay trong một đời

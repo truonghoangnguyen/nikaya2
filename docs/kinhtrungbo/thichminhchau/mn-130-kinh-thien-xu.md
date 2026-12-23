@@ -118,6 +118,7 @@ phải do anh làm, không phải do chị làm, không phải do bạn bè thâ
 huyết thống làm, không phải do Sa-môn, Bà-la-môn làm, không phải do chư Thiên làm. Ác nghiệp ấy
 chính là Ngươi làm, chính Ngươi phải cảm thọ quả báo việc làm ấy".
 
+<!--pg-->
 Rồi này các Tỷ-kheo, sau khi chất vấn, cật vấn, thẩm vấn, người ấy về Thiên sứ thứ năm, vua Yama giữ
 im lặng.
 
@@ -150,9 +151,11 @@ khổ, khốc liệt. Nhưng người ấy không có thể mệnh chung cho đ�
 được tiêu trừ.
 
 Rồi này các Tỷ-kheo, những người giữ Ðịa ngục quăng vào Đại địa ngục. Này các Tỷ-kheo, Đại địa
-ngục ấy có bốn góc, bốn cửa, chia thành phần bằng nhau, xung quanh có tường sắt mái sắt lợp lên trên.
+ngục ấy 
 
-Nền Ðịa ngục bằng sắt nung đỏ, chảy đỏ rực, đứng thẳng, luôn có mặt, rộng một trăm do tuần.
+> có bốn góc, bốn cửa, chia thành phần bằng nhau, xung quanh có tường sắt mái sắt lợp lên trên.
+>
+> Nền Ðịa ngục bằng sắt nung đỏ, chảy đỏ rực, đứng thẳng, luôn có mặt, rộng một trăm do tuần.
 
 Này các Tỷ-kheo, từ tường phía Ðông của Đại địa ngục ấy, những ngọn lửa bừng cháy lên được thổi tạt
 đến tường phía Tây. Những ngọn lửa bừng cháy lên từ tường phía Tây được thổi tạt đến tường phía
@@ -237,26 +240,26 @@ Này các Tỷ-kheo, điều Ta đang nói không phải Ta nghe từ một Sa-m
 
 Thế Tôn thuyết giảng như vậy. Sau khi Thiện thệ nói như vậy, bậc Ðạo Sư lại nói thêm như sau:
 
-*Dầu Thiên sứ báo động,*
-*Thanh niên vẫn phóng dật,*
-*Họ ưu buồn lâu dài,*
+*Dầu Thiên sứ báo động,*\
+*Thanh niên vẫn phóng dật,*\
+*Họ ưu buồn lâu dài,*\
 *Sanh làm người hạ liệt.*
 
-*Ở đây bậc Chân nhân,*
-*Ðược Thiên sứ báo động,*
-*Không bao giờ phóng dật,*
+*Ở đây bậc Chân nhân,*\
+*Ðược Thiên sứ báo động,*\
+*Không bao giờ phóng dật,*\
 *Trong diệu pháp bậc Thánh.*
 
-*Thấy sợ trong chấp thủ,*
-*Trong hiện hữu sanh tử.*
-*Ðược giải thoát chấp thủ,*
-*Sanh tử được đoạn trừ,*
-*Ðược yên ổn an lạc,*
+*Thấy sợ trong chấp thủ,*\
+*Trong hiện hữu sanh tử.*\
+*Ðược giải thoát chấp thủ,*\
+*Sanh tử được đoạn trừ,*\
+*Ðược yên ổn an lạc,*\
 *Ngay hiện tại tịch tịnh,*
 
-*Mọi oán hận sợ hãi,*
-*Các vị ấy vượt qua,*
-*Mọi đau đớn sầu khổ,*
+*Mọi oán hận sợ hãi,*\
+*Các vị ấy vượt qua,*\
+*Mọi đau đớn sầu khổ,*\
 *Họ đều được siêu thoát.*
 
 **-ooOoo-**

@@ -31,22 +31,22 @@ về Nhứt Dạ Hiền Giả không?
 độ thọ), trên hòn đá Pandukambala (Vô cấu bạch thạch). Tại đấy Thế Tôn đọc lên tổng thuyết và biệt
 thuyết về Nhứt Dạ Hiền Giả cho chư Thiên ở Tam thập tam thiên:
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng,*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại,*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển,*
-*Biết vậy nên tu tập*
-*Hôm nay nhiệt tâm làm*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Này Tỷ-kheo, tôi thọ trì về bài kệ Nhứt Dạ Hiền Giả như vậy. Này Tỷ-kheo, hãy học tổng thuyết và biệt
 
@@ -77,22 +77,22 @@ Ta sẽ nói.
 
 -- Thưa vâng, bạch Thế Tôn, Tôn giả Lomasakangiya vâng đáp Thế Tôn. Thế Tôn nói như sau:
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng,*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại,*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển,*
-*Biết vậy nên tu tập*
-*Hôm nay nhiệt tâm làm*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Và này Tỷ-kheo, thế nào là truy tìm quá khứ? Vị ấy nghĩ: "Như vậy là sắc của tôi trong quá khứ", và
 truy tìm sự hân hoan trong ấy; "Như vậy là thọ của tôi trong quá khứ", và truy tìm sự hân hoan trong ấy;
@@ -136,23 +136,23 @@ trong sắc; không quán thọ... không quán tưởng... không quán hành..
 quán tự ngã là có thức, không quán thức trong tự ngã, không quán tự ngã trong thức. Như vậy, này Tỷ-
 kheo, là không bị lôi cuốn trong các pháp hiện tại.
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng,*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại,*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển,*
-*Biết vậy nên tu tập*
-*Hôm nay nhiệt tâm làm*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
-*Bậc an tịnh, trầm lặng.*
 
 Thế Tôn thuyết giảng như vậy. Tôn giả Loma-sakangiya hoan hỷ tín thọ lời Thế Tôn dạy.
 

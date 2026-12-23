@@ -44,23 +44,22 @@ thay, bạch Thế Tôn, nếu Thế Tôn thuyết giảng cho tổng thuyết v
 
 Tôn giả Samiddhi vâng đáp Thế Tôn. Thế Tôn nói như sau :
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng,*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại,*
-
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển,*
-*Biết vậy nên tu tập*
-*Hôm nay nhiệt tâm làm*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Thế Tôn nói như vậy. Sau khi nói như vậy, Thiện Thệ từ chỗ ngồi đứng dậy và đi vào tinh xá,
 
@@ -68,22 +67,22 @@ Rồi các Tỷ-kheo ấy, sau khi Thế Tôn đi không bao lâu, liền suy ng
 thuyết giảng phần tổng thuyết một cách vắn tắt cho chúng ta không giải nghĩa một cách rộng rãi, từ chỗ
 ngồi đứng dậy và đi vào tịnh xá :
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng,*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại,*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển,*
-*Biết vậy nên tu tập*
-*Hôm nay nhiệt tâm làm*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Nay không biết ai có thể giải nghĩa một cách rộng rãi tổng thuyết này, phần này chỉ được Thế Tôn nói
 lên một cách vắn tắt, không được giải nghĩa một cách rộng rãi".
@@ -101,22 +100,22 @@ Ngồi xuống một bên, các Tỷ-kheo ấy thưa với Tôn giả Mahakaccan
 -- Thưa Hiền giả Kaccana, Thế Tôn sau khi đọc tổng thuyết này, không giải nghĩa một cách rộng rãi, từ
 chỗ ngồi đứng dậy và đi vào tinh xá :
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng,*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại,*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển,*
-*Biết vậy nên tu tập*
-*Hôm nay nhiệt tâm làm*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Nay không biết ai có thể giải nghĩa một cách rộng rãi tổng thuyết này, phần này chỉ được Thế Tôn nói
 lên một cách vắn tắt, không được giải nghĩa một cách rộng rãi. Rồi này Hiền giả Kaccana, chúng tôi suy
@@ -150,23 +149,22 @@ Các Tỷ-kheo ấy vâng đáp Tôn giả Mahakaccana. Tôn giả Mahakaccana n
 -- Này Hiền giả, phần tổng thuyết Thế Tôn đọc lên một cách vắn tắt, không giải nghĩa một cách rộng rãi,
 từ chỗ ngồi đứng dậy và đã đi vào trong tinh xá:
 
-*Quá khứ không truy tìm*
-
-*Tương lai không ước vọng,*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại,*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển,*
-*Biết vậy nên tu tập*
-*Hôm nay nhiệt tâm làm*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Về phần tổng thuyết này chỉ được Thế Tôn đọc lên một cách vắn tắt, không được giải nghĩa một cách
 rộng rãi, này chư Hiền, tôi hiểu ý nghĩa một cách rộng rãi như sau :
@@ -232,22 +230,22 @@ Như vậy, này chư Hiền là không bị lôi cuốn trong các pháp hiện
 Này chư Hiền, phần tổng thuyết Thế Tôn đọc lên một cách vắn tắt, không giải nghĩa một cách rộng rãi,
 từ chỗ ngồi đứng dậy và đã đi vào trong tinh xá :
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng,*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại,*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển,*
-*Biết vậy nên tu tập*
-*Hôm nay nhiệt tâm làm*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Phần tổng thuyết này, này chư Hiền, được Thế Tôn đọc lên một cách vắn tắt, không được giải nghĩa một
 cách rộng rãi; này chư Hiền, tôi hiểu ý nghĩa một cách rộng rãi như vậy. Và nếu chư Tôn giả muốn, hãy
@@ -261,43 +259,43 @@ Rồi các Tỷ-kheo ấy, sau khi hoan hỷ tín thọ lời Tôn giả Mahakac
 -- Bạch Thế Tôn, Thế Tôn sau khi đọc phần tổng thuyết một cách vắn tắt cho chúng con, không giải
 nghĩa một cách rộng rãi, từ chỗ ngồi đứng dậy, và đi vào tinh xá :
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng,*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại,*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển,*
-*Biết vậy nên tu tập*
-*Hôm nay nhiệt tâm làm*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Bạch Thế Tôn, sau khi Thế Tôn đi không bao lâu, chúng con suy nghĩ như sau : "Thế Tôn sau khi đọc
 phần tổng thuyết một cách vắn tắt cho chúng con, không giải nghĩa một cách rộng rãi, và đã đi vào tinh
 xá :
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng,*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại,*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển,*
-*Biết vậy nên tu tập*
-*Hôm nay nhiệt tâm làm*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Nay không biết ai có thể giải nghĩa một cách rộng rãi tổng thuyết này, phần này chỉ được Thế Tôn đọc
 lên một cách vắn tắt, không được giải nghĩa một cách rộng rãi".

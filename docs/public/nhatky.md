@@ -208,3 +208,45 @@ Quyết định dùng từ 'niệm nhớ' cho từ sati/niệm. Lý do từ sati
 Đôi khi nếu đọc và nghĩ đi nghĩ lại 1 từ ví dụ 'niệm là gì' sẽ khiến đầu óc mình trở nên không rõ ràng như bị đi lạc đường
 
 - Trở lại giữ nguyên từ Niệm. và giữ một phần từ 'căn' (trong hỷ căn, niệm căn...)
+
+### date 2026-12-20
+
+> ‘Atītaṁ nānvāgameyya,\
+> nappaṭikaṅkhe anāgataṁ;\
+> Yadatītaṁ pahīnaṁ taṁ,\
+> appattañca anāgataṁ.
+
+> Paccuppannañca yo dhammaṁ,\
+> tattha tattha vipassati;\
+> Asaṁhīraṁ asaṅkuppaṁ,\
+> taṁ vidvā manubrūhaye.
+
+> Ajjeva kiccamātappaṁ,\
+> ko jaññā maraṇaṁ suve;\
+> Na hi no saṅgaraṁ tena,\
+> mahāsenena maccunā.
+
+> Evaṁvihāriṁ ātāpiṁ,\
+> ahorattamatanditaṁ;\
+> Taṁ ve bhaddekarattoti,\
+> santo ācikkhate munī’ti.
+
+> “Quá khứ không truy tìm,\
+> Tương lai không ước vọng;\
+> Quá khứ đã qua rồi,\
+> Tương lai lại chưa tới.
+
+> Chỉ pháp ngay hiện tại,\
+> Thấy rõ đây là nó;\
+> Không cuốn, không chuyển dời,\
+> Người trí lấy đây luyện.
+
+> Hôm nay phải nhiệt tâm,\
+> Mai chết, ai nào biết;\
+> Chẳng thể nào thương lượng,\
+> Với đại quân thần chết.
+
+> Sống như vậy, nhiệt tâm,\
+> Ngày đêm không biếng nhác;\
+> Xứng hiền trí gọi là\
+> Người có Đêm An Lành.”

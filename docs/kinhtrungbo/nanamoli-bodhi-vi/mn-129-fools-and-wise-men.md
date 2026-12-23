@@ -9,19 +9,20 @@
 
 3\. "Kẻ ngu cảm thấy đau khổ và sầu muộn ngay tại đây và bây giờ qua ba cách. Nếu kẻ ngu đang ngồi trong một hội chúng, hoặc dọc đường phố, hoặc tại quảng trường, và mọi người ở đó đang thảo luận về những vấn đề thích hợp và liên quan, thì, nếu kẻ ngu là người sát sinh, lấy của không cho, tà dâm trong các thú vui nhục dục, nói dối, và nghiện rượu, chất say, là cơ sở của sự dễ duôi (pamāda - sự thiếu chú tâm, buông thả trong việc tu tập và giữ giới), kẻ ấy nghĩ: 'Những người này đang thảo luận về những vấn đề thích hợp và liên quan; những điều này được tìm thấy trong ta, và ta bị thấy đang làm những điều đó.' Đây là loại đau khổ và sầu muộn đầu tiên mà kẻ ngu cảm thấy ngay tại đây và bây giờ. {#3}
 
-4\. "Lại nữa, khi một tên cướp phạm tội bị bắt, kẻ ngu thấy vua cho người thi hành nhiều loại tra tấn lên hắn: [^1198] [164] đánh bằng roi, đánh bằng gậy mây, đánh bằng dùi cui; bị chặt tay, chặt chân, chặt cả tay chân; bị cắt tai, cắt mũi, cắt cả tai mũi; bị hình phạt 'nồi cháo', 'cạo vỏ sò bóng', 'miệng Rāhu', 'vòng hoa lửa', 'bàn tay rực lửa', 'lưỡi dao cỏ', 'áo vỏ cây', 'con sơn dương', 'móc thịt', 'đồng xu', 'ngâm nước tro', 'trục xoay', 'chiếu cuốn'; và bị dội dầu sôi, bị ném cho chó ăn, bị đóng cọc xuyên người khi còn sống, và bị chặt đầu bằng gươm. Bấy giờ kẻ ngu nghĩ như sau: 'Vì những hành động xấu xa như vậy, khi một tên cướp phạm tội bị bắt, vua cho người thi hành nhiều loại tra tấn lên hắn: họ đánh hắn bằng roi... và chặt đầu hắn bằng gươm. Những điều đó được tìm thấy trong ta, và ta bị thấy đang làm những điều đó.' Đây là loại đau khổ và sầu muộn thứ hai mà kẻ ngu cảm thấy ngay tại đây và bây giờ. {#4}
+4\. "Lại nữa, khi một tên cướp phạm tội bị bắt, kẻ ngu thấy vua cho người thi hành nhiều loại tra tấn lên hắn: [1198](/kinhtrungbo/nanamoli-bodhi-vi/notes/129#1198){.note} [164] đánh bằng roi, đánh bằng gậy mây, đánh bằng dùi cui; bị chặt tay, chặt chân, chặt cả tay chân; bị cắt tai, cắt mũi, cắt cả tai mũi; bị hình phạt 'nồi cháo', 'cạo vỏ sò bóng', 'miệng Rāhu', 'vòng hoa lửa', 'bàn tay rực lửa', 'lưỡi dao cỏ', 'áo vỏ cây', 'con sơn dương', 'móc thịt', 'đồng xu', 'ngâm nước tro', 'trục xoay', 'chiếu cuốn'; và bị dội dầu sôi, bị ném cho chó ăn, bị đóng cọc xuyên người khi còn sống, và bị chặt đầu bằng gươm. Bấy giờ kẻ ngu nghĩ như sau: 'Vì những hành động xấu xa như vậy, khi một tên cướp phạm tội bị bắt, vua cho người thi hành nhiều loại tra tấn lên hắn: họ đánh hắn bằng roi... và chặt đầu hắn bằng gươm. Những điều đó được tìm thấy trong ta, và ta bị thấy đang làm những điều đó.' Đây là loại đau khổ và sầu muộn thứ hai mà kẻ ngu cảm thấy ngay tại đây và bây giờ. {#4}
 
 5\. "Lại nữa, khi kẻ ngu đang ở trên ghế, trên giường hoặc nằm nghỉ trên mặt đất, thì những ác nghiệp mà kẻ ấy đã làm trong quá khứ - những hành vi sai trái qua thân, khẩu và ý - bao phủ, trùm lên và bao bọc lấy kẻ ấy. Giống như bóng của một đỉnh núi lớn vào buổi chiều bao phủ, trùm lên và bao bọc mặt đất, cũng vậy, khi kẻ ngu đang ở trên ghế, trên giường hoặc nằm nghỉ trên mặt đất, [165] thì những ác nghiệp mà kẻ ấy đã làm trong quá khứ - những hành vi sai trái qua thân, khẩu và ý - bao phủ, trùm lên và bao bọc lấy kẻ ấy. Bấy giờ kẻ ngu nghĩ: 'Ta đã không làm điều tốt, ta đã không làm điều thiện lành, ta đã không tạo cho mình nơi nương tựa khỏi khổ đau. Ta đã làm điều ác, ta đã làm điều tàn nhẫn, ta đã làm điều xấu xa. Khi ta qua đời, ta sẽ đi đến cảnh giới của những người không làm điều tốt... những người đã làm điều xấu xa.' Kẻ ấy buồn rầu, đau khổ, than khóc, đấm ngực và trở nên quẫn trí. Đây là loại đau khổ và sầu muộn thứ ba mà kẻ ngu cảm thấy ngay tại đây và bây giờ. {#5}
 
 6\. "Kẻ ngu đã buông thả theo hành vi sai trái của thân, khẩu và ý, sau khi thân hoại mạng chung, sẽ tái sinh (upapajjati - sinh trở lại vào một cảnh giới khác sau khi chết) vào cõi khổ, ác thú, đọa xứ, địa ngục (apāya, duggati, vinipāta, niraya - các cảnh giới tái sinh đau khổ do nghiệp bất thiện). {#6}
 
+<!--pg-->
 **(ĐỊA NGỤC)**
 
 7\. "Nếu có điều gì đáng được gọi là: 'Điều đó hoàn toàn không mong muốn, hoàn toàn không ưa thích, hoàn toàn khó chịu,' thì chính địa ngục là điều đáng được gọi như vậy, đến nỗi khó tìm được một ví dụ so sánh cho sự đau khổ ở địa ngục." {#7}
 
 Khi nghe vậy, một vị tỳ kheo hỏi Đức Thế Tôn: "Bạch Thế Tôn, liệu có thể đưa ra một ví dụ so sánh không?"
 
-8\. "Có thể, này Tỳ kheo," Đức Thế Tôn nói. [^1199] "Này các Tỳ kheo, giả sử người ta bắt được một tên cướp phạm tội và dẫn đến trình vua, nói rằng: 'Tâu bệ hạ, đây là một tên cướp phạm tội. Xin hạ lệnh trừng phạt hắn theo ý ngài.' Rồi vua nói: 'Hãy đi và đâm người này một trăm ngọn giáo vào buổi sáng.' Và họ đâm hắn một trăm ngọn giáo vào buổi sáng. Đến trưa, vua hỏi: 'Người đó thế nào rồi?' - 'Tâu bệ hạ, hắn vẫn còn sống.' Rồi vua nói: 'Hãy đi và đâm người đó một trăm ngọn giáo vào buổi trưa.' Và họ đâm hắn một trăm ngọn giáo vào buổi trưa. Đến chiều, vua hỏi: 'Người đó thế nào rồi?' - 'Tâu bệ hạ, hắn vẫn còn sống.' Rồi vua nói: 'Hãy đi và đâm người đó một trăm ngọn giáo vào buổi chiều.' Và họ đâm hắn một trăm ngọn giáo vào buổi chiều. [166] Các Tỳ kheo nghĩ sao? Người đó có cảm thấy đau khổ và sầu muộn vì bị đâm ba trăm ngọn giáo không?" {#8}
+8\. "Có thể, này Tỳ kheo," Đức Thế Tôn nói. [1199](/kinhtrungbo/nanamoli-bodhi-vi/notes/129#1199){.note} "Này các Tỳ kheo, giả sử người ta bắt được một tên cướp phạm tội và dẫn đến trình vua, nói rằng: 'Tâu bệ hạ, đây là một tên cướp phạm tội. Xin hạ lệnh trừng phạt hắn theo ý ngài.' Rồi vua nói: 'Hãy đi và đâm người này một trăm ngọn giáo vào buổi sáng.' Và họ đâm hắn một trăm ngọn giáo vào buổi sáng. Đến trưa, vua hỏi: 'Người đó thế nào rồi?' - 'Tâu bệ hạ, hắn vẫn còn sống.' Rồi vua nói: 'Hãy đi và đâm người đó một trăm ngọn giáo vào buổi trưa.' Và họ đâm hắn một trăm ngọn giáo vào buổi trưa. Đến chiều, vua hỏi: 'Người đó thế nào rồi?' - 'Tâu bệ hạ, hắn vẫn còn sống.' Rồi vua nói: 'Hãy đi và đâm người đó một trăm ngọn giáo vào buổi chiều.' Và họ đâm hắn một trăm ngọn giáo vào buổi chiều. [166] Các Tỳ kheo nghĩ sao? Người đó có cảm thấy đau khổ và sầu muộn vì bị đâm ba trăm ngọn giáo không?" {#8}
 
 "Bạch Thế Tôn, người đó sẽ cảm thấy đau khổ và sầu muộn chỉ vì bị đâm một ngọn giáo, huống chi là ba trăm ngọn."
 
@@ -45,18 +46,19 @@ Khi nghe vậy, một vị tỳ kheo hỏi Đức Thế Tôn: "Bạch Thế Tôn
 
 16\. "Tiếp theo, những người cai ngục địa ngục ném kẻ ấy vào Đại Địa Ngục (Mahāniraya). Này các Tỳ kheo, về Đại Địa Ngục đó: {#16}
 
-Nó có bốn góc và được xây
-Với bốn cửa, mỗi bên một cửa,
-Tường bao quanh bằng sắt khắp nơi
+Nó có bốn góc và được xây\
+Với bốn cửa, mỗi bên một cửa,\
+Tường bao quanh bằng sắt khắp nơi\
 Và mái che cũng bằng sắt nốt.
 
-Sàn của nó cũng làm bằng sắt
-Nung nóng lên cho đến rực lửa.
-Phạm vi rộng đúng một trăm do-tuần (yojana)
+Sàn của nó cũng làm bằng sắt\
+Nung nóng lên cho đến rực lửa.\
+Phạm vi rộng đúng một trăm do-tuần (yojana)\
 Bao trùm khắp mọi nơi mọi chốn.
 
-17\. "Này các Tỳ kheo, Ta có thể kể cho các ngươi nghe về địa ngục bằng nhiều cách. [^1200] Đến nỗi khó tìm được một ví dụ so sánh cho sự đau khổ ở địa ngục. {#17}
+17\. "Này các Tỳ kheo, Ta có thể kể cho các ngươi nghe về địa ngục bằng nhiều cách. [1200](/kinhtrungbo/nanamoli-bodhi-vi/notes/129#1200){.note} Đến nỗi khó tìm được một ví dụ so sánh cho sự đau khổ ở địa ngục. {#17}
 
+<!--pg-->
 **(CÕI SÚC SINH)**
 
 18\. "Này các Tỳ kheo, có những loài vật ăn cỏ. Chúng ăn bằng cách gặm cỏ tươi hoặc khô bằng răng. Và những loài vật nào ăn cỏ? Voi, ngựa, bò, lừa, dê, nai và bất kỳ loài vật nào tương tự khác. Kẻ ngu trước đây ham thích vị trần (thích thú các hương vị) ở đây và làm những ác nghiệp ở đây, sau khi thân hoại mạng chung, sẽ tái sinh vào loài vật ăn cỏ. {#18}
@@ -79,13 +81,14 @@ Bao trùm khắp mọi nơi mọi chốn.
 
 25\. "Nếu, vào một lúc nào đó, sau một thời gian dài, kẻ ngu đó trở lại được thân người, kẻ ấy sẽ tái sinh vào một gia đình hạ tiện - gia đình của những người cùng đinh, thợ săn, thợ đan tre, thợ đóng xe, hoặc người nhặt rác - một gia đình nghèo khó, ít đồ ăn thức uống, sống lay lắt, nơi kẻ ấy khó kiếm được thức ăn và quần áo; và kẻ ấy xấu xí, khó coi, dị dạng, ốm yếu, mù lòa, què tay, què chân hoặc bại liệt; kẻ ấy không có thức ăn, thức uống, quần áo, [170] xe cộ, vòng hoa, hương liệu và thuốc xức, giường, chỗ ở và ánh sáng; kẻ ấy có hành vi sai trái qua thân, khẩu và ý, và sau khi làm vậy, sau khi thân hoại mạng chung, kẻ ấy lại tái sinh vào cõi khổ, ác thú, đọa xứ, thậm chí là địa ngục. {#25}
 
-26\. "Này các Tỳ kheo, giả sử một người chơi cờ bạc ngay trong ván thua đầu tiên đã mất con cái, vợ và toàn bộ tài sản, hơn nữa bản thân còn rơi vào vòng nô lệ, nhưng ván thua như vậy vẫn còn là nhỏ; một ván thua tồi tệ hơn nhiều là khi một kẻ ngu có hành vi sai trái qua thân, khẩu và ý, sau khi thân hoại mạng chung, tái sinh vào cõi khổ, ác thú, đọa xứ, thậm chí là địa ngục. Đây là sự hoàn tất trọn vẹn cảnh giới của kẻ ngu. [^1201] {#26}
+26\. "Này các Tỳ kheo, giả sử một người chơi cờ bạc ngay trong ván thua đầu tiên đã mất con cái, vợ và toàn bộ tài sản, hơn nữa bản thân còn rơi vào vòng nô lệ, nhưng ván thua như vậy vẫn còn là nhỏ; một ván thua tồi tệ hơn nhiều là khi một kẻ ngu có hành vi sai trái qua thân, khẩu và ý, sau khi thân hoại mạng chung, tái sinh vào cõi khổ, ác thú, đọa xứ, thậm chí là địa ngục. Đây là sự hoàn tất trọn vẹn cảnh giới của kẻ ngu. [1201](/kinhtrungbo/nanamoli-bodhi-vi/notes/129#1201){.note} {#26}
 
+<!--pg-->
 **(NGƯỜI TRÍ)**
 
 27\. "Này các Tỳ kheo, có ba đặc điểm này của người trí (paṇḍita - người có trí tuệ, hành động thiện lành), dấu hiệu của người trí, phẩm chất của người trí. Ba điều đó là gì? Ở đây, người trí là người có ý nghĩ tốt, lời nói tốt và hành động tốt. Nếu người trí không như vậy, làm sao người trí biết được rằng: 'Người này là người trí, một người chân thật'? Nhưng vì người trí là người có ý nghĩ tốt, lời nói tốt và hành động tốt, nên người trí biết được rằng: 'Người này là người trí, một người chân thật.' {#27}
 
-28\. "Người trí cảm thấy hỷ lạc và vui mừng ngay tại đây và bây giờ qua ba cách. Nếu người trí đang ngồi trong một hội chúng, hoặc dọc đường phố, hoặc tại quảng trường, và mọi người ở đó đang thảo luận về những vấn đề thích hợp và liên quan, thì, nếu người trí là người từ bỏ sát sinh, từ bỏ lấy của không cho, từ bỏ tà dâm trong các thú vui nhục dục, [171] từ bỏ nói dối, từ bỏ rượu, chất say, là cơ sở của sự dễ duôi, người ấy nghĩ: 'Những người này đang thảo luận về những vấn đề thích hợp và liên quan; những điều đó không được tìm thấy trong ta, và ta không bị thấy đang làm những điều đó.' [^1202] Đây là loại hỷ lạc và vui mừng đầu tiên mà người trí cảm thấy ngay tại đây và bây giờ. {#28}
+28\. "Người trí cảm thấy hỷ lạc và vui mừng ngay tại đây và bây giờ qua ba cách. Nếu người trí đang ngồi trong một hội chúng, hoặc dọc đường phố, hoặc tại quảng trường, và mọi người ở đó đang thảo luận về những vấn đề thích hợp và liên quan, thì, nếu người trí là người từ bỏ sát sinh, từ bỏ lấy của không cho, từ bỏ tà dâm trong các thú vui nhục dục, [171] từ bỏ nói dối, từ bỏ rượu, chất say, là cơ sở của sự dễ duôi, người ấy nghĩ: 'Những người này đang thảo luận về những vấn đề thích hợp và liên quan; những điều đó không được tìm thấy trong ta, và ta không bị thấy đang làm những điều đó.' [1202](/kinhtrungbo/nanamoli-bodhi-vi/notes/129#1202){.note} Đây là loại hỷ lạc và vui mừng đầu tiên mà người trí cảm thấy ngay tại đây và bây giờ. {#28}
 
 29\. "Lại nữa, khi một tên cướp phạm tội bị bắt, người trí thấy vua cho người thi hành nhiều loại tra tấn lên hắn...(như trong §4)... Bấy giờ người trí nghĩ như sau: 'Vì những hành động xấu xa như vậy, khi một tên cướp phạm tội bị bắt, vua cho người thi hành nhiều loại tra tấn lên hắn. Những điều đó không được tìm thấy trong ta, và ta không bị thấy đang làm những điều đó.' Đây là loại hỷ lạc và vui mừng thứ hai mà người trí cảm thấy ngay tại đây và bây giờ. {#29}
 
@@ -93,15 +96,16 @@ Bao trùm khắp mọi nơi mọi chốn.
 
 31\. "Người trí đã thực hành hạnh kiểm tốt đẹp của thân, khẩu và ý, [172] sau khi thân hoại mạng chung, sẽ tái sinh vào cõi lành, cõi trời (sugati, sagga loka - cảnh giới tái sinh hạnh phúc do nghiệp thiện). {#31}
 
+<!--pg-->
 **(CÕI TRỜI)**
 
 32\. "Nếu có điều gì đáng được gọi là: 'Điều đó hoàn toàn mong muốn, hoàn toàn ưa thích, hoàn toàn dễ chịu,' thì chính cõi trời là điều đáng được gọi như vậy, đến nỗi khó tìm được một ví dụ so sánh cho hạnh phúc ở cõi trời." {#32}
 
 Khi nghe vậy, một vị tỳ kheo hỏi Đức Thế Tôn: "Bạch Thế Tôn, liệu có thể đưa ra một ví dụ so sánh không?"
 
-33\. "Có thể, này Tỳ kheo," Đức Thế Tôn nói. "Này các Tỳ kheo, giả sử một vị Chuyển Luân Thánh Vương (Cakkavatti Rāja - vị vua lý tưởng cai trị thế giới bằng Pháp) [^1203] sở hữu bảy báu vật (satta ratanāni - bảy vật quý báu đặc biệt của Chuyển Luân Thánh Vương) và bốn sự thành tựu, và nhờ đó mà cảm nghiệm được hỷ lạc và vui mừng. {#33}
+33\. "Có thể, này Tỳ kheo," Đức Thế Tôn nói. "Này các Tỳ kheo, giả sử một vị Chuyển Luân Thánh Vương (Cakkavatti Rāja - vị vua lý tưởng cai trị thế giới bằng Pháp) [1203](/kinhtrungbo/nanamoli-bodhi-vi/notes/129#1203){.note} sở hữu bảy báu vật (satta ratanāni - bảy vật quý báu đặc biệt của Chuyển Luân Thánh Vương) và bốn sự thành tựu, và nhờ đó mà cảm nghiệm được hỷ lạc và vui mừng. {#33}
 
-34\. "Bảy báu vật là gì? Ở đây, khi một vị vua Quán đảnh thuộc dòng Sát-đế-lỵ đã tắm gội vào ngày Bố-tát (Uposatha - ngày sám hối và trì giới của Phật tử, thường vào ngày rằm và mồng một âm lịch) ngày rằm [^1204] và đã lên lầu thượng để thực hành Bố-tát, thì xuất hiện trước mặt vị ấy bánh xe báu thiêng liêng với ngàn căm, vành và trục, đầy đủ mọi phương diện. Khi thấy nó, vị vua Quán đảnh thuộc dòng Sát-đế-lỵ nghĩ như sau: 'Ta đã nghe nói rằng khi một vị vua Quán đảnh thuộc dòng Sát-đế-lỵ đã tắm gội vào ngày Bố-tát ngày rằm và đã lên lầu thượng để thực hành Bố-tát, và xuất hiện trước mặt vị ấy bánh xe báu thiêng liêng với ngàn căm, vành và trục, đầy đủ mọi phương diện, thì vị vua đó trở thành một Chuyển Luân Thánh Vương. Vậy ta có phải là một Chuyển Luân Thánh Vương không?' {#34}
+34\. "Bảy báu vật là gì? Ở đây, khi một vị vua Quán đảnh thuộc dòng Sát-đế-lỵ đã tắm gội vào ngày Bố-tát (Uposatha - ngày sám hối và trì giới của Phật tử, thường vào ngày rằm và mồng một âm lịch) ngày rằm [1204](/kinhtrungbo/nanamoli-bodhi-vi/notes/129#1204){.note} và đã lên lầu thượng để thực hành Bố-tát, thì xuất hiện trước mặt vị ấy bánh xe báu thiêng liêng với ngàn căm, vành và trục, đầy đủ mọi phương diện. Khi thấy nó, vị vua Quán đảnh thuộc dòng Sát-đế-lỵ nghĩ như sau: 'Ta đã nghe nói rằng khi một vị vua Quán đảnh thuộc dòng Sát-đế-lỵ đã tắm gội vào ngày Bố-tát ngày rằm và đã lên lầu thượng để thực hành Bố-tát, và xuất hiện trước mặt vị ấy bánh xe báu thiêng liêng với ngàn căm, vành và trục, đầy đủ mọi phương diện, thì vị vua đó trở thành một Chuyển Luân Thánh Vương. Vậy ta có phải là một Chuyển Luân Thánh Vương không?' {#34}
 
 35\. "Rồi vị vua Quán đảnh thuộc dòng Sát-đế-lỵ đứng dậy khỏi chỗ ngồi, tay trái cầm bình nước, tay phải rưới nước lên bánh xe báu, nói rằng: 'Hãy lăn về phía trước, hỡi bánh xe báu tốt lành; hãy chiến thắng, hỡi bánh xe báu tốt lành!' Bấy giờ bánh xe báu lăn về phía trước theo hướng đông và Chuyển Luân Thánh Vương đi theo cùng với bốn loại binh chủng của mình. Ở bất cứ vùng nào bánh xe báu dừng lại, Chuyển Luân Thánh Vương sẽ đóng quân ở đó cùng với bốn loại binh chủng của mình. Và [173] các vua đối địch ở phương đông đến gặp Chuyển Luân Thánh Vương và nói: 'Xin mời đến, đại vương; chào mừng, đại vương; xin hãy ra lệnh, đại vương; xin hãy khuyên bảo, đại vương.' Chuyển Luân Thánh Vương nói như sau: 'Các ngươi không nên sát sinh; không nên lấy của không cho; không nên tà dâm trong các thú vui nhục dục; không nên nói dối; không nên uống rượu; hãy ăn những gì các ngươi quen ăn.' Và các vua đối địch ở phương đông quy phục Chuyển Luân Thánh Vương. {#35}
 
@@ -145,22 +149,6 @@ Khi nghe vậy, một vị tỳ kheo hỏi Đức Thế Tôn: "Bạch Thế Tôn
 
 48\. "Nếu, vào một lúc nào đó, sau một thời gian dài, người trí trở lại được thân người, người ấy sẽ tái sinh vào một gia đình cao quý - gia đình của dòng dõi quý tộc giàu có, hoặc Bà-la-môn giàu có, hoặc gia chủ giàu có - một gia đình giàu sang, có nhiều của cải, nhiều tài sản, dồi dào vàng bạc, dồi dào tài sản và phương tiện, dồi dào tiền bạc và ngũ cốc. Người ấy tuấn tú, duyên dáng và yêu kiều, sở hữu vẻ đẹp nước da tuyệt trần. Người ấy có được thức ăn và thức uống, quần áo, xe cộ, vòng hoa, hương liệu và thuốc xức, giường, chỗ ở và ánh sáng. Người ấy có hạnh kiểm tốt đẹp qua thân, khẩu và ý, [178] và sau khi làm vậy, sau khi thân hoại mạng chung, người ấy tái sinh vào cõi lành, thậm chí là cõi trời. {#48}
 
-49\. "Này các Tỳ kheo, giả sử một người chơi cờ bạc ngay trong ván thắng đầu tiên đã được một gia tài lớn, nhưng ván thắng như vậy vẫn còn là nhỏ; một ván thắng lớn lao hơn nhiều là khi một người trí có hạnh kiểm tốt đẹp qua thân, khẩu và ý, sau khi thân hoại mạng chung, tái sinh vào cõi lành, thậm chí là cõi trời. [^1205] Đây là sự hoàn tất trọn vẹn cảnh giới của người trí." {#49}
+49\. "Này các Tỳ kheo, giả sử một người chơi cờ bạc ngay trong ván thắng đầu tiên đã được một gia tài lớn, nhưng ván thắng như vậy vẫn còn là nhỏ; một ván thắng lớn lao hơn nhiều là khi một người trí có hạnh kiểm tốt đẹp qua thân, khẩu và ý, sau khi thân hoại mạng chung, tái sinh vào cõi lành, thậm chí là cõi trời. [1205](/kinhtrungbo/nanamoli-bodhi-vi/notes/129#1205){.note} Đây là sự hoàn tất trọn vẹn cảnh giới của người trí." {#49}
 
 Đó là những gì Đức Thế Tôn đã dạy. Các vị tỳ kheo đã hoan hỷ và tín thọ lời Đức Thế Tôn dạy.
-
-<!--pg-->
-Từ ngữ:
-- tỳ kheo / bhikkhu / bhikkhu: Nhà sư Phật giáo Nam truyền đã thọ giới cụ túc.
-- kẻ ngu / bāla / fool: Người thiếu trí tuệ, không phân biệt được thiện ác, thường hành động theo bản năng và tạo nghiệp bất thiện.
-- người trí / paṇḍita / wise man: Người có trí tuệ, hiểu biết thiện ác, có khả năng tự chủ và hành động thiện lành, hướng đến giải thoát.
-- sự dễ duôi / pamāda / negligence: Sự thiếu chú tâm, lơ là, buông thả trong việc thực hành lời Phật dạy, giữ gìn giới luật và phát triển tâm linh.
-- cõi khổ, ác thú, đọa xứ, địa ngục / apāya, duggati, vinipāta, niraya / state of deprivation, unhappy destination, perdition, hell: Các cảnh giới tái sinh thấp kém, đầy đau khổ, là kết quả của các ác nghiệp (hành động bất thiện) đã tạo ra. Địa ngục là cảnh giới đau khổ nhất.
-- tái sinh / upapajjati / reappears: Quá trình một chúng sinh sinh trở lại vào một cảnh giới khác (như người, trời, súc sinh, ngạ quỷ, địa ngục) sau khi chết, tùy thuộc vào nghiệp đã tạo.
-- Pháp / Dhamma / Dhamma: Lời dạy của Đức Phật; chân lý tối hậu về thực tại; quy luật tự nhiên chi phối vũ trụ và đời sống.
-- phước báu / puñña / merit: Công đức, thiện nghiệp được tích lũy qua các hành động tốt đẹp về thân, khẩu, ý (như bố thí, trì giới, thiền định), mang lại kết quả an vui, hạnh phúc trong hiện tại và tương lai.
-- cõi súc sinh / tiracchānayoni / animal kingdom: Cảnh giới của các loài vật, một trong các cõi khổ, đặc trưng bởi sự si mê và bản năng sinh tồn.
-- Chuyển Luân Thánh Vương / Cakkavatti Rāja / Wheel-turning Monarch: Vị vua lý tưởng trong Phật giáo, cai trị toàn thế giới bằng Chánh pháp chứ không bằng vũ lực, sở hữu bảy báu vật đặc biệt.
-- bảy báu vật / satta ratanāni / seven treasures: Bảy vật quý báu chỉ xuất hiện khi có một vị Chuyển Luân Thánh Vương, bao gồm: bánh xe báu, voi báu, ngựa báu, ngọc báu, nữ bảo, gia chủ báu, tướng quân báu.
-- ngày Bố-tát / Uposatha / Uposatha day: Ngày lễ định kỳ trong Phật giáo (thường vào ngày rằm và mồng một âm lịch) để Phật tử tại gia và xuất gia tụ tập nghe pháp, sám hối, và thọ trì giới luật.
-- cõi lành, cõi trời / sugati, sagga loka / happy destination, heaven: Các cảnh giới tái sinh an vui, hạnh phúc, là kết quả của các thiện nghiệp đã tạo ra. Cõi trời là cảnh giới có nhiều hỷ lạc và tuổi thọ dài hơn cõi người.

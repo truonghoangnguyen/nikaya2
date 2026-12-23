@@ -45,11 +45,11 @@ thật cho Ông.
 khác văn. Do vậy, này "Cư sĩ, đây cần phải hiểu đúng với pháp môn, nghĩa là các pháp này vừa khác
 nghĩa vừa khác văn.
 
+<!--pg-->
 Và này Cư sĩ, thế nào là vô lượng tâm giải thoát? Ở đây, này Cư sĩ, Tỷ-kheo an trú, biến mãn một
 phương với tâm câu hữu với từ, cũng vậy phương thứ hai, cũng vậy phương thứ ba, cũng vậy phương
 thứ tư. Như vậy, cùng khắp thế giới, trên, dưới, bề ngang, hết thảy phương xứ, cùng khắp vô biên giới,
 vị ấy an trú biến mãn với tâm câu hữu với từ, quảng đại, vô biên, không hận, không sân. Với tâm câu
-
 hữu với bi, với tâm câu hữu với hỷ, an trú biến mãn, một phương với tâm câu hữu với xả, ... quảng đại,
 vô biên, không hận, không sân. Như vậy, này Cư sĩ, được gọi là vô lượng tâm giải thoát.
 
@@ -67,6 +67,7 @@ quốc an trú, biến mãn và thấm nhuần lớn cho đến như vậy (tron
 được gọi là đại hành tâm giải thoát. Do vậy, này Cư sĩ, đây cần phải hiểu đúng với pháp môn này, nghĩa
 là các pháp này vừa khác nghĩa, vừa khác văn.
 
+<!--pg-->
 Này Cư sĩ, có bốn hữu sanh này (bhavuppattiyo: bốn sự sanh khởi cho một đời sống mới). Thế nào là
 bốn? Ở đây, này Cư sĩ, có người, với hào quang hạn lượng (parittabha) an trú, biến mãn và thấm nhuần.
 Vị ấy sau khi thân hoại mạng chung được sanh cọng trú với chư Thiểu Quang thiên. Ở đây, này Cư sĩ,
@@ -159,6 +160,7 @@ biên, an trú, biến mãn và thấm nhuần lớn cho đến như vậy (tron
 Thiên chúng, có một số chư Thiên có hào quang có hạn lượng nhưng có một số chư Thiên có hào quang
 vô lượng.
 
+<!--pg-->
 -- Lành thay, Tôn giả Anuruddha ! Tôi có một câu cần phải hỏi thêm nữa. Thưa Tôn giả, về hào quang
 chư Thiên, có phải tất cả hào quang là tạp nhiễm hay có một số chư Thiên có hào quang thanh tịnh?
 

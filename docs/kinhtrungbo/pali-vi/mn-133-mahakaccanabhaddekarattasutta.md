@@ -1,177 +1,188 @@
-# MN 133. Mahākaccānabhaddekarattasutta
+---
+description: Tôn giả Mahākaccāna phân tích chi tiết bốn bài kệ về Người có Đêm An Lành thông qua cơ chế của sáu giác quan và nguồn thức bị trói buộc bởi tham đắm, và được Đức Phật xác nhận.
+---
 
-1\. Evaṁ me sutaṁ—ekaṁ samayaṁ bhagavā rājagahe viharati tapodārāme. {#1}
+# MN 133. KINH ĐẠI CA-CHIÊN-DIÊN VÀ NGƯỜI CÓ ĐÊM AN LÀNH
+*(Mahākaccānabhaddekarattasutta)*
 
-Atha kho āyasmā samiddhi rattiyā paccūsasamayaṁ paccuṭṭhāya yena tapodo tenupasaṅkami gattāni parisiñcituṁ. Tapode gattāni parisiñcitvā paccuttaritvā ekacīvaro aṭṭhāsi gattāni pubbāpayamāno.
+1\. Tôi đã nghe như vầy − một thời, Thế Tôn sống tại thành Vương Xá (*Rājagaha*), ở tu viện Suối Nước Nóng Tapoda (*Tapodārāma*). {#1}
 
-Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ tapodaṁ obhāsetvā yenāyasmā samiddhi tenupasaṅkami; upasaṅkamitvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhitā kho sā devatā āyasmantaṁ samiddhiṁ etadavoca:
+Lúc bấy giờ, Tôn giả Samiddhi thức dậy vào lúc rạng sáng rồi đi đến suối nước nóng Tapoda để tắm rửa thân thể. Sau khi tắm rửa thân thể ở suối Tapoda [và] bước lên bờ, vị ấy mặc một tấm y đứng hong khô thân thể.
 
-2\. “dhāresi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañcā”ti? {#2}
+Khi đêm đã gần tàn, một vị thiên có dung sắc tuyệt đẹp làm sáng rực cả khu vực suối Tapoda đi đến chỗ Tôn giả Samiddhi; sau khi đến nơi, vị ấy đứng sang một bên. Đứng ở một bên, vị thiên ấy nói với Tôn giả Samiddhi:
 
-“Na kho ahaṁ, āvuso, dhāremi bhaddekarattassa uddesañca vibhaṅgañca. Tvaṁ panāvuso, dhāresi bhaddekarattassa uddesañca vibhaṅgañcā”ti?
+2\. − Này tỳ kheo, ông có nhớ *phần tóm tắt* (tổng thuyết / uddesa) và *phần phân tích* (biệt thuyết / vibhaṅga) về *Người có Đêm An Lành* (Nhất Dạ Hiền Giả / bhaddekaratta) không? {#2}
 
-“Ahampi kho, bhikkhu, na dhāremi bhaddekarattassa uddesañca vibhaṅgañca. Dhāresi pana tvaṁ, bhikkhu, bhaddekarattiyo gāthā”ti?
+− Này hiền giả, tôi không nhớ *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành*. Còn hiền giả có nhớ *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành* không?
 
-“Na kho ahaṁ, āvuso, dhāremi bhaddekarattiyo gāthāti. Tvaṁ panāvuso, dhāresi bhaddekarattiyo gāthā”ti?
+− Này tỳ kheo, tôi cũng không nhớ *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành*. Vậy này tỳ kheo, ông có nhớ những bài kệ về *Người có Đêm An Lành* không?
 
-“Ahampi kho, bhikkhu na dhāremi bhaddekarattiyo gāthāti. Uggaṇhāhi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca; pariyāpuṇāhi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca; dhārehi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca. Atthasaṁhito, bhikkhu, bhaddekarattassa uddeso ca vibhaṅgo ca ādibrahmacariyako”ti.
+− Này hiền giả, tôi không nhớ những bài kệ về *Người có Đêm An Lành*. Còn hiền giả có nhớ những bài kệ về *Người có Đêm An Lành* không?
 
-Idamavoca sā devatā. Idaṁ vatvā tatthevantaradhāyi.
+− Này tỳ kheo, tôi cũng không nhớ những bài kệ về *Người có Đêm An Lành*. Này tỳ kheo, ông hãy học lấy *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành*; này tỳ kheo, ông hãy thông thuộc *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành*; này tỳ kheo, ông hãy ghi nhớ *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành*. Này tỳ kheo, *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành* *gắn liền với lợi ích* (tương ưng mục đích / atthasaṁhito) [và] *thuộc cốt lõi đời sống thánh thiện* (thuộc sơ thiện phạm hạnh / ādibrahmacariyako).
 
-3\. Atha kho āyasmā samiddhi tassā rattiyā accayena yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā samiddhi bhagavantaṁ etadavoca: {#3}
+Vị thiên ấy nói như vậy. Nói xong, vị ấy biến mất ngay tại chỗ đó.
 
-“Idhāhaṁ, bhante, rattiyā paccūsasamayaṁ paccuṭṭhāya yena tapodo tenupasaṅkamiṁ gattāni parisiñcituṁ. Tapode gattāni parisiñcitvā paccuttaritvā ekacīvaro aṭṭhāsiṁ gattāni pubbāpayamāno. Atha kho bhante, aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ tapodaṁ obhāsetvā yenāhaṁ tenupasaṅkami; upasaṅkamitvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhitā kho sā devatā maṁ etadavoca: ‘dhāresi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañcā’ti?
+3\. Khi đêm ấy trôi qua, Tôn giả Samiddhi đi đến chỗ Thế Tôn; sau khi đến nơi, vị ấy đảnh lễ Thế Tôn rồi ngồi sang một bên. Ngồi ở một bên, Tôn giả Samiddhi thưa với Thế Tôn: {#3}
 
-4\. Evaṁ vutte, ahaṁ, bhante, taṁ devataṁ etadavocaṁ: ‘na kho ahaṁ, āvuso, dhāremi bhaddekarattassa uddesañca vibhaṅgañca. Tvaṁ panāvuso, dhāresi bhaddekarattassa uddesañca vibhaṅgañcā’ti? ‘Ahampi kho, bhikkhu, na dhāremi bhaddekarattassa uddesañca vibhaṅgañca. Dhāresi pana tvaṁ, bhikkhu, bhaddekarattiyo gāthā’ti? ‘Na kho ahaṁ, āvuso, dhāremi bhaddekarattiyo gāthāti. Tvaṁ panāvuso, dhāresi bhaddekarattiyo gāthā’ti? ‘Ahampi kho, bhikkhu, na dhāremi bhaddekarattiyo gāthāti. Uggaṇhāhi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca; pariyāpuṇāhi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca; dhārehi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca. Atthasaṁhito, bhikkhu, bhaddekarattassa uddeso ca vibhaṅgo ca ādibrahmacariyako’ti. {#4}
+− Bạch Thế Tôn, ở đây, con thức dậy vào lúc rạng sáng rồi đi đến suối nước nóng Tapoda để tắm rửa thân thể. Sau khi tắm rửa thân thể ở suối Tapoda [và] bước lên bờ, con mặc một tấm y đứng hong khô thân thể. Bạch Thế Tôn, khi đêm đã gần tàn, một vị thiên có dung sắc tuyệt đẹp làm sáng rực cả khu vực suối Tapoda đi đến chỗ con; sau khi đến nơi, vị ấy đứng sang một bên. Đứng ở một bên, vị thiên ấy nói với con: “Này tỳ kheo, ông có nhớ *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành* không?”
 
-Idamavoca, bhante, sā devatā. Idaṁ vatvā tatthevantaradhāyi. Sādhu me, bhante, bhagavā bhaddekarattassa uddesañca vibhaṅgañca desetū”ti.
+4\. Khi được nói như vậy, bạch Thế Tôn, con đã nói với vị thiên ấy: “Này hiền giả, tôi không nhớ *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành*. Còn hiền giả có nhớ *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành* không?” [Vị thiên ấy đáp:] “Này tỳ kheo, tôi cũng không nhớ *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành*. Vậy này tỳ kheo, ông có nhớ những bài kệ về *Người có Đêm An Lành* không?” [Con đáp:] “Này hiền giả, tôi không nhớ những bài kệ về *Người có Đêm An Lành*. Còn hiền giả có nhớ những bài kệ về *Người có Đêm An Lành* không?” [Vị thiên ấy nói:] “Này tỳ kheo, tôi cũng không nhớ những bài kệ về *Người có Đêm An Lành*. Này tỳ kheo, ông hãy học lấy *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành*; này tỳ kheo, ông hãy thông thuộc *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành*; này tỳ kheo, ông hãy ghi nhớ *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành*. Này tỳ kheo, *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành* *gắn liền với lợi ích* [và] *thuộc cốt lõi đời sống thánh thiện*.” {#4}
 
-“Tena hi, bhikkhu, suṇāhi, sādhukaṁ manasi karohi; bhāsissāmī”ti.
+Vị thiên ấy nói như vậy, bạch Thế Tôn. Nói xong, vị ấy biến mất ngay tại chỗ đó. Lành thay, bạch Thế Tôn, xin Thế Tôn hãy giảng cho con *phần tóm tắt* và *phần phân tích* về *Người có Đêm An Lành*.
 
-“Evaṁ, bhante”ti kho āyasmā samiddhi bhagavato paccassosi. Bhagavā etadavoca:
+− Vậy thì, này tỳ kheo, hãy lắng nghe [và] *hướng ý nghĩ đến* (tác ý / manasi karohi) cho thật kỹ; Ta sẽ giảng.
+
+− Thưa vâng, bạch Thế Tôn. − Tôn giả Samiddhi đáp lời Thế Tôn. Thế Tôn nói như sau:
 
 5\. {#5}
-> “Atītaṁ nānvāgameyya,\
-> nappaṭikaṅkhe anāgataṁ;\
-> Yadatītaṁ pahīnaṁ taṁ,\
-> appattañca anāgataṁ.
+> Quá khứ không truy tìm,\
+> Tương lai không ước vọng;\
+> Quá khứ đã qua rồi,\
+> Tương lai lại chưa đến.
+>
+> Chỉ pháp ngay hiện tại,\
+> Thấy rõ pháp tại đó;\
+> Không lay chuyển, dao động,\
+> Người trí lấy đây luyện.
+>
+> Hôm nay phải nhiệt tâm,\
+> Mai chết ai nào biết;\
+> Chẳng thể nào thương lượng,\
+> Với đại quân thần chết.
+>
+> Sống như vậy, nhiệt tâm,\
+> Ngày đêm không biếng nhác;\
+> Xứng hiền trí gọi là\
+> Người có Đêm An Lành.
 
-> Paccuppannañca yo dhammaṁ,\
-> tattha tattha vipassati;\
-> Asaṁhīraṁ asaṅkuppaṁ,\
-> taṁ vidvā manubrūhaye.
 
-> Ajjeva kiccamātappaṁ,\
-> ko jaññā maraṇaṁ suve;\
-> Na hi no saṅgaraṁ tena,\
-> mahāsenena maccunā.
+6\. Thế Tôn nói như vậy. Nói xong, bậc Thiện Thệ đứng dậy khỏi chỗ ngồi và đi vào tinh xá. {#6}
 
-> Evaṁvihāriṁ ātāpiṁ,\
-> ahorattamatanditaṁ;\
-> Taṁ ve bhaddekarattoti,\
-> santo ācikkhate munī”ti.
+7\. Sau khi Thế Tôn rời đi không lâu, các vị tỳ kheo ấy suy nghĩ như sau: “Này các hiền giả, Thế Tôn chỉ nêu ra *phần tóm tắt* một cách ngắn gọn này mà không phân tích ý nghĩa chi tiết rồi đã đứng dậy khỏi chỗ ngồi đi vào tinh xá: {#7}
 
-6\. Idamavoca bhagavā; idaṁ vatvāna sugato uṭṭhāyāsanā vihāraṁ pāvisi. {#6}
+> Quá khứ không truy tìm,\
+> Tương lai không ước vọng;\
+> Quá khứ đã qua rồi,\
+> Tương lai lại chưa đến.
+>
+> Chỉ pháp ngay hiện tại,\
+> Thấy rõ pháp tại đó;\
+> Không lay chuyển, dao động,\
+> Người trí lấy đây luyện.
+>
+> Hôm nay phải nhiệt tâm,\
+> Mai chết ai nào biết;\
+> Chẳng thể nào thương lượng,\
+> Với đại quân thần chết.
+>
+> Sống như vậy, nhiệt tâm,\
+> Ngày đêm không biếng nhác;\
+> Xứng hiền trí gọi là\
+> Người có Đêm An Lành.
 
-7\. Atha kho tesaṁ bhikkhūnaṁ, acirapakkantassa bhagavato, etadahosi: “idaṁ kho no, āvuso, bhagavā saṅkhittena uddesaṁ uddisitvā vitthārena atthaṁ avibhajitvā uṭṭhāyāsanā vihāraṁ paviṭṭho: {#7}
 
-> ‘Atītaṁ nānvāgameyya,\
-> nappaṭikaṅkhe anāgataṁ;\
-> Yadatītaṁ pahīnaṁ taṁ,\
-> appattañca anāgataṁ.
+Ai có thể phân tích ý nghĩa chi tiết của *phần tóm tắt* mà Thế Tôn đã nêu ra một cách ngắn gọn [nhưng] chưa phân tích ý nghĩa chi tiết này?”
 
-> Paccuppannañca yo dhammaṁ,\
-> tattha tattha vipassati;\
-> Asaṁhīraṁ asaṅkuppaṁ,\
-> taṁ vidvā manubrūhaye.
+Rồi các vị tỳ kheo ấy suy nghĩ:
 
-> Ajjeva kiccamātappaṁ,\
-> ko jaññā maraṇaṁ suve;\
-> Na hi no saṅgaraṁ tena,\
-> mahāsenena maccunā.
+“Tôn giả Mahākaccāna này là người được bậc Đạo Sư tán thán và được các vị đồng phạm hạnh có trí kính trọng; Tôn giả Mahākaccāna có khả năng phân tích ý nghĩa chi tiết của *phần tóm tắt* mà Thế Tôn đã nêu ra một cách ngắn gọn [nhưng] chưa phân tích ý nghĩa chi tiết này. Chi bằng chúng ta hãy đến gặp Tôn giả Mahākaccāna; sau khi đến nơi, chúng ta hãy hỏi Tôn giả Mahākaccāna về ý nghĩa này.”
 
-> Evaṁvihāriṁ ātāpiṁ,\
-> ahorattamatanditaṁ;\
-> Taṁ ve bhaddekarattoti,\
-> santo ācikkhate munī’ti.
+Thế rồi, các vị tỳ kheo ấy đi đến chỗ Tôn giả Mahākaccāna; sau khi đến nơi, họ chào hỏi thân mật với Tôn giả Mahākaccāna. Sau khi trao đổi những lời chào hỏi thân thiện và đáng nhớ, họ ngồi sang một bên. Ngồi ở một bên, các vị tỳ kheo ấy nói với Tôn giả Mahākaccāna:
 
-Ko nu kho imassa bhagavatā saṅkhittena uddesassa uddiṭṭhassa vitthārena atthaṁ avibhattassa vitthārena atthaṁ vibhajeyyā”ti?
+− Này hiền giả Kaccāna, Thế Tôn chỉ nêu ra *phần tóm tắt* một cách ngắn gọn này mà không phân tích ý nghĩa chi tiết rồi đã đứng dậy khỏi chỗ ngồi đi vào tinh xá:
 
-Atha kho tesaṁ bhikkhūnaṁ etadahosi:
+> “Quá khứ không truy tìm,\
+> [...lặp lại...]\
+> Xứng hiền trí gọi là\
+> Người có Đêm An Lành.”
 
-“ayaṁ kho āyasmā mahākaccāno satthu ceva saṁvaṇṇito sambhāvito ca viññūnaṁ sabrahmacārīnaṁ; pahoti cāyasmā mahākaccāno imassa bhagavatā saṅkhittena uddesassa uddiṭṭhassa vitthārena atthaṁ avibhattassa vitthārena atthaṁ vibhajituṁ. Yannūna mayaṁ yenāyasmā mahākaccāno tenupasaṅkameyyāma; upasaṅkamitvā āyasmantaṁ mahākaccānaṁ etamatthaṁ paṭipuccheyyāmā”ti.
+Này hiền giả Kaccāna, sau khi Thế Tôn rời đi không lâu, chúng tôi suy nghĩ như sau − “Này các hiền giả, Thế Tôn chỉ nêu ra *phần tóm tắt* một cách ngắn gọn này mà không phân tích ý nghĩa chi tiết rồi đã đứng dậy khỏi chỗ ngồi đi vào tinh xá:
 
-Atha kho te bhikkhū yenāyasmā mahākaccāno tenupasaṅkamiṁsu; upasaṅkamitvā āyasmatā mahākaccānena saddhiṁ sammodiṁsu. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ nisīdiṁsu. Ekamantaṁ nisinnā kho te bhikkhū āyasmantaṁ mahākaccānaṁ etadavocuṁ: “idaṁ kho no, āvuso kaccāna, bhagavā saṅkhittena uddesaṁ uddisitvā vitthārena atthaṁ avibhajitvā uṭṭhāyāsanā vihāraṁ paviṭṭho:
+> ‘Quá khứ không truy tìm,\
+> [...lặp lại...]\
+> Xứng hiền trí gọi là\
+> Người có Đêm An Lành.’
 
-> ‘Atītaṁ nānvāgameyya,\
-> …pe…\
-> Taṁ ve bhaddekarattoti,\
-> santo ācikkhate munī’ti.
+8\. Ai có thể phân tích ý nghĩa chi tiết của *phần tóm tắt* mà Thế Tôn đã nêu ra một cách ngắn gọn [nhưng] chưa phân tích ý nghĩa chi tiết này?” Này hiền giả Kaccāna, rồi chúng tôi suy nghĩ: “Tôn giả Mahākaccāna này là người được bậc Đạo Sư tán thán và được các vị đồng phạm hạnh có trí kính trọng. Tôn giả Mahākaccāna có khả năng phân tích ý nghĩa chi tiết của *phần tóm tắt* mà Thế Tôn đã nêu ra một cách ngắn gọn [nhưng] chưa phân tích ý nghĩa chi tiết này. Chi bằng chúng ta hãy đến gặp Tôn giả Mahākaccāna; sau khi đến nơi, chúng ta hãy hỏi Tôn giả Mahākaccāna về ý nghĩa này.” Xin Tôn giả Mahākaccāna hãy phân tích [ý nghĩa này]. {#8}
 
-Tesaṁ no, āvuso kaccāna, amhākaṁ, acirapakkantassa bhagavato, etadahosi—idaṁ kho no, āvuso, bhagavā saṅkhittena uddesaṁ uddisitvā vitthārena atthaṁ avibhajitvā uṭṭhāyāsanā vihāraṁ paviṭṭho:
+9\. − Này các hiền giả, ví như một người đang cần lõi cây, đang tìm lõi cây, đang đi khắp nơi để tìm kiếm lõi cây; khi đứng trước một cây lớn có lõi, người ấy lại bỏ qua rễ, bỏ qua thân cây mà cho rằng phải đi tìm lõi cây nơi cành và lá. Trường hợp của các tôn giả cũng tương tự như vậy: khi bậc Đạo Sư đang có mặt ngay trước mắt, các vị lại vượt qua Thế Tôn ấy mà cho rằng nên đến hỏi tôi về ý nghĩa này. Này các hiền giả, Thế Tôn ấy thật sự biết, thật sự thấy; Ngài là hiện thân của con mắt, là hiện thân của trí tuệ, là hiện thân của *Giáo pháp* (pháp / dhamma), là hiện thân của sự tối thượng; Ngài là người thuyết giảng, là người truyền đạt, là người dẫn giải ý nghĩa, là người trao tặng sự bất tử, là bậc làm chủ *Giáo pháp*, là *Người Đến Như Vậy* (Như Lai / tathāgato). Đáng lẽ lúc ấy chính là thời điểm để các vị hỏi trực tiếp Thế Tôn về ý nghĩa này, và Thế Tôn giải thích cho các vị như thế nào thì các vị ghi nhớ như thế ấy. {#9}
 
-> ‘Atītaṁ nānvāgameyya,\
-> …pe…\
-> Taṁ ve bhaddekarattoti,\
-> santo ācikkhate munī’ti.
+10\. − Quả thật vậy, này hiền giả Kaccāna, Thế Tôn thật sự biết, thật sự thấy; Ngài là hiện thân của con mắt, là hiện thân của trí tuệ, là hiện thân của *Giáo pháp*, là hiện thân của sự tối thượng; Ngài là người thuyết giảng, là người truyền đạt, là người dẫn giải ý nghĩa, là người trao tặng sự bất tử, là bậc làm chủ *Giáo pháp*, là *Người Đến Như Vậy*. Đáng lẽ lúc ấy chính là thời điểm để chúng tôi hỏi trực tiếp Thế Tôn về ý nghĩa này; Thế Tôn giải thích cho chúng tôi như thế nào thì chúng tôi ghi nhớ như thế ấy. Tuy nhiên, Tôn giả Mahākaccāna là người được bậc Đạo Sư tán thán và được các vị đồng phạm hạnh có trí kính trọng; Tôn giả Mahākaccāna có khả năng phân tích ý nghĩa chi tiết của *phần tóm tắt* mà Thế Tôn đã nêu ra một cách ngắn gọn [nhưng] chưa phân tích ý nghĩa chi tiết này. Xin Tôn giả Mahākaccāna đừng ngại phiền hà mà hãy phân tích [ý nghĩa này]. {#10}
 
-8\. Ko nu kho imassa bhagavatā saṅkhittena uddesassa uddiṭṭhassa vitthārena atthaṁ avibhattassa vitthārena atthaṁ vibhajeyyāti? Tesaṁ no, āvuso kaccāna, amhākaṁ etadahosi: ‘ayaṁ kho āyasmā mahākaccāno satthu ceva saṁvaṇṇito sambhāvito ca viññūnaṁ sabrahmacārīnaṁ. Pahoti cāyasmā mahākaccāno imassa bhagavatā saṅkhittena uddesassa uddiṭṭhassa vitthārena atthaṁ avibhattassa vitthārena atthaṁ vibhajituṁ. Yannūna mayaṁ yenāyasmā mahākaccāno tenupasaṅkameyyāma; upasaṅkamitvā āyasmantaṁ mahākaccānaṁ etamatthaṁ paṭipuccheyyāmā’ti. Vibhajatāyasmā mahākaccāno”ti. {#8}
+11\. − Vậy thì, này các hiền giả, hãy lắng nghe [và] *hướng ý nghĩ đến* cho thật kỹ; tôi sẽ giảng. {#11}
 
-9\. “Seyyathāpi, āvuso, puriso sāratthiko sāragavesī sārapariyesanaṁ caramāno mahato rukkhassa tiṭṭhato sāravato atikkammeva mūlaṁ atikkamma khandhaṁ sākhāpalāse sāraṁ pariyesitabbaṁ maññeyya; evaṁsampadamidaṁ āyasmantānaṁ satthari sammukhībhūte taṁ bhagavantaṁ atisitvā amhe etamatthaṁ paṭipucchitabbaṁ maññatha. So hāvuso, bhagavā jānaṁ jānāti, passaṁ passati, cakkhubhūto ñāṇabhūto dhammabhūto brahmabhūto vattā pavattā atthassa ninnetā amatassa dātā dhammassāmī tathāgato. So ceva panetassa kālo ahosi yaṁ bhagavantaṁyeva etamatthaṁ paṭipuccheyyātha, yathā vo bhagavā byākareyya tathā naṁ dhāreyyāthā”ti. {#9}
+− Thưa vâng, hiền giả. − Các vị tỳ kheo ấy đáp lời Tôn giả Mahākaccāna. Tôn giả Mahākaccāna nói như sau:
 
-10\. “Addhāvuso kaccāna, bhagavā jānaṁ jānāti, passaṁ passati, cakkhubhūto ñāṇabhūto dhammabhūto brahmabhūto vattā pavattā atthassa ninnetā amatassa dātā dhammassāmī tathāgato. So ceva panetassa kālo ahosi yaṁ bhagavantaṁyeva etamatthaṁ paṭipuccheyyāma; yathā no bhagavā byākareyya tathā naṁ dhāreyyāma. Api cāyasmā mahākaccāno satthu ceva saṁvaṇṇito sambhāvito ca viññūnaṁ sabrahmacārīnaṁ; pahoti cāyasmā mahākaccāno imassa bhagavatā saṅkhittena uddesassa uddiṭṭhassa vitthārena atthaṁ avibhattassa vitthārena atthaṁ vibhajituṁ. Vibhajatāyasmā mahākaccāno agaruṁ karitvā”ti. {#10}
+12\. − Này các hiền giả, Thế Tôn đã nêu ra *phần tóm tắt* một cách ngắn gọn này mà không phân tích ý nghĩa chi tiết rồi đứng dậy khỏi chỗ ngồi đi vào tinh xá: {#12}
 
-11\. “Tena hāvuso, suṇātha, sādhukaṁ manasi karotha, bhāsissāmī”ti. {#11}
+> “Quá khứ không truy tìm,\
+> [...lặp lại...]\
+> Xứng hiền trí gọi là\
+> Người có Đêm An Lành.”
 
-“Evamāvuso”ti kho te bhikkhū āyasmato mahākaccānassa paccassosuṁ. Āyasmā mahākaccāno etadavoca:
+Này các hiền giả, tôi hiểu ý nghĩa chi tiết của *phần tóm tắt* mà Thế Tôn đã nêu ra một cách ngắn gọn [nhưng] chưa phân tích ý nghĩa chi tiết này như sau −
 
-12\. “Yaṁ kho no, āvuso, bhagavā saṅkhittena uddesaṁ uddisitvā vitthārena atthaṁ avibhajitvā uṭṭhāyāsanā vihāraṁ paviṭṭho: {#12}
+13\. Này các hiền giả, thế nào là *lần theo* (truy tìm / anvāgameti) quá khứ? [Người ấy nghĩ:] “Trong thời gian quá khứ, mắt của tôi đã như thế này, các *hình ảnh* (sắc / rūpā) đã như thế này” − tại đó, *nguồn thức* (thức / viññāṇaṁ) *bị trói buộc bởi tham đắm* (bị dục tham trói buộc / chandarāgappaṭibaddhaṁ); do *nguồn thức* *bị trói buộc bởi tham đắm* nên [người ấy] *vui thú chạy theo* (hỷ lạc / abhinandati) điều ấy; vì *vui thú chạy theo* điều ấy nên [người ấy] *lần theo* quá khứ. {#13}
 
-> ‘Atītaṁ nānvāgameyya,\
-> …pe…\
-> Taṁ ve bhaddekarattoti,\
-> santo ācikkhate munī’ti.
+[Người ấy nghĩ:] “Trong thời gian quá khứ, tai của tôi đã như thế này, các âm thanh đã như thế này” [...lặp lại...] “Trong thời gian quá khứ, mũi của tôi đã như thế này, các mùi hương đã như thế này” [...lặp lại...] “Trong thời gian quá khứ, lưỡi của tôi đã như thế này, các vị nếm đã như thế này” [...lặp lại...] “Trong thời gian quá khứ, thân của tôi đã như thế này, các *xúc chạm* (xúc / phoṭṭhabbā) đã như thế này” [...lặp lại...] “Trong thời gian quá khứ, *ý nghĩ* (ý / mano) của tôi đã như thế này, các *Điều* (pháp / dhammā) đã như thế này” − tại đó, *nguồn thức* *bị trói buộc bởi tham đắm*; do *nguồn thức* *bị trói buộc bởi tham đắm* nên [người ấy] *vui thú chạy theo* điều ấy; vì *vui thú chạy theo* điều ấy nên [người ấy] *lần theo* quá khứ − này các hiền giả, như vậy là *lần theo* quá khứ.
 
-Imassa kho ahaṁ, āvuso, bhagavatā saṅkhittena uddesassa uddiṭṭhassa vitthārena atthaṁ avibhattassa evaṁ vitthārena atthaṁ ājānāmi—
+14\. Này các hiền giả, thế nào là không *lần theo* quá khứ? [Người ấy nghĩ:] “Trong thời gian quá khứ, mắt của tôi đã như thế này, các *hình ảnh* đã như thế này” − tại đó, *nguồn thức* không *bị trói buộc bởi tham đắm*; do *nguồn thức* không *bị trói buộc bởi tham đắm* nên [người ấy] không *vui thú chạy theo* điều ấy; vì không *vui thú chạy theo* điều ấy nên [người ấy] không *lần theo* quá khứ. {#14}
 
-13\. Kathañca, āvuso, atītaṁ anvāgameti? Iti me cakkhu ahosi atītamaddhānaṁ iti rūpāti—tattha chandarāgappaṭibaddhaṁ hoti viññāṇaṁ, chandarāgappaṭibaddhattā viññāṇassa tadabhinandati, tadabhinandanto atītaṁ anvāgameti. {#13}
+[Người ấy nghĩ:] “Trong thời gian quá khứ, tai của tôi đã như thế này, các âm thanh đã như thế này” [...lặp lại...] “Trong thời gian quá khứ, mũi của tôi đã như thế này, các mùi hương đã như thế này” [...lặp lại...] “Trong thời gian quá khứ, lưỡi của tôi đã như thế này, các vị nếm đã như thế này” [...lặp lại...] “Trong thời gian quá khứ, thân của tôi đã như thế này, các *xúc chạm* đã như thế này” [...lặp lại...] “Trong thời gian quá khứ, *ý nghĩ* của tôi đã như thế này, các *Điều* đã như thế này” − tại đó, *nguồn thức* không *bị trói buộc bởi tham đắm*; do *nguồn thức* không *bị trói buộc bởi tham đắm* nên [người ấy] không *vui thú chạy theo* điều ấy; vì không *vui thú chạy theo* điều ấy nên [người ấy] không *lần theo* quá khứ − này các hiền giả, như vậy là không *lần theo* quá khứ.
 
-Iti me sotaṁ ahosi atītamaddhānaṁ iti saddāti …pe… iti me ghānaṁ ahosi atītamaddhānaṁ iti gandhāti … iti me jivhā ahosi atītamaddhānaṁ iti rasāti … iti me kāyo ahosi atītamaddhānaṁ iti phoṭṭhabbāti … iti me mano ahosi atītamaddhānaṁ iti dhammāti—tattha chandarāgappaṭibaddhaṁ hoti viññāṇaṁ, chandarāgappaṭibaddhattā viññāṇassa tadabhinandati, tadabhinandanto atītaṁ anvāgameti—evaṁ kho, āvuso, atītaṁ anvāgameti.
+15\. Này các hiền giả, thế nào là *ước vọng* (ước vọng / paṭikaṅkhati) tương lai? [Người ấy nghĩ:] “Mong sao trong thời gian tương lai, mắt của tôi sẽ như thế này, các *hình ảnh* sẽ như thế này” − [người ấy] *đặt tâm hướng đến* (hướng tâm / cittaṁ paṇidahati) việc đạt được thứ chưa đạt được; với *điều kiện* (duyên / paccayā) là sự *đặt tâm hướng đến* ấy nên [người ấy] *vui thú chạy theo* điều ấy; vì *vui thú chạy theo* điều ấy nên [người ấy] *ước vọng* tương lai. [Người ấy nghĩ:] “Mong sao trong thời gian tương lai, tai của tôi sẽ như thế này, các âm thanh sẽ như thế này” [...lặp lại...] “Mong sao trong thời gian tương lai, mũi của tôi sẽ như thế này, các mùi hương sẽ như thế này” [...lặp lại...] “Mong sao trong thời gian tương lai, lưỡi của tôi sẽ như thế này, các vị nếm sẽ như thế này” [...lặp lại...] “Mong sao trong thời gian tương lai, thân của tôi sẽ như thế này, các *xúc chạm* sẽ như thế này” [...lặp lại...] “Mong sao trong thời gian tương lai, *ý nghĩ* của tôi sẽ như thế này, các *Điều* sẽ như thế này” − [người ấy] *đặt tâm hướng đến* việc đạt được thứ chưa đạt được; với *điều kiện* là sự *đặt tâm hướng đến* ấy nên [người ấy] *vui thú chạy theo* điều ấy; vì *vui thú chạy theo* điều ấy nên [người ấy] *ước vọng* tương lai − này các hiền giả, như vậy là *ước vọng* tương lai. {#15}
 
-14\. Kathañca, āvuso, atītaṁ nānvāgameti? Iti me cakkhu ahosi atītamaddhānaṁ iti rūpāti—tattha na chandarāgappaṭibaddhaṁ hoti viññāṇaṁ, na chandarāgappaṭibaddhattā viññāṇassa na tadabhinandati, na tadabhinandanto atītaṁ nānvāgameti. {#14}
+16\. Này các hiền giả, thế nào là không *ước vọng* tương lai? [Người ấy nghĩ:] “Mong sao trong thời gian tương lai, mắt của tôi sẽ như thế này, các *hình ảnh* sẽ như thế này” − [người ấy] không *đặt tâm hướng đến* việc đạt được thứ chưa đạt được; với *điều kiện* là sự không *đặt tâm hướng đến* ấy nên [người ấy] không *vui thú chạy theo* điều ấy; vì không *vui thú chạy theo* điều ấy nên [người ấy] không *ước vọng* tương lai. [Người ấy nghĩ:] “Mong sao trong thời gian tương lai, tai của tôi sẽ như thế này, các âm thanh sẽ như thế này” [...lặp lại...] “Mong sao trong thời gian tương lai, mũi của tôi sẽ như thế này, các mùi hương sẽ như thế này” [...lặp lại...] “Mong sao trong thời gian tương lai, lưỡi của tôi sẽ như thế này, các vị nếm sẽ như thế này” [...lặp lại...] “Mong sao trong thời gian tương lai, thân của tôi sẽ như thế này, các *xúc chạm* sẽ như thế này” [...lặp lại...] “Mong sao trong thời gian tương lai, *ý nghĩ* của tôi sẽ như thế này, các *Điều* sẽ như thế này” − [người ấy] không *đặt tâm hướng đến* việc đạt được thứ chưa đạt được; với *điều kiện* là sự không *đặt tâm hướng đến* ấy nên [người ấy] không *vui thú chạy theo* điều ấy; vì không *vui thú chạy theo* điều ấy nên [người ấy] không *ước vọng* tương lai − này các hiền giả, như vậy là không *ước vọng* tương lai. {#16}
 
-Iti me sotaṁ ahosi atītamaddhānaṁ iti saddāti …pe… iti me ghānaṁ ahosi atītamaddhānaṁ iti gandhāti … iti me jivhā ahosi atītamaddhānaṁ iti rasāti … iti me kāyo ahosi atītamaddhānaṁ iti phoṭṭhabbāti … iti me mano ahosi atītamaddhānaṁ iti dhammāti—tattha na chandarāgappaṭibaddhaṁ hoti viññāṇaṁ, na chandarāgappaṭibaddhattā viññāṇassa, na tadabhinandati, na tadabhinandanto atītaṁ nānvāgameti—evaṁ kho, āvuso, atītaṁ nānvāgameti.
+17\. Này các hiền giả, thế nào là *bị cuốn theo* (bị lôi cuốn / saṁhīrati) những *điều* hiện tại? Này các hiền giả, cả con mắt lẫn các *hình ảnh* − cả hai thứ này đều đang hiện tại. Nếu trong [trạng thái] hiện tại ấy, *nguồn thức* *bị trói buộc bởi tham đắm*, thì do *nguồn thức* *bị trói buộc bởi tham đắm* nên [người ấy] *vui thú chạy theo* điều ấy; vì *vui thú chạy theo* điều ấy nên [người ấy] *bị cuốn theo* những *điều* hiện tại. Này các hiền giả, cả lỗ tai lẫn các âm thanh [...lặp lại...] này các hiền giả, cả cái mũi lẫn các mùi hương [...lặp lại...] này các hiền giả, cả cái lưỡi lẫn các vị nếm [...lặp lại...] này các hiền giả, cả thân thể lẫn các *xúc chạm* [...lặp lại...] này các hiền giả, cả *ý nghĩ* lẫn các *Điều* − cả hai thứ này đều đang hiện tại. Nếu trong [trạng thái] hiện tại ấy, *nguồn thức* *bị trói buộc bởi tham đắm*, thì do *nguồn thức* *bị trói buộc bởi tham đắm* nên [người ấy] *vui thú chạy theo* điều ấy; vì *vui thú chạy theo* điều ấy nên [người ấy] *bị cuốn theo* những *điều* hiện tại − này các hiền giả, như vậy là *bị cuốn theo* những *điều* hiện tại. {#17}
 
-15\. Kathañca, āvuso, anāgataṁ paṭikaṅkhati? Iti me cakkhu siyā anāgatamaddhānaṁ iti rūpāti—appaṭiladdhassa paṭilābhāya cittaṁ paṇidahati, cetaso paṇidhānapaccayā tadabhinandati, tadabhinandanto anāgataṁ paṭikaṅkhati. Iti me sotaṁ siyā anāgatamaddhānaṁ iti saddāti …pe… iti me ghānaṁ siyā anāgatamaddhānaṁ iti gandhāti … iti me jivhā siyā anāgatamaddhānaṁ iti rasāti … iti me kāyo siyā anāgatamaddhānaṁ iti phoṭṭhabbāti … iti me mano siyā anāgatamaddhānaṁ iti dhammāti—appaṭiladdhassa paṭilābhāya cittaṁ paṇidahati, cetaso paṇidhānapaccayā tadabhinandati, tadabhinandanto anāgataṁ paṭikaṅkhati—evaṁ kho, āvuso, anāgataṁ paṭikaṅkhati. {#15}
+18\. Này các hiền giả, thế nào là không *bị cuốn theo* những *điều* hiện tại? Này các hiền giả, cả con mắt lẫn các *hình ảnh* − cả hai thứ này đều đang hiện tại. Nếu trong [trạng thái] hiện tại ấy, *nguồn thức* không *bị trói buộc bởi tham đắm*, thì do *nguồn thức* không *bị trói buộc bởi tham đắm* nên [người ấy] không *vui thú chạy theo* điều ấy; vì không *vui thú chạy theo* điều ấy nên [người ấy] không *bị cuốn theo* những *điều* hiện tại. Này các hiền giả, cả lỗ tai lẫn các âm thanh [...lặp lại...] này các hiền giả, cả cái mũi lẫn các mùi hương [...lặp lại...] này các hiền giả, cả cái lưỡi lẫn các vị nếm [...lặp lại...] này các hiền giả, cả thân thể lẫn các *xúc chạm* [...lặp lại...] này các hiền giả, cả *ý nghĩ* lẫn các *Điều* − cả hai thứ này đều đang hiện tại. Nếu trong [trạng thái] hiện tại ấy, *nguồn thức* không *bị trói buộc bởi tham đắm*, thì do *nguồn thức* không *bị trói buộc bởi tham đắm* nên [người ấy] không *vui thú chạy theo* điều ấy; vì không *vui thú chạy theo* điều ấy nên [người ấy] không *bị cuốn theo* những *điều* hiện tại − này các hiền giả, như vậy là không *bị cuốn theo* những *điều* hiện tại. {#18}
 
-16\. Kathañca, āvuso, anāgataṁ nappaṭikaṅkhati? Iti me cakkhu siyā anāgatamaddhānaṁ iti rūpāti—appaṭiladdhassa paṭilābhāya cittaṁ nappaṇidahati, cetaso appaṇidhānapaccayā na tadabhinandati, na tadabhinandanto anāgataṁ nappaṭikaṅkhati. Iti me sotaṁ siyā anāgatamaddhānaṁ iti saddāti …pe… iti me ghānaṁ siyā anāgatamaddhānaṁ iti gandhāti … iti me jivhā siyā anāgatamaddhānaṁ iti rasāti … iti me kāyo siyā anāgatamaddhānaṁ iti phoṭṭhabbāti … iti me mano siyā anāgatamaddhānaṁ iti dhammāti—appaṭiladdhassa paṭilābhāya cittaṁ nappaṇidahati, cetaso appaṇidhānapaccayā na tadabhinandati, na tadabhinandanto anāgataṁ nappaṭikaṅkhati—evaṁ kho, āvuso, anāgataṁ nappaṭikaṅkhati. {#16}
+19\. Này các hiền giả, Thế Tôn đã nêu ra *phần tóm tắt* một cách ngắn gọn này mà không phân tích ý nghĩa chi tiết rồi đứng dậy khỏi chỗ ngồi đi vào tinh xá: {#19}
 
-17\. Kathañca, āvuso, paccuppannesu dhammesu saṁhīrati? Yañcāvuso, cakkhu ye ca rūpā—ubhayametaṁ paccuppannaṁ. Tasmiñce paccuppanne chandarāgappaṭibaddhaṁ hoti viññāṇaṁ, chandarāgappaṭibaddhattā viññāṇassa tadabhinandati, tadabhinandanto paccuppannesu dhammesu saṁhīrati. Yañcāvuso, sotaṁ ye ca saddā …pe… yañcāvuso, ghānaṁ ye ca gandhā … yā cāvuso, jivhā ye ca rasā … yo cāvuso, kāyo ye ca phoṭṭhabbā … yo cāvuso, mano ye ca dhammā—ubhayametaṁ paccuppannaṁ. Tasmiñce paccuppanne chandarāgappaṭibaddhaṁ hoti viññāṇaṁ, chandarāgappaṭibaddhattā viññāṇassa tadabhinandati, tadabhinandanto paccuppannesu dhammesu saṁhīrati—evaṁ kho, āvuso, paccuppannesu dhammesu saṁhīrati. {#17}
+> “Quá khứ không truy tìm,\
+> [...lặp lại...]\
+> Xứng hiền trí gọi là\
+> Người có Đêm An Lành.”
 
-18\. Kathañca, āvuso, paccuppannesu dhammesu na saṁhīrati? Yañcāvuso, cakkhu ye ca rūpā—ubhayametaṁ paccuppannaṁ. Tasmiñce paccuppanne na chandarāgappaṭibaddhaṁ hoti viññāṇaṁ, na chandarāgappaṭibaddhattā viññāṇassa na tadabhinandati, na tadabhinandanto paccuppannesu dhammesu na saṁhīrati. Yañcāvuso, sotaṁ ye ca saddā …pe… yañcāvuso, ghānaṁ ye ca gandhā … yā cāvuso, jivhā ye ca rasā … yo cāvuso, kāyo ye ca phoṭṭhabbā … yo cāvuso, mano ye ca dhammā—ubhayametaṁ paccuppannaṁ. Tasmiñce paccuppanne na chandarāgappaṭibaddhaṁ hoti viññāṇaṁ, na chandarāgappaṭibaddhattā viññāṇassa na tadabhinandati, na tadabhinandanto paccuppannesu dhammesu na saṁhīrati—evaṁ kho, āvuso, paccuppannesu dhammesu na saṁhīrati. {#18}
+Này các hiền giả, tôi hiểu ý nghĩa chi tiết của *phần tóm tắt* mà Thế Tôn đã nêu ra một cách ngắn gọn [nhưng] chưa phân tích ý nghĩa chi tiết này là như vậy. Tuy nhiên, nếu các tôn giả mong muốn, các vị hãy đến gặp trực tiếp Thế Tôn và hỏi về ý nghĩa này; Thế Tôn giải thích cho các vị như thế nào thì các vị hãy ghi nhớ như thế ấy.
 
-19\. Yaṁ kho no, āvuso, bhagavā saṅkhittena uddesaṁ uddisitvā vitthārena atthaṁ avibhajitvā uṭṭhāyāsanā vihāraṁ paviṭṭho: {#19}
+20\. Thế rồi, các vị tỳ kheo ấy vui mừng đón nhận và hoan hỷ trước lời giảng của Tôn giả Mahākaccāna, đứng dậy khỏi chỗ ngồi và đi đến chỗ Thế Tôn; sau khi đến nơi, họ đảnh lễ Thế Tôn rồi ngồi sang một bên. Ngồi ở một bên, các vị tỳ kheo ấy thưa với Thế Tôn: {#20}
 
-> ‘Atītaṁ nānvāgameyya,\
-> …pe…\
-> Taṁ ve bhaddekarattoti,\
-> santo ācikkhate munī’ti.
+− Bạch Thế Tôn, Thế Tôn đã nêu ra *phần tóm tắt* một cách ngắn gọn này mà không phân tích ý nghĩa chi tiết rồi đứng dậy khỏi chỗ ngồi đi vào tinh xá:
 
-Imassa kho ahaṁ, āvuso, bhagavatā saṅkhittena uddesassa uddiṭṭhassa vitthārena atthaṁ avibhattassa evaṁ vitthārena atthaṁ ājānāmi. Ākaṅkhamānā ca pana tumhe āyasmanto bhagavantaṁyeva upasaṅkamitvā etamatthaṁ paṭipuccheyyātha, yathā vo bhagavā byākaroti tathā naṁ dhāreyyāthā”ti.
+> “Quá khứ không truy tìm,\
+> [...lặp lại...]\
+> Xứng hiền trí gọi là\
+> Người có Đêm An Lành.”
 
-20\. Atha kho te bhikkhū āyasmato mahākaccānassa bhāsitaṁ abhinanditvā anumoditvā uṭṭhāyāsanā yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdiṁsu. Ekamantaṁ nisinnā kho te bhikkhū bhagavantaṁ etadavocuṁ: “yaṁ kho no, bhante, bhagavā saṅkhittena uddesaṁ uddisitvā vitthārena atthaṁ avibhajitvā uṭṭhāyāsanā vihāraṁ paviṭṭho: {#20}
+Bạch Thế Tôn, sau khi Thế Tôn rời đi không lâu, chúng con suy nghĩ như sau: “Này các hiền giả, Thế Tôn chỉ nêu ra *phần tóm tắt* một cách ngắn gọn này mà không phân tích ý nghĩa chi tiết rồi đã đứng dậy khỏi chỗ ngồi đi vào tinh xá:
 
-> ‘Atītaṁ nānvāgameyya,\
-> …pe…\
-> Taṁ ve bhaddekarattoti,\
-> santo ācikkhate munī’ti.
+> Quá khứ không truy tìm,\
+> Tương lai không ước vọng;\
+> Quá khứ đã qua rồi,\
+> Tương lai lại chưa đến.
+>
+> Chỉ pháp ngay hiện tại,\
+> Thấy rõ pháp tại đó;\
+> Không lay chuyển, dao động,\
+> Người trí lấy đây luyện.
+>
+> Hôm nay phải nhiệt tâm,\
+> Mai chết ai nào biết;\
+> Chẳng thể nào thương lượng,\
+> Với đại quân thần chết.
+>
+> Sống như vậy, nhiệt tâm,\
+> Ngày đêm không biếng nhác;\
+> Xứng hiền trí gọi là\
+> Người có Đêm An Lành.
 
-Tesaṁ no, bhante, amhākaṁ, acirapakkantassa bhagavato, etadahosi: ‘idaṁ kho no, āvuso, bhagavā saṅkhittena uddesaṁ uddisitvā vitthārena atthaṁ avibhajitvā uṭṭhāyāsanā vihāraṁ paviṭṭho:
+Ai có thể phân tích ý nghĩa chi tiết của *phần tóm tắt* mà Thế Tôn đã nêu ra một cách ngắn gọn [nhưng] chưa phân tích ý nghĩa chi tiết này?” Bạch Thế Tôn, rồi chúng con suy nghĩ: “Tôn giả Mahākaccāna này là người được bậc Đạo Sư tán thán và được các vị đồng phạm hạnh có trí kính trọng. Tôn giả Mahākaccāna có khả năng phân tích ý nghĩa chi tiết của *phần tóm tắt* mà Thế Tôn đã nêu ra một cách ngắn gọn [nhưng] chưa phân tích ý nghĩa chi tiết này. Chi bằng chúng ta hãy đến gặp Tôn giả Mahākaccāna; sau khi đến nơi, chúng ta hãy hỏi Tôn giả Mahākaccāna về ý nghĩa này.” Thế rồi, bạch Thế Tôn, chúng con đã đến gặp Tôn giả Mahākaccāna; sau khi đến nơi, chúng con đã hỏi Tôn giả Mahākaccāna về ý nghĩa này. Và bạch Thế Tôn, ý nghĩa đã được Tôn giả Mahākaccāna phân tích cho chúng con bằng những cách thức này, những từ ngữ này và những câu chữ này.
 
-> “Atītaṁ nānvāgameyya,\
-> nappaṭikaṅkhe anāgataṁ;\
-> Yadatītaṁ pahīnaṁ taṁ,\
-> appattañca anāgataṁ.
+21\. − Này các tỳ kheo, Mahākaccāna là bậc có trí; này các tỳ kheo, Mahākaccāna là bậc đại tuệ. Này các tỳ kheo, ngay cả nếu các ông có đến hỏi Ta về ý nghĩa này, Ta cũng sẽ giải thích chính xác như những gì Mahākaccāna đã giải thích. Chính đó là ý nghĩa của bài giảng này. Các ông hãy ghi nhớ như vậy. {#21}
 
-> Paccuppannañca yo dhammaṁ,\
-> tattha tattha vipassati;\
-> Asaṁhīraṁ asaṅkuppaṁ,\
-> taṁ vidvā manubrūhaye.
+Thế Tôn nói như vậy. Các vị tỳ kheo ấy hoan hỷ, vui mừng đón nhận lời Thế Tôn giảng.
 
-> Ajjeva kiccamātappaṁ,\
-> ko jaññā maraṇaṁ suve;\
-> Na hi no saṅgaraṁ tena,\
-> mahāsenena maccunā.
-
-> Evaṁvihāriṁ ātāpiṁ,\
-> ahorattamatanditaṁ;\
-> Taṁ ve bhaddekarattoti,\
-> santo ācikkhate munī”ti.
-
-Ko nu kho imassa bhagavatā saṅkhittena uddesassa uddiṭṭhassa vitthārena atthaṁ avibhattassa vitthārena atthaṁ vibhajeyyā’ti? Tesaṁ no, bhante, amhākaṁ etadahosi: ‘ayaṁ kho āyasmā mahākaccāno satthu ceva saṁvaṇṇito sambhāvito ca viññūnaṁ sabrahmacārīnaṁ. Pahoti cāyasmā mahākaccāno imassa bhagavatā saṅkhittena uddesassa uddiṭṭhassa vitthārena atthaṁ avibhattassa vitthārena atthaṁ vibhajituṁ. Yannūna mayaṁ yenāyasmā mahākaccāno tenupasaṅkameyyāma; upasaṅkamitvā āyasmantaṁ mahākaccānaṁ etamatthaṁ paṭipuccheyyāmā’ti. Atha kho mayaṁ, bhante, yenāyasmā mahākaccāno tenupasaṅkamimha; upasaṅkamitvā āyasmantaṁ mahākaccānaṁ etamatthaṁ paṭipucchimha. Tesaṁ no, bhante, āyasmatā mahākaccānena imehi ākārehi imehi padehi imehi byañjanehi attho vibhatto”ti.
-
-21\. “Paṇḍito, bhikkhave, mahākaccāno; mahāpañño, bhikkhave mahākaccāno. Mañcepi tumhe, bhikkhave, etamatthaṁ paṭipuccheyyātha, ahampi taṁ evamevaṁ byākareyyaṁ yathā taṁ mahākaccānena byākataṁ. Eso cevetassa attho. Evañca naṁ dhārethā”ti. {#21}
-
-Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandunti.
-
-Mahākaccānabhaddekarattasuttaṁ niṭṭhitaṁ tatiyaṁ.
+Kinh Đại Ca-chiên-diên và Người có Đêm An Lành, bài kinh thứ ba, kết thúc.

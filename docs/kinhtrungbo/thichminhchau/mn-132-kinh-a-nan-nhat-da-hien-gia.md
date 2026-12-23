@@ -26,22 +26,22 @@ Tỷ-kheo với bài thuyết pháp? Ông có phải đã giảng Nhứt Dạ Hi
 -- Ðúng vậy, bạch Thế Tôn, con đã thuyết thị, khích lệ, làm cho phấn khởi, làm cho hoan hỷ các Tỷ-
 kheo với bài thuyết pháp. Con đã giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết:
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng.*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển*
-*Biết vậy, nên tu tập,*
-*Hôm nay nhiệt tâm làm,*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được,*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm,*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Và này các Hiền giả, thế nào là truy tìm quá khứ? Vị ấy nghĩ: "Như vậy là sắc của tôi trong quá khứ", và
 truy tìm sự hân hoan trong ấy; "Như vậy là thọ của tôi trong quá khứ", và truy tìm sự hân hoan trong ấy;
@@ -86,23 +86,22 @@ ngã trong sắc; không quán thọ... không quán tưởng... không quán h�
 không quán tự ngã là có thức, không quán thức trong tự ngã, không quán tự ngã trong thức. Như vậy,
 này các Hiền giả, là không bị lôi cuốn trong các pháp hiện tại.
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng.*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển*
-*Biết vậy, nên tu tập,*
-*Hôm nay nhiệt tâm làm,*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được,*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm,*
-*Ðêm ngày không mệt mỏi,*
-
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Như vậy, bạch Thế Tôn, con đã thuyết thị, khích lệ, làm cho phấn khởi, làm cho hoan hỷ các Tỷ-kheo.
 Con đã giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết.
@@ -111,22 +110,22 @@ Con đã giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết.
 khởi, làm cho hoan hỷ các Tỷ-kheo với bài thuyết pháp. Ông đã giảng Nhứt Dạ Hiền Giả, tổng thuyết và
 biệt thuyết.
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng.*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển*
-*Biết vậy, nên tu tập,*
-*Hôm nay nhiệt tâm làm,*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được,*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm,*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 -- Và thế nào, này Ananda, thế nào là truy tìm quá khứ? Vị ấy nghĩ: "Như vậy là sắc của tôi trong quá
 khứ", và truy tìm sự hân hoan trong ấy; "Như vậy là thọ của tôi trong quá khứ", và truy tìm sự hân hoan
@@ -170,22 +169,22 @@ trong sắc; không quán thọ... không quán tưởng... không quán hành..
 quán tự ngã là có thức, không quán thức trong tự ngã, không quán tự ngã trong thức. Như vậy, này
 Ananda, là không bị lôi cuốn trong các pháp hiện tại.
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng.*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển*
-*Biết vậy, nên tu tập,*
-*Hôm nay nhiệt tâm làm,*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được,*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm,*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Thế Tôn thuyết giảng như vậy. Tôn giả Ananda hoan hỷ tín thọ lời Thế Tôn dạy.
 

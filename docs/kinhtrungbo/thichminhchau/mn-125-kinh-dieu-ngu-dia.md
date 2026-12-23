@@ -147,6 +147,7 @@ ngà, không có di động vòi. Con vương tượng là con voi có thể nh�
 nhẫn chịu tiếng vang động của trống lớn, trống nhỏ, tù và, (như là) vàng ròng tẩy sạch các tỳ vết nhơ
 bẩn, xứng đáng vua (dùng), một sở hữu của vua, một biểu tượng của vua.
 
+<!--pg-->
 Cũng vậy, này Aggivessana, ở đây, Như Lai xuất hiện ở đời là bậc A-la-hán, Chánh Biến Tri, Minh
 Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế
 Tôn. Như Lai sau khi riêng tự chứng ngộ với thượng trí, thế giới này là Thiên giới, Ma giới, Phạm thiên

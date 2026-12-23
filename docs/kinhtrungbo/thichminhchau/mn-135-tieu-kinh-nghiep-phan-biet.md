@@ -36,6 +36,7 @@ rộng rãi điều mà Tôn giả Gotama nói một cách vắn tắt, không c
 
 Thanh niên Subha Todeyyaputta vâng đáp Thế Tôn. Thế Tôn nói như sau:
 
+<!--pg-->
 -- Ở đây, này Thanh niên, có người đàn bà hay người đàn ông, sát sanh, tàn nhẫn, tay lấm máu, tâm
 chuyên sát hại đả thương, tâm không từ bi đối với các loại chúng sanh. Do nghiệp ấy, thành đạt như vậy,
 thành tựu như vậy, sau khi thân hoại mạng chung, bị sanh vào cõi dữ, ác thú, đọa xứ, địa ngục. Nếu sau
@@ -53,6 +54,7 @@ Thiên giới, ở đời, nếu người ấy đi đến loài Người, chỗ 
 Con đường ấy đưa đến trường thọ, này Thanh niên, tức là từ bỏ sát sanh, tránh xa sát sanh, bỏ trượng, bỏ
 kiếm, biết tàm quý, có lòng từ, sống thương xót đến hạnh phúc tất cả chúng sanh và loài hữu tình.
 
+<!--pg-->
 Ở đây, này Thanh niên, có người đàn bà hay người đàn ông, tánh hay não hại các loài hữu tình, với tay,
 hay với cục đất, hay với cây gậy, hay với cây đao. Do nghiệp ấy, thành đạt như vậy, thành tựu như vậy,
 sau khi thân hoại mạng chung, người ấy sanh vào cõi dữ, ác thú, đọa xứ, địa ngục. Nếu sau khi thân hoại
@@ -66,6 +68,7 @@ tình, với tay, hay với cục đất, hay với cây gậy, hay với cây �
 thú... người ấy được ít bệnh hoạn. Con đường ấy đưa đến ít bệnh hoạn... tánh không não hại... hay với
 cây đao.
 
+<!--pg-->
 Ở đây, này Thanh niên, có người đàn bà hay người đàn ông, phẫn nộ, nhiều phật ý, bị nói đến một chút
 thời bất bình, phẫn nộ, sân hận, chống đối, và tỏ lộ phẫn nộ, sân hận, bất mãn. Do nghiệp ấy, thành đạt
 như vậy... cõi dữ... xấu sắc. Con đường ấy đưa đến xấu sắc, này Thanh niên, tức là phẫn nộ... bất mãn.
@@ -75,6 +78,7 @@ cho bị nói đến nhiều, cũng không bất bình, phẫn nộ, sân hận,
 hận, bất mãn. Do nghiệp ấy, thành đạt như vậy.... thiện thú... đẹp sắc (pasadika: hoan hỷ) Con đường ấy
 đưa đến đẹp sắc, này Thanh niên, tức là không phẫn nộ... không bất mãn.
 
+<!--pg-->
 Ở đây, này Thanh niên, có người đàn bà hay người đàn ông, tật đố, đối với người khác được quyền lợi,
 được tôn trọng, cung kính, tôn sùng, đảnh lễ, cúng dường, sanh tật đố, sanh tâm, ôm ấp tâm tật đố. Do
 nghiệp ấy, thành đạt như vậy... ác thú... quyền thế nhỏ. Con đường ấy đưa đến quyền thế nhỏ này thanh
@@ -93,6 +97,7 @@ Nhưng ở đây, này Thanh niên, có người đàn bà hay người đàn ô
 môn các đồ ăn uống... ngọa cụ, nhà cửa, đèn đuốc . Do nghiệp ấy... thiện thú... nhiều tài sản. Con đường
 đưa đến nhiều tài sản... ngọa cụ, nhà cửa, đèn đuốc.
 
+<!--pg-->
 Ở đây, này Thanh niên, có người đàn bà hay người đàn ông ngạo nghễ, kiêu mạn, không đảnh lễ những
 người đáng đảnh lễ, không đứng dậy đối với người đáng đứng dậy, không mời ngồi những người đáng
 mời ngồi, không nhường chỗ đi cho những người đáng được nhường chỗ đi, không tôn trọng những
@@ -115,6 +120,7 @@ Nhưng ở đây, này Thanh niên, có người đàn bà hay người đàn ô
 có hỏi: "Thưa Tôn giả, thế nào là thiện? Thế nào là bất thiện... lợi ích, an lạc lâu dài? Do nghiệp ấy...
 thiện thú... đầy đủ trí tuệ. Con đường đưa đến đầy đủ trí tuệ... lợi ích, an lạc lâu dài".
 
+<!--pg-->
 Ở đây, này Thanh niên, con đường đưa đến đoản thọ, dẫn đến đoản thọ, con đường đưa đến trường thọ,
 dẫn đến trường thọ; con đường đưa đến nhiều bệnh, dẫn đến nhiều bệnh; con đường đưa đến ít bệnh, dẫn
 đến ít bệnh; con đường đưa đến xấu sắc, dẫn đến xấu sắc; con đường đưa đến đẹp sắc, dẫn đến đẹp sắc;

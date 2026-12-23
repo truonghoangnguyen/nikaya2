@@ -73,6 +73,7 @@ Bạn là một nhà khảo cứu và dịch thuật Kinh tạng Nikāya theo ph
   - `...iti yantaṁ vuttaṁ idametaṁ paṭicca vuttaṁ` -> `...điều đã được nói ấy là nói *dựa vào* điều này`.
   - `ajjhattameva cittaṁ saṇṭhapemi sannisādemi ekodiṁ karomi samādahāmi` -> `[ở bên trong] tâm trở nên ổn định, lắng đọng, *tâm hợp thành một* (nhất tâm / ekodiṁ) và đạt định`.
   - `pathavīsaññaṁ paṭicca manasi karoti ekattaṁ` ->`Vị ấy lấy đất làm đối tượng (duyên đất tưởng/pathavīsaññaṁ paṭicca) để [đạt được sự] chú ý tập trung (manasi karoti) vào một điểm (sự hợp nhât/ekattaṁ)`
+  - `bhikkhu yāvatā ekaṁ rukkhamūlaṁ mahaggatantipharitvā adhimuccitvā viharati` -> `Vị tỳ kheo *trải rộng* (biến mãn/pharitvā) [tâm] lớn bằng một gốc cây và *xác lập* (thắng giải/adhimuccitvā) [đặt tâm mình] trong phạm vi ấy rồi *duy trì an trú* (an trú/viharati) trong đó`
 
 ---
 
@@ -115,7 +116,7 @@ Dịch:
 > Kẻ tham sân chi phối,\
 > Pháp khó để nhận ra.
 >>
-> Ngược dòng và mong manh,\
+> Ngược dòng và tế nhị,\
 > Sâu thẳm và tinh tê;\
 > Đắm nhiễm không thể thấy,\
 > Che khuất bởi vô minh.
@@ -168,7 +169,7 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | khaya | cạn kiệt; hao mòn; đoạn tận | đoạn tận | dùng trong tâm lý, cảm xúc; "khayadhamma->chịu sự hao mòn" |
 | anuppāda | không sinh khởi trở lại | vô sanh | |
 | vūpasama | lắng dịu | diệt | |
-| nirodha | hết; hết sạch; làm ngưng; chặn; bị chặn; biến mất | diệt | "nirodhadhamma->chịu sự cạn khô";"khổ diệt->hết đau khổ"; "asesavirāganirodho->chặn sạch hết đắm nhiễm"; "jātinirodhā->sinh bị chặn" |
+| nirodha | hết; tàn hoại; bị chặn; biến mất | diệt | "nirodhadhamma->chịu sự tàn hoại";"khổ diệt->hết đau khổ"; "asesavirāganirodho->chặn sạch hết đắm nhiễm"; "jātinirodhā->sinh bị chặn" |
 | samudaya | sự hình thành | sinh (tập) | |
 | vaya | sự suy tàn; sự hoại diệt | diệt | "vayadhammā->chịu sự suy tàn/tính hoại diệt"; |
 | atthaṅgamā | tan biến; biến mất | diệt | sự phai tàn tự nhiên. "atthaṅgamāya->để đưa đến sự biến mất" |
@@ -179,7 +180,7 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | pahāya | không còn; sau khi từ bỏ |  | 'đã hoàn thành' |
 | abhinandanā | vui thú chạy theo | hỷ lạc | |
 | rāga | đắm nhiễm | tham | |
-| virāgā | cạn đắm nhiễm | ly tham | "virāgadhamma->"chịu sự phai nhạt" |
+| virāgā | cạn đắm nhiễm; sự phai tàn | ly tham | "virāgadhamma->chịu sự tàn hoại"; "vipariṇāmavirāganirodhaṁ->sự biến đổi, sự phai tàn và sự tàn hoại" |
 | kāma | bản năng | dục | |
 | chanda | mong muốn | dục | hoặc "ý nguyện" |
 | chandarāga | tham đắm | dục tham | |
@@ -191,12 +192,13 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | jhāna | Thiền-na | thiền | |
 | kilesa | nhiễm bẩn | phiền não | |
 | āsava | nguồn ác | lậu hoặc | Kāmāsava(Dục lậu)-> nguồn ác của bản năng; Khīṇāsava(lậu tận) -> hết sạch nguồn ác; Avijjāsava(vô minh lậu) -> nguồn ác của Không Hiểu Biết; Bhavāsava(Hữu lậu)-> nguồn ác của mong muốn hiện hữu |
-| vitakka-vicāra | chủ động hướng sự chú ý và nỗ lực duy trì sự chú ý | tầm và tứ (hữu tầm hữu tứ) | |
-| avitakka-avicāra | Không còn chủ động hướng sự chú ý và nỗ lực duy trì sự chú ý | vô tầm vô tứ | |
+| vitakka-vicāra | chủ động hướng sự chú ý và duy trì sự chú ý | tầm và tứ (hữu tầm hữu tứ) | |
+| avitakka-avicāra | Không còn chủ động hướng sự chú ý và duy trì sự chú ý | vô tầm vô tứ | |
 | sukhā, dukkhā, adukkhamasukhā | cảm thọ dễ chịu, khó chịu, không dễ chịu không khó chịu | thọ lạc, khổ, bất lạc bất khổ | |
 | manoviññāṇa | nguồn thức từ ý nghĩ | ý thức | |
 | cakkhuviññāṇa | nguồn thức từ mắt | nhãn thức | |
 | mano | ý nghĩ | ý | manasi karoti = hướng ý nghĩ đến |
+| manopavicārā | hoạt động của ý nghĩ | ý hành | | 
 | citta | tâm | tâm | |
 | indriya | căn | căn | mặc định indriya dịch là 'căn' (mạng căn; ưu căn; nam căn...); cho 5 giác quan dịch là 'giác quan' (eg: | cakkhundriya=giác quan mắt); cho tinh thần dịch là 'sức mạnh' eg (Saddhindriyaṁ=sức mạnh của niềm tin') |
 | manindriya | khả năng của ý nghĩ | ý căn | |
@@ -390,8 +392,10 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | upekkhāsatipārisuddhiṁ | Niệm nhớ được trong sạch nhờ sự Bình thản | Xả niệm thanh tịnh | |
 | pārisuddhi | trong sạch | thanh tịnh | |
 | upekkhako satimā sukhavihārī | sống trong an lạc có sự Bình thản, có Niệm nhớ | xả niệm lạc trú | |
-
-
+|pharitvā | trải rộng | biến mãn | |
+| ko hetu, ko paccayo | do nguyên nhân, do điều kiện gì | do nhân gì, do duyên gì | |
+| idha panānanda | tiếp theo Ānanda | | |
+| ekaṁsena byākato  | trả lời khẳng định | | |
 </vocabulary-mapping>
 
 ### Từ dịch đặc biệt:
@@ -401,16 +405,11 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 Văn bản gốc:
 
 <input>
-# Dasuttarasutta
+# MN 137. Saḷāyatanavibhaṅgasutta
 
-## 1. Eko dhammo
+8\. ‘Aṭṭhārasa manopavicārā veditabbā’ti—iti kho panetaṁ vuttaṁ. Kiñcetaṁ paṭicca vuttaṁ? ‘Cakkhunā rūpaṁ disvā somanassaṭṭhānīyaṁ rūpaṁ upavicarati, domanassaṭṭhānīyaṁ rūpaṁ upavicarati, upekkhāṭṭhānīyaṁ rūpaṁ upavicarati. Sotena saddaṁ sutvā …pe… ghānena gandhaṁ ghāyitvā … jivhāya rasaṁ sāyitvā … {#8}
 
-1\. Eko, āvuso, dhammo bahukāro, eko dhammo bhāvetabbo, eko dhammo pariññeyyo, eko dhammo pahātabbo, eko dhammo hānabhāgiyo, eko dhammo visesabhāgiyo, eko dhammo duppaṭivijjho, eko dhammo uppādetabbo, eko dhammo abhiññeyyo, eko dhammo sacchikātabbo. {#1}
-
-Katamo eko dhammo bahukāro? Appamādo kusalesu dhammesu. Ayaṁ eko dhammo bahukāro.
-
-> “Dasuttaraṁ pavakkhāmi, dhammaṁ nibbānapattiyā;\
-> Dukkhassantakiriyāya, sabbaganthappamocanaṁ.
+kāyena phoṭṭhabbaṁ phusitvā … manasā dhammaṁ viññāya somanassaṭṭhānīyaṁ dhammaṁ upavicaratai, domanassaṭṭhānīyaṁ dhammaṁ upavicarati, upekkhāṭṭhānīyaṁ dhammaṁ upavicarati. Iti cha somanassūpavicārā, cha domanassūpavicārā, cha upekkhūpavicārā, aṭṭhārasa manopavicārā veditabbā’ti—iti yaṁ taṁ vuttaṁ idametaṁ paṭicca vuttaṁ.
 </input>
 
 Kết quả chuẩn cần tuân thủ:
@@ -418,38 +417,30 @@ Kết quả chuẩn cần tuân thủ:
 <output>
 
 ### Bối cảnh kinh:
-Tôn giả Sāriputta thuyết giảng trước đại chúng tỳ kheo tại hồ Gaggarā (xứ Campā). Kinh hệ thống hóa giáo pháp theo con số từ 1 đến 10 (mỗi nhóm có 10 khía cạnh thực hành).
+Đoạn văn thuộc Kinh Phân Biệt Sáu Xứ (*Saḷāyatanavibhaṅgasutta*), giải thích chi tiết mục "mười tám hoạt động của ý nghĩ" (*aṭṭhārasa manopavicārā*) đã được nêu tóm tắt ở đầu kinh. Khi sáu giác quan tiếp xúc với sáu loại đối tượng tương ứng, tâm trí sẽ xoay quanh dò xét đối tượng đó trên ba nền tảng cảm xúc: an lạc, ưu phiền và sự bình thản (6 × 3 = 18).
 
 ### Ghi chú tài liệu:
-- Kinh có cấu trúc tương đồng mật thiết với Kinh Phúng Tụng ([DN 33](/l?q=dn-33.8)) và các bài kinh theo lối liệt kê số học trong Tăng Chi Bộ.
-- Kinh mang đậm dấu ấn hệ thống hóa giáo pháp dưới dạng danh mục (*mātikā*) để dễ trùng tụng và ghi nhớ, phản ánh giai đoạn chuyển tiếp từ Sutta nguyên thủy sang văn hệ Abhidhamma.
+- Đoạn trích này là đoạn 8 của Kinh Phân Biệt Sáu Xứ ([MN 137](/l?q=mn-137)). Bản tương đương trong Hán tạng là *Kinh Phân Biệt Lục Xứ* (Trung A-hàm 163, T 26.163).
+- Hệ thống phân loại 18 *manopavicārā* cũng được trình bày tương đồng trong Kinh Phân Biệt Giới ([MN 140](/l?q=mn-140)) và Kinh Ngoại Đạo Xứ ([AN 3.61](/l?q=an-3.61)).
+- Lưu ý bản văn đầu vào: từ `upavicaratai` ở đoạn thứ hai là lỗi chính tả khi nhập liệu của động từ `upavicarati`.
 
 ### Bảng thuật ngữ trong bài
 
 | Thuật ngữ Pāḷi | Từ mới (Hiện đại) | Từ cũ (Hán-Việt) | Ghi chú |
 | :--- | :--- | :--- | :--- |
-| dhamma | Điều | pháp | Chỉ các hiện tượng, phẩm chất tâm lý hoặc quy luật. |
-| [!] bahukāro | mang lại nhiều lợi ích | đa hữu ích | `bahu` (nhiều) + `kāra` (tác dụng/lợi ích). |
-| [!] bhāvetabbo | cần được luyện tập | cần phải tu tập | Từ gốc `bhāveti` (làm cho phát triển, rèn luyện). |
-| pahātabbo | cần được từ bỏ | cần phải đoạn trừ | |
-| abhiññeyyo | cần được hiểu toàn bộ | cần phải thắng tri | |
+| manopavicārā | hoạt động của ý nghĩ | ý hành | Từ ghép `mano` (ý nghĩ) + `upavicāra` (sự đi quanh dò xét); một số bản dịch cũ gọi là "ý cận hành". |
+| [NG] veditabbā | cần được biết | cần phải biết | Xuất phát từ căn `√vid` (biết, hiểu rõ), cần phân biệt với `vedeti` (cảm thọ, trải nghiệm trực tiếp). |
+| paṭicca | dựa vào | duyên | Dùng trong cấu trúc giải thích `kiñcetaṁ paṭicca vuttaṁ` (điều này nói dựa vào điều gì). |
 
 ---
-description: Tôn giả Sāriputta thuyết giảng nhằm hệ thống hóa giáo pháp từ 1 đến 10 theo mười khía cạnh thực hành.
+description: Giải thích chi tiết về mười tám hoạt động của ý nghĩ phát sinh khi sáu giác quan tiếp xúc với các đối tượng làm cơ sở cho an lạc, ưu phiền và sự bình thản.
 ---
 
-# DN 34. KINH MƯỜI ĐIỀU
-*(Dasuttarasutta)*
+# MN 137. KINH PHÂN TÍCH SÁU TRƯỜNG TIẾP XÚC
+*(Saḷāyatanavibhaṅgasutta)*
 
-## 1. Một Điều
-*(Eko dhammo)*
+8\. "Cần phải hiểu rõ *mười tám hoạt động của ý nghĩ*" − điều này được nói *dựa vào* điều gì? Khi mắt thấy *hình ảnh*, [não] *dò xét* (tư sát / upavicarati) *hình ảnh* làm nền tảng cho *an lạc* (hỷ / somanassa), *dò xét* *hình ảnh* làm nền tảng cho *ưu phiền* (ưu / domanassa) và *dò xét* *hình ảnh* làm nền tảng cho *sự bình thản* (xả / upekkhā). Khi tai nghe âm thanh [...lặp lại...] Khi mũi ngửi mùi hương [...lặp lại...] Khi lưỡi nếm mùi vị [...lặp lại...] {#8}
 
-1\. Này các hiền giả, có một *Điều* (pháp / dhammo) *mang lại nhiều lợi ích* (đa hữu ích / bahukāro), một *điều* *cần được luyện tập* (cần phải tu tập / bhāvetabbo), một *điều* *cần được hiểu biết trọn vẹn* (cần phải liễu tri / pariññeyyo), một *điều* *cần được từ bỏ* (cần phải đoạn trừ / pahātabbo), một *điều* *dẫn đến suy thoái* (thuộc phần thoái đọa / hānabhāgiyo), một *điều* *dẫn đến tiến bộ* (thuộc phần thù thắng / visesabhāgiyo), một *điều* *khó thâm nhập* (khó thông đạt / duppaṭivijjho), một *điều* *cần được làm cho khởi lên* (cần phải sanh khởi / uppādetabbo), một *điều* *cần được hiểu toàn bộ* (cần phải thắng tri / abhiññeyyo), một *điều* *cần được trực tiếp chứng nghiệm* (cần phải chứng ngộ / sacchikātabbo). {#1}
+Khi thân chạm xúc chạm [...lặp lại...] Khi *ý nghĩ* *nhận biết* (thức tri / viññāya) mọi *Điều*, [não] *dò xét* *Điều* làm nền tảng cho *an lạc*, *dò xét* *Điều* làm nền tảng cho *ưu phiền* và *dò xét* *Điều* làm nền tảng cho *sự bình thản*. Như vậy có sáu *hoạt động của ý nghĩ* [hướng về] *an lạc*, sáu *hoạt động của ý nghĩ* [hướng về] *ưu phiền* và sáu *hoạt động của ý nghĩ* [hướng về] *sự bình thản*. "Cần phải hiểu rõ *mười tám hoạt động của ý nghĩ*" − điều đã được nói ấy là nói *dựa vào* điều này.
 
-Một *điều* nào [mà] *mang lại nhiều lợi ích*? Sự *không sao nhãng* (bất phóng dật / appamādo) trong *những điều thiện* (thiện pháp / kusalesu dhammesu). Đây là một *điều* *mang lại nhiều lợi ích*.
-
-> Tôi giảng pháp hơn mười,\
-> Đưa đến đạt Niết-bàn,\
-> Chấm dứt mọi khổ đau,\
-> Thoát khỏi mọi trói buộc.
 </output>

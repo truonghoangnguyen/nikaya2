@@ -5,7 +5,7 @@ const life_of_budda = [
   { text: "GHI CHÚ CHO ẤN BẢN LẦN THỨ BA", link: "/the-life-of-the-buddha/07-ghi-chu-cho-an-ban-lan-thu-ba.md" },
   { text: "LỜI GIỚI THIỆU", link: "/the-life-of-the-buddha/08-loi-gioi-thieu.md" },
   { text: "CÁC GIỌNG KỂ", link: "/the-life-of-the-buddha/09-cac-giong-ke.md" },
-  { text: "ĐẢN SANH VÀ NHỮNG NĂM ĐẦU ĐỜI", link: "/the-life-of-the-buddha/10-1-an-sanh-va-nhung-nam-dau-oi.md" },
+  { text: "ĐẢN SANH VÀ NHỮNG NĂM ĐẦU ĐỜI", link: "/the-life-of-the-buddha/10-1-an-sanh-va-nhung-nam-dau-doi.md" },
   { text: "HÀNH TRÌNH TÌM CẦU GIÁC NGỘ", link: "/the-life-of-the-buddha/11-2-hanh-trinh-tim-cau-giac-ngo.md" },
   { text: "SAU KHI GIÁC NGỘ", link: "/the-life-of-the-buddha/12-3-sau-khi-giac-ngo.md" },
   { text: "SỰ TRUYỀN BÁ GIÁO PHÁP", link: "/the-life-of-the-buddha/13-4-su-truyen-ba-giao-phap.md" },
@@ -23,9 +23,8 @@ const life_of_budda = [
   { text: "ĐẠI HỘI KẾT TẬP ĐẦU TIÊN", link: "/the-life-of-the-buddha/25-16-ai-hoi-ket-tap-dau-tien.md" },
   { text: "LIST OF SOURCES", link: "/the-life-of-the-buddha/26-list-of-sources.md" },
   { text: "UDĀNA", link: "/the-life-of-the-buddha/27-udana.md" },
-  { text: "INDEX", link: "/the-life-of-the-buddha/28-index.md" },
+  //{ text: "INDEX", link: "/the-life-of-the-buddha/28-index.md" },
   { text: "VỀ TÁC GIẢ", link: "/the-life-of-the-buddha/29-ve-tac-gia.md" },
-  { text: "CUỘC ĐỜI ĐỨC PHẬT", link: "/the-life-of-the-buddha/index.md" },
   { text: "LIST OF SOURCES", link: "/the-life-of-the-buddha/list-of-sources.md" },
 ];
 export default life_of_budda;

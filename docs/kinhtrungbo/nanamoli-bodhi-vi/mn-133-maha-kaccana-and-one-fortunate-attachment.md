@@ -21,29 +21,31 @@ Vị trời ấy nói như vậy, rồi biến mất ngay lập tức.
 
 4\. "Vậy thì, này Tỳ kheo, hãy lắng nghe và chú tâm kỹ những gì Ta sẽ nói." - "Vâng, bạch Thế Tôn," Tôn giả Samiddhi đáp. Đức Thế Tôn dạy: {#4}
 
-5\. "Đừng tìm về quá khứ, {#5}
-Đừng ước vọng tương lai;
-Quá khứ đã đoạn tận,
-Tương lai lại chưa đến.
-
-Chỉ có pháp hiện tại (presently arisen state - paccuppanna dhamma - những gì đang sinh khởi ngay trong giây phút hiện tại),
-Tuệ quán (insight - vipassanā - sự thấy biết rõ ràng, trực tiếp về bản chất thực sự của sự vật, hiện tượng) chính ở đây;
-Không động, không lay chuyển,
-Biết vậy, nên tu tập.
-
-Hôm nay cần tinh tấn,
-Ai biết chết ngày mai?
-Không ai điều đình được,
-Với đại quân thần chết.
-
-Ai sống nhiệt tâm như vậy,
-Đêm ngày không mệt mỏi,
-Người ấy, bậc Thánh lặng lẽ (Peaceful Sage - Muni - người đã đạt được sự an tịnh nội tâm, bậc thánh) gọi là,
-Người sống một đêm an lành."
+5\. {#5}
+> 'Đừng tìm về quá khứ,\
+> Đừng ước vọng tương lai;\
+> Quá khứ đã đoạn tận\
+> Tương lai lại chưa đến.
+> 
+> Chỉ có pháp hiện tại\
+> Tuệ quán chính ở đây.\
+> Thấy rõ pháp hiện tại,\
+> Bất động, không lay chuyển.
+> 
+> Hôm nay cần tinh tấn,\
+> Ai biết chết ngày mai?\
+> Không ai mặc cả được,\
+> Với đại quân thần chết.
+> 
+> Người sống nhiệt tâm như vậy,\
+> Không mỏi mệt đêm ngày\
+> Xứng gọi: Người biết sống,\
+> Một đêm thật an lành
+> Bậc Thánh Tĩnh Lặng dạy.'
 
 6\. Đức Thế Tôn đã nói như vậy. Nói xong, Đấng Thiện Thệ (Sublime One - Sugata - người đã đi đến nơi tốt đẹp, một danh hiệu của Phật) đứng dậy từ chỗ ngồi và đi vào tịnh xá. {#6}
 
-7\. Bấy giờ, không lâu sau khi Đức Thế Tôn đi vào, các vị Tỳ kheo bàn luận với nhau: [^1219] "Này các bạn, Đức Thế Tôn đã đứng dậy từ chỗ ngồi và đi vào tịnh xá sau khi chỉ nói tóm tắt mà không giải thích ý nghĩa chi tiết. Vậy ai sẽ giải thích chi tiết điều này?" [194] Rồi họ nghĩ: "Tôn giả Đại Ca Chiên (Mahā Kaccāna) được Bậc Đạo Sư (Teacher - Satthā - người thầy dẫn đường tâm linh, chỉ Đức Phật) tán thán và được các bạn đồng tu thông thái kính trọng. Ngài có khả năng giải thích ý nghĩa chi tiết. Hay là chúng ta đến gặp ngài và hỏi ngài về ý nghĩa của điều này." {#7}
+7\. Bấy giờ, không lâu sau khi Đức Thế Tôn đi vào, các vị Tỳ kheo bàn luận với nhau: [1219](/kinhtrungbo/nanamoli-bodhi-vi/notes/133#1219){.note} "Này các bạn, Đức Thế Tôn đã đứng dậy từ chỗ ngồi và đi vào tịnh xá sau khi chỉ nói tóm tắt mà không giải thích ý nghĩa chi tiết. Vậy ai sẽ giải thích chi tiết điều này?" [194] Rồi họ nghĩ: "Tôn giả Đại Ca Chiên (Mahā Kaccāna) được Bậc Đạo Sư (Teacher - Satthā - người thầy dẫn đường tâm linh, chỉ Đức Phật) tán thán và được các bạn đồng tu thông thái kính trọng. Ngài có khả năng giải thích ý nghĩa chi tiết. Hay là chúng ta đến gặp ngài và hỏi ngài về ý nghĩa của điều này." {#7}
 
 8\. Sau đó, các vị Tỳ kheo đến gặp Tôn giả Đại Ca Chiên và chào hỏi ngài. Sau khi trao đổi những lời thăm hỏi thân tình, họ ngồi xuống một bên và kể lại cho ngài nghe những gì đã xảy ra, rồi nói thêm: "Xin Tôn giả Đại Ca Chiên hãy giải thích cho chúng tôi." {#8}
 
@@ -58,7 +60,7 @@ Người sống một đêm an lành."
 Người sống một đêm an lành,'
 Tôi hiểu ý nghĩa chi tiết của nó như sau.
 
-13\. "Này các bạn, thế nào là tìm về quá khứ? [196] Khi nghĩ rằng: 'Mắt của ta trong quá khứ là như vậy và các hình sắc là như vậy,' [^1220] tâm thức (consciousness - viññāṇa - sự biết đối tượng qua các giác quan và ý) của người ấy bị trói buộc bởi tham muốn và ái dục (desire and lust - chandarāga - sự ham muốn, đam mê mạnh mẽ đối với đối tượng) đối với điều đó. Vì tâm thức bị trói buộc bởi tham muốn và ái dục, người ấy thích thú (delights - abhinandati - tìm thấy niềm vui, sự hài lòng trong đối tượng) với điều đó. Khi thích thú với điều đó, người ấy đang tìm về quá khứ. {#13}
+13\. "Này các bạn, thế nào là tìm về quá khứ? [196] Khi nghĩ rằng: 'Mắt của ta trong quá khứ là như vậy và các hình sắc là như vậy,' [1220](/kinhtrungbo/nanamoli-bodhi-vi/notes/133#1220){.note} tâm thức (consciousness - viññāṇa - sự biết đối tượng qua các giác quan và ý) của người ấy bị trói buộc bởi tham muốn và ái dục (desire and lust - chandarāga - sự ham muốn, đam mê mạnh mẽ đối với đối tượng) đối với điều đó. Vì tâm thức bị trói buộc bởi tham muốn và ái dục, người ấy thích thú (delights - abhinandati - tìm thấy niềm vui, sự hài lòng trong đối tượng) với điều đó. Khi thích thú với điều đó, người ấy đang tìm về quá khứ. {#13}
 
 "Khi nghĩ rằng: 'Tai của ta trong quá khứ là như vậy và các âm thanh là như vậy... Mũi và các mùi hương... Lưỡi và các vị nếm... Thân và các vật xúc chạm... Ý của ta trong quá khứ là như vậy và các đối tượng của ý là như vậy,' tâm thức của người ấy bị trói buộc bởi tham muốn và ái dục đối với điều đó. Vì tâm thức bị trói buộc bởi tham muốn và ái dục, người ấy thích thú với điều đó. Khi thích thú với điều đó, người ấy đang tìm về quá khứ. Đó là cách một người tìm về quá khứ.
 
@@ -94,22 +96,3 @@ Tôi hiểu ý nghĩa chi tiết của bài tóm tắt này là như vậy. Bây
 21\. "Đại Ca Chiên là người có trí tuệ (wisdom - paññā - sự hiểu biết đúng đắn, thấu suốt), này các Tỳ kheo, Đại Ca Chiên có trí tuệ lớn. Nếu các vị hỏi Ta ý nghĩa của điều này, Ta cũng sẽ giải thích cho các vị giống như cách Đại Ca Chiên đã giải thích. Ý nghĩa của nó là như vậy, và các vị nên ghi nhớ như vậy." {#21}
 
 Đức Thế Tôn đã nói như vậy. Các vị Tỳ kheo hài lòng và hoan hỷ với lời dạy của Đức Thế Tôn.
-
-<!--pg-->
-Từ ngữ:
-- Tỳ kheo / Bhikkhu / Bhikkhu: Nhà sư nam đã thọ giới cụ túc trong Phật giáo Theravada.
-- Vị trời / Devatā / Deity: Chúng sinh sống ở các cõi trời (cao hơn cõi người), có tuổi thọ dài và hạnh phúc hơn nhưng vẫn trong vòng luân hồi.
-- Đời sống phạm hạnh / Brahmacariya / Holy life: Cuộc sống thanh tịnh, trong sạch, đặc biệt là đời sống xuất gia, nhằm mục đích đạt đến giải thoát khổ đau.
-- Pháp hiện tại / Paccuppanna dhamma / Presently arisen state: Những hiện tượng tâm-vật lý đang sinh khởi và hiện hữu ngay trong khoảnh khắc hiện tại.
-- Tuệ quán / Vipassanā / Insight: Sự thấy biết rõ ràng, trực tiếp và sâu sắc về bản chất Vô thường, Khổ, Vô ngã của mọi sự vật, hiện tượng.
-- Bậc Thánh lặng lẽ / Muni / Peaceful Sage: Bậc hiền triết đã đạt được sự an tịnh nội tâm, trí tuệ thấu suốt, thường chỉ Đức Phật hoặc các vị A-la-hán.
-- Đấng Thiện Thệ / Sugata / Sublime One: Một danh hiệu của Đức Phật, có nghĩa là người đã đi đến nơi tốt đẹp (Niết Bàn) hoặc người nói lời chân thật, lợi ích.
-- Bậc Đạo Sư / Satthā / Teacher: Người thầy dẫn đường tâm linh tối thượng, ở đây chỉ Đức Phật.
-- Lõi cây / Sāra / Heartwood: Phần cứng chắc, tinh túy nhất bên trong thân cây; được dùng làm ẩn dụ cho chân lý cốt tủy, Niết Bàn, sự giải thoát.
-- Sự bất tử / Amata / Deathless: Trạng thái không còn sinh tử, không còn bị chi phối bởi quy luật vô thường, đồng nghĩa với Niết Bàn.
-- Như Lai / Tathāgata / Tathāgata: Danh hiệu cao quý nhất của Đức Phật, có nhiều nghĩa như "Người đã đến như vậy", "Người đã đi như vậy", thể hiện sự chứng ngộ chân lý tuyệt đối.
-- Tham muốn và ái dục / Chandarāga / Desire and lust: Sự ham muốn, đam mê, dính mắc mạnh mẽ vào các đối tượng của giác quan hoặc ý tưởng, là một trong những nguyên nhân chính của khổ đau.
-- Tâm thức / Viññāṇa / Consciousness: Sự biết đối tượng thông qua sáu căn (mắt, tai, mũi, lưỡi, thân, ý) khi tiếp xúc với sáu trần (sắc, thanh, hương, vị, xúc, pháp).
-- Thích thú / Abhinandati / Delights: Tìm thấy niềm vui, sự hài lòng, sự bám víu vào một đối tượng hay trạng thái nào đó, thường đi kèm với tham ái.
-- Trí tuệ / Paññā / Wisdom: Sự hiểu biết đúng đắn, sáng suốt về bản chất của sự vật, hiện tượng, đặc biệt là về Tứ Diệu Đế và con đường giải thoát.
-- Người Có Một Đêm An Lành / Bhaddekaratta / One Who Has One Fortunate Attachment (literal: One who has a single auspicious night/day): Người biết sống trọn vẹn trong giây phút hiện tại, không truy tìm quá khứ, không vọng tưởng tương lai, thấy rõ các pháp hiện tại bằng tuệ quán. Tên kinh này nhấn mạnh tầm quan trọng của việc sống chánh niệm trong hiện tại.

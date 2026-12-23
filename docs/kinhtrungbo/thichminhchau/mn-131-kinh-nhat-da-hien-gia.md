@@ -15,22 +15,22 @@ biệt thuyết. Hãy nghe và suy nghiệm kỹ, Ta sẽ thuyết giảng.
 
 Các Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn giảng như sau:
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng.*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển*
-*Biết vậy, nên tu tập,*
-*Hôm nay nhiệt tâm làm,*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được,*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm,*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Và này các Tỷ-kheo, thế nào là truy tìm quá khứ? Vị ấy nghĩ: "Như vậy là sắc của tôi trong quá khứ", và
 truy tìm sự hân hoan trong ấy; "Như vậy là thọ của tôi trong quá khứ", và truy tìm sự hân hoan trong ấy;
@@ -75,22 +75,22 @@ ngã trong sắc; không quán thọ... không quán tưởng... không quán h�
 không quán tự ngã là có thức, không quán thức trong tự ngã, không quán tự ngã trong thức. Như vậy,
 này các Tỷ-kheo, là không bị lôi cuốn trong các pháp hiện tại.
 
-*Quá khứ không truy tìm*
-*Tương lai không ước vọng.*
-*Quá khứ đã đoạn tận,*
-*Tương lai lại chưa đến,*
-*Chỉ có pháp hiện tại*
-*Tuệ quán chính ở đây.*
-*Không động, không rung chuyển*
-*Biết vậy, nên tu tập,*
-*Hôm nay nhiệt tâm làm,*
-*Ai biết chết ngày mai?*
-*Không ai điều đình được,*
-*Với đại quân thần chết,*
-*Trú như vậy nhiệt tâm,*
-*Ðêm ngày không mệt mỏi,*
-*Xứng gọi Nhứt dạ Hiền,*
-*Bậc an tịnh, trầm lặng.*
+> *Quá khứ không truy tìm*\
+> *Tương lai không ước vọng.*\
+> *Quá khứ đã đoạn tận,*\
+> *Tương lai lại chưa đến,*\
+> *Chỉ có pháp hiện tại*\
+> *Tuệ quán chính ở đây.*\
+> *Không động, không rung chuyển*\
+> *Biết vậy, nên tu tập,*\
+> *Hôm nay nhiệt tâm làm,*\
+> *Ai biết chết ngày mai?*\
+> *Không ai điều đình được,*\
+> *Với đại quân thần chết,*\
+> *Trú như vậy nhiệt tâm,*\
+> *Ðêm ngày không mệt mỏi,*\
+> *Xứng gọi Nhứt dạ Hiền,*\
+> *Bậc an tịnh, trầm lặng.*
 
 Khi ta nói: "Này các Tỷ-kheo, Ta sẽ giảng cho các Ông: 'Nhứt dạ Hiền giả', tổng thuyết và biệt thuyết",
 chính duyên ở đây mà nói vậy.

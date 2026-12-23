@@ -31,11 +31,3 @@ Là người sống một đêm an lành.'"
 
 Đó là những lời Đức Thế Tôn dạy. Đại đức Ānanda hoan hỷ và tín thọ lời Đức Thế Tôn dạy.
 
-<!--pg-->
-Từ ngữ:
-- Đức Thế Tôn / Bhagavā / Blessed One: Danh hiệu tôn kính dành cho Đức Phật, bậc được tôn quý trên đời, bậc giác ngộ và có đầy đủ phước hạnh.
-- Tỳ kheo / Bhikkhu / Monk: Nhà sư Phật giáo đã thọ giới cụ túc (giới luật cao nhất), sống đời sống xuất gia tu học theo giáo pháp của Đức Phật.
-- Pháp thoại / Talk on the Dhamma: Buổi nói chuyện, giảng giải về giáo lý của Đức Phật (Pháp - Dhamma).
-- Nhất Dạ Hiền Giả / Bhaddekaratta / One Fortunate Attachment (lit. One Fortunate Night/Day): Người sống trí tuệ, an trú vững chắc trong giây phút hiện tại, không nuối tiếc quá khứ, không mơ tưởng tương lai. Trọng tâm là thực hành chánh niệm và trí tuệ ngay bây giờ và ở đây để có được sự an lạc, hạnh phúc đích thực trong từng khoảnh khắc. Thuật ngữ "attachment" trong tiếng Anh ở đây không mang nghĩa tiêu cực như "chấp thủ" (upādāna), mà gần với ý nghĩa "sự tận tâm, sự gắn bó tốt đẹp" với pháp hành hiện tại.
-- Thiền định / Meditation (Jhāna/Samādhi): Sự thực hành phát triển tâm tập trung, tĩnh lặng và sáng suốt thông qua các phương pháp như quán niệm hơi thở, từ bi... nhằm đạt được sự định tâm và trí tuệ.
-- Pháp / Dhamma / Dhamma: Giáo pháp, chân lý, lời dạy của Đức Phật về bản chất của thực tại và con đường đưa đến sự giải thoát khổ đau.

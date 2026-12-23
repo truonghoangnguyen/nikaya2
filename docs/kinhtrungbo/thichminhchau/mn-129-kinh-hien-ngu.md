@@ -58,6 +58,7 @@ các Tỷ-kheo, đây là sự khổ ưu thứ ba, ngay trong hiện tại, ngư
 Này các Tỷ-kheo, kẻ ngu kia sau khi làm thân ác hành, sau khi làm khẩu ác hành, sau khi làm ý ác hành,
 khi thân hoại mạng chung, sanh vào cõi dữ, ác thú, đọa xứ, địa ngục.
 
+<!--pg-->
 ***(Ðịa ngục)***
 
 Này các Tỷ-kheo, nếu có ai nói một cách đúng đắn về người ấy, phải nói rằng người ấy hoàn toàn không
@@ -129,12 +130,22 @@ khốc liệt. Nhưng người ấy không có thể mệnh chung cho đến khi
 trừ.
 
 Rồi này các Tỷ-kheo, những người giữ Ðịa ngục quăng người ấy vào Đại địa ngục. Này các Tỷ-kheo,
-Đại địa ngục ấy, có bốn góc, bốn cửa, chia thành phần bằng nhau; xung quanh có tường sắt; mái sắt lợp
-lên trên. Nền Ðịa ngục bằng sắt nung đỏ, cháy đỏ rực; đứng thẳng, luôn có mặt, rộng một trăm do tuần.
+Đại địa ngục ấy, 
+
+> có bốn góc, bốn cửa,\
+> chia thành phần bằng nhau;\
+> xung quanh có tường sắt;\
+> mái sắt lợp lên trên. 
+> 
+> Nền Ðịa ngục bằng sắt\
+> nung đỏ, cháy đỏ rực;\
+> đứng thẳng, luôn có mặt,\
+> rộng một trăm do tuần.
 
 Này các Tỷ-kheo, với rất nhiều pháp môn, Ta nói về Ðịa ngục, nhưng thật khó nói cho được đầy đủ, này
 các Tỷ-kheo, vì đau khổ ở Ðịa ngục quá nhiều.
 
+<!--pg-->
 ***(Cõi thú)***
 
 Này các Tỷ-kheo, có những loại sanh vật thuộc loại bàng sanh, có hơi thở, ăn cỏ. Chúng ăn những cỏ
@@ -203,7 +214,6 @@ khốn, không đủ để uống hay để ăn, cho đến miếng vải che l�
 thô xấu, khó nhìn, lùn thấp, hay bệnh, mù hay có tật, què hay bị bại, người ấy không có thể được các đồ
 ăn, đồ uống, vải xa, vòng hoa, hương liệu, giường nằm, chỗ trú xứ và ánh sáng. Người ấy hành thân ác
 hành, khẩu ác hành, ý ác hành; vì hành thân ác hành, khẩu ác hành, ý ác hành; sau khi thân hoại mạng
-
 chung, sinh ra trong cõi dữ, ác thú, đọa xứ, Ðịa ngục.
 
 Ví như, này các Tỷ-kheo, một người đánh bạc, trong canh đổ bạc đầu tiên, mất con, mất vợ, mất tất cả
@@ -213,6 +223,7 @@ lớn hơn, với canh bạc ấy người ngu, do thân ác hành, khẩu ác h
 chung, phải sanh vào cõi dữ, ác thú, đọa xứ, Ðịa ngục. Này các Tỷ-kheo, đây là địa xứ hoàn toàn viên
 mãn của kẻ ngu.
 
+<!--pg-->
 ***(Người Hiền trí)***
 
 Này các Tỷ-kheo, có ba đặc điểm, đặc tướng, và đặc ấn này của người trí. Thế nào là ba? Ở đây, này các
@@ -251,14 +262,15 @@ rên la và rơi vào bất tỉnh. Này các Tỷ-kheo, đây là sự lạc h�
 cảm thọ.
 
 Này các Tỷ-kheo, kẻ trí kia sau khi làm thân thiện hành, sau khi làm khẩu thiện hành, sau khi làm ý
-thiện hành, sau khi thân hoại mạng chung, sanh ra trong thiện thú, Thiên giới, cõi đời này. Này các Tỷ-
-kheo, nếu có ai nói một cách đúng đắn về vị ấy phải nói rằng vị ấy hoàn toàn tốt đẹp, hoàn toàn khả ái,
+thiện hành, sau khi thân hoại mạng chung, sanh ra trong thiện thú, Thiên giới, cõi đời này.
+
+<!--pg-->
+***(Cõi Thiên)***
+
+Này các Tỷ-kheo, nếu có ai nói một cách đúng đắn về vị ấy phải nói rằng vị ấy hoàn toàn tốt đẹp, hoàn toàn khả ái,
 hoàn toàn thích ý. Cũng như muốn nói một cách đúng đắn về Thiên giới phải nói rằng Thiên giới hoàn
 toàn tốt đẹp, hoàn toàn khả ái, hoàn toàn thích ý. Về vấn đề này, này các Tỷ-kheo, cho đến một ví dụ
-
 cũng không dễ gì, vì rất nhiều là sự (an) lạc của Thiên giới,
-
-***(Cõi Thiên)***
 
 Khi được nói vậy, một Tỷ-kheo khác bạch Thế Tôn:
 

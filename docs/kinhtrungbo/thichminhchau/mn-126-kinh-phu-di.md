@@ -49,6 +49,7 @@ thường". Bạch Thế Tôn, không hiểu hỏi như vậy, trả lời như 
 không xuyên tạc lời Thế Tôn với điều không đúng sự thực, nhưng con đã giải thích đúng pháp, tùy pháp,
 và một vị đồng Phạm hạnh nói đúng pháp, tùy pháp sẽ không có lý do để chỉ trích?
 
+<!--pg-->
 -- Thật vậy, này Bhumija, được hỏi vậy, được trả lời vậy, Ông nói đúng lời Thế Tôn nói, Ông không
 xuyên tạc Thế Tôn với điều không đúng sự thực, Ông đã giải thích đúng pháp, tùy pháp, và một vị đồng
 Phạm hạnh nói đúng pháp, tùy pháp không có lý do gì để chỉ trích.

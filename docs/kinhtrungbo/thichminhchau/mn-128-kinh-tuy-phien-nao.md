@@ -50,54 +50,55 @@ và nói bài kệ:
 
 *Giữa quần chúng la ó,*
 
-*Không ai nghĩ mình ngu,*
-*Giữa Tăng chúng phân ly*
+*Không ai nghĩ mình ngu,*\
+*Giữa Tăng chúng phân ly*\
 *Có ai nghĩ hướng thượng?*
 
-*Thất niệm kẻ trí nói,*
-*Ba hoa trăm thứ chuyện,*
-*Miệng há, nói thả dàn,*
+*Thất niệm kẻ trí nói,*\
+*Ba hoa trăm thứ chuyện,*\
+*Miệng há, nói thả dàn,*\
 *Dẫn đi đâu, ai biết?*
 
-*"Nó mắng tôi, đánh tôi!*
-*Nó hại tôi, cướp tôi!"*
-*Ai ôm oán niệm ấy,*
+*"Nó mắng tôi, đánh tôi!*\
+*Nó hại tôi, cướp tôi!"*\
+*Ai ôm oán niệm ấy,*\
 *Hận thù không thể nguôi.*
 
-*"Nó mắng tôi, đánh tôi!*
-*Nó hại tôi, cướp tôi!"*
-*Không ôm oán niệm ấy,*
+*"Nó mắng tôi, đánh tôi!*\
+*Nó hại tôi, cướp tôi!"*\
+*Không ôm oán niệm ấy,*\
 *Hận thù sẽ tự nguôi.*
 
-*Hận thù diệt hận thù,*
-*Không đời nào diệt được,*
-*Từ bi diệt hận thù,*
+*Hận thù diệt hận thù,*\
+*Không đời nào diệt được,*\
+*Từ bi diệt hận thù,*\
 *Là định luật ngàn thu.*
 
-*"Người khác không hiểu biết,*
-*Ở đây ta bị diệt",*
-*Những ai hiểu điều này,*
+*"Người khác không hiểu biết,*\
+*Ở đây ta bị diệt",*\
+*Những ai hiểu điều này,*\
 *Nhờ vậy, tranh luận tiêu.*
 
-*Kẻ chủ xướng hại mạng,*
-*Cướp bò, ngựa tài sản,*
-*Kẻ cướp đoạt quốc độ,*
-*Họ còn biết đoàn kết,*
+*Kẻ chủ xướng hại mạng,*\
+*Cướp bò, ngựa tài sản,*\
+*Kẻ cướp đoạt quốc độ,*\
+*Họ còn biết đoàn kết,*\
 *Sao các Ông không vậy?*
 
-*Nếu được bạn hiền trí,*
-*Ðồng hành, khéo an trú,*
-*Ðả thắng mọi hiểm nạn,*
+*Nếu được bạn hiền trí,*\
+*Ðồng hành, khéo an trú,*\
+*Ðả thắng mọi hiểm nạn,*\
 *Sống hoan hỷ chánh niệm.*
 
-*Nếu không bạn hiền trí,*
-*Như vua bỏ quốc độ,*
-*Cô độc như voi rừng.*
-*Tốt hơn, sống một mình,*
-*Không bè bạn kẻ ngu,*
-*Cô độc không làm ác,*
+*Nếu không bạn hiền trí,*\
+*Như vua bỏ quốc độ,*\
+*Cô độc như voi rừng.*\
+*Tốt hơn, sống một mình,*\
+*Không bè bạn kẻ ngu,*\
+*Cô độc không làm ác,*\
 *Nhàn hạ, như voi rừng.*
 
+<!--pg-->
 Rồi Thế Tôn đứng nói lên những câu kệ này, rồi đi đến làng Balakalonakara. Khi ấy, Tôn giả Bhagu
 sống ở trong làng Balakalonakara. Tôn giả Bhagu thấy Thế Tôn từ xa đi đến, liền sắp đặt chỗ ngồi và
 
@@ -202,7 +203,6 @@ sắc pháp. Vậy Ta sẽ phải làm thế nào để nghi hoặc không khở
 
 Rồi này các Anuruddha, Ta sống không phóng dật, nhiệt tâm, tinh cần, nhận thấy được hào quang cùng
 với sự hiện khởi các sắc pháp. Nhưng hào quang ấy không bao lâu biến mất nơi Ta, cùng với sự hiện
-
 khởi các sắc pháp. Rồi này các Anuruddha, Ta suy nghĩ như sau: "Do nhân gì, do duyên gì, hào quang
 biến mất nơi Ta, cùng với sự hiện khởi của các sắc pháp?" Rồi này các Anuruddha, Ta suy nghĩ như sau:
 "Không tác ý khởi lên nơi Ta Vì không có tác ý, nên định bị biến diệt nơi Ta; khi định bị biến diệt, hào
@@ -222,6 +222,7 @@ sợ hãi. Cũng vậy, này các Anuruddha, sợ hãi khởi lên nơi Ta. Vì 
 khi định bị biến diệt, hào quang biến mất cùng với sự hiện khởi các sắc pháp. Vậy Ta phải làm thế nào
 để nghi hoặc, không tác ý hôn trầm, thụy miên và sự sợ hãi không khởi lên nơi Ta nữa".
 
+<!--pg-->
 Rồi này các Anuruddha, Ta sống không phóng dật.. Rồi này các Anuruddha, Ta suy nghĩ như sau: "Sự
 phấn chấn (ubbilla) khởi lên nơi Ta. Vì có sự phấn chấn, nên định bị biến diệt nơi Ta; khi định bị biến
 diệt, hào quang biến mất cùng với sự hiện khởi các sắc pháp. Ví như, này các Anuruddha, một người đi
@@ -253,13 +254,13 @@ nơi Ta nữa".
 
 Rồi này các Anuruddha, Ta sống không phóng dật... Rồi này các Anuruddha, Ta suy nghĩ như sau: "Ái
 dục khởi lên nơi Ta. Vì có ái dục.. với sự hiện khởi các sắc pháp... Vậy Ta phải làm thế nào để nghi
-
 hoặc, không tác ý... tinh cần quá yếu đuối và ái dục không khởi lên nơi Ta nữa".
 
 Rồi này các Anuruddha, Ta sống không phóng dật... Rồi này các Anuruddha, Ta nghĩ như sau: "Sai biệt
 tưởng khởi lên nơi Ta... cùng với sự hiện khởi các sắc pháp. Vậy Ta phải làm thế nào để nghi hoặc... ái
 dục và sai biệt tưởng không khởi lên nơi Ta nữa".
 
+<!--pg-->
 Rồi này các Anuruddha, Ta sống không phóng dật, nhiệt tâm, tinh cần, và Ta nhận thấy được hào quang
 cùng với sự hiện khởi sắc pháp. Những hào quang ấy không bao lâu biến mất nơi Ta cùng với sự hiện
 khởi các sắc pháp. Rồi này các Anuruddha, Ta suy nghĩ như sau: "Do nhân gì, do duyên gì, hào quang
@@ -284,6 +285,7 @@ nhận thấy hào quang, (nhưng) không thấy sắc pháp. Còn trong khi Ta 
 (nhưng) tác ý sắc tướng; trong khi ấy Ta thấy các sắc pháp, (nhưng) không nhận thấy hào quang, cả
 đêm, cả ngày, cả đêm và cả ngày".
 
+<!--pg-->
 Rồi này các Anuruddha, Ta sống không phóng dật, nhiệt tâm, tinh cần, nhận thấy hào quang có hạn
 lượng và thấy được các sắc pháp có hạn lượng; nhận thấy hào quang vô lượng và nhận thấy được các sắc
 pháp vô lượng, cả đêm, cả ngày, cả đêm và cả ngày. Về vấn đề này, này các Anuruddha, Ta suy nghĩ
@@ -305,7 +307,6 @@ chú tâm đến các sắc pháp một phiền não của tâm được đoạn
 như sau: "Những phiền não tâm của Ta đã được đoạn trừ. Nay Ta tu tập ba loại định".
 
 Rồi này các Anuruddha, Ta tu tập định có tầm, có tứ; Ta tu tập định không có tầm, chỉ có tứ; Ta tu tập
-
 định không tầm không tứ; Ta tu tập định có hỷ; Ta tu tập định không có hỷ; Ta tu tập định câu hữu với
 lạc; Ta tu tập định câu hữu với xả.
 

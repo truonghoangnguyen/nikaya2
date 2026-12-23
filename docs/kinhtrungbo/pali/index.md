@@ -525,8 +525,8 @@ head:
 
 ---
 
-<h1 style="text-align: center;">Kinh Trung Bộ</h1>
-<h2 style="text-align: center;">Majjhima Nikaya-Pali</h2>
+<h1 style="text-align: center;">Kinh Trung Bộ Tiếng Pali</h1>
+<h2 style="text-align: center;">Majjhima Nikaya-Pali language</h2>
 <h2 style="text-align: center; padding-top: 0px;">Tiếng Pali</h2>
 <br>
 <a href= "/kinhtrungbo/pali/mn-001-mulapariyayasutta.md">

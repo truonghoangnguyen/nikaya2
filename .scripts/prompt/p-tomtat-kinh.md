@@ -10,6 +10,6 @@
 # DN 13. KINH TEVIJJA (Tóm lược)
 
 Sự chú ý vào mọi cử chỉ hàng ngày để nhờ đó luyện tập khả năng tập trung.
-> Tỳ kheo khi bước tới và bước lui đều hành động với sự nhận biết rõ ràng; khi nhìn thẳng và nhìn quanh... khi co tay chân lại và duỗi ra..
+> Tỳ kheo khi bước tới và bước lui đều hành động với sự nhận biết rõ ràng; khi nhìn thẳng và nhìn quanh... khi co tay chân lại và duỗi ra..(đoạn 5)
 ...
 </output-example>
