@@ -142,3 +142,8 @@ Phi tưởng phi phi tưởng xứ liên quan đến sự phủ định tồn t�
 
 ### MN 111
 Mô tả 4 thiền rõ nhất
+
+### MN 139
+Tăng đoàn đã lớn nên nhiều sự phát sinh, tiếng vùng miền có thể thành sự tranh cãi nên Phật đã giảng giải để hòa hợp.
+
+Có một sự tinh vi trong cách nhìn nhận giáo pháp khi 139.8, không nói A là đau khổ mà vì "sự đuổi theo" A với là đau khổ, cách tư duy ngày có lẽ ảnh hưởng lớn đến phật giáo đại thừa sau này.

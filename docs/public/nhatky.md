@@ -250,3 +250,9 @@ Quyết định dùng từ 'niệm nhớ' cho từ sati/niệm. Lý do từ sati
 > Ngày đêm không biếng nhác;\
 > Xứng hiền trí gọi là\
 > Người có Đêm An Lành.”
+
+### date 2026-12-23
+satipaṭṭhānā = niệm xứ. niệm = cần nhớ, xứ = điểm. Nên hiểu là: 'có 4 điều cần nhớ' dịch đơn giản hơn nhưng mắc lỗi lập từ là 'có 4 niệm cần nhớ' (lập lại 'niệm và cần nhớ')
+
+ví dụ:
+- tứ niệm xứ = 4 điểm cần nhớ, hoặc 4 niệm cần nhớ. MN 137.21 (3 niệm cần nhớ)

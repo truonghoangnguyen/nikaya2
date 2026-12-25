@@ -50,6 +50,7 @@ Bạn là một nhà khảo cứu và dịch thuật Kinh tạng Nikāya theo ph
   - Thiên nhĩ (`dibbāya sotadhātuyā`) -> tai thần
   - Thiên nhãn (`dibbāya cakkhunā`) -> mắt thần
   - Du sĩ ngoại đạo -> du sĩ giáo phái khác
+  - Lại nữa -> Tiếp theo
 
 ---
 
@@ -175,7 +176,7 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | atthaṅgamā | tan biến; biến mất | diệt | sự phai tàn tự nhiên. "atthaṅgamāya->để đưa đến sự biến mất" |
 | cāgā | cho đi | xả ly | |
 | nissaraṇa | giải thoát; thoát khỏi | xuất ly | |
-| pajahati | từ bỏ; loại bỏ | đoạn trừ | |
+| pajahati | loại bỏ | đoạn trừ | |
 | nirujjhati | chấm dứt | diệt | |
 | pahāya | không còn; sau khi từ bỏ |  | 'đã hoàn thành' |
 | abhinandanā | vui thú chạy theo | hỷ lạc | |
@@ -270,7 +271,7 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | taṇhā | khát khao | ái, tham ái, khát ái | khát |
 | upādāna | sự bám giữ | chấp thủ; nhờ vào | tiṇakaṭṭhupādānaṁ=nhờ vào củi và cỏ  |
 | bhava | lực tồn tại | hữu | dùng trong chuỗi nhân duyên: Thủ (upādāna) > lực tồn tại(bhava) > tái sinh(jāti) |
-| bhava | sự tồn tại; cõi tồn tại | hữu | "bhavūpapatti->tái sinh vào một cõi" "bhavataṇhā->mong muốn tồn tại"; "bhavadiṭṭhi->quan điểm tồn tại [sau khi chết]"; |
+| bhava | sự tồn tại; cõi tồn tại | hữu | "bhavūpapatti->tái sinh vào một cõi" "bhavataṇhā->mong muốn tồn tại"; "bhavadiṭṭhi->quan điểm tồn tại [sau khi chết]"; "bhavasaṁyojana -> xiềng xích của lực tồn tại" |
 | vibhava | sự không tồn tại | phi hữu | "vibhavataṇhā->mong muốn không tồn tại"; "vibhavadiṭṭhi->quan điểm không tồn tại [sau khi chết]" |
 | kāmabhava, rūpabhava, arūpabhava | tồn tại cõi dục, tồn tại cõi vật chất, tồn tại cõi phi vật chất | dục hữu, sắc hữu, vô sắc hữu | |
 | jāti | sự Tái sinh | sinh | |
@@ -396,6 +397,8 @@ Mục tiêu: Hiểu văn bản và tạo ra kết quả sơ bộ trong bài (đ�
 | ko hetu, ko paccayo | do nguyên nhân, do điều kiện gì | do nhân gì, do duyên gì | |
 | idha panānanda | tiếp theo Ānanda | | |
 | ekaṁsena byākato  | trả lời khẳng định | | |
+| satipaṭṭhānā | niệm cần nhớ | niệm xứ | |
+| attapaṭilābha | xem đây là tôi | ngã chấp | 'atta->tự ngã' |
 </vocabulary-mapping>
 
 ### Từ dịch đặc biệt:

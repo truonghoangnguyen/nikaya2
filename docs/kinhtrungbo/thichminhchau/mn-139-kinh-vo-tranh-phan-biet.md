@@ -26,6 +26,7 @@ lạc. Sau khi biết phán xét về lạc, nên chú tâm vào nội lạc. Kh
 (với ai), không nên nói lời mất lòng. Nên nói thật từ từ, không có vội vàng. Chớ có chấp trước địa
 phương ngữ, chớ có đi quá xa ngôn ngữ thường dùng. Như vậy là tổng thuyết về vô tránh phân biệt.
 
+<!--pg-->
 Khi được nói đến "Chớ có hành trì dục lạc, hạ liệt, đê tiện, phàm phu, không xứng bậc Thánh, không
 liên hệ mục đích, và cũng không nên hành trì tự kỷ khổ hạnh, đau khổ, không xứng bậc Thánh, không
 liên hệ mục đích", do duyên gì được nói đến như vậy?
@@ -41,6 +42,7 @@ vậy có đau khổ, có phiền lao, có ưu não, có nhiệt não, thuộc t
 đau khổ không xứng bậc Thánh, không liên hệ mục đích, pháp như vậy không có đau khổ, không có
 phiền lao, không có ưu não, không có nhiệt não, thuộc chánh đạo".
 
+
 Khi được nói đến "Chớ có hành trì dục lạc, hạ liệt, đê tiện, không xứng bậc Thánh, không liên hệ mục
 đích, và cũng không nên hành trì tự kỷ khổ hạnh, đau khổ, không xứng bậc Thánh, không liên hệ mục
 đích", chính do duyên này, được nói đến như vậy.
@@ -48,11 +50,10 @@ Khi được nói đến "Chớ có hành trì dục lạc, hạ liệt, đê ti
 Khi được nói đến "Từ bỏ hai cực đoan ấy, có con đường Trung đạo đã được Như Lai giác ngộ, tác thành
 mắt, tác thành trí, đưa đến an tịnh, thượng trí, giác ngộ, Niết-bàn", do duyên gì được nói đến như vậy?
 Ðây là con đường Thánh tám ngành, tức là chánh tri kiến, chánh tư duy, chánh ngữ, chánh nghiệp,
-chánh mạng, chánh tinh tấn, chánh niệm, chánh định. Khi được nói đến "Từ bỏ hai cực đoan ấy, có con
-
-đường Trung đạo đã được Như Lai giác ngộ, tác thành mắt, tác thành trí, đưa đến an tịnh, thượng trí,
+chánh mạng, chánh tinh tấn, chánh niệm, chánh định. Khi được nói đến "Từ bỏ hai cực đoan ấy, có con đường Trung đạo đã được Như Lai giác ngộ, tác thành mắt, tác thành trí, đưa đến an tịnh, thượng trí,
 giác ngộ, Niết-bàn", chính do duyên này, được nói đến như vậy.
 
+<!--pg-->
 Khi được nói đến "Nên biết tán thán và nên biết chỉ trích; sau khi biết tán thán và sau khi biết chỉ trích,
 không tán thán, không chỉ trích, chỉ nên thuyết pháp", do duyên gì được nói đến như vậy?
 
@@ -100,13 +101,13 @@ Vị ấy không có nói: "Những ai chưa đoạn tận hữu kiết sử, t�
 lao, có ưu não, có nhiệt não". Vị ấy chỉ thuyết pháp và nói như sau: "Khi hữu kiết sử chưa đoạn tận, hữu
 chưa đoạn tận". Vị ấy không nói như sau: "Những ai đã đoạn tận hữu kiết sử, tất cả những vị ấy không
 có đau khổ, không có phiền lao, không có ưu não, không có nhiệt não. "Vị ấy chỉ thuyết pháp và nói như
-
 sau: "Và khi hữu kiết sử được đoạn tận, hữu được đoạn tận". Như vậy, này các Tỷ-kheo là không tán
 thán, không chỉ trích, nhưng chỉ thuyết pháp.
 
 Khi được nói đến "Nên biết tán thán và nên biết chỉ trích; sau khi biết tán thán và sau khi biết chỉ trích,
 chớ có tán thán, chớ có chỉ trích, chỉ nên thuyết pháp", chính do duyên này được nói đến như vậy.
 
+<!--pg-->
 Khi được nói đến "Nên biết phán xét về lạc; sau khi biết pháp xét về lạc, nên chú tâm vào nội lạc", do
 duyên gì được nói đến như vậy?
 
@@ -127,6 +128,7 @@ thực hành, nên tu tập, nên làm cho sung mãn, không nên sợ hãi.
 Khi được nói đến "Nên biết phán xét về lạc; sau khi phán xét về lạc, hãy chú tâm vào nội lạc", do chính
 duyên này được nói đến như vậy.
 
+<!--pg-->
 Khi được nói đến "Không nên nói lên lời bí mật. Mặt đối mặt (với ai), không nên nói lời mất lòng", do
 duyên gì được nói đến như vậy?
 
@@ -144,6 +146,7 @@ lên lời mất lòng ấy.
 Khi được nói đến "Không nên nói lên lời bí mật, mặt đối mặt (với ai), không nên nói lên lời mất lòng",
 do chính duyên này được nói đến như vậy.
 
+<!--pg-->
 Khi được nói đến "Nên nói thật từ từ, chớ có vội vàng", do duyên gì được nói đến như vậy?
 
 Ở đây, này các Tỷ-kheo, nếu nói vội vàng, thời thân mệt mõi, tâm bị tổn hại, tiếng bị tổn hại và cổ họng
@@ -154,6 +157,7 @@ cổ họng không bị đau. Lời nói một người nói từ từ được 
 
 "Nên nói thật từ từ, chớ có nói vội vàng ", chính do duyên này được nói đến như vậy.
 
+<!--pg-->
 Khi được nói đến "Chớ có chấp trước địa phương ngữ, chớ có đi quá xa ngôn ngữ thường dùng, "do
 duyên gì, được nói đến như vậy? Và này các Tỷ-kheo, thế nào là chấp trước địa phương ngữ và đi quá
 xa ngôn ngữ thường dùng?
@@ -172,6 +176,7 @@ vậy, này các Tỷ-kheo là không chấp trước địa phương ngữ, kh�
 Khi được nói đến "Chớ có chấp trước địa phương ngữ, chớ có đi quá xa ngôn ngữ thường dùng", do
 chính duyên này được nói đến như vậy.
 
+<!--pg-->
 Ở đây, này các Tỷ-kheo, phàm lạc gì liên hệ với dục nhưng có đam mê loại hỷ, hạ liệt, đê tiện, phàm
 phu, không xứng bậc Thánh, không liên hệ mục đích, pháp như vậy có đau khổ, có phiền lao, có ưu não,
 có nhiệt não, thuộc tà đạo. Do vậy, pháp này là pháp hữu tránh.
@@ -244,6 +249,7 @@ Tại đây, này các Tỷ-kheo, không chấp trước địa phương ngữ v
 pháp này là pháp không có đau khổ, không có phiền lao, không có ưu não, không có nhiệt não, thuộc
 chánh đạo. Do vậy, pháp này là pháp vô tránh.
 
+<!--pg-->
 Do vậy, này các Tỷ-kheo, các Ông phải tự tu học như sau: "Chúng ta sẽ biết hữu tránh pháp và chúng ta
 sẽ biết vô tránh pháp. Sau khi biết hữu tránh pháp và sau khi biết vô tránh pháp, chúng ta sẽ hành trì vô
 tránh đạo". Và này các Tỷ-kheo, Thiện gia nam tử Subhuti (Tu-bồ-đề) đã hành trì vô tránh pháp.

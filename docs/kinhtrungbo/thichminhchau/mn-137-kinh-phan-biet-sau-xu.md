@@ -22,6 +22,7 @@ thân cần phải biết. Có mười tám ý hành cần phải biết. Có ba
 ấy được gọi là bậc Vô thượng Ðiều ngự sư, điều phục các hạng người đáng được điều phục. Ðây là tổng
 thuyết về phân biệt sáu xứ.
 
+<!--pg-->
 Khi được nói đến "Sáu nội xứ cần phải biết", do duyên gì, được nói đến như vậy? Nhãn xứ, nhĩ xứ, tỷ
 xứ, thiệt xứ, thân xứ, ý xứ. Khi được nói đến: "Sáu nội xứ cần phải biết", chính do duyên này, được nói
 đến như vậy.
@@ -49,6 +50,7 @@ Khi được nói đến "Ba mươi sáu loại hữu tình cần phải biết"
 liên hệ tại gia, sáu hỷ liên hệ xuất ly, sáu ưu liên hệ tại gia, sáu ưu liên hệ xuất ly, sáu xả liên hệ tại gia,
 sáu xả liên hệ xuất ly.
 
+<!--pg-->
 Ở đây, thế nào là sáu hỷ liên hệ tại gia? Có hỷ khởi lên, hoặc do nhận được hay thấy sự nhận được các
 sắc do con mắt nhận thức, khả ái, khả hỷ, khả lạc, khả ý, liên hệ đến thế vật; hoặc do nhớ được những gì
 đã nhận được về trước, đã qua, đã diệt, đã biến hoại. Loại hỷ như vậy được gọi là hỷ liên hệ tại gia. Có
@@ -100,13 +102,13 @@ gia.
 nghĩ rằng: "Các sắc pháp xưa kia và sắc pháp hiện tại, tất cả sắc pháp là vô thường, khổ, biến hoại". Sau
 khi như thật thấy như vậy với chánh trí tuệ, xả khởi lên. Loại xả như vậy được gọi là xả liên hệ xuất ly.
 Sau khi biết được các tiếng... các hương... các vị... các xúc... các pháp là vô thường, biến hoại, ly dục,
-
 biến diệt, nghĩ rằng: "Các pháp xưa kia và các pháp hiện tại, tất cả các pháp là vô thường, khổ, biến,
 hoại". Sau khi như thật thấy như vậy với chánh trí tuệ, xả khởi lên. Loại xả như vậy được gọi là xả liên
 hệ xuất ly. Sáu xả này liên hệ xuất ly.
 
 Khi được nói đến "Ba mươi sáu loại hữu tình cần phải biết", chính do duyên này, được nói đến như vậy.
 
+<!--pg-->
 Khi được nói đến "Ở đây, do y cứ cái này, đoạn tận cái này", do duyên gì, được nói đến như vậy? Tại
 đây, này các Tỷ-kheo, do y cứ do duyên sáu hỷ liên hệ xuất ly, đoạn tận, vượt qua sáu hỷ liên hệ tại gia.
 Như vậy là sự đoạn tận chúng; như vậy là sự vượt qua chúng. Tại đây, này các Tỷ-kheo, do y cứ, do
@@ -117,6 +119,7 @@ các Tỷ-kheo, do y cứ, do duyên sáu hỷ liên hệ xuất ly, đoạn t�
 vậy là sự đoạn tận chúng, là sự vượt qua chúng. Tại đây, này các Tỷ-kheo, do y cứ, do duyên xả liên hệ
 xuất ly, đoạn tận, vượt qua sáu hỷ liên hệ xuất ly. Như vậy là sự đoạn tận chúng, là sự vượt qua chúng.
 
+<!--pg-->
 Này các Tỷ-kheo, có xả đa diện, y cứ đa diện; có xả nhứt diện, y cứ nhứt diện. Này các Tỷ-kheo, thế nào
 là xả đa diện, y cứ đa diện? Này các Tỷ-kheo, có xả đối với các sắc pháp, có xả đối với các tiếng, có xả
 đối với các hương, có xả đối với các vị có xả đối với các xúc. Như vậy, này các Tỷ-kheo là xả đa diện, y
@@ -129,6 +132,7 @@ dục, đoạn tận, vượt qua xả nhứt diện, xả y cứ nhứt diện 
 sự vượt qua (xả) này. Khi được nói đến "Tại đây do y cứ cái này, đoạn tận cái này", chính do duyên này,
 được nói đến như vậy.
 
+<!--pg-->
 Khi được nói đến: "Có ba niệm xứ mà một bậc Thánh phải thực hành, và có thực hành (niệm xứ) ấy, bậc
 Thánh mới xứng là bậc Ðạo sư diễn giảng đồ chúng", do duyên gì, được nói đến như vậy? Ở đây, này
 các Tỷ-kheo, bậc Ðạo sư thuyết pháp cho các đệ tử, vì lòng từ mẫn, vì lo cho hạnh phúc của họ, vì
@@ -152,7 +156,6 @@ bậc Ðạo sư diễn giảng đồ chúng.
 Lại nữa, này các Tỷ-kheo, có bậc Ðạo Sư thuyết pháp cho các đệ tử, vì lòng từ mẫn, vì lo cho hạnh phúc
 của họ, vì thương tưởng họ, nói rằng: "Ðây là hạnh phúc cho các Ông, đây là an lạc cho các Ông". Ðệ tử
 của bậc Ðạo Sư ấy khéo nghe, lóng tai, an trú tâm vào chánh trí và không đi ngược lời dạy của bậc Ðạo
-
 Sư. Tại đây, này các Tỷ-kheo, Như lai hoan hỷ, và cảm giác hoan hỷ, sống không dao động, chánh niệm,
 tỉnh giác. Này các Tỷ-kheo, đây là niệm xứ thứ ba, một bậc Thánh phải thực hành, và có thực hành niệm
 xứ ấy, bậc Thánh mới xứng là bậc Ðạo sư diễn giảng cho đồ chúng.
@@ -161,6 +164,7 @@ Khi được nói đến "Có ba niệm xứ, một bậc Thánh phải thực h
 Thánh mới xứng đáng là bậc Ðạo sư diễn giảng cho đồ chúng", chính do duyên này, được nói đến như
 vậy.
 
+<!--pg-->
 Khi được nói đến "Trong các vị Huấn luyện sư, vị ấy được gọi là vị Vô thượng Ðiều ngự sư, điều phục
 hạng người đáng được điều phục", do duyên gì được nói đến như vậy? Này các Tỷ-kheo, một con voi
 được điều phục do một vị điều ngự tượng sư dắt dẫn chỉ chạy về một phương, phương Ðông, phương

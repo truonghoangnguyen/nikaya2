@@ -69,6 +69,7 @@ Mahakaccana có thể giải thích rộng rãi tổng thuyết này, phần nà
 vắn tắt, không giải nghĩa một cách rộng rãi. Mong Tôn giả Mahakaccana giải thích cho, nếu Tôn giả
 không cảm thấy phiền phức.
 
+<!--pg-->
 -- Vậy chư Hiền, hãy nghe và suy nghiệm kỹ, tôi sẽ nói.
 
 -- Thưa vâng, Hiền giả.
@@ -141,6 +142,7 @@ không bị trói buộc bởi vị của không khổ không lạc, không bị
 không bị triền phược bởi kiết sử vị không khổ không lạc; như vậy gọi là tâm không trú trước nội (trần).
 Như vậy gọi là tâm không trú trước nội (trần).
 
+<!--pg-->
 Và thế nào, này chư Hiền, là bị chấp thủ quấy rối? Ở đây, này chư Hiền, kẻ vô văn phàm phu không
 thấy rõ các bậc Thánh, không thuần thục pháp các bậc Thánh, không tu tập pháp các bậc Thánh, không
 yết kiến các bậc Chân nhân, không thuần thục pháp các bậc Chân nhân, không tu tập pháp các bậc Chân
@@ -151,7 +153,6 @@ biến hoại trong sắc pháp, nên pháp quấy rối khởi lên, xâm nhậ
 ấy sợ hãi, bực phiền và đầy những khao khát. Và vị ấy bị chấp thủ quấy rối.
 
 Vị ấy xem cảm thọ.. tưởng... các hành... thức như là tự ngã hay tự ngã, như là có thức, hay thức như là
-
 trong tự ngã, hay tự ngã như là trong thức. Thức ấy của vị ấy biến hoại và đổi khác. Với sự biến hoại và
 đổi khác trong thức ấy của vị ấy, thức của vị ấy bị tùy chuyển bởi sự biến hoại trong thức của vị ấy. Do
 thức bị tùy chuyển bởi sự biến hoại trong pháp, nên các pháp quấy rối khởi lên, xâm nhập tâm và tồn tại.

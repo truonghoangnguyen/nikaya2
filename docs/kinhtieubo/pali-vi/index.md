@@ -37,6 +37,13 @@ const config =
       "description": "Kinh tiểu bộ - Milindapañhā",
       "cover": "/covers/kn-mitienvandap.png",
       "link": "/kinhtieubo/pali-vi/mil/"
+    },
+     {
+      "id": "cnd",
+      "title": "Tiểu Diễn Giải (Cūḷaniddesa)",
+      "description": "Kinh tiểu bộ - Tiểu Diễn Giải ",
+      "cover": "/covers/kn-kinhtieubo.png",
+      "link": "/kinhtieubo/pali-vi/cnd/"
     }
   ]
 }
